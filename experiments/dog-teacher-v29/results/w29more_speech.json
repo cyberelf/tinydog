@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w29more_speech",
+    "mode": "speech",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 4333,
+  "metrics": {
+    "score": 0.6738668337423163,
+    "cut": 0.35,
+    "dev": {
+      "tp": 579,
+      "fp": 274,
+      "fn": 272,
+      "precision": 0.6787807737397421,
+      "recall": 0.6803760282021152,
+      "f1": 0.6795774647887324,
+      "achieved": false
+    },
+    "ap": 0.7304353069802886
+  },
+  "params": 291723
+}

@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "key": "v29_lang0",
+    "target": "dog",
+    "parts": [
+      "strong"
+    ],
+    "layer": 0
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.8552132922141846,
+      "cut": 0.425,
+      "dev": {
+        "tp": 98,
+        "fp": 14,
+        "fn": 17,
+        "precision": 0.875,
+        "recall": 0.8521739130434782,
+        "f1": 0.8634361233480177,
+        "achieved": false
+      },
+      "ap": 0.912209952010507
+    }
+  }
+}

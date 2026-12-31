@@ -1,0 +1,176 @@
+{
+  "base": {
+    "total": {
+      "tp": 720,
+      "fp": 139,
+      "fn": 131,
+      "precision": 0.8381839348079162,
+      "recall": 0.8460634547591069,
+      "f1": 0.8421052631578947,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 26
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 10
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 6
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 89
+      }
+    }
+  },
+  "aux": {
+    "total": {
+      "tp": 717,
+      "fp": 142,
+      "fn": 134,
+      "precision": 0.8346915017462165,
+      "recall": 0.8425381903642774,
+      "f1": 0.8385964912280702,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 33
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 10
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 4
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 87
+      }
+    }
+  },
+  "rare": {
+    "total": {
+      "tp": 719,
+      "fp": 139,
+      "fn": 132,
+      "precision": 0.837995337995338,
+      "recall": 0.8448883666274971,
+      "f1": 0.8414277355178467,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 23
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 9
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 3
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 97
+      }
+    }
+  },
+  "split": {
+    "total": {
+      "tp": 713,
+      "fp": 153,
+      "fn": 138,
+      "precision": 0.8233256351039261,
+      "recall": 0.8378378378378378,
+      "f1": 0.8305183459522423,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 37
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 8
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 6
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 87
+      }
+    }
+  },
+  "coupled": {
+    "total": {
+      "tp": 716,
+      "fp": 140,
+      "fn": 135,
+      "precision": 0.8364485981308412,
+      "recall": 0.8413631022326674,
+      "f1": 0.8388986526069128,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 32
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 9
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 5
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 89
+      }
+    }
+  },
+  "weighted": {
+    "total": {
+      "tp": 723,
+      "fp": 132,
+      "fn": 128,
+      "precision": 0.8456140350877193,
+      "recall": 0.8495887191539365,
+      "f1": 0.8475967174677609,
+      "achieved": false
+    },
+    "subtypes": {
+      "bark": {
+        "positives": 260,
+        "missed": 21
+      },
+      "rough": {
+        "positives": 144,
+        "missed": 11
+      },
+      "pant": {
+        "positives": 42,
+        "missed": 3
+      },
+      "untyped": {
+        "positives": 436,
+        "missed": 93
+      }
+    }
+  }
+}

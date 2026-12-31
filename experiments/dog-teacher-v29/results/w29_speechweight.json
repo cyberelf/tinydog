@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "w29_speechweight",
+    "mode": "speechweight",
+    "parts": [
+      "room"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 866,
+  "metrics": {
+    "score": 0.8264883245598519,
+    "cut": 0.075,
+    "dev": {
+      "tp": 708,
+      "fp": 150,
+      "fn": 143,
+      "precision": 0.8251748251748252,
+      "recall": 0.8319623971797885,
+      "f1": 0.8285547103569338,
+      "achieved": false
+    },
+    "ap": 0.8718797545619974
+  },
+  "params": 347739
+}

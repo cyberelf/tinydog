@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b29_fusion",
+    "mode": "fusion",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "valid"
+  },
+  "files": 1268,
+  "metrics": {
+    "score": 0.9150505363702974,
+    "cut": -0.325,
+    "dev": {
+      "tp": 833,
+      "fp": 78,
+      "fn": 75,
+      "precision": 0.9143798024149287,
+      "recall": 0.9174008810572687,
+      "f1": 0.9158878504672897,
+      "achieved": false
+    },
+    "ap": 0.9757390932140391
+  },
+  "params": 347739
+}

@@ -1,0 +1,754 @@
+{
+  "anchor": {
+    "recipe": [
+      "core",
+      "static",
+      0.0,
+      false
+    ],
+    "score": {
+      "tp": 740,
+      "fp": 114,
+      "fn": 111,
+      "precision": 0.8665105386416861,
+      "recall": 0.8695652173913043,
+      "f1": 0.8680351906158358,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 32,
+      "far": 74,
+      "short": 63,
+      "long": 48
+    },
+    "high": {
+      "tp": 150,
+      "fp": 32,
+      "fn": 42,
+      "precision": 0.8241758241758241,
+      "recall": 0.78125,
+      "f1": 0.8021390374331551,
+      "achieved": false
+    },
+    "cuts": [
+      0.2,
+      0.15000000000000002,
+      0.25,
+      0.2,
+      0.15000000000000002
+    ],
+    "mean_abs_shift": 0.0,
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 0,
+      "fixed_fp": 0,
+      "fixed_fn": 0
+    }
+  },
+  "stack": {
+    "recipe": [
+      "bank",
+      "static",
+      0.0,
+      false
+    ],
+    "score": {
+      "tp": 734,
+      "fp": 111,
+      "fn": 117,
+      "precision": 0.8686390532544379,
+      "recall": 0.8625146886016452,
+      "f1": 0.8655660377358491,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 31,
+      "far": 72,
+      "short": 67,
+      "long": 50
+    },
+    "high": {
+      "tp": 150,
+      "fp": 28,
+      "fn": 42,
+      "precision": 0.8426966292134831,
+      "recall": 0.78125,
+      "f1": 0.8108108108108109,
+      "achieved": false
+    },
+    "cuts": [
+      0.30000000000000004,
+      0.15000000000000002,
+      0.30000000000000004,
+      0.25,
+      0.15000000000000002
+    ],
+    "mean_abs_shift": 0.0,
+    "change": {
+      "incorrect_fp": 2,
+      "incorrect_fn": 9,
+      "fixed_fp": 5,
+      "fixed_fn": 3
+    }
+  },
+  "speech": {
+    "recipe": [
+      "bank",
+      "speech",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 729,
+      "fp": 120,
+      "fn": 122,
+      "precision": 0.8586572438162544,
+      "recall": 0.8566392479435958,
+      "f1": 0.8576470588235294,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 6,
+      "near": 37,
+      "far": 77,
+      "short": 66,
+      "long": 56
+    },
+    "high": {
+      "tp": 144,
+      "fp": 34,
+      "fn": 48,
+      "precision": 0.8089887640449438,
+      "recall": 0.75,
+      "f1": 0.7783783783783784,
+      "achieved": false
+    },
+    "cuts": [
+      0.2,
+      0.1,
+      0.30000000000000004,
+      0.2,
+      0.1
+    ],
+    "mean_abs_shift": 0.35958708879385837,
+    "change": {
+      "incorrect_fp": 10,
+      "incorrect_fn": 13,
+      "fixed_fp": 4,
+      "fixed_fn": 2
+    }
+  },
+  "acoustic": {
+    "recipe": [
+      "bank",
+      "sound",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 731,
+      "fp": 110,
+      "fn": 120,
+      "precision": 0.8692033293697978,
+      "recall": 0.8589894242068156,
+      "f1": 0.8640661938534279,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 5,
+      "near": 29,
+      "far": 76,
+      "short": 71,
+      "long": 49
+    },
+    "high": {
+      "tp": 151,
+      "fp": 34,
+      "fn": 41,
+      "precision": 0.8162162162162162,
+      "recall": 0.7864583333333334,
+      "f1": 0.8010610079575596,
+      "achieved": false
+    },
+    "cuts": [
+      0.25,
+      0.1,
+      0.25,
+      0.35000000000000003,
+      0.1
+    ],
+    "mean_abs_shift": 0.840195899835113,
+    "change": {
+      "incorrect_fp": 13,
+      "incorrect_fn": 22,
+      "fixed_fp": 17,
+      "fixed_fn": 13
+    }
+  },
+  "position": {
+    "recipe": [
+      "bank",
+      "position",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 731,
+      "fp": 112,
+      "fn": 120,
+      "precision": 0.867141162514828,
+      "recall": 0.8589894242068156,
+      "f1": 0.8630460448642266,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 6,
+      "near": 32,
+      "far": 74,
+      "short": 69,
+      "long": 51
+    },
+    "high": {
+      "tp": 150,
+      "fp": 34,
+      "fn": 42,
+      "precision": 0.8152173913043478,
+      "recall": 0.78125,
+      "f1": 0.7978723404255319,
+      "achieved": false
+    },
+    "cuts": [
+      0.2,
+      0.05,
+      0.30000000000000004,
+      0.30000000000000004,
+      0.1
+    ],
+    "mean_abs_shift": 0.5485542493568363,
+    "change": {
+      "incorrect_fp": 9,
+      "incorrect_fn": 15,
+      "fixed_fp": 11,
+      "fixed_fn": 6
+    }
+  },
+  "mixed": {
+    "recipe": [
+      "bank",
+      "both",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 733,
+      "fp": 110,
+      "fn": 118,
+      "precision": 0.8695136417556346,
+      "recall": 0.8613396004700352,
+      "f1": 0.8654073199527745,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 5,
+      "near": 31,
+      "far": 74,
+      "short": 67,
+      "long": 51
+    },
+    "high": {
+      "tp": 150,
+      "fp": 35,
+      "fn": 42,
+      "precision": 0.8108108108108109,
+      "recall": 0.78125,
+      "f1": 0.7957559681697612,
+      "achieved": false
+    },
+    "cuts": [
+      0.2,
+      0.0,
+      0.30000000000000004,
+      0.35000000000000003,
+      0.0
+    ],
+    "mean_abs_shift": 0.727231586340848,
+    "change": {
+      "incorrect_fp": 8,
+      "incorrect_fn": 16,
+      "fixed_fp": 12,
+      "fixed_fn": 9
+    }
+  },
+  "mild": {
+    "recipe": [
+      "bank",
+      "both",
+      0.25,
+      false
+    ],
+    "score": {
+      "tp": 737,
+      "fp": 106,
+      "fn": 114,
+      "precision": 0.8742586002372479,
+      "recall": 0.8660399529964747,
+      "f1": 0.8701298701298701,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 5,
+      "near": 30,
+      "far": 71,
+      "short": 67,
+      "long": 47
+    },
+    "high": {
+      "tp": 152,
+      "fp": 29,
+      "fn": 40,
+      "precision": 0.8397790055248618,
+      "recall": 0.7916666666666666,
+      "f1": 0.8150134048257373,
+      "achieved": false
+    },
+    "cuts": [
+      0.35000000000000003,
+      0.2,
+      0.35000000000000003,
+      0.4,
+      0.1
+    ],
+    "mean_abs_shift": 0.1922862514965098,
+    "change": {
+      "incorrect_fp": 6,
+      "incorrect_fn": 10,
+      "fixed_fp": 14,
+      "fixed_fn": 7
+    }
+  },
+  "strong": {
+    "recipe": [
+      "bank",
+      "both",
+      1.6,
+      false
+    ],
+    "score": {
+      "tp": 720,
+      "fp": 107,
+      "fn": 131,
+      "precision": 0.8706166868198307,
+      "recall": 0.8460634547591069,
+      "f1": 0.8581644815256257,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 4,
+      "near": 31,
+      "far": 72,
+      "short": 75,
+      "long": 56
+    },
+    "high": {
+      "tp": 150,
+      "fp": 32,
+      "fn": 42,
+      "precision": 0.8241758241758241,
+      "recall": 0.78125,
+      "f1": 0.8021390374331551,
+      "achieved": false
+    },
+    "cuts": [
+      0.05,
+      0.0,
+      0.25,
+      0.25,
+      -0.15000000000000002
+    ],
+    "mean_abs_shift": 1.1806622892691943,
+    "change": {
+      "incorrect_fp": 15,
+      "incorrect_fn": 29,
+      "fixed_fp": 22,
+      "fixed_fn": 9
+    }
+  },
+  "core_sound": {
+    "recipe": [
+      "core",
+      "sound",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 739,
+      "fp": 111,
+      "fn": 112,
+      "precision": 0.8694117647058823,
+      "recall": 0.8683901292596945,
+      "f1": 0.8689006466784245,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 33,
+      "far": 70,
+      "short": 63,
+      "long": 49
+    },
+    "high": {
+      "tp": 152,
+      "fp": 31,
+      "fn": 40,
+      "precision": 0.8306010928961749,
+      "recall": 0.7916666666666666,
+      "f1": 0.8106666666666666,
+      "achieved": false
+    },
+    "cuts": [
+      0.30000000000000004,
+      0.25,
+      0.30000000000000004,
+      0.25,
+      0.2
+    ],
+    "mean_abs_shift": 0.6706143899267037,
+    "change": {
+      "incorrect_fp": 2,
+      "incorrect_fn": 4,
+      "fixed_fp": 5,
+      "fixed_fn": 3
+    }
+  },
+  "core_position": {
+    "recipe": [
+      "core",
+      "position",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 740,
+      "fp": 113,
+      "fn": 111,
+      "precision": 0.8675263774912075,
+      "recall": 0.8695652173913043,
+      "f1": 0.8685446009389671,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 32,
+      "far": 73,
+      "short": 63,
+      "long": 48
+    },
+    "high": {
+      "tp": 153,
+      "fp": 31,
+      "fn": 39,
+      "precision": 0.8315217391304348,
+      "recall": 0.796875,
+      "f1": 0.8138297872340425,
+      "achieved": false
+    },
+    "cuts": [
+      0.25,
+      0.15000000000000002,
+      0.30000000000000004,
+      0.2,
+      0.1
+    ],
+    "mean_abs_shift": 0.28282697571692017,
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 3,
+      "fixed_fp": 1,
+      "fixed_fn": 3
+    }
+  },
+  "core_mixed": {
+    "recipe": [
+      "core",
+      "both",
+      0.7,
+      false
+    ],
+    "score": {
+      "tp": 739,
+      "fp": 112,
+      "fn": 112,
+      "precision": 0.8683901292596945,
+      "recall": 0.8683901292596945,
+      "f1": 0.8683901292596945,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 33,
+      "far": 71,
+      "short": 63,
+      "long": 49
+    },
+    "high": {
+      "tp": 152,
+      "fp": 31,
+      "fn": 40,
+      "precision": 0.8306010928961749,
+      "recall": 0.7916666666666666,
+      "f1": 0.8106666666666666,
+      "achieved": false
+    },
+    "cuts": [
+      0.30000000000000004,
+      0.15000000000000002,
+      0.30000000000000004,
+      0.2,
+      0.15000000000000002
+    ],
+    "mean_abs_shift": 0.5060535325449529,
+    "change": {
+      "incorrect_fp": 1,
+      "incorrect_fn": 4,
+      "fixed_fp": 3,
+      "fixed_fn": 3
+    }
+  },
+  "core_mild": {
+    "recipe": [
+      "core",
+      "both",
+      0.25,
+      false
+    ],
+    "score": {
+      "tp": 739,
+      "fp": 114,
+      "fn": 112,
+      "precision": 0.8663540445486518,
+      "recall": 0.8683901292596945,
+      "f1": 0.8673708920187794,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 8,
+      "near": 32,
+      "far": 74,
+      "short": 65,
+      "long": 47
+    },
+    "high": {
+      "tp": 151,
+      "fp": 32,
+      "fn": 41,
+      "precision": 0.825136612021858,
+      "recall": 0.7864583333333334,
+      "f1": 0.8053333333333333,
+      "achieved": false
+    },
+    "cuts": [
+      0.25,
+      0.2,
+      0.25,
+      0.25,
+      0.1
+    ],
+    "mean_abs_shift": 0.09998745073373522,
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 2,
+      "fixed_fp": 0,
+      "fixed_fn": 1
+    }
+  },
+  "probes": {
+    "recipe": [
+      "probes",
+      "static",
+      0.0,
+      true
+    ],
+    "score": {
+      "tp": 729,
+      "fp": 120,
+      "fn": 122,
+      "precision": 0.8586572438162544,
+      "recall": 0.8566392479435958,
+      "f1": 0.8576470588235294,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 12,
+      "near": 32,
+      "far": 76,
+      "short": 61,
+      "long": 61
+    },
+    "high": {
+      "tp": 152,
+      "fp": 33,
+      "fn": 40,
+      "precision": 0.8216216216216217,
+      "recall": 0.7916666666666666,
+      "f1": 0.8063660477453581,
+      "achieved": false
+    },
+    "cuts": [
+      0.0,
+      0.15000000000000002,
+      0.25,
+      0.2,
+      0.15000000000000002
+    ],
+    "mean_abs_shift": 0.0,
+    "change": {
+      "incorrect_fp": 6,
+      "incorrect_fn": 17,
+      "fixed_fp": 0,
+      "fixed_fn": 6
+    }
+  },
+  "probe_mix": {
+    "recipe": [
+      "probes",
+      "both",
+      0.7,
+      true
+    ],
+    "score": {
+      "tp": 723,
+      "fp": 111,
+      "fn": 128,
+      "precision": 0.8669064748201439,
+      "recall": 0.8495887191539365,
+      "f1": 0.858160237388724,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 6,
+      "near": 32,
+      "far": 73,
+      "short": 63,
+      "long": 65
+    },
+    "high": {
+      "tp": 149,
+      "fp": 32,
+      "fn": 43,
+      "precision": 0.8232044198895028,
+      "recall": 0.7760416666666666,
+      "f1": 0.7989276139410187,
+      "achieved": false
+    },
+    "cuts": [
+      0.2,
+      0.15000000000000002,
+      0.25,
+      0.25,
+      0.05
+    ],
+    "mean_abs_shift": 0.4682265051594657,
+    "change": {
+      "incorrect_fp": 5,
+      "incorrect_fn": 27,
+      "fixed_fp": 8,
+      "fixed_fn": 10
+    }
+  },
+  "probe_mild": {
+    "recipe": [
+      "probes",
+      "both",
+      0.25,
+      true
+    ],
+    "score": {
+      "tp": 726,
+      "fp": 114,
+      "fn": 125,
+      "precision": 0.8642857142857143,
+      "recall": 0.8531139835487661,
+      "f1": 0.8586635127143702,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 6,
+      "near": 31,
+      "far": 77,
+      "short": 62,
+      "long": 63
+    },
+    "high": {
+      "tp": 152,
+      "fp": 32,
+      "fn": 40,
+      "precision": 0.8260869565217391,
+      "recall": 0.7916666666666666,
+      "f1": 0.8085106382978723,
+      "achieved": false
+    },
+    "cuts": [
+      0.05,
+      0.15000000000000002,
+      0.2,
+      0.4,
+      0.05
+    ],
+    "mean_abs_shift": 0.13340432720666287,
+    "change": {
+      "incorrect_fp": 3,
+      "incorrect_fn": 23,
+      "fixed_fp": 3,
+      "fixed_fn": 9
+    }
+  },
+  "full": {
+    "recipe": [
+      "bank",
+      "both",
+      0.7,
+      true
+    ],
+    "score": {
+      "tp": 718,
+      "fp": 114,
+      "fn": 133,
+      "precision": 0.8629807692307693,
+      "recall": 0.8437132784958872,
+      "f1": 0.8532382650029708,
+      "achieved": false
+    },
+    "errors": {
+      "empty": 9,
+      "near": 31,
+      "far": 74,
+      "short": 67,
+      "long": 66
+    },
+    "high": {
+      "tp": 149,
+      "fp": 33,
+      "fn": 43,
+      "precision": 0.8186813186813187,
+      "recall": 0.7760416666666666,
+      "f1": 0.7967914438502673,
+      "achieved": false
+    },
+    "cuts": [
+      -0.1,
+      0.05,
+      0.2,
+      0.35000000000000003,
+      0.0
+    ],
+    "mean_abs_shift": 0.727231586340848,
+    "change": {
+      "incorrect_fp": 14,
+      "incorrect_fn": 34,
+      "fixed_fp": 14,
+      "fixed_fn": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "w29_condition",
+    "mode": "condition",
+    "parts": [
+      "room"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 866,
+  "metrics": {
+    "score": 0.8248394668769715,
+    "cut": 0.175,
+    "dev": {
+      "tp": 706,
+      "fp": 151,
+      "fn": 145,
+      "precision": 0.823803967327888,
+      "recall": 0.8296122209165687,
+      "f1": 0.8266978922716628,
+      "achieved": false
+    },
+    "ap": 0.8723111879795402
+  },
+  "params": 358251
+}

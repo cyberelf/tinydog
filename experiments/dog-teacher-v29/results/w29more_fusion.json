@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w29more_fusion",
+    "mode": "fusion",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 4333,
+  "metrics": {
+    "score": 0.82836926802265,
+    "cut": -0.225,
+    "dev": {
+      "tp": 710,
+      "fp": 149,
+      "fn": 141,
+      "precision": 0.8265424912689173,
+      "recall": 0.8343125734430082,
+      "f1": 0.8304093567251462,
+      "achieved": false
+    },
+    "ap": 0.8822140073517767
+  },
+  "params": 347739
+}

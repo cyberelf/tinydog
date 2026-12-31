@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b29_speechweight",
+    "mode": "speechweight",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "valid"
+  },
+  "files": 1268,
+  "metrics": {
+    "score": 0.9169026066676536,
+    "cut": -0.05,
+    "dev": {
+      "tp": 834,
+      "fp": 76,
+      "fn": 74,
+      "precision": 0.9164835164835164,
+      "recall": 0.9185022026431718,
+      "f1": 0.9174917491749175,
+      "achieved": false
+    },
+    "ap": 0.9762015210464664
+  },
+  "params": 347739
+}

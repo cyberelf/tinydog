@@ -1,0 +1,14 @@
+{
+  "usable_files": 1268,
+  "labels": [
+    "dog",
+    "dog_noise"
+  ],
+  "subtype_positive_windows": [
+    6050,
+    915
+  ],
+  "positive_windows": 6788,
+  "mixed_windows": 177,
+  "windows": 13179
+}

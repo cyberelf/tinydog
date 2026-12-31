@@ -1,0 +1,152 @@
+{
+  "base": {
+    "total": {
+      "tp": 832,
+      "fp": 72,
+      "fn": 76,
+      "precision": 0.9203539823008849,
+      "recall": 0.9162995594713657,
+      "f1": 0.9183222958057395,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 60
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 14
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  },
+  "aux": {
+    "total": {
+      "tp": 833,
+      "fp": 72,
+      "fn": 75,
+      "precision": 0.9204419889502763,
+      "recall": 0.9174008810572687,
+      "f1": 0.918918918918919,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 60
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 13
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  },
+  "rare": {
+    "total": {
+      "tp": 830,
+      "fp": 74,
+      "fn": 78,
+      "precision": 0.918141592920354,
+      "recall": 0.9140969162995595,
+      "f1": 0.9161147902869757,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 64
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 12
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  },
+  "split": {
+    "total": {
+      "tp": 831,
+      "fp": 76,
+      "fn": 77,
+      "precision": 0.9162072767364939,
+      "recall": 0.9151982378854625,
+      "f1": 0.915702479338843,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 62
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 13
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  },
+  "coupled": {
+    "total": {
+      "tp": 832,
+      "fp": 75,
+      "fn": 76,
+      "precision": 0.9173098125689085,
+      "recall": 0.9162995594713657,
+      "f1": 0.9168044077134986,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 62
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 12
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  },
+  "weighted": {
+    "total": {
+      "tp": 828,
+      "fp": 72,
+      "fn": 80,
+      "precision": 0.92,
+      "recall": 0.9118942731277533,
+      "f1": 0.915929203539823,
+      "achieved": false
+    },
+    "subtypes": {
+      "clean_only": {
+        "positives": 772,
+        "missed": 65
+      },
+      "noise_only": {
+        "positives": 103,
+        "missed": 13
+      },
+      "both": {
+        "positives": 33,
+        "missed": 2
+      }
+    }
+  }
+}

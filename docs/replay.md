@@ -88,3 +88,7 @@ python3 experiments/dog-teacher-v23/replay23.py
 ## V27 至 V28 分离声源和复听共错窗口
 
 两个版本都支持在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`。另在 [V28](../experiments/dog-teacher-v28/) 执行 `python3 replay28.py`，复核不同组共同出错的次数。[V27](../experiments/dog-teacher-v27/) 提供 TensorFlow 原始分离网络与本地推理代码的数值核对方法。
+
+## V29 至 V31 人声、组合权重与发声类型
+
+在 V29、V30、V31 各目录运行 `python3 ../dog-teacher-v16/paired16.py .`，检查折外判断和报告一致性。[声音表示](../experiments/dog-teacher-v29/)附原始模型数值核验，[组合权重](../experiments/dog-teacher-v30/)附分组重抽样，[类型训练](../experiments/dog-teacher-v31/)附合并标签的逐窗校验。

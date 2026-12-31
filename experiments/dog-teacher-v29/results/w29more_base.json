@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w29more_base",
+    "mode": "base",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 4333,
+  "metrics": {
+    "score": 0.8532560135244239,
+    "cut": 0.125,
+    "dev": {
+      "tp": 737,
+      "fp": 129,
+      "fn": 114,
+      "precision": 0.851039260969977,
+      "recall": 0.8660399529964747,
+      "f1": 0.8584740827023879,
+      "achieved": false
+    },
+    "ap": 0.9042574143427332
+  },
+  "params": 239619
+}

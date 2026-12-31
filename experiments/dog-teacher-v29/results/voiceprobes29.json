@@ -1,0 +1,1702 @@
+{
+  "baseline": {
+    "oof": {
+      "total": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 12,
+          "fn": 10,
+          "precision": 0.8536585365853658,
+          "recall": 0.875,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 787,
+          "fp": 42,
+          "fn": 41,
+          "precision": 0.9493365500603136,
+          "recall": 0.9504830917874396,
+          "f1": 0.9499094749547374,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 70,
+          "fp": 11,
+          "fn": 11,
+          "precision": 0.8641975308641975,
+          "recall": 0.8641975308641975,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 787,
+          "fp": 43,
+          "fn": 40,
+          "precision": 0.9481927710843373,
+          "recall": 0.9516324062877872,
+          "f1": 0.9499094749547374,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 0,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29703243425958015,
+          0.17005134411491463,
+          0.16971670763996835,
+          0.0,
+          0.07524033841443928,
+          0.04279950146514772,
+          0.15576450184321597,
+          0.19295326917374317,
+          0.0,
+          0.0,
+          0.0,
+          0.02683450943949843,
+          0.25917783708435177
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape"
+        ],
+        "window": [
+          0.4910985714536852,
+          0.0,
+          0.1314334194771326,
+          0.0,
+          0.017894545761499625,
+          0.044957675866478794,
+          0.1015055548430619,
+          0.0,
+          0.5671099510977872
+        ],
+        "file": [
+          0.29703243425958015,
+          0.17005134411491463,
+          0.16971670763996835,
+          0.0,
+          0.07524033841443928,
+          0.04279950146514772,
+          0.15576450184321597,
+          0.19295326917374317,
+          0.0,
+          0.0,
+          0.0,
+          0.02683450943949843,
+          0.25917783708435177
+        ],
+        "cut": 0.975
+      }
+    }
+  },
+  "layer_3": {
+    "oof": {
+      "total": {
+        "tp": 856,
+        "fp": 54,
+        "fn": 52,
+        "precision": 0.9406593406593406,
+        "recall": 0.9427312775330396,
+        "f1": 0.9416941694169417,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 12,
+          "fn": 10,
+          "precision": 0.8536585365853658,
+          "recall": 0.875,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 786,
+          "fp": 42,
+          "fn": 42,
+          "precision": 0.9492753623188406,
+          "recall": 0.9492753623188406,
+          "f1": 0.9492753623188406,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 70,
+          "fp": 11,
+          "fn": 11,
+          "precision": 0.8641975308641975,
+          "recall": 0.8641975308641975,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 786,
+          "fp": 43,
+          "fn": 41,
+          "precision": 0.9481302774427021,
+          "recall": 0.9504232164449818,
+          "f1": 0.9492753623188406,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 1,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      }
+    },
+    "single": {
+      "total": {
+        "tp": 792,
+        "fp": 121,
+        "fn": 116,
+        "precision": 0.8674698795180723,
+        "recall": 0.8722466960352423,
+        "f1": 0.8698517298187809,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 56,
+          "fp": 37,
+          "fn": 24,
+          "precision": 0.6021505376344086,
+          "recall": 0.7,
+          "f1": 0.6473988439306358,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 736,
+          "fp": 84,
+          "fn": 92,
+          "precision": 0.8975609756097561,
+          "recall": 0.8888888888888888,
+          "f1": 0.8932038834951457,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 59,
+          "fp": 29,
+          "fn": 22,
+          "precision": 0.6704545454545454,
+          "recall": 0.7283950617283951,
+          "f1": 0.6982248520710059,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 733,
+          "fp": 92,
+          "fn": 94,
+          "precision": 0.8884848484848484,
+          "recall": 0.8863361547762999,
+          "f1": 0.887409200968523,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 89,
+        "incorrect_fn": 83,
+        "fixed_fp": 22,
+        "fixed_fn": 18
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0"
+        ],
+        "window": [
+          0.8129857547397151,
+          0.08340480997755562,
+          0.1487861438399161,
+          0.0,
+          0.4158050638203906,
+          0.1011969384453074,
+          0.10855295322904353,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29647303260995733,
+          0.1700380920571589,
+          0.16959237213079176,
+          0.0,
+          0.07491410951293663,
+          0.04295615089239723,
+          0.15551548886966887,
+          0.1929409184547287,
+          0.0,
+          0.0,
+          0.0,
+          0.026370160327919157,
+          0.2587511126486261,
+          0.0
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0"
+        ],
+        "window": [
+          0.4906024485315597,
+          0.0,
+          0.13144747838228257,
+          0.0,
+          0.016678872853923075,
+          0.04506940329507665,
+          0.10164648455664674,
+          0.0,
+          0.0,
+          0.5670904956041453
+        ],
+        "file": [
+          0.29647303260995733,
+          0.1700380920571589,
+          0.16959237213079176,
+          0.0,
+          0.07491410951293663,
+          0.04295615089239723,
+          0.15551548886966887,
+          0.1929409184547287,
+          0.0,
+          0.0,
+          0.0,
+          0.026370160327919157,
+          0.2587511126486261,
+          0.0
+        ],
+        "cut": 0.975
+      }
+    }
+  },
+  "layer_6": {
+    "oof": {
+      "total": {
+        "tp": 854,
+        "fp": 54,
+        "fn": 54,
+        "precision": 0.9405286343612335,
+        "recall": 0.9405286343612335,
+        "f1": 0.9405286343612335,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 69,
+          "fp": 12,
+          "fn": 11,
+          "precision": 0.8518518518518519,
+          "recall": 0.8625,
+          "f1": 0.8571428571428571,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 785,
+          "fp": 42,
+          "fn": 43,
+          "precision": 0.9492140266021766,
+          "recall": 0.9480676328502415,
+          "f1": 0.9486404833836858,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 69,
+          "fp": 11,
+          "fn": 12,
+          "precision": 0.8625,
+          "recall": 0.8518518518518519,
+          "f1": 0.8571428571428571,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 785,
+          "fp": 43,
+          "fn": 42,
+          "precision": 0.9480676328502415,
+          "recall": 0.9492140266021766,
+          "f1": 0.9486404833836858,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      }
+    },
+    "single": {
+      "total": {
+        "tp": 779,
+        "fp": 137,
+        "fn": 129,
+        "precision": 0.8504366812227074,
+        "recall": 0.8579295154185022,
+        "f1": 0.8541666666666666,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 60,
+          "fp": 39,
+          "fn": 20,
+          "precision": 0.6060606060606061,
+          "recall": 0.75,
+          "f1": 0.6703910614525139,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 719,
+          "fp": 98,
+          "fn": 109,
+          "precision": 0.8800489596083231,
+          "recall": 0.8683574879227053,
+          "f1": 0.8741641337386018,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 60,
+          "fp": 34,
+          "fn": 21,
+          "precision": 0.6382978723404256,
+          "recall": 0.7407407407407407,
+          "f1": 0.6857142857142857,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 719,
+          "fp": 103,
+          "fn": 108,
+          "precision": 0.8746958637469586,
+          "recall": 0.8694074969770254,
+          "f1": 0.8720436628259551,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 102,
+        "incorrect_fn": 93,
+        "fixed_fp": 19,
+        "fixed_fn": 15
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang1"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang1"
+        ],
+        "window": [
+          0.8132320473482415,
+          0.08339841530628841,
+          0.14878330794891864,
+          0.0,
+          0.4158718651436246,
+          0.1011898895363734,
+          0.10857112299667945,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.2964996721979044,
+          0.17006619415458787,
+          0.16957631110896976,
+          0.0,
+          0.07493001700065786,
+          0.042970216443100444,
+          0.15550912573590048,
+          0.19294285178622522,
+          0.0,
+          0.0,
+          0.0,
+          0.026343401553244272,
+          0.25875962840967964,
+          0.0
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang1",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang1"
+        ],
+        "window": [
+          0.4909095176635172,
+          0.0,
+          0.13145271358033317,
+          0.0,
+          0.016915964094280166,
+          0.04506716794384453,
+          0.10163038150979375,
+          0.0,
+          0.0,
+          0.5668697586492805
+        ],
+        "file": [
+          0.2964996721979044,
+          0.17006619415458787,
+          0.16957631110896976,
+          0.0,
+          0.07493001700065786,
+          0.042970216443100444,
+          0.15550912573590048,
+          0.19294285178622522,
+          0.0,
+          0.0,
+          0.0,
+          0.026343401553244272,
+          0.25875962840967964,
+          0.0
+        ],
+        "cut": 0.975
+      }
+    }
+  },
+  "layer_9": {
+    "oof": {
+      "total": {
+        "tp": 857,
+        "fp": 53,
+        "fn": 51,
+        "precision": 0.9417582417582417,
+        "recall": 0.9438325991189427,
+        "f1": 0.9427942794279428,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 69,
+          "fp": 12,
+          "fn": 11,
+          "precision": 0.8518518518518519,
+          "recall": 0.8625,
+          "f1": 0.8571428571428571,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 788,
+          "fp": 41,
+          "fn": 40,
+          "precision": 0.9505428226779252,
+          "recall": 0.9516908212560387,
+          "f1": 0.9511164755582378,
+          "achieved": true
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 69,
+          "fp": 11,
+          "fn": 12,
+          "precision": 0.8625,
+          "recall": 0.8518518518518519,
+          "f1": 0.8571428571428571,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 788,
+          "fp": 42,
+          "fn": 39,
+          "precision": 0.9493975903614458,
+          "recall": 0.9528415961305925,
+          "f1": 0.9511164755582378,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 4,
+        "fixed_fp": 1,
+        "fixed_fn": 4
+      }
+    },
+    "single": {
+      "total": {
+        "tp": 795,
+        "fp": 122,
+        "fn": 113,
+        "precision": 0.8669574700109052,
+        "recall": 0.8755506607929515,
+        "f1": 0.8712328767123287,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 54,
+          "fp": 35,
+          "fn": 26,
+          "precision": 0.6067415730337079,
+          "recall": 0.675,
+          "f1": 0.6390532544378699,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 741,
+          "fp": 87,
+          "fn": 87,
+          "precision": 0.894927536231884,
+          "recall": 0.894927536231884,
+          "f1": 0.894927536231884,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 52,
+          "fp": 28,
+          "fn": 29,
+          "precision": 0.65,
+          "recall": 0.6419753086419753,
+          "f1": 0.6459627329192547,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 743,
+          "fp": 94,
+          "fn": 84,
+          "precision": 0.8876941457586619,
+          "recall": 0.898428053204353,
+          "f1": 0.8930288461538461,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 89,
+        "incorrect_fn": 84,
+        "fixed_fp": 21,
+        "fixed_fn": 22
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang2"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang2"
+        ],
+        "window": [
+          0.809271123418231,
+          0.0849767492287118,
+          0.13466384654331479,
+          0.0,
+          0.39693177859268874,
+          0.08879193126683627,
+          0.09938626189978741,
+          0.0,
+          0.1078262068062582
+        ],
+        "file": [
+          0.29638567366575364,
+          0.17005847346996908,
+          0.16956801390912613,
+          0.0,
+          0.07494423117420644,
+          0.04292090227533013,
+          0.15550709736498872,
+          0.1929272810509642,
+          0.0,
+          0.0,
+          0.0,
+          0.02633952746899132,
+          0.2588296790175568,
+          0.0
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang2",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang2"
+        ],
+        "window": [
+          0.48674802159062497,
+          0.0,
+          0.12209046932465327,
+          0.0,
+          0.007888396057963635,
+          0.019466380440682066,
+          0.095130240746459,
+          0.003230234952961831,
+          0.10429656737586032,
+          0.5657524394268367
+        ],
+        "file": [
+          0.29638567366575364,
+          0.17005847346996908,
+          0.16956801390912613,
+          0.0,
+          0.07494423117420644,
+          0.04292090227533013,
+          0.15550709736498872,
+          0.1929272810509642,
+          0.0,
+          0.0,
+          0.0,
+          0.02633952746899132,
+          0.2588296790175568,
+          0.0
+        ],
+        "cut": 0.9
+      }
+    }
+  },
+  "layer_12": {
+    "oof": {
+      "total": {
+        "tp": 857,
+        "fp": 56,
+        "fn": 51,
+        "precision": 0.9386637458926615,
+        "recall": 0.9438325991189427,
+        "f1": 0.9412410763316859,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.8433734939759037,
+          "recall": 0.875,
+          "f1": 0.8588957055214724,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 787,
+          "fp": 43,
+          "fn": 41,
+          "precision": 0.9481927710843373,
+          "recall": 0.9504830917874396,
+          "f1": 0.9493365500603136,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 71,
+          "fp": 12,
+          "fn": 10,
+          "precision": 0.8554216867469879,
+          "recall": 0.8765432098765432,
+          "f1": 0.8658536585365854,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 786,
+          "fp": 44,
+          "fn": 41,
+          "precision": 0.946987951807229,
+          "recall": 0.9504232164449818,
+          "f1": 0.9487024743512372,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 4,
+        "incorrect_fn": 3,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      }
+    },
+    "single": {
+      "total": {
+        "tp": 797,
+        "fp": 124,
+        "fn": 111,
+        "precision": 0.8653637350705755,
+        "recall": 0.8777533039647577,
+        "f1": 0.8715144887916895,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 58,
+          "fp": 41,
+          "fn": 22,
+          "precision": 0.5858585858585859,
+          "recall": 0.725,
+          "f1": 0.6480446927374302,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 739,
+          "fp": 83,
+          "fn": 89,
+          "precision": 0.8990267639902676,
+          "recall": 0.892512077294686,
+          "f1": 0.8957575757575758,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 59,
+          "fp": 34,
+          "fn": 22,
+          "precision": 0.6344086021505376,
+          "recall": 0.7283950617283951,
+          "f1": 0.6781609195402298,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 738,
+          "fp": 90,
+          "fn": 89,
+          "precision": 0.8913043478260869,
+          "recall": 0.8923821039903265,
+          "f1": 0.8918429003021148,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 94,
+        "incorrect_fn": 83,
+        "fixed_fp": 24,
+        "fixed_fn": 23
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang3"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang3"
+        ],
+        "window": [
+          0.802593436985811,
+          0.0704459273999892,
+          0.13323414008273282,
+          0.0,
+          0.3894560232216021,
+          0.09178945238665571,
+          0.09913921439771772,
+          0.0,
+          0.12877194004045933
+        ],
+        "file": [
+          0.2964444385925044,
+          0.17002650364308644,
+          0.16960075250174583,
+          0.0,
+          0.07488831493663647,
+          0.042950146791302136,
+          0.1555136588969943,
+          0.19293244857756087,
+          0.0,
+          0.0,
+          0.0,
+          0.026368590066139008,
+          0.2588001929567488,
+          0.0
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang3",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang3"
+        ],
+        "window": [
+          0.48755070789923194,
+          0.0,
+          0.11448915044428704,
+          0.0,
+          0.0,
+          0.03542642430185846,
+          0.09055960682146981,
+          0.0,
+          0.12614870623630098,
+          0.5524468535294821
+        ],
+        "file": [
+          0.2964444385925044,
+          0.17002650364308644,
+          0.16960075250174583,
+          0.0,
+          0.07488831493663647,
+          0.042950146791302136,
+          0.1555136588969943,
+          0.19293244857756087,
+          0.0,
+          0.0,
+          0.0,
+          0.026368590066139008,
+          0.2588001929567488,
+          0.0
+        ],
+        "cut": 0.95
+      }
+    }
+  },
+  "files": {
+    "oof": {
+      "total": {
+        "tp": 857,
+        "fp": 55,
+        "fn": 51,
+        "precision": 0.9396929824561403,
+        "recall": 0.9438325991189427,
+        "f1": 0.9417582417582417,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 12,
+          "fn": 10,
+          "precision": 0.8536585365853658,
+          "recall": 0.875,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 787,
+          "fp": 43,
+          "fn": 41,
+          "precision": 0.9481927710843373,
+          "recall": 0.9504830917874396,
+          "f1": 0.9493365500603136,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 70,
+          "fp": 11,
+          "fn": 11,
+          "precision": 0.8641975308641975,
+          "recall": 0.8641975308641975,
+          "f1": 0.8641975308641975,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 787,
+          "fp": 44,
+          "fn": 40,
+          "precision": 0.9470517448856799,
+          "recall": 0.9516324062877872,
+          "f1": 0.9493365500603136,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 1,
+        "incorrect_fn": 0,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0",
+          "v29_lang1",
+          "v29_lang2",
+          "v29_lang3"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29545701991453027,
+          0.1696691334967891,
+          0.16933794036819722,
+          0.0,
+          0.0741082233373575,
+          0.04321464588700776,
+          0.15532225713014042,
+          0.19292094780112076,
+          0.0,
+          0.0,
+          0.0,
+          0.025160399910683633,
+          0.2580411748653481,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cut": 0.9
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0",
+          "v29_lang1",
+          "v29_lang2",
+          "v29_lang3"
+        ],
+        "window": [
+          0.4910985714536852,
+          0.0,
+          0.1314334194771326,
+          0.0,
+          0.017894545761499625,
+          0.044957675866478794,
+          0.1015055548430619,
+          0.0,
+          0.5671099510977872
+        ],
+        "file": [
+          0.29545701991453027,
+          0.1696691334967891,
+          0.16933794036819722,
+          0.0,
+          0.0741082233373575,
+          0.04321464588700776,
+          0.15532225713014042,
+          0.19292094780112076,
+          0.0,
+          0.0,
+          0.0,
+          0.025160399910683633,
+          0.2580411748653481,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cut": 0.975
+      }
+    }
+  },
+  "windows": {
+    "oof": {
+      "total": {
+        "tp": 859,
+        "fp": 55,
+        "fn": 49,
+        "precision": 0.9398249452954048,
+        "recall": 0.9460352422907489,
+        "f1": 0.9429198682766191,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.8433734939759037,
+          "recall": 0.875,
+          "f1": 0.8588957055214724,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 789,
+          "fp": 42,
+          "fn": 39,
+          "precision": 0.9494584837545126,
+          "recall": 0.9528985507246377,
+          "f1": 0.9511754068716094,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 70,
+          "fp": 12,
+          "fn": 11,
+          "precision": 0.8536585365853658,
+          "recall": 0.8641975308641975,
+          "f1": 0.8588957055214724,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 789,
+          "fp": 43,
+          "fn": 38,
+          "precision": 0.9483173076923077,
+          "recall": 0.9540507859733979,
+          "f1": 0.9511754068716094,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 3,
+        "incorrect_fn": 2,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0",
+          "b29_lang1",
+          "b29_lang2",
+          "b29_lang3"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape"
+        ],
+        "window": [
+          0.8026021624374453,
+          0.07208685079004566,
+          0.130800835633588,
+          0.0,
+          0.3856248037990506,
+          0.08891005896658127,
+          0.09768580213226356,
+          0.0,
+          0.0,
+          0.0,
+          0.04541884306923352,
+          0.10150509343124672
+        ],
+        "file": [
+          0.29703243425958015,
+          0.17005134411491463,
+          0.16971670763996835,
+          0.0,
+          0.07524033841443928,
+          0.04279950146514772,
+          0.15576450184321597,
+          0.19295326917374317,
+          0.0,
+          0.0,
+          0.0,
+          0.02683450943949843,
+          0.25917783708435177
+        ],
+        "cut": 0.85
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0",
+          "b29_lang1",
+          "b29_lang2",
+          "b29_lang3",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape"
+        ],
+        "window": [
+          0.48918688480894906,
+          0.0,
+          0.11235511975594174,
+          0.0,
+          0.0,
+          0.032516357578262836,
+          0.08924745669486527,
+          0.0,
+          0.0,
+          0.0,
+          0.039135279257678325,
+          0.10310660563089481,
+          0.5508620078107137
+        ],
+        "file": [
+          0.29703243425958015,
+          0.17005134411491463,
+          0.16971670763996835,
+          0.0,
+          0.07524033841443928,
+          0.04279950146514772,
+          0.15576450184321597,
+          0.19295326917374317,
+          0.0,
+          0.0,
+          0.0,
+          0.02683450943949843,
+          0.25917783708435177
+        ],
+        "cut": 0.95
+      }
+    }
+  },
+  "together": {
+    "oof": {
+      "total": {
+        "tp": 860,
+        "fp": 55,
+        "fn": 48,
+        "precision": 0.9398907103825137,
+        "recall": 0.947136563876652,
+        "f1": 0.943499725726824,
+        "achieved": false
+      },
+      "subsets": {
+        "high": {
+          "windows": 217,
+          "tp": 70,
+          "fp": 13,
+          "fn": 10,
+          "precision": 0.8433734939759037,
+          "recall": 0.875,
+          "f1": 0.8588957055214724,
+          "achieved": false
+        },
+        "low": {
+          "windows": 1686,
+          "tp": 790,
+          "fp": 42,
+          "fn": 38,
+          "precision": 0.9495192307692307,
+          "recall": 0.9541062801932367,
+          "f1": 0.9518072289156626,
+          "achieved": false
+        },
+        "raw_high": {
+          "windows": 195,
+          "tp": 70,
+          "fp": 12,
+          "fn": 11,
+          "precision": 0.8536585365853658,
+          "recall": 0.8641975308641975,
+          "f1": 0.8588957055214724,
+          "achieved": false
+        },
+        "raw_low": {
+          "windows": 1708,
+          "tp": 790,
+          "fp": 43,
+          "fn": 37,
+          "precision": 0.9483793517406963,
+          "recall": 0.9552599758162031,
+          "f1": 0.9518072289156626,
+          "achieved": false
+        }
+      },
+      "change": {
+        "incorrect_fp": 3,
+        "incorrect_fn": 2,
+        "fixed_fp": 2,
+        "fixed_fn": 5
+      }
+    },
+    "rules": {
+      "primary": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0",
+          "b29_lang1",
+          "b29_lang2",
+          "b29_lang3"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0",
+          "v29_lang1",
+          "v29_lang2",
+          "v29_lang3"
+        ],
+        "window": [
+          0.8026021624374453,
+          0.07208685079004566,
+          0.130800835633588,
+          0.0,
+          0.3856248037990506,
+          0.08891005896658127,
+          0.09768580213226356,
+          0.0,
+          0.0,
+          0.0,
+          0.04541884306923352,
+          0.10150509343124672
+        ],
+        "file": [
+          0.29545701991453027,
+          0.1696691334967891,
+          0.16933794036819722,
+          0.0,
+          0.0741082233373575,
+          0.04321464588700776,
+          0.15532225713014042,
+          0.19292094780112076,
+          0.0,
+          0.0,
+          0.0,
+          0.025160399910683633,
+          0.2580411748653481,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cut": 0.85
+      },
+      "second": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b29_lang0",
+          "b29_lang1",
+          "b29_lang2",
+          "b29_lang3",
+          "b18_chain"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst",
+          "v20_wav",
+          "v20_yam",
+          "v20_question",
+          "v20_shape",
+          "v29_lang0",
+          "v29_lang1",
+          "v29_lang2",
+          "v29_lang3"
+        ],
+        "window": [
+          0.48918688480894906,
+          0.0,
+          0.11235511975594174,
+          0.0,
+          0.0,
+          0.032516357578262836,
+          0.08924745669486527,
+          0.0,
+          0.0,
+          0.0,
+          0.039135279257678325,
+          0.10310660563089481,
+          0.5508620078107137
+        ],
+        "file": [
+          0.29545701991453027,
+          0.1696691334967891,
+          0.16933794036819722,
+          0.0,
+          0.0741082233373575,
+          0.04321464588700776,
+          0.15532225713014042,
+          0.19292094780112076,
+          0.0,
+          0.0,
+          0.0,
+          0.025160399910683633,
+          0.2580411748653481,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cut": 0.95
+      }
+    }
+  }
+}

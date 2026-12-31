@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w29more_condition",
+    "mode": "condition",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      2903,
+      2909,
+      2917
+    ],
+    "epochs": 14,
+    "budget": 6000,
+    "dev": "cal"
+  },
+  "files": 4333,
+  "metrics": {
+    "score": 0.8313194674281386,
+    "cut": -0.0,
+    "dev": {
+      "tp": 709,
+      "fp": 140,
+      "fn": 142,
+      "precision": 0.8351001177856302,
+      "recall": 0.8331374853113983,
+      "f1": 0.8341176470588235,
+      "achieved": false
+    },
+    "ap": 0.8880794760619249
+  },
+  "params": 358251
+}

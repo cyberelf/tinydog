@@ -1,0 +1,18 @@
+{
+  "usable_files": 1849,
+  "labels": [
+    "bark",
+    "rough",
+    "pant",
+    "untyped"
+  ],
+  "subtype_positive_windows": [
+    95,
+    57,
+    14,
+    2
+  ],
+  "positive_windows": 159,
+  "mixed_windows": 7,
+  "windows": 34998
+}
