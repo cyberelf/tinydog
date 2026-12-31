@@ -1,0 +1,53 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "cat",
+    "cols": [
+      "atst",
+      "passt",
+      "yam",
+      "scores"
+    ]
+  },
+  "heads": [
+    "sv14_house_cat_atst.npz",
+    "sv14_house_cat_passt.npz",
+    "sv14_house_cat_yam.npz",
+    "sv14_house_cat_scores.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8386524822695037,
+      "cut": -1.475,
+      "dev": {
+        "tp": 20,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.8695652173913043,
+        "recall": 0.8333333333333334,
+        "f1": 0.851063829787234,
+        "achieved": false
+      },
+      "ap": 0.9031083085403859
+    },
+    "weak": {
+      "score": 0.9803212876835496,
+      "cut": -0.9,
+      "dev": {
+        "tp": 144,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.9863013698630136,
+        "recall": 0.9795918367346939,
+        "f1": 0.9829351535836177,
+        "achieved": true
+      },
+      "ap": 0.9927630325803999
+    }
+  }
+}

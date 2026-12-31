@@ -1,0 +1,42 @@
+{
+  "key": "b14_shape",
+  "source": "strong",
+  "views": [
+    "tags",
+    "cochlea",
+    "atst",
+    "passt"
+  ],
+  "dims": [
+    252,
+    304,
+    768,
+    768
+  ],
+  "epochs": 11,
+  "seeds": [
+    1433,
+    1439,
+    1447
+  ],
+  "focus": 0.0,
+  "models": [
+    "b14_shape_1433.pt",
+    "b14_shape_1439.pt",
+    "b14_shape_1447.pt"
+  ],
+  "metrics": {
+    "score": 0.9201582835463396,
+    "cut": 0.05,
+    "dev": {
+      "tp": 839,
+      "fp": 70,
+      "fn": 69,
+      "precision": 0.922992299229923,
+      "recall": 0.9240088105726872,
+      "f1": 0.9235002751788662,
+      "achieved": false
+    },
+    "ap": 0.9710221121530899
+  }
+}

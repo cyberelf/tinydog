@@ -1,0 +1,54 @@
+{
+  "cfg": {
+    "key": "w14_sim",
+    "parts": [
+      "synthetic"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full"
+  },
+  "training": {
+    "n": 45828,
+    "positive": 9188
+  },
+  "heads": [
+    "w14_sim_1201.cbm",
+    "w14_sim_1213.cbm",
+    "w14_sim_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.7927651289379279,
+      "cut": -0.3,
+      "dev": {
+        "tp": 686,
+        "fp": 177,
+        "fn": 165,
+        "precision": 0.7949015063731171,
+        "recall": 0.8061104582843713,
+        "f1": 0.8004667444574096,
+        "achieved": false
+      },
+      "ap": 0.8547994529559652
+    },
+    "weak": {
+      "score": 0.9753069328609628,
+      "cut": 1.075,
+      "dev": {
+        "tp": 188,
+        "fp": 5,
+        "fn": 3,
+        "precision": 0.9740932642487047,
+        "recall": 0.9842931937172775,
+        "f1": 0.9791666666666666,
+        "achieved": true
+      },
+      "ap": 0.9885128990454812
+    }
+  }
+}

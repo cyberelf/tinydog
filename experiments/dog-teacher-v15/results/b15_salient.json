@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "b15_salient",
+    "part": "strong",
+    "enc": [
+      "atst",
+      "passt"
+    ],
+    "views": [
+      "plain",
+      "slower",
+      "gain",
+      "islands"
+    ],
+    "kind": "split"
+  },
+  "metrics": {
+    "score": 0.9197337478290529,
+    "cut": -0.25,
+    "dev": {
+      "tp": 838,
+      "fp": 73,
+      "fn": 70,
+      "precision": 0.9198682766190999,
+      "recall": 0.9229074889867841,
+      "f1": 0.9213853765805388,
+      "achieved": false
+    },
+    "ap": 0.9759068743836934
+  },
+  "heads": [
+    "b15_salient_1301.cbm",
+    "b15_salient_1303.cbm",
+    "b15_salient_1307.cbm"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "parts": {
+      "strong": 1.0
+    },
+    "tag": "broad",
+    "source": "perch"
+  },
+  "head": "b15_sv_perch.npz",
+  "metrics": {
+    "valid": {
+      "score": 0.8439276162773276,
+      "cut": -0.6,
+      "dev": {
+        "tp": 774,
+        "fp": 141,
+        "fn": 134,
+        "precision": 0.8459016393442623,
+        "recall": 0.8524229074889867,
+        "f1": 0.8491497531541415,
+        "achieved": false
+      },
+      "ap": 0.9193624246682994
+    }
+  }
+}

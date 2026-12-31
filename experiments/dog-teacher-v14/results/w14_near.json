@@ -1,0 +1,56 @@
+{
+  "cfg": {
+    "key": "w14_near",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "near"
+  },
+  "training": {
+    "n": 81717,
+    "positive": 18541
+  },
+  "heads": [
+    "w14_near_1201.cbm",
+    "w14_near_1213.cbm",
+    "w14_near_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8547493500694263,
+      "cut": 0.45,
+      "dev": {
+        "tp": 736,
+        "fp": 125,
+        "fn": 115,
+        "precision": 0.8548199767711963,
+        "recall": 0.8648648648648649,
+        "f1": 0.8598130841121495,
+        "achieved": false
+      },
+      "ap": 0.9129897621319212
+    },
+    "weak": {
+      "score": 0.9650768011401125,
+      "cut": 1.675,
+      "dev": {
+        "tp": 185,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.9685863874345549,
+        "recall": 0.9685863874345549,
+        "f1": 0.9685863874345549,
+        "achieved": true
+      },
+      "ap": 0.9937555947963214
+    }
+  }
+}

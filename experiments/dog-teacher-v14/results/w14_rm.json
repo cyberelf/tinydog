@@ -1,0 +1,54 @@
+{
+  "cfg": {
+    "key": "w14_rm",
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full"
+  },
+  "training": {
+    "n": 16299,
+    "positive": 4868
+  },
+  "heads": [
+    "w14_rm_1201.cbm",
+    "w14_rm_1213.cbm",
+    "w14_rm_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.854825216434152,
+      "cut": 0.275,
+      "dev": {
+        "tp": 727,
+        "fp": 118,
+        "fn": 124,
+        "precision": 0.8603550295857988,
+        "recall": 0.854289071680376,
+        "f1": 0.8573113207547169,
+        "achieved": false
+      },
+      "ap": 0.9012301111571075
+    },
+    "weak": {
+      "score": 0.9831834139645066,
+      "cut": 1.45,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.9842931937172775,
+        "recall": 0.9842931937172775,
+        "f1": 0.9842931937172775,
+        "achieved": true
+      },
+      "ap": 0.9963710863939381
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "dog",
+    "cols": [
+      "yam",
+      "d14_yam"
+    ]
+  },
+  "heads": [
+    "sv14_houseyam_dog_yam.npz",
+    "sv14_houseyam_dog_d14_yam.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.7826933843893146,
+      "cut": -0.55,
+      "dev": {
+        "tp": 60,
+        "fp": 14,
+        "fn": 17,
+        "precision": 0.8108108108108109,
+        "recall": 0.7792207792207793,
+        "f1": 0.7947019867549668,
+        "achieved": false
+      },
+      "ap": 0.9031239737651093
+    },
+    "weak": {
+      "score": 0.907655074792739,
+      "cut": -0.05,
+      "dev": {
+        "tp": 174,
+        "fp": 17,
+        "fn": 17,
+        "precision": 0.9109947643979057,
+        "recall": 0.9109947643979057,
+        "f1": 0.9109947643979057,
+        "achieved": false
+      },
+      "ap": 0.9712886092301333
+    }
+  }
+}

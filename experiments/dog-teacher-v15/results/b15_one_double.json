@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b15_one_double",
+    "part": "strong",
+    "enc": [
+      "atst"
+    ],
+    "views": [
+      "plain",
+      "center"
+    ],
+    "kind": "full"
+  },
+  "metrics": {
+    "score": 0.9032393536530842,
+    "cut": -0.325,
+    "dev": {
+      "tp": 821,
+      "fp": 88,
+      "fn": 87,
+      "precision": 0.9031903190319032,
+      "recall": 0.9041850220264317,
+      "f1": 0.9036873968079252,
+      "achieved": false
+    },
+    "ap": 0.9724493595442125
+  },
+  "heads": [
+    "b15_one_double_1301.cbm",
+    "b15_one_double_1303.cbm",
+    "b15_one_double_1307.cbm"
+  ]
+}

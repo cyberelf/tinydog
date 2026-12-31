@@ -1,0 +1,60 @@
+{
+  "cfg": {
+    "key": "w14_back",
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "cols": [
+      "basic",
+      "additional",
+      "compact"
+    ],
+    "target": "broad",
+    "mode": "focus",
+    "scale": {
+      "background": 0.63
+    }
+  },
+  "training": {
+    "n": 132753,
+    "positive": 21294
+  },
+  "heads": [
+    "w14_back_1201.cbm",
+    "w14_back_1213.cbm",
+    "w14_back_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8517833147544985,
+      "cut": -0.05,
+      "dev": {
+        "tp": 729,
+        "fp": 124,
+        "fn": 122,
+        "precision": 0.854630715123095,
+        "recall": 0.8566392479435958,
+        "f1": 0.8556338028169014,
+        "achieved": false
+      },
+      "ap": 0.9248866649924549
+    },
+    "weak": {
+      "score": 0.9679822184026114,
+      "cut": 1.025,
+      "dev": {
+        "tp": 185,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9788359788359788,
+        "recall": 0.9685863874345549,
+        "f1": 0.9736842105263158,
+        "achieved": true
+      },
+      "ap": 0.9923060757195825
+    }
+  }
+}

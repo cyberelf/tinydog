@@ -98,7 +98,12 @@ def main():
         stdout=subprocess.DEVNULL,
     )
     subprocess.run(
-        [sys.executable, ROOT / "experiments/dog-teacher-v14/auditcheck14.py"],
+        [sys.executable, ROOT / "experiments/dog-teacher-v14/replay14.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v15/replay15.py"],
         check=True,
         stdout=subprocess.DEVNULL,
     )

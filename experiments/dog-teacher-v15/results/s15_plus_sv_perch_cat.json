@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "parts": {
+      "room": 1.0,
+      "animal": 0.68,
+      "extra": 0.46
+    },
+    "tag": "cat",
+    "source": "perch"
+  },
+  "head": "s15_plus_sv_perch_cat.npz",
+  "metrics": {
+    "cal": {
+      "score": 0.6408237513474668,
+      "cut": 0.05,
+      "dev": {
+        "tp": 15,
+        "fp": 5,
+        "fn": 9,
+        "precision": 0.75,
+        "recall": 0.625,
+        "f1": 0.6818181818181818,
+        "achieved": false
+      },
+      "ap": 0.6428953602564405
+    },
+    "weak": {
+      "score": 0.8924864988051675,
+      "cut": -0.55,
+      "dev": {
+        "tp": 131,
+        "fp": 15,
+        "fn": 16,
+        "precision": 0.8972602739726028,
+        "recall": 0.891156462585034,
+        "f1": 0.89419795221843,
+        "achieved": false
+      },
+      "ap": 0.9605399106248386
+    }
+  }
+}

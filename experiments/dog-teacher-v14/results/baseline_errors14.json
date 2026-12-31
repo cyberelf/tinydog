@@ -1,0 +1,146 @@
+{
+  "cal": {
+    "windows": {
+      "tp": 737,
+      "fp": 113,
+      "fn": 114,
+      "precision": 0.8670588235294118,
+      "recall": 0.8660399529964747,
+      "f1": 0.866549088771311,
+      "achieved": false
+    },
+    "files": {
+      "tp": 68,
+      "fp": 2,
+      "fn": 9,
+      "precision": 0.9714285714285714,
+      "recall": 0.8831168831168831,
+      "f1": 0.9251700680272109,
+      "achieved": false
+    },
+    "counts_windows_files": {
+      "no_label_fp": [
+        8,
+        2
+      ],
+      "no_alert_fn": [
+        45,
+        9
+      ],
+      "no_match_fn": [
+        45,
+        9
+      ],
+      "edge_fp": [
+        32,
+        24
+      ],
+      "far_fp": [
+        73,
+        17
+      ],
+      "edge_fn": [
+        26,
+        23
+      ],
+      "short_fn": [
+        64,
+        31
+      ],
+      "long_fn": [
+        50,
+        16
+      ],
+      "edge_fn_in_detected": [
+        33,
+        22
+      ],
+      "long_fn_in_detected": [
+        36,
+        13
+      ],
+      "confident_fp": [
+        33,
+        9
+      ],
+      "confident_fn": [
+        44,
+        15
+      ]
+    },
+    "kept_windows": 11093,
+    "kept_files": 587
+  },
+  "valid": {
+    "windows": {
+      "tp": 854,
+      "fp": 55,
+      "fn": 54,
+      "precision": 0.9394939493949395,
+      "recall": 0.9405286343612335,
+      "f1": 0.9400110071546505,
+      "achieved": false
+    },
+    "files": {
+      "tp": 104,
+      "fp": 8,
+      "fn": 11,
+      "precision": 0.9285714285714286,
+      "recall": 0.9043478260869565,
+      "f1": 0.9162995594713657,
+      "achieved": false
+    },
+    "counts_windows_files": {
+      "no_label_fp": [
+        21,
+        8
+      ],
+      "no_alert_fn": [
+        25,
+        11
+      ],
+      "no_match_fn": [
+        25,
+        11
+      ],
+      "edge_fp": [
+        23,
+        19
+      ],
+      "far_fp": [
+        11,
+        6
+      ],
+      "edge_fn": [
+        16,
+        15
+      ],
+      "short_fn": [
+        41,
+        29
+      ],
+      "long_fn": [
+        13,
+        9
+      ],
+      "edge_fn_in_detected": [
+        25,
+        19
+      ],
+      "long_fn_in_detected": [
+        4,
+        4
+      ],
+      "confident_fp": [
+        28,
+        12
+      ],
+      "confident_fn": [
+        18,
+        12
+      ]
+    },
+    "kept_windows": 1903,
+    "kept_files": 200
+  }
+}

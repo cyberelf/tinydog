@@ -1,0 +1,50 @@
+{
+  "cfg": {
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "limit": 200,
+    "scale": 1.0
+  },
+  "summary": {
+    "files": 200,
+    "strata": {
+      "growl": 16,
+      "bark": 50,
+      "yip": 22,
+      "breath": 22,
+      "voice": 19,
+      "unclear": 41,
+      "noise": 16,
+      "water": 7,
+      "laugh": 4,
+      "whine": 3
+    },
+    "positive": 312,
+    "negative": 380,
+    "excluded": 236,
+    "confident_files": 159,
+    "de_duplicated": 5
+  },
+  "heads": [
+    "b14_review200_x100_1301.cbm",
+    "b14_review200_x100_1303.cbm",
+    "b14_review200_x100_1307.cbm"
+  ],
+  "metrics": {
+    "score": 0.9250514762869504,
+    "cut": -0.25,
+    "dev": {
+      "tp": 842,
+      "fp": 64,
+      "fn": 66,
+      "precision": 0.9293598233995585,
+      "recall": 0.9273127753303965,
+      "f1": 0.9283351708930541,
+      "achieved": false
+    },
+    "ap": 0.9783610451519213
+  }
+}

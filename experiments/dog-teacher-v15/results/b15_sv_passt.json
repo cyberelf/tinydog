@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "parts": {
+      "strong": 1.0
+    },
+    "tag": "broad",
+    "source": "passt"
+  },
+  "head": "b15_sv_passt.npz",
+  "metrics": {
+    "valid": {
+      "score": 0.8830942287458943,
+      "cut": -0.4,
+      "dev": {
+        "tp": 808,
+        "fp": 103,
+        "fn": 100,
+        "precision": 0.8869374313940724,
+        "recall": 0.8898678414096917,
+        "f1": 0.8884002199010446,
+        "achieved": false
+      },
+      "ap": 0.9525906070762553
+    }
+  }
+}

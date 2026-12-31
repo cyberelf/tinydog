@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "b15_detail",
+    "part": "strong",
+    "enc": [
+      "atst",
+      "passt"
+    ],
+    "views": [
+      "plain",
+      "center",
+      "faster",
+      "tile"
+    ],
+    "kind": "split"
+  },
+  "metrics": {
+    "score": 0.9189245766491392,
+    "cut": -0.3,
+    "dev": {
+      "tp": 841,
+      "fp": 75,
+      "fn": 67,
+      "precision": 0.9181222707423581,
+      "recall": 0.9262114537444934,
+      "f1": 0.9221491228070176,
+      "achieved": false
+    },
+    "ap": 0.9744622057763418
+  },
+  "heads": [
+    "b15_detail_1301.cbm",
+    "b15_detail_1303.cbm",
+    "b15_detail_1307.cbm"
+  ]
+}

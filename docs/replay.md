@@ -36,3 +36,7 @@ python3 tools/detect.py mono16.wav --size eight --home
 - 公开快照保留训练、搜索、推理、评测源码和当时的结果摘要。历史 README 描述原作者的完整实验包。未上传原音频、第三方预训练文件、神经网络或树模型权重、板端固件二进制、早期人工盲测提交包及部分逐窗缓存。归档时间按整理时记录。
 - 源清单使用公开数据的文件名、分组及校验和。音频和模型需要依各自提供方的授权、可用性和版本获取。公开仓库本身无法一键重建历史完整包。某些旧版启动器从相邻目录复制已冻结权重，缺少这些输入时不要直接执行。V6 还需上一轮编码器、参考模型、本轮模型和原分区文件，详见 [V6 方法](../experiments/dog-teacher-v6/METHOD.md) 和 [重训步骤](../experiments/dog-teacher-v6/reproduce.sh)。
 - 可从 [来源与哈希](../experiments/dog-teacher-v6/results/sources.csv)、[家庭录音分区](../experiments/dog-teacher-v6/results/partitions.csv) 和 [已知重叠](../experiments/dog-teacher-v6/results/known_overlap.json) 核对数据。保留项目内第三方许可说明。公开访问不改变任何第三方许可。
+
+## V14 和 V15 的开发结果
+
+`python3 experiments/dog-teacher-v14/replay14.py` 检查查重记录、分组和三个分区的匿名折外结果。`python3 experiments/dog-teacher-v15/replay15.py` 对照同一批犬声录音，逐窗核对两个方案的差异。详见 [V14 重训步骤](../experiments/dog-teacher-v14/REPRODUCE.md) 和 [V15 重训步骤](../experiments/dog-teacher-v15/REPRODUCE.md)。

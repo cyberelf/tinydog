@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "parts": {
+      "strong": 1.0
+    },
+    "tag": "dog",
+    "source": "passt"
+  },
+  "head": "v15_sv_passt.npz",
+  "metrics": {
+    "valid": {
+      "score": 0.8669739178905772,
+      "cut": -0.1,
+      "dev": {
+        "tp": 101,
+        "fp": 17,
+        "fn": 14,
+        "precision": 0.8559322033898306,
+        "recall": 0.8782608695652174,
+        "f1": 0.8669527896995708,
+        "achieved": false
+      },
+      "ap": 0.9480173895300625
+    }
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "base": {
+    "kind": "factor14",
+    "style": "bounded",
+    "scene": [
+      "s14_tag",
+      "s14_ced",
+      "s14_wild",
+      "s14_eco",
+      "s14_zoo",
+      "tag13_eat",
+      "tag13_aves"
+    ],
+    "local": [
+      "w14_aux",
+      "w14_near",
+      "w14_event",
+      "w14_all"
+    ],
+    "file": [
+      -3.711822219440043e-05,
+      0.0549473266464224,
+      0.2673882234391699,
+      0.18153274957220725,
+      0.2152079145877334,
+      0.06229989799991319,
+      0.1231032462209753,
+      0.25157598399896897
+    ],
+    "window": [
+      0.34551466964755806,
+      0.3386940772066526,
+      0.12566923334343047,
+      0.3582168772136523,
+      0.05370137837847122
+    ],
+    "cut": 0.2
+  },
+  "options": {
+    "base": {
+      "cal": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 0,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 63,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": null
+    },
+    "real_edge": {
+      "cal": {
+        "tp": 737,
+        "fp": 114,
+        "fn": 114,
+        "precision": 0.8660399529964747,
+        "recall": 0.8660399529964747,
+        "f1": 0.8660399529964747,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 65,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_all",
+          "w14_near",
+          "w14_event"
+        ],
+        "only_remove": false,
+        "coef": [
+          -0.023344103574074456,
+          0.9661249073332903,
+          0.0,
+          0.0,
+          0.030945040287888307
+        ]
+      }
+    },
+    "real_veto": {
+      "cal": {
+        "tp": 737,
+        "fp": 114,
+        "fn": 114,
+        "precision": 0.8660399529964747,
+        "recall": 0.8660399529964747,
+        "f1": 0.8660399529964747,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 65,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_all",
+          "w14_near",
+          "w14_event"
+        ],
+        "only_remove": true,
+        "coef": [
+          -0.023344103574074456,
+          0.9661249073332903,
+          0.0,
+          0.0,
+          0.030945040287888307
+        ]
+      }
+    },
+    "extra_edge": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 64,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_mix",
+          "w14_synthetic",
+          "w14_sim"
+        ],
+        "only_remove": false,
+        "coef": [
+          -0.025357591717701168,
+          0.9408528170457757,
+          0.011908388842022848,
+          0.012779132480221719,
+          0.03494873908566574
+        ]
+      }
+    },
+    "extra_veto": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 64,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_mix",
+          "w14_synthetic",
+          "w14_sim"
+        ],
+        "only_remove": true,
+        "coef": [
+          -0.025357591717701168,
+          0.9408528170457757,
+          0.011908388842022848,
+          0.012779132480221719,
+          0.03494873908566574
+        ]
+      }
+    },
+    "joint_edge": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 64,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_all",
+          "w14_near",
+          "w14_event",
+          "w14_mix",
+          "w14_synthetic",
+          "w14_sim"
+        ],
+        "only_remove": false,
+        "coef": [
+          -0.025429313183095305,
+          0.938565282631234,
+          0.0,
+          0.0,
+          0.006185826930103342,
+          0.010256341741251748,
+          0.011260397542773262,
+          0.03497464203532005
+        ]
+      }
+    },
+    "joint_veto": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "errors": {
+        "edge_fp": 32,
+        "short_fn": 64,
+        "empty_fp": 8,
+        "negative_windows": 30
+      },
+      "correction": {
+        "items": [
+          "w14_all",
+          "w14_near",
+          "w14_event",
+          "w14_mix",
+          "w14_synthetic",
+          "w14_sim"
+        ],
+        "only_remove": true,
+        "coef": [
+          -0.025429313183095305,
+          0.938565282631234,
+          0.0,
+          0.0,
+          0.006185826930103342,
+          0.010256341741251748,
+          0.011260397542773262,
+          0.03497464203532005
+        ]
+      }
+    }
+  }
+}

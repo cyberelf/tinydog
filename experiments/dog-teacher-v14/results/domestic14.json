@@ -1,0 +1,12 @@
+{
+  "training_only": true,
+  "pool_hash": "f6b79ee422ccb2ce102dca7479fd1517954304faaaed2346efd27692f4bca3fb",
+  "requested": 2169,
+  "files": 2135,
+  "excluded": {
+    "audio_unavailable": 34
+  },
+  "positive_files": 524,
+  "cat_files": 332,
+  "ordered_audio": "7d5bc2ed5f0d6770970089953690b13587684547f9adeea3a8120d09cfd1a788"
+}

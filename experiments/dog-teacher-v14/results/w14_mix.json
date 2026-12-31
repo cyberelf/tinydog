@@ -1,0 +1,60 @@
+{
+  "cfg": {
+    "key": "w14_mix",
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "synthetic"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "near",
+    "scale": {
+      "synthetic": 0.48
+    }
+  },
+  "training": {
+    "n": 127545,
+    "positive": 27729
+  },
+  "heads": [
+    "w14_mix_1201.cbm",
+    "w14_mix_1213.cbm",
+    "w14_mix_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.836392811524993,
+      "cut": 0.575,
+      "dev": {
+        "tp": 716,
+        "fp": 136,
+        "fn": 135,
+        "precision": 0.8403755868544601,
+        "recall": 0.8413631022326674,
+        "f1": 0.8408690546095127,
+        "achieved": false
+      },
+      "ap": 0.9002048118866259
+    },
+    "weak": {
+      "score": 0.9757755106379334,
+      "cut": 1.75,
+      "dev": {
+        "tp": 188,
+        "fp": 5,
+        "fn": 3,
+        "precision": 0.9740932642487047,
+        "recall": 0.9842931937172775,
+        "f1": 0.9791666666666666,
+        "achieved": true
+      },
+      "ap": 0.9951145280097602
+    }
+  }
+}

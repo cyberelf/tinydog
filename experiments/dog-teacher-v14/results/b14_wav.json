@@ -1,0 +1,40 @@
+{
+  "key": "b14_wav",
+  "source": "strong",
+  "views": [
+    "tags",
+    "acoustic",
+    "phones"
+  ],
+  "dims": [
+    252,
+    768,
+    768
+  ],
+  "epochs": 12,
+  "seeds": [
+    1481,
+    1483,
+    1487
+  ],
+  "focus": 0.0,
+  "models": [
+    "b14_wav_1481.pt",
+    "b14_wav_1483.pt",
+    "b14_wav_1487.pt"
+  ],
+  "metrics": {
+    "score": 0.9166147033252816,
+    "cut": -0.35,
+    "dev": {
+      "tp": 836,
+      "fp": 76,
+      "fn": 72,
+      "precision": 0.9166666666666666,
+      "recall": 0.920704845814978,
+      "f1": 0.9186813186813186,
+      "achieved": false
+    },
+    "ap": 0.973140660626121
+  }
+}

@@ -1,0 +1,6609 @@
+{
+  "primary": "reference_conditional_soft",
+  "order": [
+    "speech_conditional_soft",
+    "reference_conditional_soft",
+    "augmented_conditional_soft",
+    "altered_conditional_soft",
+    "joint_conditional_soft",
+    "reference_conditional_joint",
+    "altered_conditional_joint",
+    "joint_full_direct",
+    "joint_full_floor",
+    "joint_conditional_joint",
+    "speech_full_joint",
+    "augmented_full_joint",
+    "speech_full_discount",
+    "augmented_conditional_joint",
+    "altered_full_joint",
+    "joint_full_soft",
+    "augmented_full_soft",
+    "speech_conditional_joint",
+    "reference_full_joint",
+    "altered_full_soft",
+    "speech_full_direct",
+    "speech_full_soft",
+    "reference_full_soft",
+    "joint_full_guard",
+    "speech_full_floor",
+    "altered_full_direct",
+    "reference_full_direct",
+    "altered_full_floor",
+    "altered_full_discount",
+    "altered_full_guard",
+    "speech_full_guard",
+    "joint_full_joint",
+    "reference_full_floor",
+    "joint_full_discount",
+    "reference_full_discount",
+    "altered_conditional_discount",
+    "reference_full_guard",
+    "augmented_conditional_direct",
+    "augmented_full_direct",
+    "augmented_full_floor",
+    "altered_conditional_floor",
+    "joint_conditional_discount",
+    "joint_conditional_direct",
+    "augmented_conditional_discount",
+    "altered_conditional_guard",
+    "joint_conditional_floor",
+    "reference_conditional_direct",
+    "joint_conditional_guard",
+    "altered_conditional_direct",
+    "speech_conditional_discount",
+    "augmented_full_guard",
+    "augmented_conditional_guard",
+    "augmented_conditional_floor",
+    "reference_conditional_guard",
+    "speech_conditional_floor",
+    "speech_conditional_guard",
+    "reference_conditional_discount",
+    "speech_conditional_direct",
+    "reference_conditional_floor",
+    "augmented_full_discount"
+  ],
+  "options": {
+    "reference_full_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 56,
+            "fn": 57,
+            "precision": 0.938257993384785,
+            "recall": 0.9372246696035242,
+            "f1": 0.9377410468319559,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9355369475875032,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [],
+        "cut": -0.125
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 24
+    },
+    "reference_full_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 60,
+          "fn": 57,
+          "precision": 0.9341383095499451,
+          "recall": 0.9372246696035242,
+          "f1": 0.9356789444749862,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 60,
+            "fn": 59,
+            "precision": 0.933993399339934,
+            "recall": 0.9350220264317181,
+            "f1": 0.9345074298293891,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9349301456030745,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.9285714285714286,
+          "recall": 0.9043478260869565,
+          "f1": 0.9162995594713657,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.125
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 24
+    },
+    "reference_full_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 56,
+            "fn": 59,
+            "precision": 0.938121546961326,
+            "recall": 0.9350220264317181,
+            "f1": 0.936569222283508,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 60,
+            "fn": 57,
+            "precision": 0.9341383095499451,
+            "recall": 0.9372246696035242,
+            "f1": 0.9356789444749862,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9352118943431327,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.125
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 24
+    },
+    "reference_full_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 60,
+            "fn": 59,
+            "precision": 0.933993399339934,
+            "recall": 0.9350220264317181,
+            "f1": 0.9345074298293891,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.935054903850187,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.125
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 24
+    },
+    "reference_full_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 59,
+          "fn": 55,
+          "precision": 0.9353070175438597,
+          "recall": 0.9394273127753304,
+          "f1": 0.9373626373626374,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 59,
+            "fn": 56,
+            "precision": 0.9352360043907794,
+            "recall": 0.9383259911894273,
+            "f1": 0.936778449697636,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 59,
+            "fn": 54,
+            "precision": 0.9353778751369113,
+            "recall": 0.9405286343612335,
+            "f1": 0.9379461834157057,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9361827138387246,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 20,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.425
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "reference_full_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 59,
+          "fn": 56,
+          "precision": 0.9352360043907794,
+          "recall": 0.9383259911894273,
+          "f1": 0.936778449697636,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9358918844710625,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24674431090264062,
+          0.26367062948364445,
+          0.1112638479752841,
+          0.1529940910597166,
+          0.07841556520103872,
+          0.14221998765178784,
+          0.1323328920035716,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.325
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "reference_conditional_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 61,
+          "fn": 56,
+          "precision": 0.9331872946330778,
+          "recall": 0.9383259911894273,
+          "f1": 0.9357495881383855,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 59,
+            "fn": 56,
+            "precision": 0.9352360043907794,
+            "recall": 0.9383259911894273,
+            "f1": 0.936778449697636,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 64,
+            "fn": 55,
+            "precision": 0.9302071973827699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9347945205479452,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9343227265843651,
+      "details": {
+        "file": {
+          "tp": 107,
+          "fp": 9,
+          "fn": 8,
+          "precision": 0.9224137931034483,
+          "recall": 0.9304347826086956,
+          "f1": 0.9264069264069265,
+          "achieved": false
+        },
+        "fp_empty": 26,
+        "fn_missed": 19
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [],
+        "cut": 0.4
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 0,
+        "fixed_fn": 3
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "reference_conditional_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 61,
+          "fn": 58,
+          "precision": 0.9330406147091108,
+          "recall": 0.9361233480176211,
+          "f1": 0.9345794392523364,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 850,
+            "fp": 60,
+            "fn": 58,
+            "precision": 0.9340659340659341,
+            "recall": 0.9361233480176211,
+            "f1": 0.935093509350935,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9338851544925166,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "short_fn": 44,
+      "close_fp": 23
+    },
+    "reference_conditional_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 61,
+          "fn": 58,
+          "precision": 0.9330406147091108,
+          "recall": 0.9361233480176211,
+          "f1": 0.9345794392523364,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 61,
+            "fn": 59,
+            "precision": 0.932967032967033,
+            "recall": 0.9350220264317181,
+            "f1": 0.933993399339934,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9337752099815819,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "short_fn": 44,
+      "close_fp": 23
+    },
+    "reference_conditional_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 62,
+          "fn": 56,
+          "precision": 0.9321663019693655,
+          "recall": 0.9383259911894273,
+          "f1": 0.9352360043907794,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9338274567443743,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 28,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 3,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "reference_conditional_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 57,
+          "fn": 56,
+          "precision": 0.9372937293729373,
+          "recall": 0.9383259911894273,
+          "f1": 0.937809576224546,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 56,
+            "fn": 55,
+            "precision": 0.9383938393839384,
+            "recall": 0.9394273127753304,
+            "f1": 0.9389102916895983,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 56,
+            "fn": 57,
+            "precision": 0.938257993384785,
+            "recall": 0.9372246696035242,
+            "f1": 0.9377410468319559,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9374392093524463,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.944954128440367,
+          "recall": 0.8956521739130435,
+          "f1": 0.9196428571428571,
+          "achieved": false
+        },
+        "fp_empty": 19,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.125
+      },
+      "change": {
+        "incorrect_fp": 5,
+        "incorrect_fn": 3,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 26
+    },
+    "reference_conditional_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 55,
+          "fn": 54,
+          "precision": 0.9394939493949395,
+          "recall": 0.9405286343612335,
+          "f1": 0.9400110071546505,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 855,
+            "fp": 56,
+            "fn": 53,
+            "precision": 0.9385290889132821,
+            "recall": 0.9416299559471366,
+            "f1": 0.9400769653655855,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 57,
+            "fn": 54,
+            "precision": 0.9374313940724479,
+            "recall": 0.9405286343612335,
+            "f1": 0.9389774601429357,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 59,
+            "fn": 56,
+            "precision": 0.9352360043907794,
+            "recall": 0.9383259911894273,
+            "f1": 0.936778449697636,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9391369239607517,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.9285714285714286,
+          "recall": 0.9043478260869565,
+          "f1": 0.9162995594713657,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8136341276627296,
+          0.08411971362976664,
+          0.14860569232119059,
+          0.0,
+          0.41686222829754266,
+          0.10103677135786067,
+          0.10844315930423626,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 1.0
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 0,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "short_fn": 41,
+      "close_fp": 23
+    },
+    "speech_full_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 58,
+          "fn": 58,
+          "precision": 0.9361233480176211,
+          "recall": 0.9361233480176211,
+          "f1": 0.9361233480176211,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 57,
+            "fn": 60,
+            "precision": 0.9370165745856354,
+            "recall": 0.933920704845815,
+            "f1": 0.9354660783232212,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 58,
+            "fn": 56,
+            "precision": 0.9362637362637363,
+            "recall": 0.9383259911894273,
+            "f1": 0.9372937293729373,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9360438838659182,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9375,
+          "recall": 0.9130434782608695,
+          "f1": 0.9251101321585903,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [],
+        "cut": -0.075
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 24
+    },
+    "speech_full_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 849,
+          "fp": 58,
+          "fn": 59,
+          "precision": 0.9360529217199559,
+          "recall": 0.9350220264317181,
+          "f1": 0.9355371900826446,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 58,
+            "fn": 60,
+            "precision": 0.9359823399558499,
+            "recall": 0.933920704845815,
+            "f1": 0.9349503858875413,
+            "achieved": false
+          },
+          {
+            "tp": 850,
+            "fp": 58,
+            "fn": 58,
+            "precision": 0.9361233480176211,
+            "recall": 0.9361233480176211,
+            "f1": 0.9361233480176211,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9352912147908189,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.075
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 3,
+        "fixed_fn": 0
+      },
+      "short_fn": 44,
+      "close_fp": 24
+    },
+    "speech_full_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 58,
+          "fn": 58,
+          "precision": 0.9361233480176211,
+          "recall": 0.9361233480176211,
+          "f1": 0.9361233480176211,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 846,
+            "fp": 57,
+            "fn": 62,
+            "precision": 0.9368770764119602,
+            "recall": 0.9317180616740088,
+            "f1": 0.9342904472667035,
+            "achieved": false
+          },
+          {
+            "tp": 850,
+            "fp": 58,
+            "fn": 58,
+            "precision": 0.9361233480176211,
+            "recall": 0.9361233480176211,
+            "f1": 0.9361233480176211,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9357490207385222,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9375,
+          "recall": 0.9130434782608695,
+          "f1": 0.9251101321585903,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.075
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 24
+    },
+    "speech_full_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 58,
+          "fn": 56,
+          "precision": 0.9362637362637363,
+          "recall": 0.9383259911894273,
+          "f1": 0.9372937293729373,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 59,
+            "fn": 59,
+            "precision": 0.9350220264317181,
+            "recall": 0.9350220264317181,
+            "f1": 0.9350220264317181,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 58,
+            "fn": 55,
+            "precision": 0.9363336992316136,
+            "recall": 0.9394273127753304,
+            "f1": 0.9378779549202859,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.936537331932568,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9375,
+          "recall": 0.9130434782608695,
+          "f1": 0.9251101321585903,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.075
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 3,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 24
+    },
+    "speech_full_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 58,
+          "fn": 56,
+          "precision": 0.9362637362637363,
+          "recall": 0.9383259911894273,
+          "f1": 0.9372937293729373,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 58,
+            "fn": 56,
+            "precision": 0.9362637362637363,
+            "recall": 0.9383259911894273,
+            "f1": 0.9372937293729373,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 59,
+            "fn": 54,
+            "precision": 0.9353778751369113,
+            "recall": 0.9405286343612335,
+            "f1": 0.9379461834157057,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9366583525627692,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 20,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.425
+      },
+      "change": {
+        "incorrect_fp": 5,
+        "incorrect_fn": 6,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "speech_full_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 59,
+          "fn": 56,
+          "precision": 0.9352360043907794,
+          "recall": 0.9383259911894273,
+          "f1": 0.936778449697636,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 58,
+            "fn": 57,
+            "precision": 0.9361936193619362,
+            "recall": 0.9372246696035242,
+            "f1": 0.9367088607594937,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9359112276239153,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.24711206315340814,
+          0.2605185404430475,
+          0.10931097397491722,
+          0.14937360321476945,
+          0.07561491675358652,
+          0.1327469059812056,
+          0.1283244082372244,
+          0.0,
+          0.025078062490758515
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.325
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "speech_conditional_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 61,
+          "fn": 58,
+          "precision": 0.9330406147091108,
+          "recall": 0.9361233480176211,
+          "f1": 0.9345794392523364,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 59,
+            "fn": 59,
+            "precision": 0.9350220264317181,
+            "recall": 0.9350220264317181,
+            "f1": 0.9350220264317181,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 64,
+            "fn": 55,
+            "precision": 0.9302071973827699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9347945205479452,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.933776544622422,
+      "details": {
+        "file": {
+          "tp": 107,
+          "fp": 9,
+          "fn": 8,
+          "precision": 0.9224137931034483,
+          "recall": 0.9304347826086956,
+          "f1": 0.9264069264069265,
+          "achieved": false
+        },
+        "fp_empty": 26,
+        "fn_missed": 19
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [],
+        "cut": 0.4
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 7,
+        "fixed_fp": 0,
+        "fixed_fn": 3
+      },
+      "short_fn": 44,
+      "close_fp": 23
+    },
+    "speech_conditional_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 61,
+          "fn": 58,
+          "precision": 0.9330406147091108,
+          "recall": 0.9361233480176211,
+          "f1": 0.9345794392523364,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 59,
+            "fn": 60,
+            "precision": 0.9349503858875413,
+            "recall": 0.933920704845815,
+            "f1": 0.934435261707989,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9338778511988731,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "short_fn": 44,
+      "close_fp": 23
+    },
+    "speech_conditional_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 850,
+          "fp": 61,
+          "fn": 58,
+          "precision": 0.9330406147091108,
+          "recall": 0.9361233480176211,
+          "f1": 0.9345794392523364,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 60,
+            "fn": 59,
+            "precision": 0.933993399339934,
+            "recall": 0.9350220264317181,
+            "f1": 0.9345074298293891,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9338850969615127,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "short_fn": 44,
+      "close_fp": 23
+    },
+    "speech_conditional_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9341699156887682,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "speech_conditional_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 59,
+          "fn": 56,
+          "precision": 0.9352360043907794,
+          "recall": 0.9383259911894273,
+          "f1": 0.936778449697636,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 57,
+            "fn": 55,
+            "precision": 0.9373626373626374,
+            "recall": 0.9394273127753304,
+            "f1": 0.9383938393839384,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 57,
+            "fn": 57,
+            "precision": 0.9372246696035242,
+            "recall": 0.9372246696035242,
+            "f1": 0.9372246696035242,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9362189869381332,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.944954128440367,
+          "recall": 0.8956521739130435,
+          "f1": 0.9196428571428571,
+          "achieved": false
+        },
+        "fp_empty": 19,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.125
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 3,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 28
+    },
+    "speech_conditional_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 54,
+          "fn": 54,
+          "precision": 0.9405286343612335,
+          "recall": 0.9405286343612335,
+          "f1": 0.9405286343612335,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 854,
+            "fp": 55,
+            "fn": 54,
+            "precision": 0.9394939493949395,
+            "recall": 0.9405286343612335,
+            "f1": 0.9400110071546505,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 58,
+            "fn": 54,
+            "precision": 0.9364035087719298,
+            "recall": 0.9405286343612335,
+            "f1": 0.9384615384615385,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 59,
+            "fn": 56,
+            "precision": 0.9352360043907794,
+            "recall": 0.9383259911894273,
+            "f1": 0.936778449697636,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9396686792826563,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 20,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8132300810117548,
+          0.08344507214823783,
+          0.14880781258661513,
+          0.0,
+          0.41589604967400196,
+          0.10116575330913889,
+          0.10853923319062696,
+          0.0,
+          0.0
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 1.0
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 0,
+        "fixed_fp": 1,
+        "fixed_fn": 0
+      },
+      "short_fn": 41,
+      "close_fp": 23
+    },
+    "altered_full_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 60,
+          "fn": 55,
+          "precision": 0.9342825848849945,
+          "recall": 0.9394273127753304,
+          "f1": 0.9368478857770456,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 850,
+            "fp": 58,
+            "fn": 58,
+            "precision": 0.9361233480176211,
+            "recall": 0.9361233480176211,
+            "f1": 0.9361233480176211,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 60,
+            "fn": 53,
+            "precision": 0.9344262295081968,
+            "recall": 0.9416299559471366,
+            "f1": 0.9380142622051564,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9355962078754216,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 25,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [],
+        "cut": -0.1
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      },
+      "short_fn": 40,
+      "close_fp": 23
+    },
+    "altered_full_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 57,
+            "fn": 59,
+            "precision": 0.9370860927152318,
+            "recall": 0.9350220264317181,
+            "f1": 0.9360529217199559,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 60,
+            "fn": 53,
+            "precision": 0.9344262295081968,
+            "recall": 0.9416299559471366,
+            "f1": 0.9380142622051564,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9353207163589656,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 25,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.1
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 23
+    },
+    "altered_full_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 60,
+          "fn": 55,
+          "precision": 0.9342825848849945,
+          "recall": 0.9394273127753304,
+          "f1": 0.9368478857770456,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 58,
+            "fn": 59,
+            "precision": 0.9360529217199559,
+            "recall": 0.9350220264317181,
+            "f1": 0.9355371900826446,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 60,
+            "fn": 53,
+            "precision": 0.9344262295081968,
+            "recall": 0.9416299559471366,
+            "f1": 0.9380142622051564,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9355092580811231,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 25,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.1
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      },
+      "short_fn": 40,
+      "close_fp": 23
+    },
+    "altered_full_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 58,
+            "fn": 59,
+            "precision": 0.9360529217199559,
+            "recall": 0.9350220264317181,
+            "f1": 0.9355371900826446,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 61,
+            "fn": 52,
+            "precision": 0.9334787350054525,
+            "recall": 0.9427312775330396,
+            "f1": 0.938082191780822,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 59,
+            "fn": 53,
+            "precision": 0.9354485776805251,
+            "recall": 0.9416299559471366,
+            "f1": 0.9385290889132821,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9353580243910828,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.9285714285714286,
+          "recall": 0.9043478260869565,
+          "f1": 0.9162995594713657,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.1
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 1,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 24
+    },
+    "altered_full_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 59,
+          "fn": 54,
+          "precision": 0.9353778751369113,
+          "recall": 0.9405286343612335,
+          "f1": 0.9379461834157057,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 57,
+            "fn": 56,
+            "precision": 0.9372937293729373,
+            "recall": 0.9383259911894273,
+            "f1": 0.937809576224546,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 60,
+            "fn": 53,
+            "precision": 0.9344262295081968,
+            "recall": 0.9416299559471366,
+            "f1": 0.9380142622051564,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9365041096224416,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.425
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 5
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "altered_full_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 59,
+          "fn": 55,
+          "precision": 0.9353070175438597,
+          "recall": 0.9394273127753304,
+          "f1": 0.9373626373626374,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 57,
+            "fn": 60,
+            "precision": 0.9370165745856354,
+            "recall": 0.933920704845815,
+            "f1": 0.9354660783232212,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 59,
+            "fn": 54,
+            "precision": 0.9353778751369113,
+            "recall": 0.9405286343612335,
+            "f1": 0.9379461834157057,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9360513156519029,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26044003333398547,
+          0.2067345907636437,
+          0.10823850445952907,
+          0.12420528025678362,
+          0.049812089273333304,
+          0.13419948759389824,
+          0.1321508499922448,
+          0.0,
+          0.0906124573729891,
+          0.046607652319813314
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 42,
+      "close_fp": 25
+    },
+    "altered_conditional_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 59,
+            "fn": 59,
+            "precision": 0.9350220264317181,
+            "recall": 0.9350220264317181,
+            "f1": 0.9350220264317181,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 63,
+            "fn": 55,
+            "precision": 0.9312227074235808,
+            "recall": 0.9394273127753304,
+            "f1": 0.9353070175438597,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9341777909552792,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [],
+        "cut": 0.4
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 0,
+        "fixed_fn": 2
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "altered_conditional_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9343778557601256,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.4
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "altered_conditional_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 61,
+          "fn": 55,
+          "precision": 0.9332603938730853,
+          "recall": 0.9394273127753304,
+          "f1": 0.9363336992316136,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 59,
+            "fn": 57,
+            "precision": 0.9351648351648352,
+            "recall": 0.9372246696035242,
+            "f1": 0.9361936193619362,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 61,
+            "fn": 56,
+            "precision": 0.9331872946330778,
+            "recall": 0.9383259911894273,
+            "f1": 0.9357495881383855,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9346323058750537,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.375
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 41,
+      "close_fp": 23
+    },
+    "altered_conditional_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 61,
+          "fn": 54,
+          "precision": 0.9333333333333333,
+          "recall": 0.9405286343612335,
+          "f1": 0.9369171695008228,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.934964882844047,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.4
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 2
+      },
+      "short_fn": 40,
+      "close_fp": 23
+    },
+    "altered_conditional_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 58,
+          "fn": 57,
+          "precision": 0.9361936193619362,
+          "recall": 0.9372246696035242,
+          "f1": 0.9367088607594937,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 55,
+            "fn": 55,
+            "precision": 0.9394273127753304,
+            "recall": 0.9394273127753304,
+            "f1": 0.9394273127753304,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 56,
+            "fn": 56,
+            "precision": 0.9383259911894273,
+            "recall": 0.9383259911894273,
+            "f1": 0.9383259911894273,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 58,
+            "fn": 55,
+            "precision": 0.9363336992316136,
+            "recall": 0.9394273127753304,
+            "f1": 0.9378779549202859,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9369760264192134,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.944954128440367,
+          "recall": 0.8956521739130435,
+          "f1": 0.9196428571428571,
+          "achieved": false
+        },
+        "fp_empty": 19,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.1
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 26
+    },
+    "altered_conditional_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 55,
+          "fn": 56,
+          "precision": 0.9393605292171996,
+          "recall": 0.9383259911894273,
+          "f1": 0.9388429752066115,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 53,
+            "fn": 56,
+            "precision": 0.9414364640883978,
+            "recall": 0.9383259911894273,
+            "f1": 0.9398786541643684,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 56,
+            "fn": 54,
+            "precision": 0.9384615384615385,
+            "recall": 0.9405286343612335,
+            "f1": 0.9394939493949395,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 58,
+            "fn": 56,
+            "precision": 0.9362637362637363,
+            "recall": 0.9383259911894273,
+            "f1": 0.9372937293729373,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9384588484052718,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_salient",
+          "b15_total"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8157967445184122,
+          0.03998971102236648,
+          0.1451541035523461,
+          0.0007260728030497023,
+          0.32643526489243846,
+          0.10136391487014886,
+          0.10402198272799594,
+          0.0,
+          0.0413034014886757,
+          0.11401196780565007
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.925
+      },
+      "change": {
+        "incorrect_fp": 2,
+        "incorrect_fn": 3,
+        "fixed_fp": 2,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 22
+    },
+    "augmented_full_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 63,
+            "fn": 55,
+            "precision": 0.9312227074235808,
+            "recall": 0.9394273127753304,
+            "f1": 0.9353070175438597,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9348591383417392,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 1,
+        "fixed_fn": 3
+      },
+      "short_fn": 40,
+      "close_fp": 24
+    },
+    "augmented_full_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 63,
+            "fn": 56,
+            "precision": 0.9311475409836065,
+            "recall": 0.9383259911894273,
+            "f1": 0.9347229840921558,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.934060419713253,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 8,
+          "fn": 11,
+          "precision": 0.9285714285714286,
+          "recall": 0.9043478260869565,
+          "f1": 0.9162995594713657,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 5,
+        "fixed_fp": 1,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 25
+    },
+    "augmented_full_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 63,
+            "fn": 55,
+            "precision": 0.9312227074235808,
+            "recall": 0.9394273127753304,
+            "f1": 0.9353070175438597,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9348591383417392,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 1,
+        "fixed_fn": 3
+      },
+      "short_fn": 40,
+      "close_fp": 24
+    },
+    "augmented_full_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 63,
+          "fn": 55,
+          "precision": 0.9312227074235808,
+          "recall": 0.9394273127753304,
+          "f1": 0.9353070175438597,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 63,
+            "fn": 56,
+            "precision": 0.9311475409836065,
+            "recall": 0.9383259911894273,
+            "f1": 0.9347229840921558,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9333281583546662,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.9292035398230089,
+          "recall": 0.9130434782608695,
+          "f1": 0.9210526315789473,
+          "achieved": false
+        },
+        "fp_empty": 24,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 8,
+        "incorrect_fn": 5,
+        "fixed_fp": 0,
+        "fixed_fn": 4
+      },
+      "short_fn": 39,
+      "close_fp": 27
+    },
+    "augmented_full_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 58,
+          "fn": 56,
+          "precision": 0.9362637362637363,
+          "recall": 0.9383259911894273,
+          "f1": 0.9372937293729373,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 57,
+            "fn": 56,
+            "precision": 0.9372937293729373,
+            "recall": 0.9383259911894273,
+            "f1": 0.937809576224546,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9366094681615986,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 20,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.425
+      },
+      "change": {
+        "incorrect_fp": 5,
+        "incorrect_fn": 6,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "augmented_full_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 855,
+          "fp": 60,
+          "fn": 53,
+          "precision": 0.9344262295081968,
+          "recall": 0.9416299559471366,
+          "f1": 0.9380142622051564,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 855,
+            "fp": 58,
+            "fn": 53,
+            "precision": 0.9364731653888281,
+            "recall": 0.9416299559471366,
+            "f1": 0.9390444810543658,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 59,
+            "fn": 52,
+            "precision": 0.9355191256830601,
+            "recall": 0.9427312775330396,
+            "f1": 0.9391113549094898,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 61,
+            "fn": 52,
+            "precision": 0.9334787350054525,
+            "recall": 0.9427312775330396,
+            "f1": 0.938082191780822,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9362602086380443,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.2555451956817472,
+          0.1853865435788331,
+          0.10639955862364359,
+          0.0663127367416812,
+          0.010830676635527276,
+          0.14243714427306997,
+          0.13107636915339352,
+          0.0,
+          0.24804627781532204
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 4,
+        "fixed_fp": 2,
+        "fixed_fn": 5
+      },
+      "short_fn": 39,
+      "close_fp": 26
+    },
+    "augmented_conditional_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 61,
+          "fn": 54,
+          "precision": 0.9333333333333333,
+          "recall": 0.9405286343612335,
+          "f1": 0.9369171695008228,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 854,
+            "fp": 59,
+            "fn": 54,
+            "precision": 0.9353778751369113,
+            "recall": 0.9405286343612335,
+            "f1": 0.9379461834157057,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 64,
+            "fn": 53,
+            "precision": 0.9303590859630033,
+            "recall": 0.9416299559471366,
+            "f1": 0.9359605911330049,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9348981854021503,
+      "details": {
+        "file": {
+          "tp": 106,
+          "fp": 9,
+          "fn": 9,
+          "precision": 0.9217391304347826,
+          "recall": 0.9217391304347826,
+          "f1": 0.9217391304347826,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 21
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [],
+        "cut": 0.375
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 4
+      },
+      "short_fn": 40,
+      "close_fp": 23
+    },
+    "augmented_conditional_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 60,
+            "fn": 57,
+            "precision": 0.9341383095499451,
+            "recall": 0.9372246696035242,
+            "f1": 0.9356789444749862,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 63,
+            "fn": 55,
+            "precision": 0.9312227074235808,
+            "recall": 0.9394273127753304,
+            "f1": 0.9353070175438597,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9340305012812431,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "augmented_conditional_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 60,
+            "fn": 59,
+            "precision": 0.933993399339934,
+            "recall": 0.9350220264317181,
+            "f1": 0.9345074298293891,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 63,
+            "fn": 56,
+            "precision": 0.9311475409836065,
+            "recall": 0.9383259911894273,
+            "f1": 0.9347229840921558,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9339090744295171,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "augmented_conditional_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 61,
+          "fn": 56,
+          "precision": 0.9331872946330778,
+          "recall": 0.9383259911894273,
+          "f1": 0.9357495881383855,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 60,
+            "fn": 56,
+            "precision": 0.9342105263157895,
+            "recall": 0.9383259911894273,
+            "f1": 0.9362637362637363,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9344314643761613,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 2
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "augmented_conditional_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 58,
+          "fn": 57,
+          "precision": 0.9361936193619362,
+          "recall": 0.9372246696035242,
+          "f1": 0.9367088607594937,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 55,
+            "fn": 56,
+            "precision": 0.9393605292171996,
+            "recall": 0.9383259911894273,
+            "f1": 0.9388429752066115,
+            "achieved": false
+          },
+          {
+            "tp": 851,
+            "fp": 58,
+            "fn": 57,
+            "precision": 0.9361936193619362,
+            "recall": 0.9372246696035242,
+            "f1": 0.9367088607594937,
+            "achieved": false
+          },
+          {
+            "tp": 850,
+            "fp": 59,
+            "fn": 58,
+            "precision": 0.935093509350935,
+            "recall": 0.9361233480176211,
+            "f1": 0.9356081452944414,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9365287553449371,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.944954128440367,
+          "recall": 0.8956521739130435,
+          "f1": 0.9196428571428571,
+          "achieved": false
+        },
+        "fp_empty": 19,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.125
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 26
+    },
+    "augmented_conditional_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 55,
+          "fn": 55,
+          "precision": 0.9394273127753304,
+          "recall": 0.9394273127753304,
+          "f1": 0.9394273127753304,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 53,
+            "fn": 57,
+            "precision": 0.9413716814159292,
+            "recall": 0.9372246696035242,
+            "f1": 0.9392935982339956,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 58,
+            "fn": 56,
+            "precision": 0.9362637362637363,
+            "recall": 0.9383259911894273,
+            "f1": 0.9372937293729373,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9387106156539735,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 20,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8196379859196732,
+          0.0,
+          0.1429536301956987,
+          0.0,
+          0.3218709572783014,
+          0.0967785898268105,
+          0.10765753558948549,
+          0.0,
+          0.19995984897002397
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.925
+      },
+      "change": {
+        "incorrect_fp": 1,
+        "incorrect_fn": 2,
+        "fixed_fp": 1,
+        "fixed_fn": 1
+      },
+      "short_fn": 40,
+      "close_fp": 24
+    },
+    "joint_full_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 58,
+          "fn": 55,
+          "precision": 0.9363336992316136,
+          "recall": 0.9394273127753304,
+          "f1": 0.9378779549202859,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 60,
+            "fn": 60,
+            "precision": 0.933920704845815,
+            "recall": 0.933920704845815,
+            "f1": 0.933920704845815,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 59,
+            "fn": 52,
+            "precision": 0.9355191256830601,
+            "recall": 0.9427312775330396,
+            "f1": 0.9391113549094898,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 59,
+            "fn": 53,
+            "precision": 0.9354485776805251,
+            "recall": 0.9416299559471366,
+            "f1": 0.9385290889132821,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9367091441456648,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9375,
+          "recall": 0.9130434782608695,
+          "f1": 0.9251101321585903,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 5,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 39,
+      "close_fp": 24
+    },
+    "joint_full_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 59,
+          "fn": 56,
+          "precision": 0.9352360043907794,
+          "recall": 0.9383259911894273,
+          "f1": 0.936778449697636,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 847,
+            "fp": 60,
+            "fn": 61,
+            "precision": 0.9338478500551268,
+            "recall": 0.9328193832599119,
+            "f1": 0.9333333333333333,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 59,
+            "fn": 52,
+            "precision": 0.9355191256830601,
+            "recall": 0.9427312775330396,
+            "f1": 0.9391113549094898,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 59,
+            "fn": 53,
+            "precision": 0.9354485776805251,
+            "recall": 0.9416299559471366,
+            "f1": 0.9385290889132821,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9358531830815224,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 3
+      },
+      "short_fn": 40,
+      "close_fp": 25
+    },
+    "joint_full_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 853,
+          "fp": 58,
+          "fn": 55,
+          "precision": 0.9363336992316136,
+          "recall": 0.9394273127753304,
+          "f1": 0.9378779549202859,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 848,
+            "fp": 60,
+            "fn": 60,
+            "precision": 0.933920704845815,
+            "recall": 0.933920704845815,
+            "f1": 0.933920704845815,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 59,
+            "fn": 52,
+            "precision": 0.9355191256830601,
+            "recall": 0.9427312775330396,
+            "f1": 0.9391113549094898,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 59,
+            "fn": 53,
+            "precision": 0.9354485776805251,
+            "recall": 0.9416299559471366,
+            "f1": 0.9385290889132821,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9367091441456648,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.9375,
+          "recall": 0.9130434782608695,
+          "f1": 0.9251101321585903,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 5,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 39,
+      "close_fp": 24
+    },
+    "joint_full_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 847,
+            "fp": 60,
+            "fn": 61,
+            "precision": 0.9338478500551268,
+            "recall": 0.9328193832599119,
+            "f1": 0.9333333333333333,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 59,
+            "fn": 52,
+            "precision": 0.9355191256830601,
+            "recall": 0.9427312775330396,
+            "f1": 0.9391113549094898,
+            "achieved": false
+          },
+          {
+            "tp": 856,
+            "fp": 61,
+            "fn": 52,
+            "precision": 0.9334787350054525,
+            "recall": 0.9427312775330396,
+            "f1": 0.938082191780822,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9351677875728833,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9369369369369369,
+          "recall": 0.9043478260869565,
+          "f1": 0.9203539823008849,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.175
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 1,
+        "fixed_fn": 3
+      },
+      "short_fn": 41,
+      "close_fp": 26
+    },
+    "joint_full_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 60,
+          "fn": 56,
+          "precision": 0.9342105263157895,
+          "recall": 0.9383259911894273,
+          "f1": 0.9362637362637363,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 850,
+            "fp": 57,
+            "fn": 58,
+            "precision": 0.9371554575523704,
+            "recall": 0.9361233480176211,
+            "f1": 0.9366391184573003,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 60,
+            "fn": 56,
+            "precision": 0.9342105263157895,
+            "recall": 0.9383259911894273,
+            "f1": 0.9362637362637363,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 60,
+            "fn": 56,
+            "precision": 0.9342105263157895,
+            "recall": 0.9383259911894273,
+            "f1": 0.9362637362637363,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9352565681846767,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": -0.375
+      },
+      "change": {
+        "incorrect_fp": 7,
+        "incorrect_fn": 6,
+        "fixed_fp": 2,
+        "fixed_fn": 4
+      },
+      "short_fn": 42,
+      "close_fp": 26
+    },
+    "joint_full_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 854,
+          "fp": 59,
+          "fn": 54,
+          "precision": 0.9353778751369113,
+          "recall": 0.9405286343612335,
+          "f1": 0.9379461834157057,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 849,
+            "fp": 57,
+            "fn": 59,
+            "precision": 0.9370860927152318,
+            "recall": 0.9350220264317181,
+            "f1": 0.9360529217199559,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9363685319272625,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 22,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.26463691922639815,
+          0.16112464044695182,
+          0.10334009883192048,
+          0.061409474245518125,
+          0.00426053899229628,
+          0.1297228976158701,
+          0.12762226388759934,
+          0.0,
+          0.02169757234510507,
+          0.062225051746590314,
+          0.0,
+          0.22499592607830882
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.375
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 5,
+        "fixed_fp": 2,
+        "fixed_fn": 5
+      },
+      "short_fn": 41,
+      "close_fp": 25
+    },
+    "joint_conditional_direct": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 61,
+          "fn": 56,
+          "precision": 0.9331872946330778,
+          "recall": 0.9383259911894273,
+          "f1": 0.9357495881383855,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 850,
+            "fp": 58,
+            "fn": 58,
+            "precision": 0.9361233480176211,
+            "recall": 0.9361233480176211,
+            "f1": 0.9361233480176211,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 59,
+            "fn": 55,
+            "precision": 0.9353070175438597,
+            "recall": 0.9394273127753304,
+            "f1": 0.9373626373626374,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 64,
+            "fn": 54,
+            "precision": 0.9302832244008714,
+            "recall": 0.9405286343612335,
+            "f1": 0.9353778751369113,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9345313498685284,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "direct",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [],
+        "cut": 0.375
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 2
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "joint_conditional_guard": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 61,
+          "fn": 57,
+          "precision": 0.9331140350877193,
+          "recall": 0.9372246696035242,
+          "f1": 0.9351648351648352,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 853,
+            "fp": 60,
+            "fn": 55,
+            "precision": 0.9342825848849945,
+            "recall": 0.9394273127753304,
+            "f1": 0.9368478857770456,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 62,
+            "fn": 54,
+            "precision": 0.9323144104803494,
+            "recall": 0.9405286343612335,
+            "f1": 0.9364035087719298,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9342795800463632,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "guard",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 43,
+      "close_fp": 23
+    },
+    "joint_conditional_floor": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 61,
+          "fn": 56,
+          "precision": 0.9331872946330778,
+          "recall": 0.9383259911894273,
+          "f1": 0.9357495881383855,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 60,
+            "fn": 57,
+            "precision": 0.9341383095499451,
+            "recall": 0.9372246696035242,
+            "f1": 0.9356789444749862,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 61,
+            "fn": 55,
+            "precision": 0.9332603938730853,
+            "recall": 0.9394273127753304,
+            "f1": 0.9363336992316136,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 62,
+            "fn": 55,
+            "precision": 0.9322404371584699,
+            "recall": 0.9394273127753304,
+            "f1": 0.9358200767964893,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.934370853851948,
+      "details": {
+        "file": {
+          "tp": 104,
+          "fp": 9,
+          "fn": 11,
+          "precision": 0.9203539823008849,
+          "recall": 0.9043478260869565,
+          "f1": 0.9122807017543859,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 25
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "floor",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 3,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "joint_conditional_discount": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 61,
+          "fn": 56,
+          "precision": 0.9331872946330778,
+          "recall": 0.9383259911894273,
+          "f1": 0.9357495881383855,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 60,
+            "fn": 56,
+            "precision": 0.9342105263157895,
+            "recall": 0.9383259911894273,
+            "f1": 0.9362637362637363,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 61,
+            "fn": 54,
+            "precision": 0.9333333333333333,
+            "recall": 0.9405286343612335,
+            "f1": 0.9369171695008228,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9345408876983037,
+      "details": {
+        "file": {
+          "tp": 105,
+          "fp": 9,
+          "fn": 10,
+          "precision": 0.9210526315789473,
+          "recall": 0.9130434782608695,
+          "f1": 0.9170305676855895,
+          "achieved": false
+        },
+        "fp_empty": 27,
+        "fn_missed": 23
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "discount",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.35
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 2
+      },
+      "short_fn": 42,
+      "close_fp": 23
+    },
+    "joint_conditional_joint": {
+      "estimate": {
+        "oof": {
+          "tp": 851,
+          "fp": 58,
+          "fn": 57,
+          "precision": 0.9361936193619362,
+          "recall": 0.9372246696035242,
+          "f1": 0.9367088607594937,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 852,
+            "fp": 56,
+            "fn": 56,
+            "precision": 0.9383259911894273,
+            "recall": 0.9383259911894273,
+            "f1": 0.9383259911894273,
+            "achieved": false
+          },
+          {
+            "tp": 853,
+            "fp": 58,
+            "fn": 55,
+            "precision": 0.9363336992316136,
+            "recall": 0.9394273127753304,
+            "f1": 0.9378779549202859,
+            "achieved": false
+          },
+          {
+            "tp": 852,
+            "fp": 58,
+            "fn": 56,
+            "precision": 0.9362637362637363,
+            "recall": 0.9383259911894273,
+            "f1": 0.9372937293729373,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9367060184579681,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.944954128440367,
+          "recall": 0.8956521739130435,
+          "f1": 0.9196428571428571,
+          "achieved": false
+        },
+        "fp_empty": 19,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "joint",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.15
+      },
+      "change": {
+        "incorrect_fp": 6,
+        "incorrect_fn": 4,
+        "fixed_fp": 3,
+        "fixed_fn": 1
+      },
+      "short_fn": 42,
+      "close_fp": 26
+    },
+    "joint_conditional_soft": {
+      "estimate": {
+        "oof": {
+          "tp": 852,
+          "fp": 55,
+          "fn": 56,
+          "precision": 0.9393605292171996,
+          "recall": 0.9383259911894273,
+          "f1": 0.9388429752066115,
+          "achieved": false
+        },
+        "repeats": [
+          {
+            "tp": 851,
+            "fp": 53,
+            "fn": 57,
+            "precision": 0.9413716814159292,
+            "recall": 0.9372246696035242,
+            "f1": 0.9392935982339956,
+            "achieved": false
+          },
+          {
+            "tp": 855,
+            "fp": 58,
+            "fn": 53,
+            "precision": 0.9364731653888281,
+            "recall": 0.9416299559471366,
+            "f1": 0.9390444810543658,
+            "achieved": false
+          },
+          {
+            "tp": 854,
+            "fp": 60,
+            "fn": 54,
+            "precision": 0.9343544857768052,
+            "recall": 0.9405286343612335,
+            "f1": 0.9374313940724479,
+            "achieved": false
+          }
+        ]
+      },
+      "value": 0.9381435477415523,
+      "details": {
+        "file": {
+          "tp": 103,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.9363636363636364,
+          "recall": 0.8956521739130435,
+          "f1": 0.9155555555555556,
+          "achieved": false
+        },
+        "fp_empty": 21,
+        "fn_missed": 27
+      },
+      "rule": {
+        "kind": "voicegate13",
+        "style": "soft",
+        "local": [
+          "tag_strong",
+          "dense_strong_embed",
+          "enhanced_strong",
+          "b12_edge",
+          "t12_cp",
+          "t12_de",
+          "b14_shape",
+          "b14_wav",
+          "b15_salient",
+          "b15_total",
+          "b15_add"
+        ],
+        "scene": [
+          "v13_voice",
+          "v13_bio",
+          "v13_dur",
+          "max/tag_strong",
+          "max/dense_strong_embed",
+          "max/enhanced_strong",
+          "max/t12_de",
+          "max/a13_atst"
+        ],
+        "window": [
+          0.8210434497267723,
+          0.0,
+          0.14213497195557942,
+          0.0,
+          0.3152288992880902,
+          0.09503415345372308,
+          0.10740816529503457,
+          0.0,
+          0.0,
+          0.02375145377095523,
+          0.006902124404802641,
+          0.18019564479988054
+        ],
+        "file": [
+          0.29025181880366396,
+          0.2053201505269654,
+          0.16275173497776463,
+          0.0,
+          0.1007304213933803,
+          0.05847992449373436,
+          0.19863189141547224,
+          0.18825363642523937,
+          0.0
+        ],
+        "cut": 0.925
+      },
+      "change": {
+        "incorrect_fp": 1,
+        "incorrect_fn": 4,
+        "fixed_fp": 1,
+        "fixed_fn": 2
+      },
+      "short_fn": 41,
+      "close_fp": 23
+    }
+  }
+}

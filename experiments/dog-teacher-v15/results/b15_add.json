@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "b15_add",
+    "part": "strong",
+    "enc": [
+      "atst",
+      "passt"
+    ],
+    "views": [
+      "plain",
+      "center",
+      "faster",
+      "tile"
+    ],
+    "kind": "add"
+  },
+  "metrics": {
+    "score": 0.9302910867289678,
+    "cut": -0.3,
+    "dev": {
+      "tp": 845,
+      "fp": 58,
+      "fn": 63,
+      "precision": 0.9357696566998892,
+      "recall": 0.9306167400881057,
+      "f1": 0.9331860850358917,
+      "achieved": false
+    },
+    "ap": 0.980124469435821
+  },
+  "heads": [
+    "b15_add_1301.cbm",
+    "b15_add_1303.cbm",
+    "b15_add_1307.cbm"
+  ]
+}

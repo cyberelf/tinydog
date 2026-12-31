@@ -1,0 +1,22 @@
+{
+  "manifest": 12540,
+  "eligible": 10753,
+  "matches": 9715,
+  "rejections": {
+    "other_set": 1787,
+    "excluded_tags": 1038
+  },
+  "counts": {
+    "dog": 1514,
+    "cat": 977
+  },
+  "source_counts": {
+    "balanced": 22160,
+    "unbalanced": 2041789
+  },
+  "hashes": {
+    "balanced_train_segments.csv": "3b83e5ff9ed72cfda37d4e36ce08250e107c1ea70f109f6ab6668ac200db5e94",
+    "unbalanced_train_segments.csv": "bb2dfd5e4f1ced39db9480633c510f813d7899f4b7472aa83a411b4a43a12698"
+  },
+  "local_digest": "e5be5982b36c68bffb663bdbc9ad99c47c034ff65775bc4b352ce670c10433f7"
+}

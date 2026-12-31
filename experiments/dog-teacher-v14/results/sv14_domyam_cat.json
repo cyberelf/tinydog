@@ -1,0 +1,50 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background",
+      "domestic"
+    ],
+    "target": "cat",
+    "cols": [
+      "yam",
+      "d14_yam"
+    ]
+  },
+  "heads": [
+    "sv14_domyam_cat_yam.npz",
+    "sv14_domyam_cat_d14_yam.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.6590077605321507,
+      "cut": -0.575,
+      "dev": {
+        "tp": 15,
+        "fp": 2,
+        "fn": 9,
+        "precision": 0.8823529411764706,
+        "recall": 0.625,
+        "f1": 0.7317073170731707,
+        "achieved": false
+      },
+      "ap": 0.7465693934101568
+    },
+    "weak": {
+      "score": 0.9135266512529927,
+      "cut": -1.225,
+      "dev": {
+        "tp": 134,
+        "fp": 11,
+        "fn": 13,
+        "precision": 0.9241379310344827,
+        "recall": 0.9115646258503401,
+        "f1": 0.9178082191780822,
+        "achieved": false
+      },
+      "ap": 0.9676928973598289
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "key": "s14_weak_dog",
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background",
+      "domestic"
+    ],
+    "cols": [
+      "d14_yam",
+      "eat13_scene",
+      "aves13_scene"
+    ],
+    "target": "dog",
+    "mode": "full"
+  },
+  "training": {
+    "n": 9162,
+    "positive": 2386
+  },
+  "heads": [
+    "s14_weak_dog_1201.cbm",
+    "s14_weak_dog_1213.cbm",
+    "s14_weak_dog_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9029823754767254,
+      "cut": -1.075,
+      "dev": {
+        "tp": 72,
+        "fp": 8,
+        "fn": 5,
+        "precision": 0.9,
+        "recall": 0.935064935064935,
+        "f1": 0.9171974522292994,
+        "achieved": false
+      },
+      "ap": 0.9644792093018153
+    },
+    "weak": {
+      "score": 0.98187473728789,
+      "cut": 1.0,
+      "dev": {
+        "tp": 187,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.9894179894179894,
+        "recall": 0.9790575916230366,
+        "f1": 0.9842105263157894,
+        "achieved": true
+      },
+      "ap": 0.9980643091336479
+    }
+  }
+}

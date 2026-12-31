@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "parts": {
+      "strong": 1.0
+    },
+    "tag": "dog",
+    "source": "perch"
+  },
+  "head": "v15_sv_perch.npz",
+  "metrics": {
+    "valid": {
+      "score": 0.8669767157628829,
+      "cut": -0.05,
+      "dev": {
+        "tp": 100,
+        "fp": 15,
+        "fn": 15,
+        "precision": 0.8695652173913043,
+        "recall": 0.8695652173913043,
+        "f1": 0.8695652173913043,
+        "achieved": false
+      },
+      "ap": 0.9375377935791459
+    }
+  }
+}

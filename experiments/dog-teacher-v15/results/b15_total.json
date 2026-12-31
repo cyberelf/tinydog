@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "key": "b15_total",
+    "part": "strong",
+    "enc": [
+      "atst",
+      "passt"
+    ],
+    "views": [
+      "plain",
+      "center",
+      "faster",
+      "tile",
+      "slower",
+      "gain",
+      "islands"
+    ],
+    "kind": "add"
+  },
+  "metrics": {
+    "score": 0.9262713380825296,
+    "cut": -0.275,
+    "dev": {
+      "tp": 842,
+      "fp": 67,
+      "fn": 66,
+      "precision": 0.9262926292629263,
+      "recall": 0.9273127753303965,
+      "f1": 0.9268024215740231,
+      "achieved": false
+    },
+    "ap": 0.9790230800940827
+  },
+  "heads": [
+    "b15_total_1301.cbm",
+    "b15_total_1303.cbm",
+    "b15_total_1307.cbm"
+  ]
+}

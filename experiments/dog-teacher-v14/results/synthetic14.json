@@ -1,0 +1,12 @@
+{
+  "training_only": true,
+  "requested": 2412,
+  "files": 2412,
+  "excluded": {},
+  "positive_files": 1412,
+  "cat_files": 649,
+  "windows": 45828,
+  "positive_windows": 9188,
+  "ordered_audio": "4f95538fc078afb40d29dec8f027c54015e81b6c773ab7522dee5e275d4a129e",
+  "archive": "fd0537c89458acaf240ed9a18ceddc65785c180d25252b637e42b4b418c9c5ff"
+}

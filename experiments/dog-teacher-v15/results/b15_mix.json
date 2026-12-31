@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "b15_mix",
+    "part": "strong",
+    "enc": [
+      "atst",
+      "passt"
+    ],
+    "views": [
+      "plain",
+      "center",
+      "faster",
+      "tile"
+    ],
+    "kind": "full"
+  },
+  "metrics": {
+    "score": 0.9213127354701138,
+    "cut": -0.275,
+    "dev": {
+      "tp": 841,
+      "fp": 71,
+      "fn": 67,
+      "precision": 0.9221491228070176,
+      "recall": 0.9262114537444934,
+      "f1": 0.9241758241758242,
+      "achieved": false
+    },
+    "ap": 0.9757532548863991
+  },
+  "heads": [
+    "b15_mix_1301.cbm",
+    "b15_mix_1303.cbm",
+    "b15_mix_1307.cbm"
+  ]
+}

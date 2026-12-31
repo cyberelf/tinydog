@@ -1,0 +1,54 @@
+{
+  "cfg": {
+    "key": "s14_wild",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "scene12"
+    ],
+    "target": "dog",
+    "mode": "full"
+  },
+  "training": {
+    "n": 4333,
+    "positive": 1607
+  },
+  "heads": [
+    "s14_wild_1201.cbm",
+    "s14_wild_1213.cbm",
+    "s14_wild_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9276046738072055,
+      "cut": -0.0,
+      "dev": {
+        "tp": 73,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.9240506329113924,
+        "recall": 0.948051948051948,
+        "f1": 0.9358974358974359,
+        "achieved": false
+      },
+      "ap": 0.9803816078582781
+    },
+    "weak": {
+      "score": 0.9793379230737518,
+      "cut": 2.775,
+      "dev": {
+        "tp": 187,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.9790575916230366,
+        "recall": 0.9790575916230366,
+        "f1": 0.9790575916230366,
+        "achieved": true
+      },
+      "ap": 0.9985315154289469
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "cfg": {
+    "key": "s14_ced",
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "cols": [
+      "scene12",
+      "cedscene12"
+    ],
+    "target": "dog",
+    "mode": "full"
+  },
+  "training": {
+    "n": 2715,
+    "positive": 444
+  },
+  "heads": [
+    "s14_ced_1201.cbm",
+    "s14_ced_1213.cbm",
+    "s14_ced_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.947375853342642,
+      "cut": -0.225,
+      "dev": {
+        "tp": 73,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.948051948051948,
+        "recall": 0.948051948051948,
+        "f1": 0.948051948051948,
+        "achieved": false
+      },
+      "ap": 0.9815315063275449
+    },
+    "weak": {
+      "score": 0.9842931937172774,
+      "cut": 1.85,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.9842931937172775,
+        "recall": 0.9842931937172775,
+        "f1": 0.9842931937172775,
+        "achieved": true
+      },
+      "ap": 0.9989540422347966
+    }
+  }
+}

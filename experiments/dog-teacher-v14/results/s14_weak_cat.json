@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "key": "s14_weak_cat",
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background",
+      "domestic"
+    ],
+    "cols": [
+      "d14_yam",
+      "eat13_scene",
+      "aves13_scene"
+    ],
+    "target": "cat",
+    "mode": "species"
+  },
+  "training": {
+    "n": 9162,
+    "positive": 914
+  },
+  "heads": [
+    "s14_weak_cat_1201.cbm",
+    "s14_weak_cat_1213.cbm",
+    "s14_weak_cat_1217.cbm"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8853534185518457,
+      "cut": 0.35,
+      "dev": {
+        "tp": 21,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.9545454545454546,
+        "recall": 0.875,
+        "f1": 0.9130434782608695,
+        "achieved": false
+      },
+      "ap": 0.9410654766633025
+    },
+    "weak": {
+      "score": 0.9874045181212419,
+      "cut": 0.125,
+      "dev": {
+        "tp": 145,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9931506849315068,
+        "recall": 0.9863945578231292,
+        "f1": 0.9897610921501706,
+        "achieved": true
+      },
+      "ap": 0.9994105348489923
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "parts": {
+      "strong": 1.0
+    },
+    "tag": "broad",
+    "source": "atst"
+  },
+  "head": "b15_sv_atst.npz",
+  "metrics": {
+    "valid": {
+      "score": 0.8975903764786347,
+      "cut": 0.025,
+      "dev": {
+        "tp": 816,
+        "fp": 89,
+        "fn": 92,
+        "precision": 0.901657458563536,
+        "recall": 0.8986784140969163,
+        "f1": 0.900165471594043,
+        "achieved": false
+      },
+      "ap": 0.9633715997383474
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background",
+      "domestic"
+    ],
+    "target": "dog",
+    "cols": [
+      "eat13_cls",
+      "eat13_scene"
+    ]
+  },
+  "heads": [
+    "sv14_domeat_dog_eat13_cls.npz",
+    "sv14_domeat_dog_eat13_scene.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8900224575637705,
+      "cut": -0.4,
+      "dev": {
+        "tp": 68,
+        "fp": 5,
+        "fn": 9,
+        "precision": 0.9315068493150684,
+        "recall": 0.8831168831168831,
+        "f1": 0.9066666666666666,
+        "achieved": false
+      },
+      "ap": 0.9567117612429675
+    },
+    "weak": {
+      "score": 0.9792965133474922,
+      "cut": 0.85,
+      "dev": {
+        "tp": 187,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.9790575916230366,
+        "recall": 0.9790575916230366,
+        "f1": 0.9790575916230366,
+        "achieved": true
+      },
+      "ap": 0.9985678277016695
+    }
+  }
+}
