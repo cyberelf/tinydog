@@ -1,0 +1,134 @@
+{
+  "room": {
+    "files": 886,
+    "matched": 886,
+    "events": {
+      "Dog": {
+        "files": 412,
+        "events": 1239,
+        "overlap": 1226
+      },
+      "Bark": {
+        "files": 145,
+        "events": 537,
+        "overlap": 64
+      },
+      "Yip": {
+        "files": 22,
+        "events": 74,
+        "overlap": 12
+      },
+      "Bow-wow": {
+        "files": 2,
+        "events": 7,
+        "overlap": 0
+      },
+      "Growling": {
+        "files": 66,
+        "events": 152,
+        "overlap": 33
+      },
+      "Whimper (dog)": {
+        "files": 20,
+        "events": 55,
+        "overlap": 5
+      },
+      "Howl": {
+        "files": 21,
+        "events": 44,
+        "overlap": 10
+      },
+      "Pant (dog)": {
+        "files": 46,
+        "events": 146,
+        "overlap": 22
+      },
+      "Cat": {
+        "files": 148,
+        "events": 386,
+        "overlap": 2
+      },
+      "Meow": {
+        "files": 17,
+        "events": 34,
+        "overlap": 1
+      },
+      "Pant": {
+        "files": 4,
+        "events": 4,
+        "overlap": 0
+      },
+      "Snoring": {
+        "files": 4,
+        "events": 6,
+        "overlap": 0
+      }
+    }
+  },
+  "cal": {
+    "files": 591,
+    "matched": 591,
+    "events": {
+      "Dog": {
+        "files": 71,
+        "events": 214,
+        "overlap": 212
+      },
+      "Bark": {
+        "files": 31,
+        "events": 118,
+        "overlap": 13
+      },
+      "Yip": {
+        "files": 3,
+        "events": 13,
+        "overlap": 3
+      },
+      "Bow-wow": {
+        "files": 1,
+        "events": 1,
+        "overlap": 1
+      },
+      "Growling": {
+        "files": 10,
+        "events": 29,
+        "overlap": 3
+      },
+      "Whimper (dog)": {
+        "files": 4,
+        "events": 12,
+        "overlap": 5
+      },
+      "Howl": {
+        "files": 4,
+        "events": 4,
+        "overlap": 2
+      },
+      "Pant (dog)": {
+        "files": 3,
+        "events": 4,
+        "overlap": 1
+      },
+      "Cat": {
+        "files": 24,
+        "events": 68,
+        "overlap": 0
+      },
+      "Meow": {
+        "files": 4,
+        "events": 10,
+        "overlap": 0
+      },
+      "Pant": {
+        "files": 1,
+        "events": 2,
+        "overlap": 1
+      },
+      "Snoring": {
+        "files": 1,
+        "events": 2,
+        "overlap": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "balanced": {
+    "weight": 0,
+    "cut": 0.14,
+    "objective": 0.7932544567370164,
+    "valid": {
+      "threshold": 0.14,
+      "precision": 0.922566371681416,
+      "recall": 0.9185022026431718,
+      "f1": 0.9205298013245033,
+      "accuracy": 0.9243300052548608,
+      "tp": 834,
+      "fp": 70,
+      "fn": 74,
+      "tn": 925
+    },
+    "cal": {
+      "threshold": 0.14,
+      "precision": 0.6139240506329114,
+      "recall": 0.697841726618705,
+      "f1": 0.6531986531986532,
+      "accuracy": 0.96310888252149,
+      "tp": 388,
+      "fp": 244,
+      "fn": 168,
+      "tn": 10368
+    }
+  },
+  "vocal": {
+    "weight": 0,
+    "cut": 0.13,
+    "objective": 0.9193603781009989,
+    "valid": {
+      "threshold": 0.13,
+      "precision": 0.9206174200661521,
+      "recall": 0.9196035242290749,
+      "f1": 0.9201101928374655,
+      "accuracy": 0.9238045191802418,
+      "tp": 835,
+      "fp": 72,
+      "fn": 73,
+      "tn": 923
+    },
+    "cal": {
+      "threshold": 0.13,
+      "precision": 0.6129541864139021,
+      "recall": 0.697841726618705,
+      "f1": 0.6526492851135408,
+      "accuracy": 0.963019340974212,
+      "tp": 388,
+      "fp": 245,
+      "fn": 168,
+      "tn": 10367
+    }
+  },
+  "home_dev": {
+    "weight": 0.2,
+    "cut": 0.14,
+    "objective": 0.6448761808546429,
+    "valid": {
+      "threshold": 0.14,
+      "precision": 0.9257592800899888,
+      "recall": 0.9063876651982379,
+      "f1": 0.9159710628825821,
+      "accuracy": 0.9206516027325276,
+      "tp": 823,
+      "fp": 66,
+      "fn": 85,
+      "tn": 929
+    },
+    "cal": {
+      "threshold": 0.14,
+      "precision": 0.6348122866894198,
+      "recall": 0.6690647482014388,
+      "f1": 0.6514886164623468,
+      "accuracy": 0.9643624641833811,
+      "tp": 372,
+      "fp": 214,
+      "fn": 184,
+      "tn": 10398
+    }
+  },
+  "rescue_cut": [
+    0.4,
+    0.65,
+    0.35
+  ],
+  "recall_cut": [
+    0.15,
+    0.35,
+    0.2
+  ],
+  "cat_cut": 0.4,
+  "primary": "home",
+  "branches": [
+    "breath",
+    "bark",
+    "rough"
+  ],
+  "dev_rescues": {
+    "valid": {
+      "positive": 2,
+      "negative": 94
+    },
+    "cal": {
+      "positive": 0,
+      "negative": 0
+    }
+  },
+  "sources": {
+    "fit.py": "2003cc74ea0fda66861036471e05a10fd8541409cb1a5f981b58ab835f168f07",
+    "branch.py": "433a2b9daace060747097ffef70a3090332e9f1cbc787b7ceee1128585128be8",
+    "build.py": "4f19bbf4fb73e38bbbba55ce1249aeab13e3d3d3d33d762249e18c73dc15a1dc",
+    "semantic.py": "42b1b4dce24607eedcc6aafe1afb444b9a4e521c7a7ab5a54558f9811dbba231",
+    "extract.py": "3087ce6d90b2bfe761365faf9fe7ca748cd4c4f68cacdeff2e9ad1b2f1b7aec6",
+    "score.py": "5e732044fa453ec2a88481e125e9605bd1aed584d9f27c6209e5a50535626063"
+  },
+  "models": {
+    "probe.npy": "286852b9a5f1f404167d96d0bbdd13733474cce8140e390ad3d1b5dd9cdc6712",
+    "fold0.cbm": "8b70d22e3380339959f08e622b54fa1c640153315d2eb512441e964d65ab04fe",
+    "fold1.cbm": "7a19c9dc25dfe21eaa0f35fc040fbf5a8203c05e53eb553576d5651af1a7d3d6",
+    "fold2.cbm": "bc68868bda4d3439b2916a80652b94ca393b1f29562efccc9bf0d1139733e19c",
+    "fold3.cbm": "3f1acfce8a8fa82a531f0a38f583aaec77868c583b19b335d31f0ff8cd51589a",
+    "fold4.cbm": "42509cb620cf4889f93ea9b6815bf1ba9b033e73e14300fb8aa095db3315c3ce"
+  }
+}
