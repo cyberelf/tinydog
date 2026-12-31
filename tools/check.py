@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 V6 = ROOT / "experiments/dog-teacher-v6"
@@ -19,7 +20,64 @@ def require(cond, why):
         raise ValueError(why)
 
 
+def verify_recent():
+    for version in (7, 8):
+        root = ROOT / "experiments" / f"dog-teacher-v{version}"
+        subprocess.run(
+            [sys.executable, root / "replay.py"], check=True, stdout=subprocess.DEVNULL
+        )
+        for filename in (
+            ["choice.json"]
+            if version == 7
+            else ["choice.json", "choice8.json", "choice9.json"]
+        ):
+            cfg = json.loads((root / filename).read_bytes())
+            for key, digest in cfg.get("sources", {}).items():
+                require(
+                    hashlib.sha256((root / key).read_bytes()).hexdigest() == digest, key
+                )
+            for key in ("choice7", "choice8", "source"):
+                if key in cfg:
+                    path = {
+                        "choice7": "choice.json",
+                        "choice8": "choice8.json",
+                        "source": "precision9.py",
+                    }[key]
+                    require(
+                        hashlib.sha256((root / path).read_bytes()).hexdigest()
+                        == cfg[key],
+                        path,
+                    )
+    data = json.loads((root / "results/metrics.json").read_bytes())
+    audit = json.loads((root / "audit/summary.json").read_bytes())
+    expected = {
+        "fresh": (997, 18724, 1851),
+        "test": (345, 3494, 1805),
+        "no_known_train": (922, 17322, 1819),
+    }
+    for part, counts in expected.items():
+        require(
+            tuple(data[part][k] for k in ("files", "windows", "positives")) == counts,
+            part,
+        )
+    for name, m in audit["models"].items():
+        for k in ("tp", "fp", "fn", "tn"):
+            require(
+                m["without_known_train"][k]
+                == data["no_known_train"]["models"][name][k],
+                (name, k),
+            )
+    for device in ("mps", "cpu"):
+        replay = json.loads((root / f"results/{device}_replay.json").read_bytes())
+        require(sum(v["v6"]["windows"] for v in replay.values()) == 99, device)
+        require(
+            not any(k["different"] for v in replay.values() for k in v.values()), device
+        )
+    print("V7-V9 source locks, window replays and known-overlap controls OK")
+
+
 def main():
+    verify_recent()
     for tree in ("tools", "pilots", "experiments"):
         for path in (ROOT / tree).rglob("*.py"):
             compile(path.read_bytes(), str(path), "exec")

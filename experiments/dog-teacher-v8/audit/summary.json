@@ -472,6 +472,93 @@
         "fn": 346,
         "tn": 14916
       }
+    },
+    "joint9": {
+      "fp": {
+        "windows": 248,
+        "files": 72,
+        "matched": 201,
+        "canine": 54,
+        "cat": 37,
+        "pant": 1
+      },
+      "fn": {
+        "windows": 104,
+        "files": 32,
+        "matched": 100,
+        "canine": 37,
+        "cat": 4,
+        "pant": 36
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.874553799082101,
+        "recall": 0.94282572842221,
+        "f1": 0.9074074074074074,
+        "accuracy": 0.9797944810068121,
+        "tp": 1715,
+        "fp": 246,
+        "fn": 104,
+        "tn": 15257
+      }
+    },
+    "precision9": {
+      "fp": {
+        "windows": 103,
+        "files": 37,
+        "matched": 92,
+        "canine": 39,
+        "cat": 9,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 278,
+        "files": 65,
+        "matched": 257,
+        "canine": 127,
+        "cat": 12,
+        "pant": 60
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.9379562043795621,
+        "recall": 0.8477185266630016,
+        "f1": 0.8905573202425643,
+        "accuracy": 0.9781203094330909,
+        "tp": 1542,
+        "fp": 102,
+        "fn": 277,
+        "tn": 15401
+      }
+    },
+    "fscore9": {
+      "fp": {
+        "windows": 270,
+        "files": 77,
+        "matched": 219,
+        "canine": 57,
+        "cat": 39,
+        "pant": 1
+      },
+      "fn": {
+        "windows": 96,
+        "files": 31,
+        "matched": 92,
+        "canine": 32,
+        "cat": 3,
+        "pant": 33
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8662644544997486,
+        "recall": 0.9472237493128093,
+        "f1": 0.904936974789916,
+        "accuracy": 0.9791017203556172,
+        "tp": 1723,
+        "fp": 266,
+        "fn": 96,
+        "tn": 15237
+      }
     }
   },
   "signal": {

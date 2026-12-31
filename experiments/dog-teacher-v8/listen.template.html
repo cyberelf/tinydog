@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TinyDog 录音复核</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f5f3;color:#1a302e;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}
+main{width:min(820px,95%);margin:4vh auto;padding:0 10px}h1{font-size:28px;letter-spacing:-.04em;margin:0 0 2px}p{margin:6px 0 13px}
+section{background:white;border:1px solid #d8e5df;padding:clamp(14px,4vw,27px);border-radius:19px;margin-top:19px}
+small,footer{color:#536c66;font-size:14px}nav,.flex{display:flex;flex-wrap:wrap;gap:9px;align-items:center;justify-content:space-between}small{display:block}
+button,select{font:inherit;padding:7px 14px;border-radius:11px;background:white;border:1px solid #bbccc7;color:#254640;cursor:pointer}button:hover{background:#ebf1ee}
+button:disabled{opacity:.4;cursor:default}button.active,button#reveal{background:#146c5b;color:#fff}canvas{width:100%;height:132px;display:block;margin:13px 0 0;cursor:pointer;border-radius:9px}
+audio{width:100%;margin:8px 0 13px}#note{margin-top:17px;padding:16px;background:#eff7f4;border-radius:14px;overflow-wrap:anywhere}#note strong{display:block;font-size:15px;color:#275e50}
+#vote{display:flex;gap:6px;flex-wrap:wrap;margin:7px 0 16px}#tick{display:flex;justify-content:space-between;font-size:12px;color:#536c66}
+footer{margin:13px 0 20px}#status{font-variant-numeric:tabular-nums}b{font-weight:590}
+</style>
+<main><h1>犬声录音复核</h1><small>24 段精选原音 · 先听再对照 · 全部在本机播放</small>
+<section><nav><button id="prev">上一段</button><select id="pick" aria-label="选择录音"></select><button id="next">下一段</button></nav>
+<canvas id="wave" width="1200" height="154" aria-label="可点击跳转的音频波形"></canvas><div id="tick"></div>
+<audio id="sound" controls preload="metadata"></audio>
+<small>你听到了什么？可以先记下自己的判断，再查看标注。注意调整音量。</small>
+<div id="vote"></div><div class="flex"><button id="reveal">显示原标注与听审记录</button><small id="status"></small></div>
+<div id="note" hidden></div></section>
+<footer>点击波形跳转。揭晓后浅绿色区域表示原始犬声事件，波形高度按单条音频峰值显示。判断只保存在当前页面，可下载为本地文件。音频来自公开研究数据集，仅供本地核查。</footer>
+<button id="save">导出我的判断</button></main>
+<script>
+const examples=__CLIPS__;
+const $=id=>document.getElementById(id),player=$('sound'),canvas=$('wave'),ctx=canvas.getContext('2d'),answers={},labels=['犬吠或低吼','喘气或呼吸','其他动物','人声或环境声','无法确认'];
+let index=0,show=false;
+examples.forEach(({row},i)=>$('pick').add(new Option('录音 '+(i+1)+' / '+examples.length+'　#'+row.id,i)));
+function draw(){
+ const d=examples[index],duration=Number(d.row.duration),scale=1200/duration;
+ ctx.fillStyle='#eef3f0';ctx.fillRect(0,0,1200,154);
+ if(show){ctx.fillStyle='#b6e1d3';d.events.forEach(([a,b])=>ctx.fillRect(a*scale,0,(b-a)*scale,154))}
+ ctx.fillStyle='#28695f';d.trace.forEach((a,i)=>ctx.fillRect(i*2,77-a*1.3,2,Math.max(1,2.6*a)));
+ ctx.fillStyle='#c45539';ctx.fillRect(player.currentTime*scale,0,3,154)
+}
+function votes(){
+ $('vote').replaceChildren();
+ labels.forEach(label=>{const b=document.createElement('button');b.textContent=label;b.classList.toggle('active',answers[index]===label);b.onclick=()=>{answers[index]=label;votes()};$('vote').append(b)});
+ $('status').textContent='已记录 '+Object.keys(answers).length+' / '+examples.length
+}
+function note(){
+ const n=$('note'),r=examples[index].row;
+ $('reveal').textContent=show?'隐藏标注':'显示原标注与听审记录';n.hidden=!show;n.replaceChildren();draw();
+ if(!show)return;
+ function row(head,body){const h=document.createElement('strong'),p=document.createElement('p');h.textContent=head;p.textContent=body;n.append(h,p)}
+ row(r.finding,r.listening+' '+r.source_context);
+ row('原始犬声区间（秒）',r.dog_events_s||'无犬声事件');
+ if(r.additional_events_s)row('AudioSet 另一份标注（秒）',r.additional_events_s);
+ if(r.split!=='cal')row('误报 / 漏检窗口','V6　'+r.v6_fp+' / '+r.v6_fn+'　　V8　'+r.v8_fp+' / '+r.v8_fn);
+ row('信号检查','最长连续静音 '+r.zero_run_s+' 秒，近满幅采样 '+r.full_scale_pct+'%，最高一秒有效电平 '+r.peak_window_dbfs+' dBFS。');
+ row('原始数据',r.split+' · '+r.path)
+}
+function select(i){
+ player.pause();index=i;show=false;const d=examples[i];
+ player.src='data:audio/wav;base64,'+d.audio;
+ $('pick').value=i;$('prev').disabled=i===0;$('next').disabled=i===examples.length-1;
+ $('tick').replaceChildren();for(let j=0;j<=5;j++){const tag=document.createElement('span');tag.textContent=(Number(d.row.duration)*j/5).toFixed(1)+'s';$('tick').append(tag)}
+ note();votes()
+}
+$('prev').onclick=()=>select(index-1);$('next').onclick=()=>select(index+1);$('pick').onchange=e=>select(+e.target.value);$('reveal').onclick=()=>{show=!show;note()};
+canvas.onclick=e=>{if(isFinite(player.duration))player.currentTime=player.duration*e.offsetX/canvas.clientWidth};
+player.ontimeupdate=draw;player.onloadedmetadata=draw;
+$('save').onclick=()=>{const list=Object.entries(answers).map(([k,v])=>({id:examples[k].row.id,vote:v}));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(list,null,2)],{type:'application/json'}));a.download='tinydog-listening.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+select(0)
+</script></html>

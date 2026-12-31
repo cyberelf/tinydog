@@ -11,7 +11,7 @@ from metrics import report
 ROOT = Path(__file__).resolve().parent
 
 
-def evaluate(with_v8=False):
+def evaluate(with_v8=False, with_v9=False):
     c, models = load(".")
     for fname, digest in c["sources"].items():
         assert hashlib.sha256((ROOT / fname).read_bytes()).hexdigest() == digest
@@ -41,6 +41,19 @@ def evaluate(with_v8=False):
             paths, features = from_cache(part)
             assert np.array_equal(paths, n)
             out = predict8(c, cfg, out, features, x["rescue"], guard)
+        if with_v9:
+            import precision9
+
+            cfg9 = json.loads(Path("choice9.json").read_text())
+            assert (
+                cfg9["source"]
+                == hashlib.sha256((ROOT / "precision9.py").read_bytes()).hexdigest()
+            )
+            assert (
+                cfg9["choice8"]
+                == hashlib.sha256(Path("choice8.json").read_bytes()).hexdigest()
+            )
+            out.update(precision9.run(cfg9, *precision9.load_inputs(part)))
         assert all(np.isfinite(v).all() for v in out.values())
         np.savez(part + "_pred.npz", paths=n, **out)
         truth = np.load(R / (part + "_truth.npz"))
@@ -84,4 +97,6 @@ if __name__ == "__main__":
 
     a = argparse.ArgumentParser()
     a.add_argument("--v8", action="store_true")
-    evaluate(a.parse_args().v8)
+    a.add_argument("--v9", action="store_true")
+    opt = a.parse_args()
+    evaluate(opt.v8 or opt.v9, opt.v9)

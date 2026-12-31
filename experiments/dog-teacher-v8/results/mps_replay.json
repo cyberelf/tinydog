@@ -1,0 +1,194 @@
+{
+  "0": {
+    "v6": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0008696201608167087
+    },
+    "home": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0
+    },
+    "wide8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0044557799505845486
+    },
+    "vocal8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0007566877415061679
+    },
+    "joint9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0024506789728215295
+    },
+    "precision9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0024507683797886926
+    }
+  },
+  "16": {
+    "v6": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0007724102230219909
+    },
+    "home": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0007724102230219909
+    },
+    "wide8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0007724102230219909
+    },
+    "vocal8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.007666921253529524
+    },
+    "joint9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.005143619724764514
+    },
+    "precision9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.005143130111024741
+    }
+  },
+  "32": {
+    "v6": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 6.317283983053867e-05
+    },
+    "home": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 6.317283983053867e-05
+    },
+    "wide8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.002850202193533713
+    },
+    "vocal8": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.00012361118315573627
+    },
+    "joint9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0015676112064435532
+    },
+    "precision9": {
+      "windows": 19,
+      "different": 0,
+      "max_delta": 0.0015675925508882305
+    }
+  },
+  "50": {
+    "v6": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.0005933452072694467
+    },
+    "home": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.0005933452072694467
+    },
+    "wide8": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.00278021736144507
+    },
+    "vocal8": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.0009586027821556486
+    },
+    "joint9": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.0015291195487947828
+    },
+    "precision9": {
+      "windows": 14,
+      "different": 0,
+      "max_delta": 0.0015237795779825813
+    }
+  },
+  "54": {
+    "v6": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.001181706951090239
+    },
+    "home": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.001181706951090239
+    },
+    "wide8": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.005522742291492966
+    },
+    "vocal8": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.004077041733199338
+    },
+    "joint9": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.00303750826032112
+    },
+    "precision9": {
+      "windows": 11,
+      "different": 0,
+      "max_delta": 0.003024744484436015
+    }
+  },
+  "59": {
+    "v6": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 0.00017382471148219558
+    },
+    "home": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 6.210317242100194e-05
+    },
+    "wide8": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 0.020768058713572124
+    },
+    "vocal8": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 0.00533221337167622
+    },
+    "joint9": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 0.01936637120963436
+    },
+    "precision9": {
+      "windows": 17,
+      "different": 0,
+      "max_delta": 0.01936685875700217
+    }
+  }
+}

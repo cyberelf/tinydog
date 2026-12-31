@@ -33,6 +33,12 @@ def audit():
     target = y["fresh"]
     match = np.isin(n, list(group))
     train = np.isin(n, [k for k in names if group.get(k) == "train" or k[1:12] in old])
+    ids = [
+        idx
+        for idx, k in enumerate(dict.fromkeys(n))
+        if group.get(k) == "train" or k[1:12] in old
+    ]
+    (ROOT / "results" / "excluded_recordings.json").write_text(json.dumps(ids) + "\n")
     hit = {}
     t = np.arange(len(n))
     start = (

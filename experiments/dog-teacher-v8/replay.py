@@ -16,6 +16,11 @@ def read(part, clean=False):
             for row in r
             if not clean or row["known_overlap"] == "0"
         ]
+    if clean == "strong":
+        ids = set(
+            json.loads((ROOT / "results" / "excluded_recordings.json").read_text())
+        )
+        rows = [row for row in rows if row["recording"] not in ids]
     cnt = Counter()
     for row in rows:
         k = row["recording"]
@@ -66,8 +71,15 @@ def main():
     a.add_argument("--write", action="store_true")
     opt = a.parse_args()
     all_results = {}
-    for part, clean in [("fresh", False), ("fresh", True), ("test", False)]:
+    for part, clean in [
+        ("fresh", False),
+        ("fresh", True),
+        ("fresh", "strong"),
+        ("test", False),
+    ]:
         label = "fresh_minus_known" if clean else part
+        if clean == "strong":
+            label = "no_known_train"
         z = score(part, clean)
         all_results[label] = z
         print(label, z["files"], "recordings", z["windows"], "windows")
