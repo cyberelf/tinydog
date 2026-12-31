@@ -1,0 +1,23 @@
+{
+  "cfg": {
+    "name": "w35_direct",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "direct"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.42423915647959287,
+    "positive_mae": 2.3983953837440115,
+    "positive_exact_count": 27,
+    "positive_files": 77,
+    "empty_alerts": 8
+  }
+}

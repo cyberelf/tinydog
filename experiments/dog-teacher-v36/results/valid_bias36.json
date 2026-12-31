@@ -1,0 +1,310 @@
+{
+  "anchor": {
+    "total": {
+      "tp": 857,
+      "fp": 54,
+      "fn": 51,
+      "precision": 0.9407244785949506,
+      "recall": 0.9438325991189427,
+      "f1": 0.9422759758108851,
+      "achieved": false
+    },
+    "spec": [
+      "none",
+      "shift",
+      1.0,
+      0.0,
+      "anchor"
+    ],
+    "mean_shift": 0.0,
+    "exact": 73,
+    "positive_mae": 0.6347826086956522,
+    "empty_fp": 20
+  },
+  "volume": {
+    "total": {
+      "tp": 852,
+      "fp": 65,
+      "fn": 56,
+      "precision": 0.9291166848418757,
+      "recall": 0.9383259911894273,
+      "f1": 0.9336986301369863,
+      "achieved": false
+    },
+    "spec": [
+      "volume",
+      "shift",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.6375526317459186,
+    "exact": 70,
+    "positive_mae": 0.6956521739130435,
+    "empty_fp": 29
+  },
+  "audio": {
+    "total": {
+      "tp": 850,
+      "fp": 58,
+      "fn": 58,
+      "precision": 0.9361233480176211,
+      "recall": 0.9361233480176211,
+      "f1": 0.9361233480176211,
+      "achieved": false
+    },
+    "spec": [
+      "audio",
+      "shift",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.4652706401053808,
+    "exact": 69,
+    "positive_mae": 0.6956521739130435,
+    "empty_fp": 20
+  },
+  "contrast": {
+    "total": {
+      "tp": 853,
+      "fp": 60,
+      "fn": 55,
+      "precision": 0.9342825848849945,
+      "recall": 0.9394273127753304,
+      "f1": 0.9368478857770456,
+      "achieved": false
+    },
+    "spec": [
+      "contrast",
+      "shift",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.47161042502237954,
+    "exact": 72,
+    "positive_mae": 0.6608695652173913,
+    "empty_fp": 27
+  },
+  "scene": {
+    "total": {
+      "tp": 851,
+      "fp": 61,
+      "fn": 57,
+      "precision": 0.9331140350877193,
+      "recall": 0.9372246696035242,
+      "f1": 0.9351648351648352,
+      "achieved": false
+    },
+    "spec": [
+      "scene",
+      "shift",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.8184351372995246,
+    "exact": 71,
+    "positive_mae": 0.6782608695652174,
+    "empty_fp": 28
+  },
+  "all": {
+    "total": {
+      "tp": 853,
+      "fp": 63,
+      "fn": 55,
+      "precision": 0.9312227074235808,
+      "recall": 0.9394273127753304,
+      "f1": 0.9353070175438597,
+      "achieved": false
+    },
+    "spec": [
+      "all",
+      "shift",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.6483736353237222,
+    "exact": 69,
+    "positive_mae": 0.6869565217391305,
+    "empty_fp": 27
+  },
+  "volume_count": {
+    "total": {
+      "tp": 854,
+      "fp": 59,
+      "fn": 54,
+      "precision": 0.9353778751369113,
+      "recall": 0.9405286343612335,
+      "f1": 0.9379461834157057,
+      "achieved": false
+    },
+    "spec": [
+      "volume",
+      "count",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.29877338696673283,
+    "exact": 73,
+    "positive_mae": 0.6434782608695652,
+    "empty_fp": 25
+  },
+  "volume_kernel": {
+    "total": {
+      "tp": 854,
+      "fp": 63,
+      "fn": 54,
+      "precision": 0.9312977099236641,
+      "recall": 0.9405286343612335,
+      "f1": 0.9358904109589041,
+      "achieved": false
+    },
+    "spec": [
+      "volume",
+      "kernel",
+      1.5,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.5822371950916186,
+    "exact": 71,
+    "positive_mae": 0.6521739130434783,
+    "empty_fp": 28
+  },
+  "contrast_count": {
+    "total": {
+      "tp": 853,
+      "fp": 60,
+      "fn": 55,
+      "precision": 0.9342825848849945,
+      "recall": 0.9394273127753304,
+      "f1": 0.9368478857770456,
+      "achieved": false
+    },
+    "spec": [
+      "contrast",
+      "count",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.22519066841880903,
+    "exact": 70,
+    "positive_mae": 0.6695652173913044,
+    "empty_fp": 26
+  },
+  "contrast_kernel": {
+    "total": {
+      "tp": 855,
+      "fp": 60,
+      "fn": 53,
+      "precision": 0.9344262295081968,
+      "recall": 0.9416299559471366,
+      "f1": 0.9380142622051564,
+      "achieved": false
+    },
+    "spec": [
+      "contrast",
+      "kernel",
+      1.5,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.49900023563664736,
+    "exact": 71,
+    "positive_mae": 0.6521739130434783,
+    "empty_fp": 26
+  },
+  "all_count": {
+    "total": {
+      "tp": 852,
+      "fp": 59,
+      "fn": 56,
+      "precision": 0.9352360043907794,
+      "recall": 0.9383259911894273,
+      "f1": 0.936778449697636,
+      "achieved": false
+    },
+    "spec": [
+      "all",
+      "count",
+      3.0,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.310464114640642,
+    "exact": 71,
+    "positive_mae": 0.6695652173913044,
+    "empty_fp": 24
+  },
+  "all_kernel": {
+    "total": {
+      "tp": 855,
+      "fp": 60,
+      "fn": 53,
+      "precision": 0.9344262295081968,
+      "recall": 0.9416299559471366,
+      "f1": 0.9380142622051564,
+      "achieved": false
+    },
+    "spec": [
+      "all",
+      "kernel",
+      1.5,
+      0.65,
+      "anchor"
+    ],
+    "mean_shift": 0.5939507194454323,
+    "exact": 71,
+    "positive_mae": 0.6782608695652174,
+    "empty_fp": 25
+  },
+  "gentle": {
+    "total": {
+      "tp": 852,
+      "fp": 58,
+      "fn": 56,
+      "precision": 0.9362637362637363,
+      "recall": 0.9383259911894273,
+      "f1": 0.9372937293729373,
+      "achieved": false
+    },
+    "spec": [
+      "all",
+      "shift",
+      8.0,
+      0.35,
+      "anchor"
+    ],
+    "mean_shift": 0.30274242416400166,
+    "exact": 69,
+    "positive_mae": 0.6869565217391305,
+    "empty_fp": 23
+  },
+  "strong": {
+    "total": {
+      "tp": 851,
+      "fp": 67,
+      "fn": 57,
+      "precision": 0.9270152505446623,
+      "recall": 0.9372246696035242,
+      "f1": 0.932092004381161,
+      "achieved": false
+    },
+    "spec": [
+      "all",
+      "shift",
+      0.65,
+      0.85,
+      "anchor"
+    ],
+    "mean_shift": 0.9519244790976322,
+    "exact": 67,
+    "positive_mae": 0.7391304347826086,
+    "empty_fp": 29
+  }
+}

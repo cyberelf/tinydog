@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "name": "b35_joint",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "joint"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.8355415005170692,
+    "positive_mae": 1.1072298077453178,
+    "positive_exact_count": 57,
+    "positive_files": 115,
+    "empty_alerts": 12
+  }
+}

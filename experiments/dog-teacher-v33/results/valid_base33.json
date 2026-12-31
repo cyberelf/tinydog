@@ -1,0 +1,68 @@
+{
+  "25ms": {
+    "windows": 25,
+    "tp": 5,
+    "fn": 3,
+    "fp": 3
+  },
+  "50ms": {
+    "windows": 20,
+    "tp": 12,
+    "fn": 0,
+    "fp": 3
+  },
+  "100ms": {
+    "windows": 52,
+    "tp": 27,
+    "fn": 5,
+    "fp": 3
+  },
+  "250ms": {
+    "windows": 159,
+    "tp": 81,
+    "fn": 12,
+    "fp": 7
+  },
+  "500ms": {
+    "windows": 317,
+    "tp": 218,
+    "fn": 21,
+    "fp": 6
+  },
+  "1000ms": {
+    "windows": 438,
+    "tp": 350,
+    "fn": 9,
+    "fp": 6
+  },
+  "distant": {
+    "windows": 270,
+    "tp": 164,
+    "fn": 1,
+    "fp": 6
+  },
+  "empty": {
+    "windows": 622,
+    "tp": 0,
+    "fn": 0,
+    "fp": 20
+  },
+  "within100": {
+    "windows": 97,
+    "tp": 44,
+    "fn": 8,
+    "fp": 9
+  },
+  "outside100": {
+    "windows": 1806,
+    "tp": 813,
+    "fn": 43,
+    "fp": 45
+  },
+  "all": {
+    "windows": 1903,
+    "tp": 857,
+    "fn": 51,
+    "fp": 54
+  }
+}

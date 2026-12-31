@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "name": "b35_positive",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "positive"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 1.1066899588601888,
+    "positive_mae": 0.9202642970846119,
+    "positive_exact_count": 64,
+    "positive_files": 115,
+    "empty_alerts": 48
+  }
+}

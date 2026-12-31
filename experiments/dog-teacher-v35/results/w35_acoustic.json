@@ -1,0 +1,23 @@
+{
+  "cfg": {
+    "name": "w35_acoustic",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "acoustic"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.4585612629781707,
+    "positive_mae": 2.5888438974359613,
+    "positive_exact_count": 22,
+    "positive_files": 77,
+    "empty_alerts": 9
+  }
+}

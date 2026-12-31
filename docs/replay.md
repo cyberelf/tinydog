@@ -92,3 +92,7 @@ python3 experiments/dog-teacher-v23/replay23.py
 ## V29 至 V31 人声、组合权重与发声类型
 
 在 V29、V30、V31 各目录运行 `python3 ../dog-teacher-v16/paired16.py .`，检查折外判断和报告一致性。[声音表示](../experiments/dog-teacher-v29/)附原始模型数值核验，[组合权重](../experiments/dog-teacher-v30/)附分组重抽样，[类型训练](../experiments/dog-teacher-v31/)附合并标签的逐窗校验。
+
+## V32 至 V37 发声边界、录音阈值和标注核查
+
+V32 至 V37 在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`。在 [V35](../experiments/dog-teacher-v35/) 另运行 `python3 frontier35.py` 复算按录音调阈值的理想界限。V32 使用冻结编码器的中间表示，V33 复用 V31 的训练特征。V34 和 V36 还提供了更换分折的重复结果。V37 的音频复听文字在 [audit37.csv](../experiments/dog-teacher-v37/audit37.csv)。

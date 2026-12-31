@@ -1,0 +1,10 @@
+{
+  "cal": {
+    "candidate_files": 15,
+    "queued": 6
+  },
+  "weak": {
+    "candidate_files": 10,
+    "queued": 1
+  }
+}

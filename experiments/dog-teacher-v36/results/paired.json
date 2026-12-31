@@ -1,0 +1,1303 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "anchor": {
+        "source": [
+          "valid_bias36",
+          "anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "volume": {
+        "source": [
+          "valid_bias36",
+          "volume",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          176,
+          346,
+          445,
+          448,
+          490,
+          656,
+          738,
+          915,
+          1012,
+          1035,
+          1036,
+          1143,
+          1218,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1337,
+          1419,
+          1449,
+          1459,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 8,
+          "incorrect_fp": 11,
+          "incorrect_fn": 10
+        }
+      },
+      "audio": {
+        "source": [
+          "valid_bias36",
+          "audio",
+          "total"
+        ],
+        "flip": [
+          32,
+          36,
+          448,
+          490,
+          848,
+          1012,
+          1036,
+          1144,
+          1233,
+          1252,
+          1260,
+          1309,
+          1419,
+          1528,
+          1532,
+          1549,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 4,
+          "incorrect_fp": 4,
+          "incorrect_fn": 8
+        }
+      },
+      "contrast": {
+        "source": [
+          "valid_bias36",
+          "contrast",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          176,
+          346,
+          445,
+          448,
+          490,
+          656,
+          738,
+          912,
+          1012,
+          1144,
+          1218,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1337,
+          1419,
+          1459,
+          1528,
+          1532,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 8,
+          "incorrect_fp": 8,
+          "incorrect_fn": 9
+        }
+      },
+      "scene": {
+        "source": [
+          "valid_bias36",
+          "scene",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          23,
+          176,
+          346,
+          448,
+          490,
+          656,
+          738,
+          848,
+          915,
+          1012,
+          1143,
+          1218,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1419,
+          1449,
+          1459,
+          1528,
+          1532,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 8,
+          "incorrect_fp": 7,
+          "incorrect_fn": 11
+        }
+      },
+      "all": {
+        "source": [
+          "valid_bias36",
+          "all",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          36,
+          176,
+          346,
+          445,
+          448,
+          490,
+          656,
+          738,
+          915,
+          1012,
+          1036,
+          1218,
+          1233,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 8,
+          "incorrect_fp": 9,
+          "incorrect_fn": 9
+        }
+      },
+      "volume_count": {
+        "source": [
+          "valid_bias36",
+          "volume_count",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          176,
+          448,
+          490,
+          738,
+          1012,
+          1036,
+          1051,
+          1218,
+          1260,
+          1309,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 6,
+          "incorrect_fp": 5,
+          "incorrect_fn": 6
+        }
+      },
+      "volume_kernel": {
+        "source": [
+          "valid_bias36",
+          "volume_kernel",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          176,
+          445,
+          448,
+          490,
+          656,
+          738,
+          1012,
+          1143,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 7,
+          "incorrect_fp": 8,
+          "incorrect_fn": 7
+        }
+      },
+      "contrast_count": {
+        "source": [
+          "valid_bias36",
+          "contrast_count",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          176,
+          445,
+          448,
+          490,
+          656,
+          912,
+          1012,
+          1144,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1419,
+          1532
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 7,
+          "incorrect_fn": 6
+        }
+      },
+      "contrast_kernel": {
+        "source": [
+          "valid_bias36",
+          "contrast_kernel",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          176,
+          445,
+          448,
+          490,
+          656,
+          738,
+          912,
+          1012,
+          1036,
+          1144,
+          1218,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 8,
+          "incorrect_fp": 8,
+          "incorrect_fn": 7
+        }
+      },
+      "all_count": {
+        "source": [
+          "valid_bias36",
+          "all_count",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          176,
+          445,
+          448,
+          490,
+          1012,
+          1036,
+          1144,
+          1218,
+          1260,
+          1309,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 6,
+          "incorrect_fn": 6
+        }
+      },
+      "all_kernel": {
+        "source": [
+          "valid_bias36",
+          "all_kernel",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          22,
+          23,
+          36,
+          176,
+          445,
+          448,
+          490,
+          656,
+          678,
+          738,
+          912,
+          1012,
+          1035,
+          1036,
+          1144,
+          1218,
+          1252,
+          1260,
+          1309,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 8,
+          "incorrect_fp": 9,
+          "incorrect_fn": 7
+        }
+      },
+      "gentle": {
+        "source": [
+          "valid_bias36",
+          "gentle",
+          "total"
+        ],
+        "flip": [
+          6,
+          176,
+          448,
+          490,
+          915,
+          1012,
+          1036,
+          1252,
+          1260,
+          1309,
+          1335,
+          1419,
+          1528,
+          1532,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 5,
+          "incorrect_fp": 3,
+          "incorrect_fn": 7
+        }
+      },
+      "strong": {
+        "source": [
+          "valid_bias36",
+          "strong",
+          "total"
+        ],
+        "flip": [
+          5,
+          6,
+          7,
+          9,
+          10,
+          22,
+          23,
+          32,
+          36,
+          264,
+          346,
+          445,
+          448,
+          490,
+          522,
+          656,
+          678,
+          681,
+          684,
+          737,
+          738,
+          912,
+          1012,
+          1035,
+          1036,
+          1144,
+          1233,
+          1252,
+          1260,
+          1309,
+          1334,
+          1335,
+          1337,
+          1509,
+          1528,
+          1532,
+          1549,
+          1756,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 9,
+          "incorrect_fp": 15,
+          "incorrect_fn": 12
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal_bias36",
+          "anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "volume": {
+        "source": [
+          "cal_bias36",
+          "volume",
+          "total"
+        ],
+        "flip": [
+          1221,
+          1224,
+          2062,
+          3308,
+          3315,
+          3375,
+          6502,
+          7582,
+          7583,
+          9266,
+          9296,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 1,
+          "incorrect_fp": 2,
+          "incorrect_fn": 9
+        }
+      },
+      "audio": {
+        "source": [
+          "cal_bias36",
+          "audio",
+          "total"
+        ],
+        "flip": [
+          717,
+          1131,
+          1221,
+          1224,
+          2062,
+          2067,
+          2413,
+          3315,
+          3375,
+          5074,
+          6502,
+          7582,
+          7583,
+          8007,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 1,
+          "incorrect_fp": 2,
+          "incorrect_fn": 10
+        }
+      },
+      "contrast": {
+        "source": [
+          "cal_bias36",
+          "contrast",
+          "total"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2056,
+          3315,
+          3469,
+          4140,
+          4682,
+          4683,
+          8007,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 2,
+          "incorrect_fp": 0,
+          "incorrect_fn": 4
+        }
+      },
+      "scene": {
+        "source": [
+          "cal_bias36",
+          "scene",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          2413,
+          3315,
+          4140,
+          8007,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 2,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "all": {
+        "source": [
+          "cal_bias36",
+          "all",
+          "total"
+        ],
+        "flip": [
+          717,
+          1131,
+          1221,
+          1224,
+          2062,
+          2413,
+          3315,
+          3375,
+          4140,
+          6502,
+          7582,
+          7583,
+          8007,
+          9190,
+          9266,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 9
+        }
+      },
+      "volume_count": {
+        "source": [
+          "cal_bias36",
+          "volume_count",
+          "total"
+        ],
+        "flip": [
+          3308,
+          3315,
+          6502,
+          7582,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 4
+        }
+      },
+      "volume_kernel": {
+        "source": [
+          "cal_bias36",
+          "volume_kernel",
+          "total"
+        ],
+        "flip": [
+          1129,
+          1221,
+          1224,
+          3308,
+          3315,
+          3316,
+          5821,
+          9190,
+          9266,
+          9296,
+          9786,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 1,
+          "incorrect_fp": 4,
+          "incorrect_fn": 6
+        }
+      },
+      "contrast_count": {
+        "source": [
+          "cal_bias36",
+          "contrast_count",
+          "total"
+        ],
+        "flip": [
+          1129,
+          2056,
+          2413,
+          3315,
+          4009,
+          4069,
+          4140,
+          4682,
+          4683,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 2,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "contrast_kernel": {
+        "source": [
+          "cal_bias36",
+          "contrast_kernel",
+          "total"
+        ],
+        "flip": [
+          716,
+          1221,
+          1224,
+          2056,
+          2057,
+          2413,
+          3315,
+          3469,
+          4009,
+          4069,
+          4140,
+          4682,
+          4683,
+          6753,
+          6754,
+          7582,
+          9190,
+          9296,
+          10429,
+          10430,
+          10431,
+          10432,
+          10433,
+          10447,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 8,
+          "incorrect_fp": 8,
+          "incorrect_fn": 2
+        }
+      },
+      "all_count": {
+        "source": [
+          "cal_bias36",
+          "all_count",
+          "total"
+        ],
+        "flip": [
+          717,
+          1221,
+          1224,
+          2413,
+          2418,
+          3315,
+          4140,
+          6502,
+          7582,
+          7583,
+          8007,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 1,
+          "incorrect_fp": 2,
+          "incorrect_fn": 6
+        }
+      },
+      "all_kernel": {
+        "source": [
+          "cal_bias36",
+          "all_kernel",
+          "total"
+        ],
+        "flip": [
+          717,
+          1131,
+          1221,
+          1224,
+          2413,
+          2418,
+          3308,
+          3315,
+          3375,
+          4140,
+          6502,
+          7582,
+          7583,
+          8007,
+          9190,
+          9266,
+          9296,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 10
+        }
+      },
+      "gentle": {
+        "source": [
+          "cal_bias36",
+          "gentle",
+          "total"
+        ],
+        "flip": [
+          1131,
+          2413,
+          3315,
+          4140,
+          6502,
+          7582,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 2,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      },
+      "strong": {
+        "source": [
+          "cal_bias36",
+          "strong",
+          "total"
+        ],
+        "flip": [
+          717,
+          1131,
+          1221,
+          1224,
+          1557,
+          2413,
+          2418,
+          3308,
+          3315,
+          3316,
+          3375,
+          3704,
+          4140,
+          4391,
+          4772,
+          4773,
+          5060,
+          5073,
+          6502,
+          6753,
+          7253,
+          7582,
+          7583,
+          7595,
+          9190,
+          9191,
+          9296,
+          10146,
+          10156,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 4,
+          "incorrect_fp": 11,
+          "incorrect_fn": 10
+        }
+      },
+      "duration": {
+        "source": [
+          "cal_bias36",
+          "duration",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1332,
+          1333,
+          1334,
+          1335,
+          6750,
+          6751,
+          6752
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 5,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "duration_shift": {
+        "source": [
+          "cal_bias36",
+          "duration_shift",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1221,
+          1224,
+          1332,
+          1333,
+          1334,
+          1335,
+          2062,
+          3308,
+          3315,
+          3375,
+          4140,
+          6750,
+          6751,
+          6752,
+          7582,
+          7583,
+          8007,
+          9190,
+          9266,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 6,
+          "incorrect_fp": 3,
+          "incorrect_fn": 8
+        }
+      },
+      "duration_contrast": {
+        "source": [
+          "cal_bias36",
+          "duration_contrast",
+          "total"
+        ],
+        "flip": [
+          1129,
+          1236,
+          1332,
+          1333,
+          1334,
+          1335,
+          2056,
+          3315,
+          3375,
+          3469,
+          4009,
+          4069,
+          4140,
+          4682,
+          4683,
+          6750,
+          6751,
+          6752,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 9,
+          "fixed_fn": 6,
+          "incorrect_fp": 0,
+          "incorrect_fn": 4
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal_bias36",
+          "anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "volume": {
+        "source": [
+          "cal_bias36",
+          "volume",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "audio": {
+        "source": [
+          "cal_bias36",
+          "audio",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "contrast": {
+        "source": [
+          "cal_bias36",
+          "contrast",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "scene": {
+        "source": [
+          "cal_bias36",
+          "scene",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all": {
+        "source": [
+          "cal_bias36",
+          "all",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "volume_count": {
+        "source": [
+          "cal_bias36",
+          "volume_count",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "volume_kernel": {
+        "source": [
+          "cal_bias36",
+          "volume_kernel",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "contrast_count": {
+        "source": [
+          "cal_bias36",
+          "contrast_count",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "contrast_kernel": {
+        "source": [
+          "cal_bias36",
+          "contrast_kernel",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_count": {
+        "source": [
+          "cal_bias36",
+          "all_count",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_kernel": {
+        "source": [
+          "cal_bias36",
+          "all_kernel",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "gentle": {
+        "source": [
+          "cal_bias36",
+          "gentle",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "strong": {
+        "source": [
+          "cal_bias36",
+          "strong",
+          "weak"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "duration": {
+        "source": [
+          "cal_bias36",
+          "duration",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "duration_shift": {
+        "source": [
+          "cal_bias36",
+          "duration_shift",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "duration_contrast": {
+        "source": [
+          "cal_bias36",
+          "duration_contrast",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

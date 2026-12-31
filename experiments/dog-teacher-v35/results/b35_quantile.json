@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "name": "b35_quantile",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "quantile"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.8545153534031269,
+    "positive_mae": 1.133058078618195,
+    "positive_exact_count": 62,
+    "positive_files": 115,
+    "empty_alerts": 13
+  }
+}

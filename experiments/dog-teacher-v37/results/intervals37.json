@@ -1,0 +1,188 @@
+[
+  {
+    "part": "valid",
+    "left": "b37_check_general_original_single",
+    "right": "b37_check_general_span_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 13,
+    "differences": {
+      "precision": {
+        "point": -0.00024377913834749965,
+        "percentile95": [
+          -0.006349508203224804,
+          0.005459011807650647
+        ]
+      },
+      "recall": {
+        "point": -0.009911894273127775,
+        "percentile95": [
+          -0.020949748805927787,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.004894384788842521,
+        "percentile95": [
+          -0.013152039006158843,
+          0.0022355538899032487
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b37_check_domestic_original_single",
+    "right": "b37_check_domestic_span_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 14,
+    "differences": {
+      "precision": {
+        "point": 0.00503361322653495,
+        "percentile95": [
+          -0.0006690150220514056,
+          0.013991269192184574
+        ]
+      },
+      "recall": {
+        "point": 0.014317180616740144,
+        "percentile95": [
+          0.004236989735020281,
+          0.024489942951243845
+        ]
+      },
+      "f1": {
+        "point": 0.009727094984656293,
+        "percentile95": [
+          0.0034665743816527732,
+          0.017129227999050013
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b37_check_original",
+    "right": "b37_check_span",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 4,
+    "differences": {
+      "precision": {
+        "point": 0.0009549310914046538,
+        "percentile95": [
+          -0.00023838503674812882,
+          0.0038340709460585624
+        ]
+      },
+      "recall": {
+        "point": -0.0011013215859031478,
+        "percentile95": [
+          -0.004385964912280715,
+          0.0031497304950445478
+        ]
+      },
+      "f1": {
+        "point": -6.75504517436698e-05,
+        "percentile95": [
+          -0.0020731750559988436,
+          0.002686422115808349
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w37_check_general_original_single",
+    "right": "w37_check_general_span_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 16,
+    "differences": {
+      "precision": {
+        "point": -0.002184688971458404,
+        "percentile95": [
+          -0.01287044173811205,
+          0.007717850352031677
+        ]
+      },
+      "recall": {
+        "point": -0.007050528789659172,
+        "percentile95": [
+          -0.013095368059887666,
+          -0.002169197396963196
+        ]
+      },
+      "f1": {
+        "point": -0.004616180783163615,
+        "percentile95": [
+          -0.010863983370838307,
+          0.0010876098280886764
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w37_check_domestic_original_single",
+    "right": "w37_check_domestic_span_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 16,
+    "differences": {
+      "precision": {
+        "point": 0.002317497103128563,
+        "percentile95": [
+          -0.005028573993366822,
+          0.010379575222358477
+        ]
+      },
+      "recall": {
+        "point": 0.002350176263219761,
+        "percentile95": [
+          -0.005291005291005235,
+          0.011778563015312105
+        ]
+      },
+      "f1": {
+        "point": 0.002333722287047868,
+        "percentile95": [
+          -0.0035912155471374105,
+          0.009019168040279718
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w37_check_original",
+    "right": "w37_check_span",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 1,
+    "differences": {
+      "precision": {
+        "point": 0.00015686145006033048,
+        "percentile95": [
+          0.0,
+          0.0005253097876631187
+        ]
+      },
+      "recall": {
+        "point": 0.001175088131609936,
+        "percentile95": [
+          0.0,
+          0.0038961671856409196
+        ]
+      },
+      "f1": {
+        "point": 0.0006650787480806386,
+        "percentile95": [
+          0.0,
+          0.002205962141985826
+        ]
+      }
+    }
+  }
+]

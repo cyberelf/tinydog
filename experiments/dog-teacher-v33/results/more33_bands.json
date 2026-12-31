@@ -1,0 +1,478 @@
+{
+  "base": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 7
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 51,
+      "fn": 21,
+      "fp": 12
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 204,
+      "fn": 34,
+      "fp": 7
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 292,
+      "fn": 37,
+      "fp": 12
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 163,
+      "fn": 15,
+      "fp": 62
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 21
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 14
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 710,
+      "fn": 107,
+      "fp": 114
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 731,
+      "fn": 120,
+      "fp": 128
+    }
+  },
+  "signed": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 8
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 53,
+      "fn": 19,
+      "fp": 11
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 204,
+      "fn": 34,
+      "fp": 7
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 293,
+      "fn": 36,
+      "fp": 12
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 163,
+      "fn": 15,
+      "fp": 62
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 21
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 15
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 713,
+      "fn": 104,
+      "fp": 113
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 734,
+      "fn": 117,
+      "fp": 128
+    }
+  },
+  "scale": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 7
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 52,
+      "fn": 20,
+      "fp": 12
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 203,
+      "fn": 35,
+      "fp": 8
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 291,
+      "fn": 38,
+      "fp": 13
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 164,
+      "fn": 14,
+      "fp": 65
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 17
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 14
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 710,
+      "fn": 107,
+      "fp": 115
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 731,
+      "fn": 120,
+      "fp": 129
+    }
+  },
+  "cdf": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 7
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 57,
+      "fn": 15,
+      "fp": 11
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 202,
+      "fn": 36,
+      "fp": 9
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 290,
+      "fn": 39,
+      "fp": 14
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 160,
+      "fn": 18,
+      "fp": 64
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 20
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 14
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 709,
+      "fn": 108,
+      "fp": 118
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 730,
+      "fn": 121,
+      "fp": 132
+    }
+  },
+  "edge": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 7
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 55,
+      "fn": 17,
+      "fp": 10
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 204,
+      "fn": 34,
+      "fp": 7
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 291,
+      "fn": 38,
+      "fp": 12
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 162,
+      "fn": 16,
+      "fp": 64
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 19
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 14
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 712,
+      "fn": 105,
+      "fp": 112
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 733,
+      "fn": 118,
+      "fp": 126
+    }
+  },
+  "extend": {
+    "25ms": {
+      "windows": 18,
+      "tp": 2,
+      "fn": 5,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 14,
+      "fn": 3,
+      "fp": 7
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 53,
+      "fn": 19,
+      "fp": 12
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 203,
+      "fn": 35,
+      "fp": 7
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 292,
+      "fn": 37,
+      "fp": 12
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 163,
+      "fn": 15,
+      "fp": 62
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 21
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 21,
+      "fn": 13,
+      "fp": 14
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 711,
+      "fn": 106,
+      "fp": 114
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 732,
+      "fn": 119,
+      "fp": 128
+    }
+  },
+  "remove": {
+    "25ms": {
+      "windows": 18,
+      "tp": 1,
+      "fn": 6,
+      "fp": 3
+    },
+    "50ms": {
+      "windows": 21,
+      "tp": 5,
+      "fn": 5,
+      "fp": 4
+    },
+    "100ms": {
+      "windows": 34,
+      "tp": 12,
+      "fn": 5,
+      "fp": 8
+    },
+    "250ms": {
+      "windows": 124,
+      "tp": 54,
+      "fn": 18,
+      "fp": 13
+    },
+    "500ms": {
+      "windows": 294,
+      "tp": 200,
+      "fn": 38,
+      "fp": 9
+    },
+    "1000ms": {
+      "windows": 425,
+      "tp": 293,
+      "fn": 36,
+      "fp": 14
+    },
+    "distant": {
+      "windows": 526,
+      "tp": 167,
+      "fn": 11,
+      "fp": 65
+    },
+    "empty": {
+      "windows": 9651,
+      "tp": 0,
+      "fn": 0,
+      "fp": 19
+    },
+    "within100": {
+      "windows": 73,
+      "tp": 18,
+      "fn": 16,
+      "fp": 15
+    },
+    "outside100": {
+      "windows": 11020,
+      "tp": 714,
+      "fn": 103,
+      "fp": 120
+    },
+    "all": {
+      "windows": 11093,
+      "tp": 732,
+      "fn": 119,
+      "fp": 135
+    }
+  }
+}

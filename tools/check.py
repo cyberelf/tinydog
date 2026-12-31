@@ -117,7 +117,12 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    for version in range(16, 32):
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v35/frontier35.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    for version in range(16, 38):
         subprocess.run(
             [
                 sys.executable,

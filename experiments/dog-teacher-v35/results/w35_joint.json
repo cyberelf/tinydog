@@ -1,0 +1,23 @@
+{
+  "cfg": {
+    "name": "w35_joint",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "joint"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.4414406600556252,
+    "positive_mae": 2.4787072280355193,
+    "positive_exact_count": 23,
+    "positive_files": 77,
+    "empty_alerts": 11
+  }
+}

@@ -136,3 +136,9 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 ## V29 至 V31 人声、组合权重与发声类型
 
 [V29](../experiments/dog-teacher-v29/) 只取 Whisper-small 的声音表示。线性分类器改善了部分犬声窗口，家庭整体退步。[V30](../experiments/dog-teacher-v30/) 根据人声、时序和模型间的分歧调节每一窗的组合权重，家庭误报少 8 窗、漏报多 3 窗。[V31](../experiments/dog-teacher-v31/) 在训练时保留犬声类型，再合并回原来的二分类标签。对扩充家庭训练集，单个网络少漏 9 窗，组合没有同步受益。
+
+## V32 至 V37 发声边界、录音阈值和标注核查
+
+[V32](../experiments/dog-teacher-v32/) 比较固定、微调和重新训练双向循环层。[V33](../experiments/dog-teacher-v33/) 同时学习犬声与时间距离。两版都用原始一秒窗计分。
+
+[V34](../experiments/dog-teacher-v34/) 按可能受影响的窗口数加权。[V35](../experiments/dog-teacher-v35/) 分开计算已知答案时的理论界限和实际计数器的表现，避免把按答案选择的报警线当成检测结果。[V36](../experiments/dog-teacher-v36/) 对每条录音作同幅度调整。家庭主分折的误报从 114 降到 108，漏报仍为 111。[V37](../experiments/dog-teacher-v37/) 检查统一时间偏移和窗口宽度，复听后保留原标签。

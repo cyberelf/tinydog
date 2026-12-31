@@ -1,0 +1,33 @@
+{
+  "files": 866,
+  "positive_files": 416,
+  "intervals": 1932,
+  "short_intervals": 273,
+  "windows": 16299,
+  "positive": 4868,
+  "merge_changes": 0,
+  "near": {
+    "25": [
+      55,
+      64
+    ],
+    "50": [
+      122,
+      116
+    ],
+    "100": [
+      230,
+      201
+    ],
+    "150": [
+      351,
+      297
+    ],
+    "250": [
+      649,
+      459
+    ]
+  },
+  "extension_changes": 2,
+  "removal_changes": 209
+}

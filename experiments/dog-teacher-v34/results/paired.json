@@ -1,0 +1,778 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "anchor": {
+        "source": [
+          "valid_damage34",
+          "anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "square_root": {
+        "source": [
+          "valid_damage34",
+          "square_root",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "linear": {
+        "source": [
+          "valid_damage34",
+          "linear",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "false_alarm": {
+        "source": [
+          "valid_damage34",
+          "false_alarm",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1336,
+          1626,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 3,
+          "incorrect_fp": 4,
+          "incorrect_fn": 2
+        }
+      },
+      "presence": {
+        "source": [
+          "valid_damage34",
+          "presence",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1335,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "presence_cost": {
+        "source": [
+          "valid_damage34",
+          "presence_cost",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "duration": {
+        "source": [
+          "valid_damage34",
+          "duration",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          1144,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "duration_cost": {
+        "source": [
+          "valid_damage34",
+          "duration_cost",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          1144,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "both": {
+        "source": [
+          "valid_damage34",
+          "both",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1335,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "both_cost": {
+        "source": [
+          "valid_damage34",
+          "both_cost",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "both_false": {
+        "source": [
+          "valid_damage34",
+          "both_false",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          914,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1185,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 4,
+          "incorrect_fn": 3
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal_damage34",
+          "anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "square_root": {
+        "source": [
+          "cal_damage34",
+          "square_root",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "linear": {
+        "source": [
+          "cal_damage34",
+          "linear",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "false_alarm": {
+        "source": [
+          "cal_damage34",
+          "false_alarm",
+          "total"
+        ],
+        "flip": [
+          716,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1557,
+          2056,
+          2057,
+          2412,
+          3312,
+          4140,
+          5060,
+          5073,
+          6500,
+          6501,
+          6708,
+          6753,
+          7581,
+          7901,
+          9256,
+          9257,
+          9786,
+          10447,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 8,
+          "incorrect_fp": 12,
+          "incorrect_fn": 17
+        }
+      },
+      "presence": {
+        "source": [
+          "cal_damage34",
+          "presence",
+          "total"
+        ],
+        "flip": [
+          716,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          6708,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 17
+        }
+      },
+      "presence_cost": {
+        "source": [
+          "cal_damage34",
+          "presence_cost",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 17
+        }
+      },
+      "duration": {
+        "source": [
+          "cal_damage34",
+          "duration",
+          "total"
+        ],
+        "flip": [
+          1236,
+          1332,
+          1333,
+          1334,
+          1335,
+          6750,
+          6751,
+          6752,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "duration_cost": {
+        "source": [
+          "cal_damage34",
+          "duration_cost",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1332,
+          1333,
+          1334,
+          1335,
+          6750,
+          6751,
+          6752
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 5,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "both": {
+        "source": [
+          "cal_damage34",
+          "both",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1332,
+          1333,
+          1334,
+          1335,
+          3315,
+          6750,
+          6751,
+          6752
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 5,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "both_cost": {
+        "source": [
+          "cal_damage34",
+          "both_cost",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1332,
+          1333,
+          1334,
+          1335,
+          3315,
+          6750,
+          6751,
+          6752
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 17
+        }
+      },
+      "both_false": {
+        "source": [
+          "cal_damage34",
+          "both_false",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1221,
+          1224,
+          1557,
+          4140,
+          5610,
+          5616,
+          6750,
+          6751,
+          6752,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 17
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal_damage34",
+          "anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "square_root": {
+        "source": [
+          "cal_damage34",
+          "square_root",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "linear": {
+        "source": [
+          "cal_damage34",
+          "linear",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "false_alarm": {
+        "source": [
+          "cal_damage34",
+          "false_alarm",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "presence": {
+        "source": [
+          "cal_damage34",
+          "presence",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "presence_cost": {
+        "source": [
+          "cal_damage34",
+          "presence_cost",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "duration": {
+        "source": [
+          "cal_damage34",
+          "duration",
+          "weak"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "duration_cost": {
+        "source": [
+          "cal_damage34",
+          "duration_cost",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "both": {
+        "source": [
+          "cal_damage34",
+          "both",
+          "weak"
+        ],
+        "flip": [
+          338,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "both_cost": {
+        "source": [
+          "cal_damage34",
+          "both_cost",
+          "weak"
+        ],
+        "flip": [
+          338,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "both_false": {
+        "source": [
+          "cal_damage34",
+          "both_false",
+          "weak"
+        ],
+        "flip": [
+          955,
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      }
+    }
+  }
+}

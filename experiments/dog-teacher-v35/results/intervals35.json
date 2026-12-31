@@ -1,0 +1,374 @@
+[
+  {
+    "part": "valid",
+    "left": "anchor",
+    "right": "ensemble",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 14,
+    "differences": {
+      "precision": {
+        "point": -0.009803425963371581,
+        "percentile95": [
+          -0.02232177988573036,
+          -0.0023861650193827996
+        ]
+      },
+      "recall": {
+        "point": -0.008810572687224627,
+        "percentile95": [
+          -0.01956297171453256,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.009308942843852086,
+        "percentile95": [
+          -0.017582408809231433,
+          -0.003667349035528185
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "anchor",
+    "right": "shift",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 13,
+    "differences": {
+      "precision": {
+        "point": -0.003569021042580167,
+        "percentile95": [
+          -0.011562748452221718,
+          0.0022801636109800417
+        ]
+      },
+      "recall": {
+        "point": -0.00770925110132159,
+        "percentile95": [
+          -0.01627236135957069,
+          -0.001098901098901095
+        ]
+      },
+      "f1": {
+        "point": -0.005636857353584768,
+        "percentile95": [
+          -0.011755289693746488,
+          -0.001144990463032054
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "direct",
+    "right": "joint",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 16,
+    "differences": {
+      "precision": {
+        "point": -0.006593406593406681,
+        "percentile95": [
+          -0.01936852562815227,
+          0.004061962934818222
+        ]
+      },
+      "recall": {
+        "point": -0.0066079295154185536,
+        "percentile95": [
+          -0.02392356423552311,
+          0.008547191331622423
+        ]
+      },
+      "f1": {
+        "point": -0.0066006600660065695,
+        "percentile95": [
+          -0.014283540526346969,
+          -0.0005547253696088981
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "anchor",
+    "right": "blend_joint",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 13,
+    "differences": {
+      "precision": {
+        "point": -0.009652268529305008,
+        "percentile95": [
+          -0.02210177172740487,
+          -0.002276435725711005
+        ]
+      },
+      "recall": {
+        "point": -0.0066079295154184425,
+        "percentile95": [
+          -0.015789473684210464,
+          0.0008945952734808847
+        ]
+      },
+      "f1": {
+        "point": -0.008137666260939924,
+        "percentile95": [
+          -0.015944837623427625,
+          -0.0029762697549424863
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "anchor",
+    "right": "ensemble",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 11,
+    "differences": {
+      "precision": {
+        "point": -0.0028207619084311686,
+        "percentile95": [
+          -0.009584442120575585,
+          0.003553365892812649
+        ]
+      },
+      "recall": {
+        "point": -0.005875440658049347,
+        "percentile95": [
+          -0.01214587197032679,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.004345413882580806,
+        "percentile95": [
+          -0.009250120045475499,
+          0.00024094799846376318
+        ]
+      }
+    }
+  },
+  {
+    "part": "weak",
+    "left": "anchor",
+    "right": "ensemble",
+    "groups": 1199,
+    "draws": 20000,
+    "changed_groups": 0,
+    "differences": {
+      "precision": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "anchor",
+    "right": "shift",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 7,
+    "differences": {
+      "precision": {
+        "point": 0.00015612802498055078,
+        "percentile95": [
+          -0.002990277774441624,
+          0.0031675374244661257
+        ]
+      },
+      "recall": {
+        "point": 0.001175088131609936,
+        "percentile95": [
+          -0.00662269949873773,
+          0.008988820168595488
+        ]
+      },
+      "f1": {
+        "point": 0.0006635198179274493,
+        "percentile95": [
+          -0.004081877360162337,
+          0.005242642700528163
+        ]
+      }
+    }
+  },
+  {
+    "part": "weak",
+    "left": "anchor",
+    "right": "shift",
+    "groups": 1199,
+    "draws": 20000,
+    "changed_groups": 0,
+    "differences": {
+      "precision": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "direct",
+    "right": "joint",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 38,
+    "differences": {
+      "precision": {
+        "point": -0.014862733604097733,
+        "percentile95": [
+          -0.03027125978098243,
+          -0.0020224738463384237
+        ]
+      },
+      "recall": {
+        "point": 0.002350176263219761,
+        "percentile95": [
+          -0.01159793814432986,
+          0.017189328311674135
+        ]
+      },
+      "f1": {
+        "point": -0.006210102330992173,
+        "percentile95": [
+          -0.01648018794462816,
+          0.003762007166815649
+        ]
+      }
+    }
+  },
+  {
+    "part": "weak",
+    "left": "direct",
+    "right": "joint",
+    "groups": 1199,
+    "draws": 20000,
+    "changed_groups": 3,
+    "differences": {
+      "precision": {
+        "point": -0.004727564102564141,
+        "percentile95": [
+          -0.016251281172339194,
+          0.0006719569312732064
+        ]
+      },
+      "recall": {
+        "point": 0.010471204188481686,
+        "percentile95": [
+          0.0,
+          0.02717391304347827
+        ]
+      },
+      "f1": {
+        "point": 0.0027733059159350537,
+        "percentile95": [
+          -0.00542756542992065,
+          0.012320419551961942
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "anchor",
+    "right": "blend_joint",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 17,
+    "differences": {
+      "precision": {
+        "point": -0.0011032186889116113,
+        "percentile95": [
+          -0.008339397065553224,
+          0.0059075757440637975
+        ]
+      },
+      "recall": {
+        "point": -0.008225616921269108,
+        "percentile95": [
+          -0.015841630295368787,
+          -0.0011709601873536313
+        ]
+      },
+      "f1": {
+        "point": -0.004666521593456485,
+        "percentile95": [
+          -0.010300998207299239,
+          0.0007869047178317376
+        ]
+      }
+    }
+  },
+  {
+    "part": "weak",
+    "left": "anchor",
+    "right": "blend_joint",
+    "groups": 1199,
+    "draws": 20000,
+    "changed_groups": 0,
+    "differences": {
+      "precision": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+]

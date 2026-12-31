@@ -1,0 +1,1032 @@
+{
+  "part": "cal",
+  "scene": [],
+  "extend": [],
+  "results": {
+    "baseline": {
+      "oof": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 0,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34551466964755806,
+          0.3386940772066526,
+          0.12566923334343047,
+          0.3582168772136523,
+          0.05370137837847122
+        ],
+        "cut": 0.2
+      },
+      "alternate": null
+    },
+    "fixed": {
+      "oof": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34416801328880087,
+          0.336693395537778,
+          0.13014404840058147,
+          0.3583740041477013,
+          0.050497174785201
+        ],
+        "cut": 0.2
+      },
+      "alternate": null,
+      "single": {
+        "tp": 691,
+        "fp": 144,
+        "fn": 160,
+        "precision": 0.8275449101796407,
+        "recall": 0.8119858989424207,
+        "f1": 0.8196915776986952,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 691,
+          "fp": 144,
+          "fn": 160,
+          "precision": 0.8275449101796407,
+          "recall": 0.8119858989424207,
+          "f1": 0.8196915776986952,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 39
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 16
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 11
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 94
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 80
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 28
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 82
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 78
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 21
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 32
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 91
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 60
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 3
+          }
+        }
+      }
+    },
+    "near": {
+      "oof": {
+        "tp": 738,
+        "fp": 113,
+        "fn": 113,
+        "precision": 0.8672150411280846,
+        "recall": 0.8672150411280846,
+        "f1": 0.8672150411280846,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 1,
+        "fixed_fn": 1
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w32_near"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3496212790191701,
+          0.3518069558374165,
+          0.1065887240262558,
+          0.3563627375793651,
+          0.004546624253182638,
+          0.05347421090063533
+        ],
+        "cut": 0.25
+      },
+      "alternate": null,
+      "single": {
+        "tp": 697,
+        "fp": 156,
+        "fn": 154,
+        "precision": 0.8171160609613131,
+        "recall": 0.8190364277320799,
+        "f1": 0.818075117370892,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 697,
+          "fp": 156,
+          "fn": 154,
+          "precision": 0.8171160609613131,
+          "recall": 0.8190364277320799,
+          "f1": 0.818075117370892,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 39
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 17
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 10
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 88
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 83
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 28
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 80
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 74
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 20
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 42
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 94
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 67
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 3
+          }
+        }
+      }
+    },
+    "pool": {
+      "oof": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34416028504189966,
+          0.3366975750852249,
+          0.13010884512214002,
+          0.35833156193559496,
+          0.05056350528613893
+        ],
+        "cut": 0.2
+      },
+      "alternate": null,
+      "single": {
+        "tp": 691,
+        "fp": 167,
+        "fn": 160,
+        "precision": 0.8053613053613053,
+        "recall": 0.8119858989424207,
+        "f1": 0.8086600351082505,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 691,
+          "fp": 167,
+          "fn": 160,
+          "precision": 0.8053613053613053,
+          "recall": 0.8119858989424207,
+          "f1": 0.8086600351082505,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 44
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 20
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 10
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 86
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 86
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 28
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 82
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 78
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 22
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 42
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 103
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 78
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 10
+          }
+        }
+      }
+    },
+    "both": {
+      "oof": {
+        "tp": 737,
+        "fp": 114,
+        "fn": 114,
+        "precision": 0.8660399529964747,
+        "recall": 0.8660399529964747,
+        "f1": 0.8660399529964747,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 4,
+        "fixed_fp": 0,
+        "fixed_fn": 1
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w32_both"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3505251992883736,
+          0.3486014289929193,
+          0.10953496151044351,
+          0.3597355003674819,
+          0.013139727657147797,
+          0.04059812121761716
+        ],
+        "cut": 0.25
+      },
+      "alternate": null,
+      "single": {
+        "tp": 690,
+        "fp": 157,
+        "fn": 161,
+        "precision": 0.8146399055489965,
+        "recall": 0.8108108108108109,
+        "f1": 0.8127208480565371,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 690,
+          "fp": 157,
+          "fn": 161,
+          "precision": 0.8146399055489965,
+          "recall": 0.8108108108108109,
+          "f1": 0.8127208480565371,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 43
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 20
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 12
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 86
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 87
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 28
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 83
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 78
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 21
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 41
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 95
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 72
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 3
+          }
+        }
+      }
+    },
+    "cold": {
+      "oof": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3441468529417421,
+          0.33669482844935317,
+          0.13012297495879205,
+          0.3583456315735579,
+          0.05054071028950165
+        ],
+        "cut": 0.2
+      },
+      "alternate": null,
+      "single": {
+        "tp": 696,
+        "fp": 159,
+        "fn": 155,
+        "precision": 0.8140350877192982,
+        "recall": 0.81786133960047,
+        "f1": 0.8159437280187574,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 696,
+          "fp": 159,
+          "fn": 155,
+          "precision": 0.8140350877192982,
+          "recall": 0.81786133960047,
+          "f1": 0.8159437280187574,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 32
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 16
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 8
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 99
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 87
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 27
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 83
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 72
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 50
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 26
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 83
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 65
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 14
+          }
+        }
+      }
+    },
+    "focus": {
+      "oof": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 2,
+        "fixed_fp": 0,
+        "fixed_fn": 0
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w32_focus"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34580446921547764,
+          0.33945345665824966,
+          0.12552650510731023,
+          0.3589411051526094,
+          0.041413321225441946,
+          0.013402786095818584
+        ],
+        "cut": 0.2
+      },
+      "alternate": null,
+      "single": {
+        "tp": 691,
+        "fp": 154,
+        "fn": 160,
+        "precision": 0.8177514792899409,
+        "recall": 0.8119858989424207,
+        "f1": 0.8148584905660378,
+        "achieved": false
+      },
+      "type": {
+        "oof": {
+          "tp": 691,
+          "fp": 154,
+          "fn": 160,
+          "precision": 0.8177514792899409,
+          "recall": 0.8119858989424207,
+          "f1": 0.8148584905660378,
+          "achieved": false
+        },
+        "groups": {
+          "bark": {
+            "total": 260,
+            "positive": 260,
+            "errors": 43
+          },
+          "rough": {
+            "total": 144,
+            "positive": 144,
+            "errors": 20
+          },
+          "pant": {
+            "total": 42,
+            "positive": 42,
+            "errors": 13
+          },
+          "untyped": {
+            "total": 436,
+            "positive": 436,
+            "errors": 84
+          },
+          "voice_overlap": {
+            "total": 381,
+            "positive": 381,
+            "errors": 85
+          },
+          "faint_overlap": {
+            "total": 57,
+            "positive": 57,
+            "errors": 28
+          },
+          "under_350ms": {
+            "total": 241,
+            "positive": 241,
+            "errors": 81
+          },
+          "over_350ms": {
+            "total": 610,
+            "positive": 610,
+            "errors": 79
+          },
+          "whole_other": {
+            "total": 9651,
+            "positive": 0,
+            "errors": 19
+          },
+          "edge_other": {
+            "total": 147,
+            "positive": 0,
+            "errors": 40
+          },
+          "far_other": {
+            "total": 444,
+            "positive": 0,
+            "errors": 95
+          },
+          "voice_other": {
+            "total": 5388,
+            "positive": 0,
+            "errors": 73
+          },
+          "cat_other": {
+            "total": 184,
+            "positive": 0,
+            "errors": 3
+          }
+        }
+      }
+    },
+    "both_paths": {
+      "oof": {
+        "tp": 738,
+        "fp": 113,
+        "fn": 113,
+        "precision": 0.8672150411280846,
+        "recall": 0.8672150411280846,
+        "f1": 0.8672150411280846,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 1,
+        "fixed_fn": 1
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w32_near"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3486747787777637,
+          0.35034795789868667,
+          0.11022049635334938,
+          0.35615829630205903,
+          0.0018056097986395053,
+          0.05378497610839274
+        ],
+        "cut": 0.25
+      },
+      "alternate": null
+    },
+    "all": {
+      "oof": {
+        "tp": 738,
+        "fp": 113,
+        "fn": 113,
+        "precision": 0.8672150411280846,
+        "recall": 0.8672150411280846,
+        "f1": 0.8672150411280846,
+        "achieved": false
+      },
+      "change": {
+        "incorrect_fp": 0,
+        "incorrect_fn": 3,
+        "fixed_fp": 1,
+        "fixed_fn": 1
+      },
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w32_near"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3459179616167046,
+          0.3447867693379769,
+          0.11567346968781585,
+          0.356742908421134,
+          0.054117138438762175
+        ],
+        "cut": 0.25
+      },
+      "alternate": null
+    }
+  }
+}

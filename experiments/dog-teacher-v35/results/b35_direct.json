@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "name": "b35_direct",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "direct"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.7509571480537248,
+    "positive_mae": 0.9524793797160501,
+    "positive_exact_count": 68,
+    "positive_files": 115,
+    "empty_alerts": 8
+  }
+}

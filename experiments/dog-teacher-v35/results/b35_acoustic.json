@@ -1,0 +1,21 @@
+{
+  "cfg": {
+    "name": "b35_acoustic",
+    "parts": [
+      "strong"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "acoustic"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.8681978244614477,
+    "positive_mae": 1.1636774483171455,
+    "positive_exact_count": 56,
+    "positive_files": 115,
+    "empty_alerts": 10
+  }
+}

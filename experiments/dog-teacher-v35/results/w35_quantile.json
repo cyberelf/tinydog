@@ -1,0 +1,23 @@
+{
+  "cfg": {
+    "name": "w35_quantile",
+    "parts": [
+      "room",
+      "animal",
+      "extra"
+    ],
+    "seeds": [
+      3511,
+      3517,
+      3527
+    ],
+    "kind": "quantile"
+  },
+  "diagnostic": {
+    "mean_absolute_error": 0.4398218351733943,
+    "positive_mae": 2.518186647023097,
+    "positive_exact_count": 25,
+    "positive_files": 77,
+    "empty_alerts": 12
+  }
+}
