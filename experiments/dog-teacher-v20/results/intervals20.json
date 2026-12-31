@@ -1,0 +1,64 @@
+[
+  {
+    "part": "valid",
+    "left": "base",
+    "right": "speech_conditional_soft_confirmed",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 5,
+    "differences": {
+      "precision": {
+        "point": 0.001230529200011099,
+        "percentile95": [
+          -0.0017226339103183412,
+          0.00642241404062307
+        ]
+      },
+      "recall": {
+        "point": 0.0033039647577092213,
+        "percentile95": [
+          0.0,
+          0.00897679506337417
+        ]
+      },
+      "f1": {
+        "point": 0.0022649686562346005,
+        "percentile95": [
+          -0.0004336548333438689,
+          0.006332771369217645
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "baseline_conditional_soft_confirmed",
+    "right": "speech_conditional_soft_confirmed",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 5,
+    "differences": {
+      "precision": {
+        "point": 0.0020607327022890143,
+        "percentile95": [
+          -0.0014084282426212568,
+          0.0077366605836353035
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          -0.003420850189781563,
+          0.0038022813688213253
+        ]
+      },
+      "f1": {
+        "point": 0.0010348994791992139,
+        "percentile95": [
+          -0.0007646775529650096,
+          0.0041430323556412895
+        ]
+      }
+    }
+  }
+]

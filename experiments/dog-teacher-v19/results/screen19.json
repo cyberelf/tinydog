@@ -1,0 +1,23 @@
+{
+  "compared": [
+    "supplement",
+    "valid",
+    "test",
+    "strong",
+    "cal",
+    "weak",
+    "fresh",
+    "room",
+    "extra",
+    "animal",
+    "animaldev",
+    "background",
+    "public",
+    "external",
+    "synthetic",
+    "domestic"
+  ],
+  "source": "play",
+  "excluded": [],
+  "count": 0
+}

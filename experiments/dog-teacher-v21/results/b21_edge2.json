@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b21_edge2",
+    "parts": [
+      "strong"
+    ],
+    "mode": "edge",
+    "size": 2
+  },
+  "models": [
+    "b21_edge2_2111.txt",
+    "b21_edge2_2113.txt",
+    "b21_edge2_2129.txt"
+  ],
+  "rows": 13179,
+  "positives": 6788,
+  "metrics": {
+    "b21_edge2": {
+      "score": 0.9156612063780061,
+      "cut": 0.4,
+      "dev": {
+        "tp": 833,
+        "fp": 76,
+        "fn": 75,
+        "precision": 0.9163916391639164,
+        "recall": 0.9174008810572687,
+        "f1": 0.9168959823885525,
+        "achieved": false
+      },
+      "ap": 0.9797383748681885
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "key": "w19_play",
+    "parts": [],
+    "target": "broad",
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "broad",
+    "extra": 1.0,
+    "policy": "all"
+  },
+  "models": [
+    "w19_play_1901.cbm",
+    "w19_play_1907.cbm",
+    "w19_play_1913.cbm"
+  ],
+  "training": {
+    "count": 14933,
+    "positive": 9645
+  },
+  "metrics": {
+    "score": 0.7823451310663256,
+    "cut": 0.375,
+    "dev": {
+      "tp": 668,
+      "fp": 164,
+      "fn": 183,
+      "precision": 0.8028846153846154,
+      "recall": 0.7849588719153937,
+      "f1": 0.7938205585264408,
+      "achieved": false
+    },
+    "ap": 0.8030923461698942
+  }
+}

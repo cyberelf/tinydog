@@ -1,0 +1,41 @@
+{
+  "cfg": {
+    "key": "b19_agree",
+    "parts": [
+      "strong"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "vocal",
+    "extra": 0.45,
+    "policy": "agree"
+  },
+  "models": [
+    "b19_agree_1901.cbm",
+    "b19_agree_1907.cbm",
+    "b19_agree_1913.cbm"
+  ],
+  "training": {
+    "count": 28112,
+    "positive": 7976
+  },
+  "metrics": {
+    "score": 0.92270593407647,
+    "cut": -0.275,
+    "dev": {
+      "tp": 846,
+      "fp": 73,
+      "fn": 62,
+      "precision": 0.9205658324265505,
+      "recall": 0.9317180616740088,
+      "f1": 0.9261083743842364,
+      "achieved": false
+    },
+    "ap": 0.9779904913338
+  }
+}

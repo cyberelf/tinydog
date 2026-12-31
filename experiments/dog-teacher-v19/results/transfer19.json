@@ -1,0 +1,92 @@
+{
+  "b13_ref": {
+    "cut": -0.3,
+    "target": "vocal",
+    "score": {
+      "tp": 825,
+      "fp": 156,
+      "fn": 363,
+      "precision": 0.8409785932721713,
+      "recall": 0.6944444444444444,
+      "f1": 0.7607192254495159,
+      "achieved": false
+    },
+    "by_type": {
+      "bark": {
+        "total": 143,
+        "detected": 143,
+        "subset": 143,
+        "subset_alerts": 143
+      },
+      "pant": {
+        "total": 9210,
+        "detected": 591,
+        "subset": 8457,
+        "subset_alerts": 101
+      },
+      "growl": {
+        "total": 625,
+        "detected": 518,
+        "subset": 625,
+        "subset_alerts": 518
+      },
+      "grunt": {
+        "total": 434,
+        "detected": 204,
+        "subset": 434,
+        "subset_alerts": 204
+      },
+      "human": {
+        "total": 2661,
+        "detected": 69,
+        "subset": 1530,
+        "subset_alerts": 21
+      }
+    }
+  },
+  "w14_all": {
+    "cut": 0.15,
+    "target": "broad",
+    "score": {
+      "tp": 5827,
+      "fp": 464,
+      "fn": 3818,
+      "precision": 0.9262438404069305,
+      "recall": 0.6041472265422498,
+      "f1": 0.7313002008032129,
+      "achieved": false
+    },
+    "by_type": {
+      "bark": {
+        "total": 143,
+        "detected": 143,
+        "subset": 143,
+        "subset_alerts": 143
+      },
+      "pant": {
+        "total": 9210,
+        "detected": 5476,
+        "subset": 8457,
+        "subset_alerts": 4783
+      },
+      "growl": {
+        "total": 625,
+        "detected": 569,
+        "subset": 625,
+        "subset_alerts": 569
+      },
+      "grunt": {
+        "total": 434,
+        "detected": 357,
+        "subset": 434,
+        "subset_alerts": 357
+      },
+      "human": {
+        "total": 2661,
+        "detected": 661,
+        "subset": 1530,
+        "subset_alerts": 90
+      }
+    }
+  }
+}

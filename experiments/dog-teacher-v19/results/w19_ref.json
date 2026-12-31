@@ -1,0 +1,43 @@
+{
+  "cfg": {
+    "key": "w19_ref",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "broad",
+    "extra": 0.0,
+    "policy": "off"
+  },
+  "models": [
+    "w19_ref_1901.cbm",
+    "w19_ref_1907.cbm",
+    "w19_ref_1913.cbm"
+  ],
+  "training": {
+    "count": 81717,
+    "positive": 18541
+  },
+  "metrics": {
+    "score": 0.8629311238940378,
+    "cut": 0.075,
+    "dev": {
+      "tp": 738,
+      "fp": 118,
+      "fn": 113,
+      "precision": 0.8621495327102804,
+      "recall": 0.8672150411280846,
+      "f1": 0.8646748681898067,
+      "achieved": false
+    },
+    "ap": 0.9282798347480492
+  }
+}

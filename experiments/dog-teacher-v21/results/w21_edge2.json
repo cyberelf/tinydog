@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w21_edge2",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "mode": "edge",
+    "size": 2
+  },
+  "models": [
+    "w21_edge2_2111.txt",
+    "w21_edge2_2113.txt",
+    "w21_edge2_2129.txt"
+  ],
+  "rows": 81717,
+  "positives": 18541,
+  "metrics": {
+    "w21_edge2": {
+      "score": 0.8515511394590446,
+      "cut": 0.3,
+      "dev": {
+        "tp": 736,
+        "fp": 129,
+        "fn": 115,
+        "precision": 0.8508670520231214,
+        "recall": 0.8648648648648649,
+        "f1": 0.8578088578088578,
+        "achieved": false
+      },
+      "ap": 0.9255152035785899
+    }
+  }
+}

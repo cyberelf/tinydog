@@ -53,3 +53,16 @@ done
 ```
 
 重新提取声学特征和训练模型请按各版本说明准备数据与依赖。[V16 音频模型](../experiments/dog-teacher-v16/) · [V17 联合训练](../experiments/dog-teacher-v17/) · [V18 重复声音与边界](../experiments/dog-teacher-v18/)
+
+## V19 至 V21 的逐窗对照
+
+在仓库根目录运行以下命令，按 V14 的匿名标签与决策，逐项复算误报和漏报。只需要 Python 3.11 标准库。三个版本目录还包含按录音关联组或频道重抽样的区间报告。生成区间时要重新读取本地数据中的分组，源标识不会写入公开结果。
+
+```sh
+for v in 19 20 21
+do
+    python3 experiments/dog-teacher-v16/paired16.py "experiments/dog-teacher-v$v"
+done
+```
+
+训练与对照说明见 [V19 玩耍录音](../experiments/dog-teacher-v19/)、[V20 录音相似度](../experiments/dog-teacher-v20/)和 [V21 半秒合并](../experiments/dog-teacher-v21/)。

@@ -1,0 +1,43 @@
+{
+  "cfg": {
+    "key": "w19_agree",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "broad",
+    "extra": 0.45,
+    "policy": "agree"
+  },
+  "models": [
+    "w19_agree_1901.cbm",
+    "w19_agree_1907.cbm",
+    "w19_agree_1913.cbm"
+  ],
+  "training": {
+    "count": 96650,
+    "positive": 28186
+  },
+  "metrics": {
+    "score": 0.8651538153259113,
+    "cut": 0.075,
+    "dev": {
+      "tp": 739,
+      "fp": 114,
+      "fn": 112,
+      "precision": 0.8663540445486518,
+      "recall": 0.8683901292596945,
+      "f1": 0.8673708920187794,
+      "achieved": false
+    },
+    "ap": 0.9190625375534528
+  }
+}

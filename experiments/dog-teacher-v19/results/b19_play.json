@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "key": "b19_play",
+    "parts": [],
+    "target": "broad",
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "vocal",
+    "extra": 1.0,
+    "policy": "all"
+  },
+  "models": [
+    "b19_play_1901.cbm",
+    "b19_play_1907.cbm",
+    "b19_play_1913.cbm"
+  ],
+  "training": {
+    "count": 14933,
+    "positive": 1188
+  },
+  "metrics": {
+    "score": 0.8538470354838936,
+    "cut": -0.025,
+    "dev": {
+      "tp": 777,
+      "fp": 128,
+      "fn": 131,
+      "precision": 0.8585635359116022,
+      "recall": 0.8557268722466961,
+      "f1": 0.8571428571428571,
+      "achieved": false
+    },
+    "ap": 0.9344002411284802
+  }
+}

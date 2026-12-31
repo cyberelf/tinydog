@@ -1,0 +1,10 @@
+{
+  "sources": 30,
+  "subjects": 17,
+  "formats": {
+    "48000_1_PCM_32": 1,
+    "48000_1_PCM_16": 26,
+    "48000_2_PCM_16": 3
+  },
+  "recording_digest": "fc96f34400ee12e4f980f2012064cd6e27f0f27b7de632fcdec0ffe18d5cc901"
+}

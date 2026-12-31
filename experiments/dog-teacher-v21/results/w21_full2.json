@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w21_full2",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "mode": "full",
+    "size": 2
+  },
+  "models": [
+    "w21_full2_2111.txt",
+    "w21_full2_2113.txt",
+    "w21_full2_2129.txt"
+  ],
+  "rows": 81717,
+  "positives": 18541,
+  "metrics": {
+    "w21_full2": {
+      "score": 0.8581306364337319,
+      "cut": 0.125,
+      "dev": {
+        "tp": 730,
+        "fp": 117,
+        "fn": 121,
+        "precision": 0.8618654073199528,
+        "recall": 0.8578143360752056,
+        "f1": 0.8598351001177856,
+        "achieved": false
+      },
+      "ap": 0.9330736418964266
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "cfg": {
+    "key": "w19_near_ref",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "broad",
+    "mode": "near",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "play": "broad",
+    "extra": 0.0,
+    "policy": "off"
+  },
+  "models": [
+    "w19_near_ref_1901.cbm",
+    "w19_near_ref_1907.cbm",
+    "w19_near_ref_1913.cbm"
+  ],
+  "training": {
+    "count": 81717,
+    "positive": 18541
+  },
+  "metrics": {
+    "score": 0.853542463569497,
+    "cut": 0.425,
+    "dev": {
+      "tp": 736,
+      "fp": 126,
+      "fn": 115,
+      "precision": 0.8538283062645011,
+      "recall": 0.8648648648648649,
+      "f1": 0.8593111500291886,
+      "achieved": false
+    },
+    "ap": 0.9124777158960767
+  }
+}

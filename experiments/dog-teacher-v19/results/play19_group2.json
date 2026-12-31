@@ -1,0 +1,18 @@
+{
+  "left": [
+    "play"
+  ],
+  "right": [
+    "extra",
+    "animal",
+    "animaldev",
+    "background"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 192,
+  "pairs": 0,
+  "overlaps": []
+}

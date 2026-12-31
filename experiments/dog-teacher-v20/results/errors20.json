@@ -1,0 +1,106 @@
+{
+  "baseline_conditional_soft_direct": {
+    "windows": {
+      "tp": 854,
+      "fp": 55,
+      "fn": 54,
+      "precision": 0.9394939493949395,
+      "recall": 0.9405286343612335,
+      "f1": 0.9400110071546505,
+      "achieved": false
+    },
+    "files": {
+      "tp": 104,
+      "fp": 8,
+      "fn": 11,
+      "precision": 0.9285714285714286,
+      "recall": 0.9043478260869565,
+      "f1": 0.9162995594713657,
+      "achieved": false
+    },
+    "partition": {
+      "empty": {
+        "windows": 21,
+        "recordings": 8,
+        "channels": 7
+      },
+      "near": {
+        "windows": 23,
+        "recordings": 19,
+        "channels": 11
+      },
+      "far": {
+        "windows": 11,
+        "recordings": 6,
+        "channels": 4
+      },
+      "missed": {
+        "windows": 25,
+        "recordings": 11,
+        "channels": 8
+      },
+      "short": {
+        "windows": 25,
+        "recordings": 19,
+        "channels": 11
+      },
+      "long": {
+        "windows": 4,
+        "recordings": 4,
+        "channels": 4
+      }
+    }
+  },
+  "speech_conditional_soft_confirmed": {
+    "windows": {
+      "tp": 857,
+      "fp": 54,
+      "fn": 51,
+      "precision": 0.9407244785949506,
+      "recall": 0.9438325991189427,
+      "f1": 0.9422759758108851,
+      "achieved": false
+    },
+    "files": {
+      "tp": 104,
+      "fp": 7,
+      "fn": 11,
+      "precision": 0.9369369369369369,
+      "recall": 0.9043478260869565,
+      "f1": 0.9203539823008849,
+      "achieved": false
+    },
+    "partition": {
+      "empty": {
+        "windows": 20,
+        "recordings": 7,
+        "channels": 6
+      },
+      "near": {
+        "windows": 22,
+        "recordings": 18,
+        "channels": 10
+      },
+      "far": {
+        "windows": 12,
+        "recordings": 6,
+        "channels": 4
+      },
+      "missed": {
+        "windows": 25,
+        "recordings": 11,
+        "channels": 8
+      },
+      "short": {
+        "windows": 22,
+        "recordings": 16,
+        "channels": 10
+      },
+      "long": {
+        "windows": 4,
+        "recordings": 4,
+        "channels": 4
+      }
+    }
+  }
+}

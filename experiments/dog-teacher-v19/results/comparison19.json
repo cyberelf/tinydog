@@ -1,0 +1,251 @@
+{
+  "first_counts": {
+    "?": 1,
+    "A": 179,
+    "B": 10,
+    "C": 72,
+    "D": 22,
+    "E": 1400,
+    "F": 6,
+    "H": 344,
+    "I": 238,
+    "J": 52,
+    "K": 17,
+    "L": 621
+  },
+  "expert_counts": {
+    "A": 198,
+    "B": 13,
+    "C": 48,
+    "D": 33,
+    "E": 1294,
+    "F": 10,
+    "H": 163,
+    "I": 264,
+    "J": 25,
+    "K": 7,
+    "L": 581
+  },
+  "untyped_windows": 2,
+  "sessions": 30,
+  "samples": 119710824,
+  "windows": 14933,
+  "tasks": {
+    "broad": {
+      "codes": "ABCDEFGH",
+      "initial_against_reviewed": {
+        "tp": 8684,
+        "fp": 723,
+        "fn": 959,
+        "precision": 0.9231423408100351,
+        "recall": 0.9005496214870891,
+        "f1": 0.9117060367454068,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 30,
+      "ambiguous_initial_positive": 2,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 8686,
+        "fp": 723,
+        "fn": 959,
+        "precision": 0.9231586778616219,
+        "recall": 0.9005702436495594,
+        "f1": 0.9117245722682901,
+        "achieved": false
+      }
+    },
+    "vocal": {
+      "codes": "ABCDFGH",
+      "initial_against_reviewed": {
+        "tp": 1120,
+        "fp": 957,
+        "fn": 66,
+        "precision": 0.5392392874337988,
+        "recall": 0.9443507588532883,
+        "f1": 0.6864848299111247,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 29,
+      "ambiguous_initial_positive": 2,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 1122,
+        "fp": 957,
+        "fn": 66,
+        "precision": 0.5396825396825397,
+        "recall": 0.9444444444444444,
+        "f1": 0.6868686868686869,
+        "achieved": false
+      }
+    },
+    "all_dog": {
+      "codes": "ABCDEFGHIJK",
+      "initial_against_reviewed": {
+        "tp": 9172,
+        "fp": 785,
+        "fn": 899,
+        "precision": 0.921160992266747,
+        "recall": 0.9107337900903585,
+        "f1": 0.9159177151987218,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 30,
+      "ambiguous_initial_positive": 2,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 9174,
+        "fp": 785,
+        "fn": 899,
+        "precision": 0.9211768249824279,
+        "recall": 0.9107515139481783,
+        "f1": 0.9159345047923323,
+        "achieved": false
+      }
+    },
+    "core": {
+      "codes": "ABCG",
+      "initial_against_reviewed": {
+        "tp": 734,
+        "fp": 109,
+        "fn": 57,
+        "precision": 0.8706998813760379,
+        "recall": 0.9279393173198482,
+        "f1": 0.8984088127294981,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 18,
+      "ambiguous_initial_positive": 2,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 736,
+        "fp": 109,
+        "fn": 57,
+        "precision": 0.8710059171597633,
+        "recall": 0.9281210592686002,
+        "f1": 0.8986568986568987,
+        "achieved": false
+      }
+    },
+    "bark": {
+      "codes": "C",
+      "initial_against_reviewed": {
+        "tp": 136,
+        "fp": 26,
+        "fn": 7,
+        "precision": 0.8395061728395061,
+        "recall": 0.951048951048951,
+        "f1": 0.8918032786885246,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 6,
+      "ambiguous_initial_positive": 0,
+      "ambiguous_reviewed_positive": 0,
+      "all_if_blank_ignored": {
+        "tp": 136,
+        "fp": 26,
+        "fn": 7,
+        "precision": 0.8395061728395061,
+        "recall": 0.951048951048951,
+        "f1": 0.8918032786885246,
+        "achieved": false
+      }
+    },
+    "growl": {
+      "codes": "A",
+      "initial_against_reviewed": {
+        "tp": 577,
+        "fp": 98,
+        "fn": 46,
+        "precision": 0.8548148148148148,
+        "recall": 0.9261637239165329,
+        "f1": 0.889060092449923,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 14,
+      "ambiguous_initial_positive": 2,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 579,
+        "fp": 98,
+        "fn": 46,
+        "precision": 0.8552437223042836,
+        "recall": 0.9264,
+        "f1": 0.8894009216589862,
+        "achieved": false
+      }
+    },
+    "pant": {
+      "codes": "E",
+      "initial_against_reviewed": {
+        "tp": 7373,
+        "fp": 695,
+        "fn": 1835,
+        "precision": 0.9138572136836887,
+        "recall": 0.8007167680278019,
+        "f1": 0.8535540634406112,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 30,
+      "ambiguous_initial_positive": 0,
+      "ambiguous_reviewed_positive": 2,
+      "all_if_blank_ignored": {
+        "tp": 7373,
+        "fp": 695,
+        "fn": 1837,
+        "precision": 0.9138572136836887,
+        "recall": 0.800542888165038,
+        "f1": 0.8534552610255817,
+        "achieved": false
+      }
+    },
+    "grunt": {
+      "codes": "H",
+      "initial_against_reviewed": {
+        "tp": 306,
+        "fp": 1075,
+        "fn": 127,
+        "precision": 0.22157856625633598,
+        "recall": 0.7066974595842956,
+        "f1": 0.33737596471885334,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 29,
+      "ambiguous_initial_positive": 0,
+      "ambiguous_reviewed_positive": 1,
+      "all_if_blank_ignored": {
+        "tp": 306,
+        "fp": 1075,
+        "fn": 128,
+        "precision": 0.22157856625633598,
+        "recall": 0.7050691244239631,
+        "f1": 0.3371900826446281,
+        "achieved": false
+      }
+    },
+    "human": {
+      "codes": "L",
+      "initial_against_reviewed": {
+        "tp": 2403,
+        "fp": 237,
+        "fn": 258,
+        "precision": 0.9102272727272728,
+        "recall": 0.90304396843292,
+        "f1": 0.9066213921901528,
+        "achieved": false
+      },
+      "sessions_with_disagreement": 29,
+      "ambiguous_initial_positive": 0,
+      "ambiguous_reviewed_positive": 0,
+      "all_if_blank_ignored": {
+        "tp": 2403,
+        "fp": 237,
+        "fn": 258,
+        "precision": 0.9102272727272728,
+        "recall": 0.90304396843292,
+        "f1": 0.9066213921901528,
+        "achieved": false
+      }
+    }
+  }
+}

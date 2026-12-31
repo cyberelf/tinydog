@@ -1,0 +1,199 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "baseline_conditional_soft_direct": {
+        "source": [
+          "metricvoice20",
+          "baseline_conditional_soft_direct",
+          "oof"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "baseline_conditional_soft_confirmed": {
+        "source": [
+          "metricvoice20",
+          "baseline_conditional_soft_confirmed",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          656,
+          915
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "baseline_conditional_soft_extend": {
+        "source": [
+          "metricvoice20",
+          "baseline_conditional_soft_extend",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          656,
+          915,
+          1143,
+          1335,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "speech_conditional_soft_direct": {
+        "source": [
+          "metricvoice20",
+          "speech_conditional_soft_direct",
+          "oof"
+        ],
+        "flip": [
+          912,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "speech_conditional_soft_confirmed": {
+        "source": [
+          "metricvoice20",
+          "speech_conditional_soft_confirmed",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "speech_conditional_soft_extend": {
+        "source": [
+          "metricvoice20",
+          "speech_conditional_soft_extend",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          656,
+          915,
+          1012,
+          1144,
+          1335,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 5,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "all_conditional_soft_direct": {
+        "source": [
+          "metricvoice20",
+          "all_conditional_soft_direct",
+          "oof"
+        ],
+        "flip": [
+          261,
+          912,
+          993,
+          994,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "all_conditional_soft_confirmed": {
+        "source": [
+          "metricvoice20",
+          "all_conditional_soft_confirmed",
+          "oof"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 2
+        }
+      },
+      "all_conditional_soft_extend": {
+        "source": [
+          "metricvoice20",
+          "all_conditional_soft_extend",
+          "oof"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          656,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1335,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 4,
+          "incorrect_fp": 5,
+          "incorrect_fn": 2
+        }
+      }
+    }
+  }
+}
