@@ -1,0 +1,33 @@
+{
+  "compared": [
+    "valid",
+    "test",
+    "strong",
+    "supplement",
+    "cal",
+    "fresh",
+    "weak",
+    "public",
+    "external",
+    "animaldev",
+    "animal",
+    "extra",
+    "room",
+    "domestic",
+    "background",
+    "synthetic",
+    "play"
+  ],
+  "attempted": 5064,
+  "linked_sequences": 44,
+  "verified_offsets": {
+    "animaldev": 1,
+    "strong": 20,
+    "supplement": 22,
+    "test": 5
+  },
+  "excluded_dogs": 4,
+  "linked_videos": 36,
+  "kept_dogs": 113,
+  "kept": 4702
+}

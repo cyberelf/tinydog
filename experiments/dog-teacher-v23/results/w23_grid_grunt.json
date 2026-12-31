@@ -1,0 +1,29 @@
+{
+  "cfg": {
+    "input": "grid",
+    "target": "grunt",
+    "key": "w23_grid_grunt"
+  },
+  "models": [
+    "w23_grid_grunt_2311.txt",
+    "w23_grid_grunt_2333.txt"
+  ],
+  "training": {
+    "n": 14933,
+    "pos": 434
+  },
+  "metrics": {
+    "score": 0.5062498864093811,
+    "cut": -3.875,
+    "dev": {
+      "tp": 392,
+      "fp": 50,
+      "fn": 459,
+      "precision": 0.8868778280542986,
+      "recall": 0.4606345475910693,
+      "f1": 0.6063418406805878,
+      "achieved": false
+    },
+    "ap": 0.7454690631676691
+  }
+}

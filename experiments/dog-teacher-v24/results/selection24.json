@@ -1,0 +1,11 @@
+{
+  "total_sequences": 55369,
+  "total_dogs": 125,
+  "selected": 5064,
+  "dogs": 117,
+  "videos": 3482,
+  "samples": 148194058,
+  "formats": {
+    "16000_1_PCM_16": 5064
+  }
+}

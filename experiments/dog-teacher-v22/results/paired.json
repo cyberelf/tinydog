@@ -1,0 +1,1124 @@
+{
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "densehome22_file": {
+        "source": [
+          "densehome22",
+          "results",
+          "file",
+          "score"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 17
+        }
+      },
+      "densehome22_timing": {
+        "source": [
+          "densehome22",
+          "results",
+          "timing",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_both": {
+        "source": [
+          "densehome22",
+          "results",
+          "both",
+          "score"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 19
+        }
+      },
+      "densehome22_tap2": {
+        "source": [
+          "densehome22",
+          "results",
+          "tap2",
+          "score"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 17
+        }
+      },
+      "densehome22_w22_pair": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_pair",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_w22_pair_plus": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_pair_plus",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_w22_dog": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_dog",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_w22_dog_plus": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_dog_plus",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_w22_dual": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_dual",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_w22_dual_plus": {
+        "source": [
+          "densehome22",
+          "results",
+          "w22_dual_plus",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_combined": {
+        "source": [
+          "densehome22",
+          "results",
+          "combined",
+          "score"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "densehome22_stack": {
+        "source": [
+          "densehome22",
+          "results",
+          "stack",
+          "score"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 19
+        }
+      }
+    }
+  },
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "densevoice22_file": {
+        "source": [
+          "densevoice22",
+          "results",
+          "file",
+          "score"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_timing": {
+        "source": [
+          "densevoice22",
+          "results",
+          "timing",
+          "score"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_both": {
+        "source": [
+          "densevoice22",
+          "results",
+          "both",
+          "score"
+        ],
+        "flip": [
+          261,
+          342,
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_tap2": {
+        "source": [
+          "densevoice22",
+          "results",
+          "tap2",
+          "score"
+        ],
+        "flip": [
+          261,
+          342,
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_b22_pair": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_pair",
+          "score"
+        ],
+        "flip": [
+          261,
+          490,
+          690,
+          848,
+          912,
+          914,
+          1012,
+          1036,
+          1051,
+          1144,
+          1157,
+          1214,
+          1419,
+          1509,
+          1549,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 6,
+          "incorrect_fn": 3
+        }
+      },
+      "densevoice22_b22_pair_plus": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_pair_plus",
+          "score"
+        ],
+        "flip": [
+          261,
+          284,
+          285,
+          286,
+          490,
+          654,
+          655,
+          690,
+          848,
+          912,
+          913,
+          914,
+          1012,
+          1144,
+          1157,
+          1214,
+          1336,
+          1419,
+          1509,
+          1549,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 4,
+          "incorrect_fp": 5,
+          "incorrect_fn": 4
+        }
+      },
+      "densevoice22_b22_dog": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_dog",
+          "score"
+        ],
+        "flip": [
+          261,
+          380,
+          490,
+          654,
+          655,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1827,
+          1854
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 8,
+          "incorrect_fp": 8,
+          "incorrect_fn": 6
+        }
+      },
+      "densevoice22_b22_dog_plus": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_dog_plus",
+          "score"
+        ],
+        "flip": [
+          27,
+          261,
+          380,
+          490,
+          654,
+          655,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1335,
+          1419,
+          1549,
+          1603,
+          1827,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 8,
+          "incorrect_fp": 6,
+          "incorrect_fn": 7
+        }
+      },
+      "densevoice22_b22_dual": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_dual",
+          "score"
+        ],
+        "flip": [
+          448,
+          490,
+          848,
+          912,
+          1012,
+          1144,
+          1157,
+          1419,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "densevoice22_b22_dual_plus": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_dual_plus",
+          "score"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          1012,
+          1144,
+          1157,
+          1336,
+          1419,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "densevoice22_b22_raw": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_raw",
+          "score"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_b22_raw_plus": {
+        "source": [
+          "densevoice22",
+          "results",
+          "b22_raw_plus",
+          "score"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "densevoice22_combined": {
+        "source": [
+          "densevoice22",
+          "results",
+          "combined",
+          "score"
+        ],
+        "flip": [
+          261,
+          380,
+          490,
+          654,
+          655,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1854
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 8,
+          "incorrect_fp": 7,
+          "incorrect_fn": 6
+        }
+      },
+      "densevoice22_stack": {
+        "source": [
+          "densevoice22",
+          "results",
+          "stack",
+          "score"
+        ],
+        "flip": [
+          380,
+          490,
+          655,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1827,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 8,
+          "incorrect_fp": 7,
+          "incorrect_fn": 7
+        }
+      },
+      "denseplain22_file": {
+        "source": [
+          "denseplain22",
+          "results",
+          "file",
+          "score"
+        ],
+        "flip": [
+          912,
+          1144
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "denseplain22_timing": {
+        "source": [
+          "denseplain22",
+          "results",
+          "timing",
+          "score"
+        ],
+        "flip": [
+          448,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "denseplain22_both": {
+        "source": [
+          "denseplain22",
+          "results",
+          "both",
+          "score"
+        ],
+        "flip": [
+          261,
+          342,
+          372,
+          448,
+          912,
+          1144
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 2,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "denseplain22_tap2": {
+        "source": [
+          "denseplain22",
+          "results",
+          "tap2",
+          "score"
+        ],
+        "flip": [
+          261,
+          342,
+          372,
+          448,
+          912,
+          1144,
+          1335,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 2,
+          "incorrect_fp": 4,
+          "incorrect_fn": 0
+        }
+      },
+      "denseplain22_b22_pair": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_pair",
+          "score"
+        ],
+        "flip": [
+          261,
+          490,
+          690,
+          848,
+          912,
+          914,
+          1144,
+          1157,
+          1214,
+          1419,
+          1509,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 2,
+          "incorrect_fp": 5,
+          "incorrect_fn": 3
+        }
+      },
+      "denseplain22_b22_pair_plus": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_pair_plus",
+          "score"
+        ],
+        "flip": [
+          261,
+          284,
+          285,
+          286,
+          490,
+          690,
+          738,
+          848,
+          912,
+          913,
+          914,
+          1144,
+          1157,
+          1214,
+          1419,
+          1509,
+          1549,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 4,
+          "incorrect_fp": 5,
+          "incorrect_fn": 4
+        }
+      },
+      "denseplain22_b22_dog": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_dog",
+          "score"
+        ],
+        "flip": [
+          380,
+          490,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 6,
+          "incorrect_fn": 7
+        }
+      },
+      "denseplain22_b22_dog_plus": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_dog_plus",
+          "score"
+        ],
+        "flip": [
+          261,
+          380,
+          490,
+          654,
+          655,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1335,
+          1419,
+          1549,
+          1603,
+          1827,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 8,
+          "incorrect_fp": 6,
+          "incorrect_fn": 7
+        }
+      },
+      "denseplain22_b22_dual": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_dual",
+          "score"
+        ],
+        "flip": [
+          848,
+          912,
+          1419
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "denseplain22_b22_dual_plus": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_dual_plus",
+          "score"
+        ],
+        "flip": [
+          176,
+          848,
+          892,
+          912,
+          1419
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 4
+        }
+      },
+      "denseplain22_b22_raw": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_raw",
+          "score"
+        ],
+        "flip": [
+          1143
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "denseplain22_b22_raw_plus": {
+        "source": [
+          "denseplain22",
+          "results",
+          "b22_raw_plus",
+          "score"
+        ],
+        "flip": [
+          912,
+          1051,
+          1143,
+          1552,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 1,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "denseplain22_combined": {
+        "source": [
+          "denseplain22",
+          "results",
+          "combined",
+          "score"
+        ],
+        "flip": [
+          261,
+          380,
+          490,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 7,
+          "incorrect_fn": 7
+        }
+      },
+      "denseplain22_stack": {
+        "source": [
+          "denseplain22",
+          "results",
+          "stack",
+          "score"
+        ],
+        "flip": [
+          380,
+          490,
+          678,
+          690,
+          693,
+          848,
+          892,
+          912,
+          913,
+          914,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1218,
+          1276,
+          1334,
+          1335,
+          1419,
+          1509,
+          1549,
+          1603,
+          1827,
+          1854,
+          1855
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 7,
+          "incorrect_fn": 7
+        }
+      }
+    }
+  }
+}

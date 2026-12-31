@@ -1,0 +1,26 @@
+{
+  "64": {
+    "queries": 212,
+    "spectral": 104,
+    "dense": 104,
+    "either": 104
+  },
+  "128": {
+    "queries": 212,
+    "spectral": 104,
+    "dense": 104,
+    "either": 104
+  },
+  "192": {
+    "queries": 212,
+    "spectral": 104,
+    "dense": 104,
+    "either": 104
+  },
+  "256": {
+    "queries": 212,
+    "spectral": 104,
+    "dense": 104,
+    "either": 104
+  }
+}

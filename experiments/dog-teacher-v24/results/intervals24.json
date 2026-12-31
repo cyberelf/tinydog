@@ -1,0 +1,188 @@
+[
+  {
+    "part": "valid",
+    "left": "dosevoice24_ref_single",
+    "right": "dosevoice24_light_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 15,
+    "differences": {
+      "precision": {
+        "point": 0.003369939086489415,
+        "percentile95": [
+          -0.004566546472210231,
+          0.011437971439217761
+        ]
+      },
+      "recall": {
+        "point": 0.004405286343612369,
+        "percentile95": [
+          -0.0053334044823905745,
+          0.017392337903948105
+        ]
+      },
+      "f1": {
+        "point": 0.003885077031699713,
+        "percentile95": [
+          -0.002161996763904875,
+          0.010571641796007869
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "dosevoice24_ref_single",
+    "right": "dosevoice24_half_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 14,
+    "differences": {
+      "precision": {
+        "point": -0.0029399371791926088,
+        "percentile95": [
+          -0.014207540163630327,
+          0.004658180458115951
+        ]
+      },
+      "recall": {
+        "point": 0.0011013215859031478,
+        "percentile95": [
+          -0.013104183932551033,
+          0.01822608153604704
+        ]
+      },
+      "f1": {
+        "point": -0.0009326200115674643,
+        "percentile95": [
+          -0.010753861221900562,
+          0.008968828397822176
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "treesvoice24_19_review_single",
+    "right": "treesvoice24_24_cbplay_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 14,
+    "differences": {
+      "precision": {
+        "point": -0.001349900438837759,
+        "percentile95": [
+          -0.012441695903746497,
+          0.007450377642928086
+        ]
+      },
+      "recall": {
+        "point": -0.004405286343612369,
+        "percentile95": [
+          -0.01985819745476241,
+          0.005733999771957871
+        ]
+      },
+      "f1": {
+        "point": -0.002870058638267059,
+        "percentile95": [
+          -0.014374436188899081,
+          0.004319667487764855
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "dosehome24_ref_single",
+    "right": "dosehome24_light_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 24,
+    "differences": {
+      "precision": {
+        "point": -0.009223178068017313,
+        "percentile95": [
+          -0.023583851355228884,
+          0.0037379512054328116
+        ]
+      },
+      "recall": {
+        "point": -0.008225616921269108,
+        "percentile95": [
+          -0.02486942011364486,
+          0.010067643051194482
+        ]
+      },
+      "f1": {
+        "point": -0.008725281814197072,
+        "percentile95": [
+          -0.019924744929366515,
+          0.003304394684007922
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "dosehome24_ref_single",
+    "right": "dosehome24_half_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 36,
+    "differences": {
+      "precision": {
+        "point": -0.015084842780795804,
+        "percentile95": [
+          -0.03545596365219916,
+          0.001973602875794189
+        ]
+      },
+      "recall": {
+        "point": -0.014101057579318454,
+        "percentile95": [
+          -0.04121503716986231,
+          0.015099001608147915
+        ]
+      },
+      "f1": {
+        "point": -0.014593826415135958,
+        "percentile95": [
+          -0.03255462291458615,
+          0.003815147904964788
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "treeshome24_19_review_single",
+    "right": "treeshome24_24_cbplay_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 26,
+    "differences": {
+      "precision": {
+        "point": -0.009052329926026448,
+        "percentile95": [
+          -0.026136195919299512,
+          0.004211329718832113
+        ]
+      },
+      "recall": {
+        "point": -0.007050528789659172,
+        "percentile95": [
+          -0.021649519411855007,
+          0.008671385081799142
+        ]
+      },
+      "f1": {
+        "point": -0.008054973058358006,
+        "percentile95": [
+          -0.01981340731262646,
+          0.0030818505192027885
+        ]
+      }
+    }
+  }
+]

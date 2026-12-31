@@ -1,0 +1,29 @@
+{
+  "cfg": {
+    "input": "grid",
+    "target": "vocal",
+    "key": "w23_grid_vocal"
+  },
+  "models": [
+    "w23_grid_vocal_2311.txt",
+    "w23_grid_vocal_2333.txt"
+  ],
+  "training": {
+    "n": 14933,
+    "pos": 1188
+  },
+  "metrics": {
+    "score": 0.7546705745380548,
+    "cut": -2.4,
+    "dev": {
+      "tp": 644,
+      "fp": 206,
+      "fn": 207,
+      "precision": 0.7576470588235295,
+      "recall": 0.7567567567567568,
+      "f1": 0.757201646090535,
+      "achieved": false
+    },
+    "ap": 0.7986442644379049
+  }
+}

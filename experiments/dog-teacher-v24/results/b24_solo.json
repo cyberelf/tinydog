@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "key": "b24_solo",
+    "vocal": true,
+    "parts": [],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 1.0,
+    "tree": "lgb"
+  },
+  "models": [
+    "b24_solo_1901.txt",
+    "b24_solo_1907.txt",
+    "b24_solo_1913.txt"
+  ],
+  "rows": 21888,
+  "positive": 6288,
+  "metrics": {
+    "score": 0.8240249772752617,
+    "cut": 3.875,
+    "dev": {
+      "tp": 751,
+      "fp": 155,
+      "fn": 157,
+      "precision": 0.8289183222958058,
+      "recall": 0.8270925110132159,
+      "f1": 0.8280044101433297,
+      "achieved": false
+    },
+    "ap": 0.9168449177652
+  }
+}

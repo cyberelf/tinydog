@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w24_half",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0.5,
+    "tree": "lgb"
+  },
+  "models": [
+    "w24_half_1901.txt",
+    "w24_half_1907.txt",
+    "w24_half_1913.txt"
+  ],
+  "rows": 103605,
+  "positive": 24829,
+  "metrics": {
+    "score": 0.8535735477525718,
+    "cut": 0.525,
+    "dev": {
+      "tp": 736,
+      "fp": 124,
+      "fn": 115,
+      "precision": 0.8558139534883721,
+      "recall": 0.8648648648648649,
+      "f1": 0.8603156049094097,
+      "achieved": false
+    },
+    "ap": 0.9219643771167505
+  }
+}

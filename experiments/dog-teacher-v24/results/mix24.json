@@ -1,0 +1,20 @@
+{
+  "files": 1152,
+  "eligible": 1835,
+  "insertions": 1835,
+  "dogs": 94,
+  "videos": 1440,
+  "background_count": 1102,
+  "background_use": {
+    "animal": 180,
+    "extra": 799,
+    "room": 173
+  },
+  "events": 2920,
+  "windows": 21888,
+  "positive": 6288,
+  "snr": [
+    -6,
+    19
+  ]
+}

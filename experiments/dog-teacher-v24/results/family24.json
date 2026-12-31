@@ -1,0 +1,15 @@
+{
+  "archive": 55369,
+  "compared": 52619,
+  "short": 2750,
+  "matches": {
+    "test": 210,
+    "valid": 7
+  },
+  "linked_sequences": 212,
+  "linked_dogs": 13,
+  "known": 5,
+  "rediscovered": 5,
+  "kept_dogs": 103,
+  "kept": 4083
+}

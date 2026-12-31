@@ -1,0 +1,29 @@
+{
+  "cfg": {
+    "input": "added",
+    "target": "broad",
+    "key": "w23_added_broad"
+  },
+  "models": [
+    "w23_added_broad_2311.txt",
+    "w23_added_broad_2333.txt"
+  ],
+  "training": {
+    "n": 14933,
+    "pos": 9645
+  },
+  "metrics": {
+    "score": 0.7974711551983671,
+    "cut": -0.075,
+    "dev": {
+      "tp": 678,
+      "fp": 156,
+      "fn": 173,
+      "precision": 0.8129496402877698,
+      "recall": 0.7967097532314924,
+      "f1": 0.8047477744807122,
+      "achieved": false
+    },
+    "ap": 0.8438274204632703
+  }
+}

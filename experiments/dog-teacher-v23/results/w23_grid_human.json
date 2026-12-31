@@ -1,0 +1,29 @@
+{
+  "cfg": {
+    "input": "grid",
+    "target": "human",
+    "key": "w23_grid_human"
+  },
+  "models": [
+    "w23_grid_human_2311.txt",
+    "w23_grid_human_2333.txt"
+  ],
+  "training": {
+    "n": 14933,
+    "pos": 2661
+  },
+  "metrics": {
+    "score": 0.12023417275299017,
+    "cut": -2.125,
+    "dev": {
+      "tp": 682,
+      "fp": 6314,
+      "fn": 169,
+      "precision": 0.09748427672955975,
+      "recall": 0.8014101057579318,
+      "f1": 0.17382439148719256,
+      "achieved": false
+    },
+    "ap": 0.0822678467668069
+  }
+}

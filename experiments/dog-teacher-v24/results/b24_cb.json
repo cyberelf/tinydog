@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b24_cb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0.2,
+    "tree": "cat"
+  },
+  "models": [
+    "b24_cb_1901.cbm",
+    "b24_cb_1907.cbm",
+    "b24_cb_1913.cbm"
+  ],
+  "rows": 35067,
+  "positive": 13076,
+  "metrics": {
+    "score": 0.9215936569044068,
+    "cut": -0.275,
+    "dev": {
+      "tp": 841,
+      "fp": 72,
+      "fn": 67,
+      "precision": 0.9211391018619934,
+      "recall": 0.9262114537444934,
+      "f1": 0.9236683141131247,
+      "achieved": false
+    },
+    "ap": 0.9789353729662255
+  }
+}

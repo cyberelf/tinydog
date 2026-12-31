@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w24_ref",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0,
+    "tree": "lgb"
+  },
+  "models": [
+    "w24_ref_1901.txt",
+    "w24_ref_1907.txt",
+    "w24_ref_1913.txt"
+  ],
+  "rows": 81717,
+  "positive": 18541,
+  "metrics": {
+    "score": 0.8624652451759645,
+    "cut": 0.2,
+    "dev": {
+      "tp": 738,
+      "fp": 118,
+      "fn": 113,
+      "precision": 0.8621495327102804,
+      "recall": 0.8672150411280846,
+      "f1": 0.8646748681898067,
+      "achieved": false
+    },
+    "ap": 0.931943959321916
+  }
+}

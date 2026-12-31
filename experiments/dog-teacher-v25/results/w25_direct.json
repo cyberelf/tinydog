@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w25_direct",
+    "kind": "direct",
+    "parts": [
+      "room"
+    ],
+    "check": "cal",
+    "epochs": 22,
+    "seeds": [
+      2503,
+      2507,
+      2521
+    ],
+    "budget": 6200
+  },
+  "metrics": {
+    "w25_direct": {
+      "score": 0.8302693107653131,
+      "cut": 0.7,
+      "dev": {
+        "tp": 714,
+        "fp": 149,
+        "fn": 137,
+        "precision": 0.8273464658169177,
+        "recall": 0.8390129259694477,
+        "f1": 0.8331388564760793,
+        "achieved": false
+      },
+      "ap": 0.8620768901410246
+    }
+  },
+  "params": 239838,
+  "files": 866
+}

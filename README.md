@@ -13,6 +13,12 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## V22 至 V25 把喘气、人声干扰和边界误差分开检查
+
+[犬声预训练](experiments/dog-teacher-v22/)给犬声开发集多找回 1 窗，也多误报 1 窗。[玩耍录音](experiments/dog-teacher-v23/)显示模型容易把说话和喘气混淆。[加入 94 只狗的声音](experiments/dog-teacher-v24/)后，家庭组合模型少误报 1 窗，漏报数没变。[按 100 毫秒推算发声边界](experiments/dog-teacher-v25/)也未减少短重叠漏报。
+
+以上均为离线开发实验，逐窗目标仍是精确率和召回率同时达到 95%。保留原始时间标签和全部开发分折，历史测试结果仍见 V12。
+
 ## V19 至 V21 加入真实玩耍录音，比较不同的时间窗口
 
 [V19 家庭逐窗检测](experiments/dog-teacher-v19/)用人犬互动录音补充训练，开发集精确率 86.99%，召回率 87.19%。[V20 犬声检测](experiments/dog-teacher-v20/)加入整段相似度，复查邻近边界后，开发集精确率 94.07%，召回率 94.38%。[V21](experiments/dog-teacher-v21/)先判半秒再合并，没有同时降低两类错误。

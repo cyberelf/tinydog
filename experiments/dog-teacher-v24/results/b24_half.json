@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b24_half",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0.5,
+    "tree": "lgb"
+  },
+  "models": [
+    "b24_half_1901.txt",
+    "b24_half_1907.txt",
+    "b24_half_1913.txt"
+  ],
+  "rows": 35067,
+  "positive": 13076,
+  "metrics": {
+    "score": 0.9237711502582254,
+    "cut": -0.2,
+    "dev": {
+      "tp": 846,
+      "fp": 71,
+      "fn": 62,
+      "precision": 0.9225736095965104,
+      "recall": 0.9317180616740088,
+      "f1": 0.9271232876712329,
+      "achieved": false
+    },
+    "ap": 0.9796414750921446
+  }
+}

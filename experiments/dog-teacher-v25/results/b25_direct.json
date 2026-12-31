@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "b25_direct",
+    "kind": "direct",
+    "parts": [
+      "strong"
+    ],
+    "check": "valid",
+    "epochs": 22,
+    "seeds": [
+      2503,
+      2507,
+      2521
+    ],
+    "budget": 6200
+  },
+  "metrics": {
+    "b25_direct": {
+      "score": 0.9152908199247036,
+      "cut": 0.025,
+      "dev": {
+        "tp": 836,
+        "fp": 79,
+        "fn": 72,
+        "precision": 0.9136612021857924,
+        "recall": 0.920704845814978,
+        "f1": 0.9171695008228196,
+        "achieved": false
+      },
+      "ap": 0.973028685587987
+    }
+  },
+  "params": 239838,
+  "files": 1268
+}

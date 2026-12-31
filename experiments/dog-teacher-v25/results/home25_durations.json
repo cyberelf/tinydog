@@ -1,0 +1,302 @@
+{
+  "baseline_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 63
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "direct_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 65
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "direct_single": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 79
+      },
+      "long": {
+        "total": 610,
+        "errors": 61
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 6
+      },
+      "near": {
+        "total": 147,
+        "errors": 37
+      },
+      "far": {
+        "total": 444,
+        "errors": 105
+      }
+    },
+    "whole_miss": 33
+  },
+  "crf_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 66
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "crf_single": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 74
+      },
+      "long": {
+        "total": 610,
+        "errors": 69
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 20
+      },
+      "near": {
+        "total": 147,
+        "errors": 35
+      },
+      "far": {
+        "total": 444,
+        "errors": 97
+      }
+    },
+    "whole_miss": 31
+  },
+  "hazard_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 65
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "hazard_single": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 78
+      },
+      "long": {
+        "total": 610,
+        "errors": 67
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 16
+      },
+      "near": {
+        "total": 147,
+        "errors": 38
+      },
+      "far": {
+        "total": 444,
+        "errors": 105
+      }
+    },
+    "whole_miss": 22
+  },
+  "crf_mix_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 65
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "crf_mix_single": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 77
+      },
+      "long": {
+        "total": 610,
+        "errors": 60
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 11
+      },
+      "near": {
+        "total": 147,
+        "errors": 36
+      },
+      "far": {
+        "total": 444,
+        "errors": 99
+      }
+    },
+    "whole_miss": 31
+  },
+  "hazard_mix_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 65
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  },
+  "hazard_mix_single": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 78
+      },
+      "long": {
+        "total": 610,
+        "errors": 63
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 13
+      },
+      "near": {
+        "total": 147,
+        "errors": 40
+      },
+      "far": {
+        "total": 444,
+        "errors": 104
+      }
+    },
+    "whole_miss": 22
+  },
+  "boundaries_oof": {
+    "breakdown": {
+      "short": {
+        "total": 241,
+        "errors": 66
+      },
+      "long": {
+        "total": 610,
+        "errors": 48
+      },
+      "empty": {
+        "total": 9651,
+        "errors": 8
+      },
+      "near": {
+        "total": 147,
+        "errors": 32
+      },
+      "far": {
+        "total": 444,
+        "errors": 74
+      }
+    },
+    "whole_miss": 45
+  }
+}

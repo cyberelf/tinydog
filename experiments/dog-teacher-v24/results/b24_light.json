@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b24_light",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0.12,
+    "tree": "lgb"
+  },
+  "models": [
+    "b24_light_1901.txt",
+    "b24_light_1907.txt",
+    "b24_light_1913.txt"
+  ],
+  "rows": 35067,
+  "positive": 13076,
+  "metrics": {
+    "score": 0.9278956559435695,
+    "cut": -0.275,
+    "dev": {
+      "tp": 849,
+      "fp": 66,
+      "fn": 59,
+      "precision": 0.9278688524590164,
+      "recall": 0.9350220264317181,
+      "f1": 0.9314317059791553,
+      "achieved": false
+    },
+    "ap": 0.9801582630391743
+  }
+}

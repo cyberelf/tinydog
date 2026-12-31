@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b24_ref",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0,
+    "tree": "lgb"
+  },
+  "models": [
+    "b24_ref_1901.txt",
+    "b24_ref_1907.txt",
+    "b24_ref_1913.txt"
+  ],
+  "rows": 13179,
+  "positive": 6788,
+  "metrics": {
+    "score": 0.9240206757010055,
+    "cut": -0.375,
+    "dev": {
+      "tp": 842,
+      "fp": 69,
+      "fn": 66,
+      "precision": 0.9242590559824369,
+      "recall": 0.9273127753303965,
+      "f1": 0.925783397471138,
+      "achieved": false
+    },
+    "ap": 0.9793156184850978
+  }
+}

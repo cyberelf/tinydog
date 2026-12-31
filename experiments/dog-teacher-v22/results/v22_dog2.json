@@ -1,0 +1,26 @@
+{
+  "cfg": {
+    "key": "v22_dog2",
+    "target": "dog",
+    "parts": [
+      "strong"
+    ],
+    "layer": 2
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.7989929278825123,
+      "cut": 0.025,
+      "dev": {
+        "tp": 92,
+        "fp": 23,
+        "fn": 23,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "achieved": false
+      },
+      "ap": 0.8966354939441771
+    }
+  }
+}

@@ -66,3 +66,17 @@ done
 ```
 
 训练与对照说明见 [V19 玩耍录音](../experiments/dog-teacher-v19/)、[V20 录音相似度](../experiments/dog-teacher-v20/)和 [V21 半秒合并](../experiments/dog-teacher-v21/)。
+
+## V22 至 V25 的逐窗复核
+
+在仓库根目录执行以下命令，复算同一折上的计数。V23 第二个脚本分别汇总每只狗和每一折的计数，核对能否还原相同的总数。
+
+```sh
+for v in 22 23 24 25
+do
+    python3 experiments/dog-teacher-v16/paired16.py "experiments/dog-teacher-v$v"
+done
+python3 experiments/dog-teacher-v23/replay23.py
+```
+
+训练依赖和完整运行顺序见 [V22](../experiments/dog-teacher-v22/)、[V23](../experiments/dog-teacher-v23/)、[V24](../experiments/dog-teacher-v24/)和 [V25](../experiments/dog-teacher-v25/)。匿名判定复核只需标准库。重新训练需另行获取相应数据及模型。
