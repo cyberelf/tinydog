@@ -27,7 +27,7 @@ python3 tools/detect.py mono16.wav --size micro
 
 最后一行对应单独的检测目标。两批数据均已用于多轮研究，结果属于历史复测。家庭集排除 75 段已知上游训练来源重合后，V9 主模式 F1 为 90.74%。听审未改动任何评测标签。
 
-**[V8 / V9 对照与局限](experiments/dog-teacher-v8/) · [62 段录音核查](experiments/dog-teacher-v8/audit/) · [训练命令](experiments/dog-teacher-v8/REPRODUCE.md)**
+**[交互对照图（下载后打开）](experiments/dog-teacher-v8/results/comparison.html) · [V8 / V9 对照与局限](experiments/dog-teacher-v8/) · [62 段录音核查](experiments/dog-teacher-v8/audit/) · [训练命令](experiments/dog-teacher-v8/REPRODUCE.md)**
 
 无需录音或第三方权重即可核对以上分数，执行 `python3 experiments/dog-teacher-v8/replay.py`。
 
