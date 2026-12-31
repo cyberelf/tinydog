@@ -1,0 +1,30 @@
+{
+  "test": {
+    "files": 8,
+    "windows": 205,
+    "max_change": {
+      "general": 0.005315542221069336,
+      "expanded": 0.007691383361816406
+    },
+    "decisions_changed": {
+      "general": 0,
+      "expanded": 0
+    },
+    "audio_seconds": 108.33318750000001,
+    "infer_seconds": 11.528104623779655
+  },
+  "fresh": {
+    "files": 7,
+    "windows": 133,
+    "max_change": {
+      "general": 0.002642989158630371,
+      "expanded": 0.001379251480102539
+    },
+    "decisions_changed": {
+      "general": 0,
+      "expanded": 0
+    },
+    "audio_seconds": 70.0,
+    "infer_seconds": 5.443489208817482
+  }
+}

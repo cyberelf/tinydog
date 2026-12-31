@@ -1,0 +1,36 @@
+{
+  "test": {
+    "files": 8,
+    "windows": 205,
+    "decision_changes": {
+      "general": 0,
+      "expanded": 0,
+      "tuned": 0,
+      "temporal": 0
+    },
+    "max_abs": {
+      "general": 0.006947517395019531,
+      "expanded": 0.007700562477111816,
+      "tuned": 0.007700562477111816,
+      "temporal": 0.007703956514596988
+    },
+    "differences": []
+  },
+  "fresh": {
+    "files": 7,
+    "windows": 133,
+    "decision_changes": {
+      "general": 0,
+      "expanded": 0,
+      "tuned": 0,
+      "temporal": 0
+    },
+    "max_abs": {
+      "general": 0.0021861791610717773,
+      "expanded": 0.007607221603393555,
+      "tuned": 0.007607221603393555,
+      "temporal": 0.007607505824416938
+    },
+    "differences": []
+  }
+}

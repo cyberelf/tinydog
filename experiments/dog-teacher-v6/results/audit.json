@@ -1,0 +1,32 @@
+{
+  "local_video_groups_disjoint": true,
+  "local_channel_groups_disjoint": true,
+  "local_manifest_hashes_disjoint": true,
+  "files": {
+    "train": 1268,
+    "test": 345,
+    "valid": 200,
+    "room": 886,
+    "cal": 591,
+    "fresh": 997,
+    "extra": 1871
+  },
+  "external_id_intersections": {
+    "train": 0,
+    "test": 0,
+    "valid": 0,
+    "room": 803,
+    "cal": 560,
+    "fresh": 57,
+    "extra": 1772
+  },
+  "external_same_start": {
+    "train": 0,
+    "test": 0,
+    "valid": 0,
+    "room": 803,
+    "cal": 560,
+    "fresh": 57,
+    "extra": 1772
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "test": {
+    "files": 8,
+    "windows": 205,
+    "decision_changes": {
+      "general": 0,
+      "expanded": 0,
+      "tuned": 0,
+      "temporal": 1
+    },
+    "max_abs": {
+      "general": 0.005315542221069336,
+      "expanded": 0.007691383361816406,
+      "tuned": 0.007691383361816406,
+      "temporal": 0.007701702862977999
+    },
+    "differences": [
+      {
+        "path": "test_audios/UC-j8K0YhWSbm1r88UPD3i9A+868XKz2R35o+00005_shiba_inu.wav",
+        "start_s": 0.0,
+        "mode": "temporal",
+        "archived": -0.059300871058382804,
+        "recomputed": -0.06233577029315451,
+        "cut": -0.06
+      }
+    ]
+  },
+  "fresh": {
+    "files": 7,
+    "windows": 133,
+    "decision_changes": {
+      "general": 0,
+      "expanded": 0,
+      "tuned": 0,
+      "temporal": 0
+    },
+    "max_abs": {
+      "general": 0.002642989158630371,
+      "expanded": 0.001379251480102539,
+      "tuned": 0.001379251480102539,
+      "temporal": 0.0013839721307158381
+    },
+    "differences": []
+  }
+}

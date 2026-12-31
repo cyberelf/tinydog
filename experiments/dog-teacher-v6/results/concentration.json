@@ -1,0 +1,16 @@
+{
+  "fresh": {
+    "files_positive": 136,
+    "files_without_hit": 15,
+    "fn_without_hit": 185,
+    "fn_top10_files": 167,
+    "fp_top10_files": 102
+  },
+  "test": {
+    "files_positive": 227,
+    "files_without_hit": 13,
+    "fn_without_hit": 46,
+    "fn_top10_files": 54,
+    "fp_top10_files": 84
+  }
+}
