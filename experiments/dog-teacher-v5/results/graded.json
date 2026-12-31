@@ -1,0 +1,15 @@
+{
+  "graded_utc": "2026-12-31T01:52:26.825302+00:00",
+  "hashes": {
+    "predictions.json": "182fdbbe7617558e95366de6391adcefaa55d1277097539b9545676f32fe0d38",
+    "metrics.json": "965c3e8b40584c4ef5e713cc02e997fe3fc6915117c2d78ead4f6800eafc5984",
+    "search.json": "8bbf8341422d5b58cbb6a91093dfe213d85fdcb043f1725d715a1a0628b880dc",
+    "audit.json": "2f3fb7cb50c4e8113441f5c853fc0a2a6af6f5b3fce521aa40496107e259ff21",
+    "valid_truth.npz": "793c9c8f9b4d5f5a5cf25c0d6cb1e5be1af74567f8436b3233e8f14fdd532c8c",
+    "test_truth.npz": "1321dedb8b07c4464fbdcf3910d2dbf7bea8109c24e4cc5318897a8139fde93c",
+    "fresh_truth.npz": "75ac8847927e3173ce71403a295c74b4fb69f74bbfe6acbd2a72f6ff00729ed8",
+    "valid_windows.csv": "dc50db1052727503021dbc0a36ee8d2c28b1c064999b92d6ab2fb5f6d0e91820",
+    "test_windows.csv": "d10aacef658ed4770fae09fe5c96572c82b9f4e98d5eec73cb4ed09c2e6c2182",
+    "fresh_windows.csv": "30d738ded8703c3ebb6a556a2aa40a56abb85506fd2345704294354ab3bc406d"
+  }
+}

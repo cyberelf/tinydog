@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TinyDog V5 犬声检测对比</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,CanvasText);--sub:color-mix(in srgb,var(--ink) 70%,transparent);--line:var(--border,color-mix(in srgb,var(--ink) 18%,transparent));--track:color-mix(in srgb,var(--ink) 9%,transparent);--p:var(--chart-1,#147fba);--r:var(--chart-2,#1e9980)}
+*{box-sizing:border-box}body,html{margin:0;padding:0}body{font:14px/1.5 var(--font-sans,system-ui),sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}main{max-width:830px;margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}nav>div{display:flex;gap:4px}
+button,select{font:inherit;color:inherit;font-size:13px;border-radius:7px;background:transparent;border:1px solid var(--line);cursor:pointer;padding:6px 10px}
+button[aria-pressed=true]{background:color-mix(in srgb,var(--p) 11%,transparent);font-weight:650;border-color:var(--p)}button:hover,select:hover{background:var(--track)}
+select{padding:5px 8px}option{background:var(--background,Canvas);color:var(--ink)}
+#meta,.note{font-size:12px;color:var(--sub);line-height:1.65}#meta{margin:10px 0 5px}
+.row{display:grid;grid-template-columns:1.46fr 2.25fr 2.25fr .7fr .95fr;align-items:center;gap:12px;border-bottom:1px solid var(--line);min-height:51px;text-align:right}
+.row>:first-child{text-align:left}.hdr{font-size:12px;color:var(--sub);min-height:32px}.hdr>div:nth-child(2),.hdr>div:nth-child(3){text-align:left}.dot{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:5px}.val{display:grid;grid-template-columns:1fr 49px;align-items:center;gap:6px}.track{position:relative;height:10px;border-radius:2px;background:var(--track)}.track b{display:block;border-radius:2px;height:10px}.track:after{content:"";position:absolute;top:-3px;bottom:-3px;left:95%;border-right:1px dashed var(--ink)}.row strong{font-weight:650}.old{color:var(--sub)}
+.note{margin-top:10px}small{font-size:11px;color:var(--sub)}.last{font-size:13px}.main{display:block;font-size:11px;color:var(--sub);line-height:1.25}
+@media(max-width:575px){.row{grid-template-columns:1.14fr 1.15fr 1.15fr .8fr 1.09fr;gap:6px;font-size:12px;min-height:53px}.hdr{min-height:36px;font-size:11px}.hdr>div:nth-child(2),.hdr>div:nth-child(3){text-align:right}.val{display:flex;gap:4px;flex-direction:column-reverse;align-items:stretch}.last{font-size:11px}.track,.track b{height:6px}.track:after{top:-2px;bottom:-2px}button,select{font-size:12px;padding:5px 7px}nav>div{gap:3px}.dot{width:6px;height:6px;margin-right:3px}.note,#meta{font-size:11px}.row small{display:none}}
+.sp{height:10px}.sub{font-size:12px;color:var(--sub)}.dur{grid-template-columns:1.05fr 1.5fr 1.5fr 1.5fr}.dur.hdr>div:not(:first-child){text-align:left}
+@media(max-width:575px){.dur{grid-template-columns:1.1fr 1fr 1fr 1fr}.dur.hdr>div:not(:first-child){text-align:right}.sub{font-size:10px}.row{font-size:11.5px}.last{font-size:10.8px}}
+</style></head><body><main>
+<nav><div aria-label="数据集"><button data-part="test" aria-pressed="true">犬声测试集</button><button data-part="fresh" aria-pressed="false">家庭录音</button><button data-part="valid" aria-pressed="false">犬声验证集</button></div>
+<select aria-label="选择对照指标" id="op"><option value="overall">模型对比</option><option value="threshold">阈值取舍</option><option value="duration">犬声时长</option><option value="training">训练对照</option></select></nav>
+<div id="meta"></div>
+<div id="rows" aria-live="polite"></div>
+<div class="note" id="note"></div>
+</main><script>
+const data={"valid":[200,41,1903,908,{"v4_standard":["93.07","93.17","93.12",63,62,"76.47","87.43","99.00"],"v4_fusion":["93.75","94.16","93.96",57,53,"78.43","89.66","99.00"],"joint":["92.30","92.40","92.35",70,69,"74.51","86.03","98.80"],"plain":["92.19","92.29","92.24",71,70,"68.63","86.87","98.60"],"fixed":["92.29","92.29","92.29",70,70,"66.67","87.43","98.40"],"tune":["92.62","92.62","92.62",67,67,"68.63","87.99","98.40"],"clean":["92.21","92.62","92.42",71,67,"72.55","86.31","99.20"],"home":["91.54","91.74","91.64",77,75,"66.67","86.59","98.00"],"primary":["92.74","92.84","92.79",66,65,"70.59","88.55","98.20"],"precision95":["95.09","89.54","92.23",42,95,"62.75","83.24","96.79"],"recall95":["88.89","95.15","91.91",108,44,"78.43","92.18","99.00"]}],"test":[345,84,3494,1805,{"v4_standard":["92.25","91.69","91.97",139,150,"61.72","89.32","97.26"],"v4_fusion":["89.95","93.68","91.78",189,114,"70.31","91.49","98.27"],"joint":["91.36","92.52","91.94",158,135,"65.62","91.05","97.05"],"plain":["91.82","91.47","91.65",147,154,"60.16","88.60","97.56"],"fixed":["90.96","91.47","91.22",164,154,"58.59","89.90","96.85"],"tune":["90.91","91.41","91.16",165,155,"60.16","89.47","96.85"],"clean":["90.95","92.96","91.95",167,127,"67.97","90.19","98.17"],"home":["91.05","91.86","91.45",163,147,"57.03","90.62","97.26"],"primary":["90.61","91.91","91.25",172,146,"60.16","90.62","96.95"],"precision95":["93.71","87.48","90.49",106,226,"48.44","84.85","94.41"],"recall95":["86.38","94.52","90.26",269,99,"68.75","93.22","98.78"]}],"fresh":[997,997,18724,1851,{"v4_standard":["87.50","76.39","81.57",202,437,"51.67","80.26","76.15"],"v4_fusion":["88.03","75.47","81.27",190,454,"45.00","77.25","76.23"],"joint":["41.51","82.55","55.24",2153,323,"70.00","87.12","81.51"],"plain":["87.09","72.88","79.35",200,502,"53.33","74.89","73.06"],"fixed":["85.80","76.39","80.82",234,437,"50.00","79.61","76.45"],"tune":["85.41","78.12","81.60",247,405,"55.00","81.97","77.81"],"clean":["50.74","83.31","63.07",1497,309,"70.00","87.34","82.49"],"home":["74.74","80.71","77.61",505,357,"68.33","84.33","80.00"],"primary":["83.00","80.44","81.70",305,362,"61.67","83.69","80.15"],"precision95":["88.53","73.80","80.49",177,485,"46.67","76.61","74.04"],"recall95":["74.66","84.22","79.16",529,292,"78.33","88.63","82.94"]}]};
+const list={overall:[["v4_standard","V4 独立"],["v4_fusion","V4 融合"],["fixed","V5 冻结"],["tune","V5 微调"],["primary","V5 主模型"]],threshold:[["v4_fusion","V4 融合"],["precision95","精确率优先"],["recall95","召回率优先"],["primary","V5 均衡"]],training:[["plain","冻结基础"],["fixed","冻结配对"],["tune","微调配对"],["clean","仅犬声集"],["home","偏重家庭"],["joint","联合频谱"]]};
+const help={overall:'冻结和微调两组使用相同的音频、抽样和训练目标。主模型按验证集选定。',training:'前两行对照配对训练，第二、三行对照编码器微调。联合频谱模型同时使用两套编码器的中间特征和频谱。',threshold:'V5 的三档阈值均由验证集确定。精确率或召回率优先只代表选择目标。',duration:'每列为该时长组的召回率，按窗口内犬声标注的实际覆盖时长分组。'};
+let part="test";
+const op=document.getElementById("op");
+function bar(x,c){return '<div class="val"><div class="track"><b style="width:'+x+'%;background:var(--'+c+')"></b></div><span>'+x+'</span></div>'}
+function draw(){
+const [files,groups,n,pos,all]=data[part], home=part==="fresh", mode=op.value, dur=mode==='duration';
+document.getElementById("meta").textContent=(home?"DCASE 2022":"Barkopedia")+"　"+files+" 段录音 · "+groups+(home?" 个视频":" 个频道")+" · "+n.toLocaleString("en-US")+" 个窗口，含犬声 "+pos.toLocaleString("en-US")+" 个";
+const head=dur?'<div class="row hdr dur"><div>召回率 %</div><div>≤100 ms</div><div>100–500 ms</div><div>＞500 ms</div></div>':'<div class="row hdr"><div>模型</div><div><i class="dot" style="background:var(--p)"></i>精确率 %</div><div><i class="dot" style="background:var(--r)"></i>召回率 %</div><div>F1 %</div><div>误报 / 漏检</div></div>';
+const body=(dur?list.overall:list[mode]).map(([k,name])=>{
+const [p,r,f,fp,fn,a,b,c]=all[k],title=k==='primary'?'<strong>'+name+'</strong>':name;
+if(dur)return '<div class="row dur"><div>'+title+'</div>'+bar(a,"p")+bar(b,"p")+bar(c,"r")+'</div>';
+return '<div class="row"><div>'+title+'</div>'+bar(p,"p")+bar(r,"r")+'<div>'+f+'</div><div class="last">'+fp+' / '+fn+'</div></div>';
+}).join("");
+document.getElementById("rows").innerHTML=head+body;
+document.getElementById('note').textContent=help[mode]+' 虚线标记 95%，条形从 0% 起算。每 0.5 秒判断一个 1 秒窗口，测试集与家庭录音均为历史复测。';
+}
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>{part=b.dataset.part;document.querySelectorAll("button").forEach(q=>q.setAttribute("aria-pressed",q===b?"true":"false"));draw()});op.onchange=draw;draw();
+</script></body></html>

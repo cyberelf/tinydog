@@ -1,0 +1,214 @@
+{
+  "selection": "a31b852f3750f1494076237c9ebc0f2593e4b32f6d56269dfa0ec281166a17c0",
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.8.0",
+  "recordings": 20,
+  "windows": 463,
+  "max_abs": 0.0010331571102142334,
+  "flips": 0,
+  "audio_s": 245.35262499999996,
+  "cpu_wall_s": 4.219128965400159,
+  "details": [
+    {
+      "part": "valid",
+      "file": "valid_audios/UC2BgCUp6zFMbnZrpwX0ZdEQ+-rVfSfE9pYI+00005_pitbull.wav",
+      "windows": 3,
+      "max_abs": 0.0003535151481628418,
+      "mean_abs": 0.0002459088961283366,
+      "flips": 0,
+      "audio_s": 2.32,
+      "cpu_wall_s": 0.13106379192322493
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCB6hbV10qLmSGHnBnO2zZ2g+WGrqbmkJ3T0+00013_german_shepherd.wav",
+      "windows": 11,
+      "max_abs": 0.0005482733249664307,
+      "mean_abs": 0.00025242296132174403,
+      "flips": 0,
+      "audio_s": 6.48,
+      "cpu_wall_s": 0.12581720855087042
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCMMhK-o0Txrl_a7ta4YvuQQ+DSrD6xAtfQE+00013_shiba_inu.wav",
+      "windows": 4,
+      "max_abs": 0.00031280517578125,
+      "mean_abs": 0.00011277198791503906,
+      "flips": 0,
+      "audio_s": 2.96,
+      "cpu_wall_s": 0.13135004229843616
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCQwug8A0MnUy5sILT1KMEIg+DMgjzwvPY1I+00002_shiba_inu.wav",
+      "windows": 6,
+      "max_abs": 0.0005065202713012695,
+      "mean_abs": 0.00022614002227783203,
+      "flips": 0,
+      "audio_s": 3.92,
+      "cpu_wall_s": 0.12939204182475805
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+SRizfABLdQk+00005_husky.wav",
+      "windows": 6,
+      "max_abs": 0.0008676648139953613,
+      "mean_abs": 0.0003970836599667867,
+      "flips": 0,
+      "audio_s": 3.6,
+      "cpu_wall_s": 0.12721404246985912
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+VDCgclPxuR8+00003_husky.wav",
+      "windows": 93,
+      "max_abs": 0.0007565021514892578,
+      "mean_abs": 0.0001247394629704055,
+      "flips": 0,
+      "audio_s": 47.44,
+      "cpu_wall_s": 0.6675069583579898
+    },
+    {
+      "part": "valid",
+      "file": "valid_audios/UCzJlxqImMwjNCwUD1wxWWSA+a5cw6NyaEfA+00013_shiba_inu.wav",
+      "windows": 8,
+      "max_abs": 0.0007401704788208008,
+      "mean_abs": 0.00031527457758784294,
+      "flips": 0,
+      "audio_s": 4.88,
+      "cpu_wall_s": 0.12983458396047354
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UC-N_7HFKrSsYxCSA_kfdRSA+82-vRaJQKgo+00005_husky.wav",
+      "windows": 6,
+      "max_abs": 0.00039637088775634766,
+      "mean_abs": 0.00016604860623677573,
+      "flips": 0,
+      "audio_s": 3.6,
+      "cpu_wall_s": 0.12908541690558195
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UCD3Q-W7F7CLfhc0wFQ9oLog+EW3pVu8Q-0s+00000_shiba_inu.wav",
+      "windows": 150,
+      "max_abs": 0.0007755756378173828,
+      "mean_abs": 0.00013874451319376626,
+      "flips": 0,
+      "audio_s": 75.8131875,
+      "cpu_wall_s": 1.0970763340592384
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UCDeH8IeKqvzn8x_iZPAuIfA+xypXwV4vZxA+00000_chihuahua.wav",
+      "windows": 29,
+      "max_abs": 0.0006068050861358643,
+      "mean_abs": 0.0001829005777835846,
+      "flips": 0,
+      "audio_s": 15.1394375,
+      "cpu_wall_s": 0.23764145839959383
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UCSntK7DIN9NT2B0P3moqoWw+ODnEpfSc8o0+00002_husky.wav",
+      "windows": 9,
+      "max_abs": 0.0004387497901916504,
+      "mean_abs": 0.00023971332444085015,
+      "flips": 0,
+      "audio_s": 5.2,
+      "cpu_wall_s": 0.1294530425220728
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UC_9EXcw4PlVlaklxx12cDqA+kzXrAA8lGcI+00012_husky.wav",
+      "windows": 6,
+      "max_abs": 0.00018715858459472656,
+      "mean_abs": 0.00010313093662261963,
+      "flips": 0,
+      "audio_s": 3.6,
+      "cpu_wall_s": 0.12697412446141243
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UCs9lMw1O7fF1gp2VRyAOC_Q+3B9SETP4AHg+00001_german_shepherd.wav",
+      "windows": 4,
+      "max_abs": 0.00046509504318237305,
+      "mean_abs": 0.00019354373216629028,
+      "flips": 0,
+      "audio_s": 2.64,
+      "cpu_wall_s": 0.12661574967205524
+    },
+    {
+      "part": "test",
+      "file": "test_audios/UCzpQs-PsFuN3x_EC2OuLhXA+OMX9u0WxqzI+00008_german_shepherd.wav",
+      "windows": 14,
+      "max_abs": 0.0010331571102142334,
+      "mean_abs": 0.00022019765206745693,
+      "flips": 0,
+      "audio_s": 7.76,
+      "cpu_wall_s": 0.1270872913300991
+    },
+    {
+      "part": "fresh",
+      "file": "Y--4gqARaEJE_0.000_10.000.wav",
+      "windows": 19,
+      "max_abs": 0.0006390511989593506,
+      "mean_abs": 0.00022054738120028846,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.13061395846307278
+    },
+    {
+      "part": "fresh",
+      "file": "Y39IZIbmQPzA_40.000_50.000.wav",
+      "windows": 19,
+      "max_abs": 0.00026679039001464844,
+      "mean_abs": 7.667666987368935e-05,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.1260639177635312
+    },
+    {
+      "part": "fresh",
+      "file": "YAE6gWkABu8E_40.000_50.000.wav",
+      "windows": 19,
+      "max_abs": 0.0002646446228027344,
+      "mean_abs": 7.349566409462376e-05,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.12660483457148075
+    },
+    {
+      "part": "fresh",
+      "file": "YMr2kGT6i7e4_20.000_30.000.wav",
+      "windows": 19,
+      "max_abs": 0.0007458329200744629,
+      "mean_abs": 0.0003524218734941985,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.12626775074750185
+    },
+    {
+      "part": "fresh",
+      "file": "Y_HDolAn2_us_60.000_70.000.wav",
+      "windows": 19,
+      "max_abs": 7.18832015991211e-05,
+      "mean_abs": 3.238100754587274e-05,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.16482991725206375
+    },
+    {
+      "part": "fresh",
+      "file": "YzmEIzXrDprw_0.000_10.000.wav",
+      "windows": 19,
+      "max_abs": 0.0002467632293701172,
+      "mean_abs": 8.207873294228001e-05,
+      "flips": 0,
+      "audio_s": 10.0,
+      "cpu_wall_s": 0.12863649986684322
+    }
+  ]
+}

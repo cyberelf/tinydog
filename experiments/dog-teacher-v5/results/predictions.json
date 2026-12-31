@@ -1,0 +1,23 @@
+{
+  "selection": "a31b852f3750f1494076237c9ebc0f2593e4b32f6d56269dfa0ec281166a17c0",
+  "device": "mps",
+  "scores": {
+    "valid": "a210873618a7709bd5c00a876e64ebf14e53f21b560f9284a8e7881c51dc1e2f",
+    "test": "3857e9cc52b22251618a3540b6fec9b7f861403f7cc07aa6acf349c9381b8ebf",
+    "fresh": "3217db47f4434838ed674cefeb6956838a86870693ecfb1d2a6d715095392539"
+  },
+  "reloaded_validation_max_abs": {
+    "atst_plain": 2.384185791015625e-07,
+    "atst_fixed": 5.960464477539063e-08,
+    "atst_tune": 2.384185791015625e-07,
+    "atst_clean": 2.384185791015625e-07,
+    "atst_home": 2.384185791015625e-07,
+    "passt_plain": 2.384185791015625e-07,
+    "passt_fixed": 2.384185791015625e-07,
+    "passt_tune": 2.384185791015625e-07,
+    "passt_clean": 2.384185791015625e-07,
+    "passt_home": 1.1920928955078125e-07,
+    "joint": 1.9073486328125e-06
+  },
+  "sealed_utc": "2026-12-31T01:52:24.432244+00:00"
+}
