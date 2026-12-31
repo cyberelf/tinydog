@@ -1,0 +1,22 @@
+# 运行与复核
+
+## 没有录音和外部权重时
+
+在仓库根目录运行 `python3 tools/check.py`。它用 Python 3.11 标准库编译检查源码、解析 JSON、核对 V6 锁定的 9 份程序和选择文件、从两轮 TP、FP、FN、TN 复算指标。检查还会实际编译四档 H2 并运行固定输入的分数测试。需要一个 C11 编译器，通过环境变量 CC 可指定它。测试采用本机 CPU，无法验证 ESP32 整机的时延和能耗。
+
+## 跑一条自己的录音
+
+```sh
+ffmpeg -i recording.wav -ac 1 -ar 16000 -c:a pcm_s16le mono16.wav
+python3 tools/detect.py mono16.wav --size micro
+python3 tools/detect.py mono16.wav --size eight --home
+```
+
+输入至少 1 秒。已有合适的 PCM WAV 可以省略转换。每个文件独立初始化。每 20 ms 输入 320 个采样点，满一秒首次判定，之后每半秒一次。输出为 CSV。score 是整数分数，达到 threshold 时 dog 为 1。尾部未满半秒不补零。可选 tiny、micro、four、eight。默认采用各档原始阈值，--home 使用已冻结的家庭阈值。分数不能跨档比较，家庭误报很高，建议先回放再考虑告警。板上接入参见 [C 接口和内存](../experiments/dog-heuristic-v2/esp32/)。
+
+## 重训与研究归档的边界
+
+- 每个实验目录自成一套，路径和模块可能同名。单独建环境，按目录中的依赖和说明运行。需要临时目录时先在外部设置 TMPDIR 和 DOG_SCRATCH，选择足够大的可写位置。
+- 公开快照保留训练、搜索、推理、评测源码和当时的结果摘要。历史 README 描述原作者的完整实验包。未上传原音频、第三方预训练文件、神经网络或树模型权重、板端固件二进制、早期人工盲测提交包及部分逐窗缓存。归档时间按整理时记录。
+- 源清单使用公开数据的文件名、分组及校验和。音频和模型需要依各自提供方的授权、可用性和版本获取。公开仓库本身无法一键重建历史完整包。某些旧版启动器从相邻目录复制已冻结权重，缺少这些输入时不要直接执行。V6 还需上一轮编码器、参考模型、本轮模型和原分区文件，详见 [V6 方法](../experiments/dog-teacher-v6/METHOD.md) 和 [重训步骤](../experiments/dog-teacher-v6/reproduce.sh)。
+- 可从 [来源与哈希](../experiments/dog-teacher-v6/results/sources.csv)、[家庭录音分区](../experiments/dog-teacher-v6/results/partitions.csv) 和 [已知重叠](../experiments/dog-teacher-v6/results/known_overlap.json) 核对数据。保留项目内第三方许可说明。公开访问不改变任何第三方许可。
