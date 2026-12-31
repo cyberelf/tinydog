@@ -1,0 +1,38 @@
+{
+  "primary": "confirmed",
+  "selection": "cal for fresh, valid for test. Mean over three adjacent thresholds.",
+  "comparisons": {
+    "fresh": "joint9 and grouped_peaks",
+    "test": "vocal8"
+  },
+  "event_iou": [
+    0.3,
+    0.5
+  ],
+  "window": "Any positive duration of intersection; 1s windows at 0.5s stride",
+  "files": {
+    "frames.py": "e5209944f629a57b6324b22879023f75bf25911f00a20285630d5933a6f944f8",
+    "events.py": "68657e0670e440d91dc86056220da9f1dbaf53bb556a82d810b2e88394dc15d6",
+    "decode_events.py": "67af45b1020a10b9e02892b97ff2cd87cea6829eae3d9efb6ef1abd411b4d37e",
+    "confirm.py": "029ff04e410a82a47321b84107a063534ac2fb8b912644bfc1f8c5fff05dd743",
+    "infer.py": "903d6c267c1cb5eaaa8cd97976dbd10814272d45c74556db0aa53ec341cc2831",
+    "train_events.py": "61f422f8dd2a7ba2cb7bd71cba4969000b7d8c9979ee3827d1162e9b58f8f9f3",
+    "targets.py": "dd173d0f7f396dbf6059378f076cb66ca45725e1d888cde63cdb660aa55806c3",
+    "tune.py": "c81d90c49b7f4d411ce535b88ae73c2f95d237b088ca518bb4fb9c7ea4aae086",
+    "calibrate.py": "976cc2eda7b795a09a6dc0bc070aae63a1157d58f6a7b850be42897b13ef8204",
+    "event_metrics.py": "22807fffa4fd4caabb413676518311a35a55f8b81829a9a3ce2edd610b519f83",
+    "predict.py": "bae9494f02eee777189502d54004aaf5964d2e82c2a6c8f9c849b6aef5a70565",
+    "results/choice_cal.json": "7c649db5fafb72a79ae5098a9e5a4c6391358ca69d37e928c4861f1e3d008fdc",
+    "results/confirm_cal.json": "630a6db815eaeabcdce7f157808b7f5a073a600ffb4c25c0b7486d6dc2703170",
+    "results/choice_valid.json": "5d948eb293c5411e1457d27afaea4bdbe412950b55b299232955668d6905136c",
+    "results/confirm_valid.json": "2aee76722b005814dceb91a78a65c3da33a87e0c983ffa747d003aa3eae2095f"
+  },
+  "heads": {
+    "models/room_101.safetensors": "32c01ed4ce233b1214d386755538e4186362aaba7bbe1978e37a8603fe30d631",
+    "models/room_103.safetensors": "fab169b73c3106e5c443686b61a2a834f3a125a1d08db51b6ce146c670885f2d",
+    "models/room_107.safetensors": "a3e77be8d479d184a37584ef3c1d5813ea7bab4a9c55cff988cb275441f38f1a",
+    "models/strong_101.safetensors": "3bbd207f54f9600e5749f6c43d565a4185a0e6ba6d74cea9f9aba5fd1518560c",
+    "models/strong_103.safetensors": "b5adac553e1ab68d5aa43fd7bee4654bde8339dc9e01e61f5dad6c8ff5600c0e",
+    "models/strong_107.safetensors": "a7fb7334e45a7aa892ba1f7cab7ed668c21bdba86f30dad9279f50ccd28657a6"
+  }
+}

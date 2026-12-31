@@ -78,6 +78,10 @@ def verify_recent():
 
 def main():
     verify_recent()
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v10/replay.py"],
+        check=True,
+    )
     for tree in ("tools", "pilots", "experiments"):
         for path in (ROOT / tree).rglob("*.py"):
             compile(path.read_bytes(), str(path), "exec")

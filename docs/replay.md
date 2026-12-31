@@ -1,5 +1,9 @@
 # 运行与复核
 
+## 完整发声片段
+
+执行 `python3 experiments/dog-teacher-v10/replay.py` 核对 V10 逐录音统计和源码哈希。仓库自检也包含这一步。重新从音频定位发声起止点需要完整模型，见 [V10 运行说明](../experiments/dog-teacher-v10/REPRODUCE.md)。
+
 ## 没有录音和外部权重时
 
 在仓库根目录运行 `python3 tools/check.py`。它用 Python 3.11 标准库编译检查源码、解析 JSON、核对 V6 锁定的 9 份程序和选择文件、从两轮 TP、FP、FN、TN 复算指标。检查还会实际编译四档 H2 并运行固定输入的分数测试。需要一个 C11 编译器，通过环境变量 CC 可指定它。测试采用本机 CPU，无法验证 ESP32 整机的时延和能耗。

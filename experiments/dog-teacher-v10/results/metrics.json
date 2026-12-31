@@ -1,0 +1,1452 @@
+{
+  "fresh": {
+    "acoustic": {
+      "windows": {
+        "tp": 1435,
+        "fp": 346,
+        "fn": 416,
+        "precision": 0.8057271195957327,
+        "recall": 0.7752566180443003,
+        "f1": 0.7901982378854625,
+        "both95": false
+      },
+      "events30": {
+        "tp": 279,
+        "fp": 163,
+        "fn": 223,
+        "precision": 0.6312217194570136,
+        "recall": 0.5557768924302788,
+        "f1": 0.5911016949152542,
+        "both95": false
+      },
+      "events50": {
+        "tp": 206,
+        "fp": 236,
+        "fn": 296,
+        "precision": 0.4660633484162896,
+        "recall": 0.4103585657370518,
+        "f1": 0.4364406779661017,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 119,
+      "files_missed": 17,
+      "negative_files_with_alert": 26,
+      "alerts_in_negative_files": 44,
+      "n_windows": 18724,
+      "fragmented_refs": 29,
+      "joined_predictions": 71
+    },
+    "frame": {
+      "windows": {
+        "tp": 1593,
+        "fp": 267,
+        "fn": 258,
+        "precision": 0.8564516129032258,
+        "recall": 0.8606158833063209,
+        "f1": 0.8585286984640259,
+        "both95": false
+      },
+      "events30": {
+        "tp": 400,
+        "fp": 297,
+        "fn": 102,
+        "precision": 0.5738880918220947,
+        "recall": 0.796812749003984,
+        "f1": 0.6672226855713094,
+        "both95": false
+      },
+      "events50": {
+        "tp": 336,
+        "fp": 361,
+        "fn": 166,
+        "precision": 0.48206599713055953,
+        "recall": 0.6693227091633466,
+        "f1": 0.5604670558798999,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 126,
+      "files_missed": 10,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 70,
+      "n_windows": 18724,
+      "fragmented_refs": 72,
+      "joined_predictions": 16
+    },
+    "joint": {
+      "windows": {
+        "tp": 1571,
+        "fp": 274,
+        "fn": 280,
+        "precision": 0.851490514905149,
+        "recall": 0.848730415991356,
+        "f1": 0.8501082251082251,
+        "both95": false
+      },
+      "events30": {
+        "tp": 378,
+        "fp": 252,
+        "fn": 124,
+        "precision": 0.6,
+        "recall": 0.7529880478087649,
+        "f1": 0.6678445229681979,
+        "both95": false
+      },
+      "events50": {
+        "tp": 311,
+        "fp": 319,
+        "fn": 191,
+        "precision": 0.4936507936507937,
+        "recall": 0.6195219123505976,
+        "f1": 0.549469964664311,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 125,
+      "files_missed": 11,
+      "negative_files_with_alert": 23,
+      "alerts_in_negative_files": 62,
+      "n_windows": 18724,
+      "fragmented_refs": 63,
+      "joined_predictions": 29
+    },
+    "alert": {
+      "windows": {
+        "tp": 1598,
+        "fp": 311,
+        "fn": 253,
+        "precision": 0.8370874803562074,
+        "recall": 0.8633171258779039,
+        "f1": 0.85,
+        "both95": false
+      },
+      "events30": {
+        "tp": 373,
+        "fp": 227,
+        "fn": 129,
+        "precision": 0.6216666666666667,
+        "recall": 0.7430278884462151,
+        "f1": 0.676950998185118,
+        "both95": false
+      },
+      "events50": {
+        "tp": 318,
+        "fp": 282,
+        "fn": 184,
+        "precision": 0.53,
+        "recall": 0.6334661354581673,
+        "f1": 0.5771324863883848,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 128,
+      "files_missed": 8,
+      "negative_files_with_alert": 24,
+      "alerts_in_negative_files": 61,
+      "n_windows": 18724,
+      "fragmented_refs": 50,
+      "joined_predictions": 34
+    },
+    "event": {
+      "windows": {
+        "tp": 1496,
+        "fp": 208,
+        "fn": 355,
+        "precision": 0.8779342723004695,
+        "recall": 0.8082117774176121,
+        "f1": 0.8416315049226442,
+        "both95": false
+      },
+      "events30": {
+        "tp": 375,
+        "fp": 307,
+        "fn": 127,
+        "precision": 0.5498533724340176,
+        "recall": 0.7470119521912351,
+        "f1": 0.6334459459459459,
+        "both95": false
+      },
+      "events50": {
+        "tp": 302,
+        "fp": 380,
+        "fn": 200,
+        "precision": 0.44281524926686217,
+        "recall": 0.601593625498008,
+        "f1": 0.5101351351351351,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 122,
+      "files_missed": 14,
+      "negative_files_with_alert": 19,
+      "alerts_in_negative_files": 68,
+      "n_windows": 18724,
+      "fragmented_refs": 77,
+      "joined_predictions": 13
+    },
+    "sensitive": {
+      "windows": {
+        "tp": 1768,
+        "fp": 595,
+        "fn": 83,
+        "precision": 0.7482014388489209,
+        "recall": 0.9551593733117234,
+        "f1": 0.8391077361177028,
+        "both95": false
+      },
+      "events30": {
+        "tp": 219,
+        "fp": 158,
+        "fn": 283,
+        "precision": 0.5809018567639257,
+        "recall": 0.4362549800796813,
+        "f1": 0.49829351535836175,
+        "both95": false
+      },
+      "events50": {
+        "tp": 154,
+        "fp": 223,
+        "fn": 348,
+        "precision": 0.40848806366047746,
+        "recall": 0.30677290836653387,
+        "f1": 0.3503981797497156,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 132,
+      "files_missed": 4,
+      "negative_files_with_alert": 46,
+      "alerts_in_negative_files": 68,
+      "n_windows": 18724,
+      "fragmented_refs": 3,
+      "joined_predictions": 98
+    },
+    "whole_only": {
+      "windows": {
+        "tp": 1664,
+        "fp": 483,
+        "fn": 187,
+        "precision": 0.7750349324639031,
+        "recall": 0.8989735278227985,
+        "f1": 0.832416208104052,
+        "both95": false
+      },
+      "events30": {
+        "tp": 241,
+        "fp": 188,
+        "fn": 261,
+        "precision": 0.5617715617715617,
+        "recall": 0.4800796812749004,
+        "f1": 0.5177228786251342,
+        "both95": false
+      },
+      "events50": {
+        "tp": 181,
+        "fp": 248,
+        "fn": 321,
+        "precision": 0.4219114219114219,
+        "recall": 0.3605577689243028,
+        "f1": 0.38882921589688507,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 128,
+      "files_missed": 8,
+      "negative_files_with_alert": 38,
+      "alerts_in_negative_files": 61,
+      "n_windows": 18724,
+      "fragmented_refs": 15,
+      "joined_predictions": 85
+    },
+    "confirmed": {
+      "windows": {
+        "tp": 1588,
+        "fp": 265,
+        "fn": 263,
+        "precision": 0.8569886670264436,
+        "recall": 0.857914640734738,
+        "f1": 0.857451403887689,
+        "both95": false
+      },
+      "events30": {
+        "tp": 400,
+        "fp": 294,
+        "fn": 102,
+        "precision": 0.5763688760806917,
+        "recall": 0.796812749003984,
+        "f1": 0.6688963210702341,
+        "both95": false
+      },
+      "events50": {
+        "tp": 336,
+        "fp": 358,
+        "fn": 166,
+        "precision": 0.484149855907781,
+        "recall": 0.6693227091633466,
+        "f1": 0.5618729096989966,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 126,
+      "files_missed": 10,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 69,
+      "n_windows": 18724,
+      "fragmented_refs": 72,
+      "joined_predictions": 16
+    },
+    "localize": {
+      "windows": {
+        "tp": 1515,
+        "fp": 246,
+        "fn": 336,
+        "precision": 0.8603066439522998,
+        "recall": 0.8184764991896273,
+        "f1": 0.8388704318936877,
+        "both95": false
+      },
+      "events30": {
+        "tp": 387,
+        "fp": 254,
+        "fn": 115,
+        "precision": 0.6037441497659907,
+        "recall": 0.7709163346613546,
+        "f1": 0.6771653543307087,
+        "both95": false
+      },
+      "events50": {
+        "tp": 327,
+        "fp": 314,
+        "fn": 175,
+        "precision": 0.5101404056162246,
+        "recall": 0.651394422310757,
+        "f1": 0.5721784776902887,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 123,
+      "files_missed": 13,
+      "negative_files_with_alert": 21,
+      "alerts_in_negative_files": 62,
+      "n_windows": 18724,
+      "fragmented_refs": 59,
+      "joined_predictions": 16
+    },
+    "balanced": {
+      "windows": {
+        "tp": 1606,
+        "fp": 284,
+        "fn": 245,
+        "precision": 0.8497354497354498,
+        "recall": 0.8676391139924365,
+        "f1": 0.8585939588345363,
+        "both95": false
+      },
+      "events30": {
+        "tp": 400,
+        "fp": 379,
+        "fn": 102,
+        "precision": 0.5134788189987163,
+        "recall": 0.796812749003984,
+        "f1": 0.624512099921936,
+        "both95": false
+      },
+      "events50": {
+        "tp": 334,
+        "fp": 445,
+        "fn": 168,
+        "precision": 0.4287548138639281,
+        "recall": 0.6653386454183267,
+        "f1": 0.5214676034348166,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 128,
+      "files_missed": 8,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 84,
+      "n_windows": 18724,
+      "fragmented_refs": 88,
+      "joined_predictions": 13
+    },
+    "valley": {
+      "windows": {
+        "tp": 1630,
+        "fp": 309,
+        "fn": 221,
+        "precision": 0.8406395048994327,
+        "recall": 0.8806050783360346,
+        "f1": 0.8601583113456465,
+        "both95": false
+      },
+      "events30": {
+        "tp": 414,
+        "fp": 325,
+        "fn": 88,
+        "precision": 0.5602165087956699,
+        "recall": 0.8247011952191236,
+        "f1": 0.6672038678485093,
+        "both95": false
+      },
+      "events50": {
+        "tp": 343,
+        "fp": 396,
+        "fn": 159,
+        "precision": 0.46414073071718537,
+        "recall": 0.6832669322709163,
+        "f1": 0.5527800161160354,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 130,
+      "files_missed": 6,
+      "negative_files_with_alert": 25,
+      "alerts_in_negative_files": 66,
+      "n_windows": 18724,
+      "fragmented_refs": 83,
+      "joined_predictions": 10
+    },
+    "joint9": {
+      "windows": {
+        "tp": 1747,
+        "fp": 248,
+        "fn": 104,
+        "precision": 0.8756892230576441,
+        "recall": 0.9438141545110751,
+        "f1": 0.9084763390535622,
+        "both95": false
+      },
+      "events30": {
+        "tp": 103,
+        "fp": 121,
+        "fn": 399,
+        "precision": 0.45982142857142855,
+        "recall": 0.2051792828685259,
+        "f1": 0.2837465564738292,
+        "both95": false
+      },
+      "events50": {
+        "tp": 54,
+        "fp": 170,
+        "fn": 448,
+        "precision": 0.24107142857142858,
+        "recall": 0.10756972111553785,
+        "f1": 0.1487603305785124,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 132,
+      "files_missed": 4,
+      "negative_files_with_alert": 19,
+      "alerts_in_negative_files": 29,
+      "n_windows": 18724,
+      "fragmented_refs": 1,
+      "joined_predictions": 115
+    },
+    "grouped_peaks": {
+      "windows": {
+        "tp": 1625,
+        "fp": 314,
+        "fn": 226,
+        "precision": 0.8380608561113976,
+        "recall": 0.8779038357644516,
+        "f1": 0.8575197889182058,
+        "both95": false
+      },
+      "events30": {
+        "tp": 307,
+        "fp": 196,
+        "fn": 195,
+        "precision": 0.610337972166998,
+        "recall": 0.6115537848605578,
+        "f1": 0.6109452736318408,
+        "both95": false
+      },
+      "events50": {
+        "tp": 226,
+        "fp": 277,
+        "fn": 276,
+        "precision": 0.44930417495029823,
+        "recall": 0.450199203187251,
+        "f1": 0.44975124378109455,
+        "both95": false
+      },
+      "files": 997,
+      "positive_files": 136,
+      "files_with_positive_hit": 127,
+      "files_missed": 9,
+      "negative_files_with_alert": 15,
+      "alerts_in_negative_files": 29,
+      "n_windows": 18724,
+      "fragmented_refs": 44,
+      "joined_predictions": 79
+    }
+  },
+  "no_known_overlap": {
+    "acoustic": {
+      "windows": {
+        "tp": 1404,
+        "fp": 346,
+        "fn": 415,
+        "precision": 0.8022857142857143,
+        "recall": 0.7718526663001649,
+        "f1": 0.7867750070047632,
+        "both95": false
+      },
+      "events30": {
+        "tp": 273,
+        "fp": 163,
+        "fn": 223,
+        "precision": 0.6261467889908257,
+        "recall": 0.5504032258064516,
+        "f1": 0.5858369098712446,
+        "both95": false
+      },
+      "events50": {
+        "tp": 200,
+        "fp": 236,
+        "fn": 296,
+        "precision": 0.45871559633027525,
+        "recall": 0.4032258064516129,
+        "f1": 0.4291845493562232,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 117,
+      "files_missed": 17,
+      "negative_files_with_alert": 26,
+      "alerts_in_negative_files": 44,
+      "n_windows": 17322,
+      "fragmented_refs": 29,
+      "joined_predictions": 71
+    },
+    "frame": {
+      "windows": {
+        "tp": 1561,
+        "fp": 265,
+        "fn": 258,
+        "precision": 0.8548740416210295,
+        "recall": 0.8581638262781748,
+        "f1": 0.8565157750342935,
+        "both95": false
+      },
+      "events30": {
+        "tp": 394,
+        "fp": 296,
+        "fn": 102,
+        "precision": 0.5710144927536231,
+        "recall": 0.7943548387096774,
+        "f1": 0.6644182124789207,
+        "both95": false
+      },
+      "events50": {
+        "tp": 330,
+        "fp": 360,
+        "fn": 166,
+        "precision": 0.4782608695652174,
+        "recall": 0.6653225806451613,
+        "f1": 0.5564924114671164,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 124,
+      "files_missed": 10,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 70,
+      "n_windows": 17322,
+      "fragmented_refs": 72,
+      "joined_predictions": 16
+    },
+    "joint": {
+      "windows": {
+        "tp": 1539,
+        "fp": 272,
+        "fn": 280,
+        "precision": 0.8498067366096079,
+        "recall": 0.8460692688290269,
+        "f1": 0.8479338842975207,
+        "both95": false
+      },
+      "events30": {
+        "tp": 372,
+        "fp": 251,
+        "fn": 124,
+        "precision": 0.5971107544141252,
+        "recall": 0.75,
+        "f1": 0.6648793565683646,
+        "both95": false
+      },
+      "events50": {
+        "tp": 305,
+        "fp": 318,
+        "fn": 191,
+        "precision": 0.4895666131621188,
+        "recall": 0.6149193548387096,
+        "f1": 0.5451295799821269,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 123,
+      "files_missed": 11,
+      "negative_files_with_alert": 23,
+      "alerts_in_negative_files": 62,
+      "n_windows": 17322,
+      "fragmented_refs": 63,
+      "joined_predictions": 29
+    },
+    "alert": {
+      "windows": {
+        "tp": 1566,
+        "fp": 309,
+        "fn": 253,
+        "precision": 0.8352,
+        "recall": 0.8609125893347993,
+        "f1": 0.8478613968597726,
+        "both95": false
+      },
+      "events30": {
+        "tp": 367,
+        "fp": 226,
+        "fn": 129,
+        "precision": 0.6188870151770658,
+        "recall": 0.7399193548387096,
+        "f1": 0.6740128558310376,
+        "both95": false
+      },
+      "events50": {
+        "tp": 312,
+        "fp": 281,
+        "fn": 184,
+        "precision": 0.5261382799325464,
+        "recall": 0.6290322580645161,
+        "f1": 0.5730027548209367,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 126,
+      "files_missed": 8,
+      "negative_files_with_alert": 24,
+      "alerts_in_negative_files": 61,
+      "n_windows": 17322,
+      "fragmented_refs": 50,
+      "joined_predictions": 34
+    },
+    "event": {
+      "windows": {
+        "tp": 1464,
+        "fp": 206,
+        "fn": 355,
+        "precision": 0.8766467065868263,
+        "recall": 0.8048378229796591,
+        "f1": 0.8392089423903697,
+        "both95": false
+      },
+      "events30": {
+        "tp": 369,
+        "fp": 306,
+        "fn": 127,
+        "precision": 0.5466666666666666,
+        "recall": 0.7439516129032258,
+        "f1": 0.6302305721605466,
+        "both95": false
+      },
+      "events50": {
+        "tp": 296,
+        "fp": 379,
+        "fn": 200,
+        "precision": 0.43851851851851853,
+        "recall": 0.5967741935483871,
+        "f1": 0.5055508112724167,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 120,
+      "files_missed": 14,
+      "negative_files_with_alert": 19,
+      "alerts_in_negative_files": 68,
+      "n_windows": 17322,
+      "fragmented_refs": 77,
+      "joined_predictions": 13
+    },
+    "sensitive": {
+      "windows": {
+        "tp": 1736,
+        "fp": 591,
+        "fn": 83,
+        "precision": 0.7460249247958746,
+        "recall": 0.954370533260033,
+        "f1": 0.8374336710082007,
+        "both95": false
+      },
+      "events30": {
+        "tp": 214,
+        "fp": 157,
+        "fn": 282,
+        "precision": 0.5768194070080862,
+        "recall": 0.4314516129032258,
+        "f1": 0.4936562860438293,
+        "both95": false
+      },
+      "events50": {
+        "tp": 150,
+        "fp": 221,
+        "fn": 346,
+        "precision": 0.40431266846361186,
+        "recall": 0.3024193548387097,
+        "f1": 0.3460207612456747,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 130,
+      "files_missed": 4,
+      "negative_files_with_alert": 45,
+      "alerts_in_negative_files": 67,
+      "n_windows": 17322,
+      "fragmented_refs": 3,
+      "joined_predictions": 97
+    },
+    "whole_only": {
+      "windows": {
+        "tp": 1632,
+        "fp": 480,
+        "fn": 187,
+        "precision": 0.7727272727272727,
+        "recall": 0.897196261682243,
+        "f1": 0.8303230730094123,
+        "both95": false
+      },
+      "events30": {
+        "tp": 236,
+        "fp": 188,
+        "fn": 260,
+        "precision": 0.5566037735849056,
+        "recall": 0.47580645161290325,
+        "f1": 0.5130434782608696,
+        "both95": false
+      },
+      "events50": {
+        "tp": 177,
+        "fp": 247,
+        "fn": 319,
+        "precision": 0.41745283018867924,
+        "recall": 0.35685483870967744,
+        "f1": 0.3847826086956522,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 126,
+      "files_missed": 8,
+      "negative_files_with_alert": 38,
+      "alerts_in_negative_files": 61,
+      "n_windows": 17322,
+      "fragmented_refs": 15,
+      "joined_predictions": 84
+    },
+    "confirmed": {
+      "windows": {
+        "tp": 1556,
+        "fp": 263,
+        "fn": 263,
+        "precision": 0.8554150632215503,
+        "recall": 0.8554150632215503,
+        "f1": 0.8554150632215503,
+        "both95": false
+      },
+      "events30": {
+        "tp": 394,
+        "fp": 293,
+        "fn": 102,
+        "precision": 0.5735080058224163,
+        "recall": 0.7943548387096774,
+        "f1": 0.6661031276415892,
+        "both95": false
+      },
+      "events50": {
+        "tp": 330,
+        "fp": 357,
+        "fn": 166,
+        "precision": 0.48034934497816595,
+        "recall": 0.6653225806451613,
+        "f1": 0.5579036348267118,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 124,
+      "files_missed": 10,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 69,
+      "n_windows": 17322,
+      "fragmented_refs": 72,
+      "joined_predictions": 16
+    },
+    "localize": {
+      "windows": {
+        "tp": 1483,
+        "fp": 244,
+        "fn": 336,
+        "precision": 0.8587145338737695,
+        "recall": 0.8152831225948324,
+        "f1": 0.8364354201917654,
+        "both95": false
+      },
+      "events30": {
+        "tp": 381,
+        "fp": 253,
+        "fn": 115,
+        "precision": 0.6009463722397477,
+        "recall": 0.7681451612903226,
+        "f1": 0.6743362831858407,
+        "both95": false
+      },
+      "events50": {
+        "tp": 321,
+        "fp": 313,
+        "fn": 175,
+        "precision": 0.5063091482649842,
+        "recall": 0.6471774193548387,
+        "f1": 0.5681415929203539,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 121,
+      "files_missed": 13,
+      "negative_files_with_alert": 21,
+      "alerts_in_negative_files": 62,
+      "n_windows": 17322,
+      "fragmented_refs": 59,
+      "joined_predictions": 16
+    },
+    "balanced": {
+      "windows": {
+        "tp": 1574,
+        "fp": 282,
+        "fn": 245,
+        "precision": 0.8480603448275862,
+        "recall": 0.8653106102253986,
+        "f1": 0.8565986394557823,
+        "both95": false
+      },
+      "events30": {
+        "tp": 394,
+        "fp": 378,
+        "fn": 102,
+        "precision": 0.5103626943005182,
+        "recall": 0.7943548387096774,
+        "f1": 0.6214511041009464,
+        "both95": false
+      },
+      "events50": {
+        "tp": 328,
+        "fp": 444,
+        "fn": 168,
+        "precision": 0.42487046632124353,
+        "recall": 0.6612903225806451,
+        "f1": 0.5173501577287066,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 126,
+      "files_missed": 8,
+      "negative_files_with_alert": 22,
+      "alerts_in_negative_files": 84,
+      "n_windows": 17322,
+      "fragmented_refs": 88,
+      "joined_predictions": 13
+    },
+    "valley": {
+      "windows": {
+        "tp": 1598,
+        "fp": 308,
+        "fn": 221,
+        "precision": 0.838405036726128,
+        "recall": 0.8785046728971962,
+        "f1": 0.8579865771812081,
+        "both95": false
+      },
+      "events30": {
+        "tp": 408,
+        "fp": 324,
+        "fn": 88,
+        "precision": 0.5573770491803278,
+        "recall": 0.8225806451612904,
+        "f1": 0.6644951140065146,
+        "both95": false
+      },
+      "events50": {
+        "tp": 337,
+        "fp": 395,
+        "fn": 159,
+        "precision": 0.4603825136612022,
+        "recall": 0.6794354838709677,
+        "f1": 0.5488599348534202,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 128,
+      "files_missed": 6,
+      "negative_files_with_alert": 25,
+      "alerts_in_negative_files": 66,
+      "n_windows": 17322,
+      "fragmented_refs": 83,
+      "joined_predictions": 10
+    },
+    "joint9": {
+      "windows": {
+        "tp": 1715,
+        "fp": 246,
+        "fn": 104,
+        "precision": 0.874553799082101,
+        "recall": 0.94282572842221,
+        "f1": 0.9074074074074074,
+        "both95": false
+      },
+      "events30": {
+        "tp": 102,
+        "fp": 120,
+        "fn": 394,
+        "precision": 0.4594594594594595,
+        "recall": 0.2056451612903226,
+        "f1": 0.2841225626740947,
+        "both95": false
+      },
+      "events50": {
+        "tp": 54,
+        "fp": 168,
+        "fn": 442,
+        "precision": 0.24324324324324326,
+        "recall": 0.10887096774193548,
+        "f1": 0.15041782729805014,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 130,
+      "files_missed": 4,
+      "negative_files_with_alert": 19,
+      "alerts_in_negative_files": 29,
+      "n_windows": 17322,
+      "fragmented_refs": 1,
+      "joined_predictions": 113
+    },
+    "grouped_peaks": {
+      "windows": {
+        "tp": 1593,
+        "fp": 313,
+        "fn": 226,
+        "precision": 0.835781741867786,
+        "recall": 0.8757559098405717,
+        "f1": 0.8553020134228188,
+        "both95": false
+      },
+      "events30": {
+        "tp": 301,
+        "fp": 195,
+        "fn": 195,
+        "precision": 0.6068548387096774,
+        "recall": 0.6068548387096774,
+        "f1": 0.6068548387096774,
+        "both95": false
+      },
+      "events50": {
+        "tp": 220,
+        "fp": 276,
+        "fn": 276,
+        "precision": 0.4435483870967742,
+        "recall": 0.4435483870967742,
+        "f1": 0.4435483870967742,
+        "both95": false
+      },
+      "files": 922,
+      "positive_files": 134,
+      "files_with_positive_hit": 125,
+      "files_missed": 9,
+      "negative_files_with_alert": 15,
+      "alerts_in_negative_files": 29,
+      "n_windows": 17322,
+      "fragmented_refs": 44,
+      "joined_predictions": 79
+    }
+  },
+  "test": {
+    "acoustic": {
+      "windows": {
+        "tp": 1588,
+        "fp": 202,
+        "fn": 217,
+        "precision": 0.8871508379888268,
+        "recall": 0.8797783933518005,
+        "f1": 0.8834492350486787,
+        "both95": false
+      },
+      "events30": {
+        "tp": 348,
+        "fp": 117,
+        "fn": 271,
+        "precision": 0.7483870967741936,
+        "recall": 0.5621970920840065,
+        "f1": 0.6420664206642066,
+        "both95": false
+      },
+      "events50": {
+        "tp": 258,
+        "fp": 207,
+        "fn": 361,
+        "precision": 0.5548387096774193,
+        "recall": 0.4168012924071082,
+        "f1": 0.47601476014760147,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 197,
+      "files_missed": 30,
+      "negative_files_with_alert": 16,
+      "alerts_in_negative_files": 21,
+      "n_windows": 3494,
+      "fragmented_refs": 23,
+      "joined_predictions": 78
+    },
+    "frame": {
+      "windows": {
+        "tp": 1670,
+        "fp": 144,
+        "fn": 135,
+        "precision": 0.9206174200661521,
+        "recall": 0.925207756232687,
+        "f1": 0.9229068803536888,
+        "both95": false
+      },
+      "events30": {
+        "tp": 471,
+        "fp": 154,
+        "fn": 148,
+        "precision": 0.7536,
+        "recall": 0.7609046849757674,
+        "f1": 0.7572347266881029,
+        "both95": false
+      },
+      "events50": {
+        "tp": 424,
+        "fp": 201,
+        "fn": 195,
+        "precision": 0.6784,
+        "recall": 0.6849757673667205,
+        "f1": 0.6816720257234726,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 212,
+      "files_missed": 15,
+      "negative_files_with_alert": 18,
+      "alerts_in_negative_files": 33,
+      "n_windows": 3494,
+      "fragmented_refs": 33,
+      "joined_predictions": 43
+    },
+    "joint": {
+      "windows": {
+        "tp": 1658,
+        "fp": 129,
+        "fn": 147,
+        "precision": 0.9278119753777281,
+        "recall": 0.9185595567867036,
+        "f1": 0.923162583518931,
+        "both95": false
+      },
+      "events30": {
+        "tp": 458,
+        "fp": 144,
+        "fn": 161,
+        "precision": 0.760797342192691,
+        "recall": 0.7399030694668821,
+        "f1": 0.7502047502047502,
+        "both95": false
+      },
+      "events50": {
+        "tp": 412,
+        "fp": 190,
+        "fn": 207,
+        "precision": 0.6843853820598007,
+        "recall": 0.6655896607431341,
+        "f1": 0.6748566748566749,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 208,
+      "files_missed": 19,
+      "negative_files_with_alert": 16,
+      "alerts_in_negative_files": 29,
+      "n_windows": 3494,
+      "fragmented_refs": 36,
+      "joined_predictions": 50
+    },
+    "alert": {
+      "windows": {
+        "tp": 1664,
+        "fp": 128,
+        "fn": 141,
+        "precision": 0.9285714285714286,
+        "recall": 0.9218836565096953,
+        "f1": 0.9252154573255491,
+        "both95": false
+      },
+      "events30": {
+        "tp": 432,
+        "fp": 126,
+        "fn": 187,
+        "precision": 0.7741935483870968,
+        "recall": 0.6978998384491115,
+        "f1": 0.7340696686491079,
+        "both95": false
+      },
+      "events50": {
+        "tp": 376,
+        "fp": 182,
+        "fn": 243,
+        "precision": 0.6738351254480287,
+        "recall": 0.6074313408723748,
+        "f1": 0.6389124893797791,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 210,
+      "files_missed": 17,
+      "negative_files_with_alert": 16,
+      "alerts_in_negative_files": 27,
+      "n_windows": 3494,
+      "fragmented_refs": 28,
+      "joined_predictions": 65
+    },
+    "event": {
+      "windows": {
+        "tp": 1658,
+        "fp": 129,
+        "fn": 147,
+        "precision": 0.9278119753777281,
+        "recall": 0.9185595567867036,
+        "f1": 0.923162583518931,
+        "both95": false
+      },
+      "events30": {
+        "tp": 458,
+        "fp": 144,
+        "fn": 161,
+        "precision": 0.760797342192691,
+        "recall": 0.7399030694668821,
+        "f1": 0.7502047502047502,
+        "both95": false
+      },
+      "events50": {
+        "tp": 412,
+        "fp": 190,
+        "fn": 207,
+        "precision": 0.6843853820598007,
+        "recall": 0.6655896607431341,
+        "f1": 0.6748566748566749,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 208,
+      "files_missed": 19,
+      "negative_files_with_alert": 16,
+      "alerts_in_negative_files": 29,
+      "n_windows": 3494,
+      "fragmented_refs": 36,
+      "joined_predictions": 50
+    },
+    "sensitive": {
+      "windows": {
+        "tp": 1745,
+        "fp": 278,
+        "fn": 60,
+        "precision": 0.8625803262481463,
+        "recall": 0.9667590027700831,
+        "f1": 0.9117032392894462,
+        "both95": false
+      },
+      "events30": {
+        "tp": 379,
+        "fp": 156,
+        "fn": 240,
+        "precision": 0.708411214953271,
+        "recall": 0.6122778675282714,
+        "f1": 0.6568457538994801,
+        "both95": false
+      },
+      "events50": {
+        "tp": 306,
+        "fp": 229,
+        "fn": 313,
+        "precision": 0.5719626168224299,
+        "recall": 0.49434571890145396,
+        "f1": 0.5303292894280762,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 221,
+      "files_missed": 6,
+      "negative_files_with_alert": 31,
+      "alerts_in_negative_files": 52,
+      "n_windows": 3494,
+      "fragmented_refs": 8,
+      "joined_predictions": 102
+    },
+    "whole_only": {
+      "windows": {
+        "tp": 1633,
+        "fp": 143,
+        "fn": 172,
+        "precision": 0.9194819819819819,
+        "recall": 0.9047091412742382,
+        "f1": 0.9120357442055291,
+        "both95": false
+      },
+      "events30": {
+        "tp": 343,
+        "fp": 83,
+        "fn": 276,
+        "precision": 0.8051643192488263,
+        "recall": 0.5541195476575121,
+        "f1": 0.6564593301435406,
+        "both95": false
+      },
+      "events50": {
+        "tp": 274,
+        "fp": 152,
+        "fn": 345,
+        "precision": 0.6431924882629108,
+        "recall": 0.44264943457189015,
+        "f1": 0.5244019138755981,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 201,
+      "files_missed": 26,
+      "negative_files_with_alert": 16,
+      "alerts_in_negative_files": 20,
+      "n_windows": 3494,
+      "fragmented_refs": 12,
+      "joined_predictions": 95
+    },
+    "confirmed": {
+      "windows": {
+        "tp": 1672,
+        "fp": 145,
+        "fn": 133,
+        "precision": 0.9201981287837094,
+        "recall": 0.9263157894736842,
+        "f1": 0.9232468249585865,
+        "both95": false
+      },
+      "events30": {
+        "tp": 492,
+        "fp": 193,
+        "fn": 127,
+        "precision": 0.7182481751824817,
+        "recall": 0.7948303715670436,
+        "f1": 0.754601226993865,
+        "both95": false
+      },
+      "events50": {
+        "tp": 441,
+        "fp": 244,
+        "fn": 178,
+        "precision": 0.6437956204379562,
+        "recall": 0.7124394184168013,
+        "f1": 0.6763803680981595,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 214,
+      "files_missed": 13,
+      "negative_files_with_alert": 20,
+      "alerts_in_negative_files": 36,
+      "n_windows": 3494,
+      "fragmented_refs": 46,
+      "joined_predictions": 35
+    },
+    "localize": {
+      "windows": {
+        "tp": 1666,
+        "fp": 144,
+        "fn": 139,
+        "precision": 0.9204419889502763,
+        "recall": 0.9229916897506926,
+        "f1": 0.9217150760719225,
+        "both95": false
+      },
+      "events30": {
+        "tp": 487,
+        "fp": 185,
+        "fn": 132,
+        "precision": 0.7247023809523809,
+        "recall": 0.7867528271405493,
+        "f1": 0.7544539116963594,
+        "both95": false
+      },
+      "events50": {
+        "tp": 437,
+        "fp": 235,
+        "fn": 182,
+        "precision": 0.6502976190476191,
+        "recall": 0.7059773828756059,
+        "f1": 0.6769945778466305,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 213,
+      "files_missed": 14,
+      "negative_files_with_alert": 20,
+      "alerts_in_negative_files": 35,
+      "n_windows": 3494,
+      "fragmented_refs": 45,
+      "joined_predictions": 35
+    },
+    "balanced": {
+      "windows": {
+        "tp": 1671,
+        "fp": 147,
+        "fn": 134,
+        "precision": 0.9191419141914191,
+        "recall": 0.9257617728531856,
+        "f1": 0.9224399668782777,
+        "both95": false
+      },
+      "events30": {
+        "tp": 485,
+        "fp": 173,
+        "fn": 134,
+        "precision": 0.7370820668693009,
+        "recall": 0.7835218093699515,
+        "f1": 0.759592795614722,
+        "both95": false
+      },
+      "events50": {
+        "tp": 431,
+        "fp": 227,
+        "fn": 188,
+        "precision": 0.6550151975683891,
+        "recall": 0.6962843295638126,
+        "f1": 0.6750195771339076,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 214,
+      "files_missed": 13,
+      "negative_files_with_alert": 21,
+      "alerts_in_negative_files": 37,
+      "n_windows": 3494,
+      "fragmented_refs": 42,
+      "joined_predictions": 39
+    },
+    "valley": {
+      "windows": {
+        "tp": 1648,
+        "fp": 141,
+        "fn": 157,
+        "precision": 0.9211850195640022,
+        "recall": 0.9130193905817174,
+        "f1": 0.9170840289371174,
+        "both95": false
+      },
+      "events30": {
+        "tp": 484,
+        "fp": 222,
+        "fn": 135,
+        "precision": 0.6855524079320113,
+        "recall": 0.7819063004846527,
+        "f1": 0.730566037735849,
+        "both95": false
+      },
+      "events50": {
+        "tp": 427,
+        "fp": 279,
+        "fn": 192,
+        "precision": 0.6048158640226629,
+        "recall": 0.6898222940226171,
+        "f1": 0.6445283018867924,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 213,
+      "files_missed": 14,
+      "negative_files_with_alert": 21,
+      "alerts_in_negative_files": 35,
+      "n_windows": 3494,
+      "fragmented_refs": 58,
+      "joined_predictions": 32
+    },
+    "vocal8": {
+      "windows": {
+        "tp": 1663,
+        "fp": 167,
+        "fn": 142,
+        "precision": 0.9087431693989071,
+        "recall": 0.9213296398891967,
+        "f1": 0.9149931224209078,
+        "both95": false
+      },
+      "events30": {
+        "tp": 120,
+        "fp": 190,
+        "fn": 499,
+        "precision": 0.3870967741935484,
+        "recall": 0.1938610662358643,
+        "f1": 0.25834230355220666,
+        "both95": false
+      },
+      "events50": {
+        "tp": 51,
+        "fp": 259,
+        "fn": 568,
+        "precision": 0.16451612903225807,
+        "recall": 0.08239095315024232,
+        "f1": 0.10979547900968784,
+        "both95": false
+      },
+      "files": 345,
+      "positive_files": 227,
+      "files_with_positive_hit": 211,
+      "files_missed": 16,
+      "negative_files_with_alert": 21,
+      "alerts_in_negative_files": 22,
+      "n_windows": 3494,
+      "fragmented_refs": 2,
+      "joined_predictions": 141
+    }
+  }
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TinyDog V10 · 完整发声片段复测</title>
+<style>
+:root{color-scheme:light dark;--old:var(--chart-2,#b57a24);--new:var(--chart-1,#117d78);--ref:var(--chart-4,#7576be);--ink:var(--foreground,CanvasText);--soft:var(--muted-foreground,GrayText);--line:var(--border,#8884);--track:color-mix(in srgb,var(--soft) 12%,transparent)}
+*{box-sizing:border-box}body{font:14px/1.5 var(--font-sans,system-ui,sans-serif);color:var(--ink);margin:0;font-variant-numeric:tabular-nums}
+main{max-width:780px;margin:auto}button,select{font:inherit;font-size:13px;background:transparent;color:var(--ink);padding:5px 9px;border-radius:var(--radius,7px);border:1px solid var(--line);cursor:pointer}
+button[aria-pressed=true]{background:color-mix(in srgb,var(--new) 11%,transparent);border-color:var(--new);font-weight:600}
+nav,header,.key{display:flex;align-items:center;gap:7px;flex-wrap:wrap}header{justify-content:space-between}.key{font-size:12px;gap:15px;color:var(--soft);margin:16px 0 11px}.key span:before{content:'';display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--clr);margin-right:5px}
+.rows{display:grid;gap:15px}.row{display:grid;grid-template-columns:86px 1fr 68px;gap:9px;align-items:center}.pair{display:grid;gap:4px}.rail{height:18px;display:flex;align-items:center;gap:8px}.track{flex:1;border-radius:4px;background:var(--track);overflow:hidden}.bar{height:12px;border-radius:4px;background:var(--clr)}.rail b{font-size:13px;min-width:51px;text-align:right;font-weight:550}.delta{text-align:right;font-size:13px;font-weight:600}.delta small{display:block;font-size:11px;font-weight:400;color:var(--soft)}
+p{font-size:13px;color:var(--soft);margin:13px 0 0}section{border-top:1px solid var(--line);margin-top:18px;padding:14px 0 4px}strong{font-size:14px}#timeline{display:grid;grid-template-columns:77px 1fr;column-gap:9px;align-items:center;margin-top:12px;font-size:12px}.ruler{display:flex;justify-content:space-between;color:var(--soft);font-size:11px;padding-top:4px}.axis{position:relative;background:repeating-linear-gradient(to right,var(--line) 0,var(--line) 1px,transparent 1px,transparent 20%);height:33px;border-right:1px solid var(--line)}
+.seg{position:absolute;top:8px;min-width:1px;height:17px;background:var(--clr);border-radius:3px}.seg:hover{outline:2px solid var(--ink)}#note{margin:7px 0 0;color:var(--ink)}
+@media(max-width:530px){.row{grid-template-columns:67px minmax(0,1fr) 49px;font-size:12px;gap:6px}.delta{font-size:12px}.rail b{font-size:12px;min-width:45px}.rail{gap:4px}.key{gap:12px;margin-top:11px}button,select{font-size:12px;padding:5px 6px}nav{gap:5px}#timeline{grid-template-columns:60px minmax(0,1fr);gap:0 8px}p{font-size:12px}}
+</style></head>
+<body><main>
+<header><nav id="parts"><button data-p="fresh" aria-pressed="true">家庭 997</button><button data-p="no_known_overlap" aria-pressed="false">排除重合 922</button><button data-p="test" aria-pressed="false">犬声 345</button></nav>
+<select id="measure" aria-label="指标"><option value="0">F1</option><option value="1">精确率</option><option value="2">召回率</option></select></header>
+<div class="key"><span id="oldkey" style="--clr:var(--old)"></span><span style="--clr:var(--new)">V10 整段训练</span></div>
+<div class="rows" id="bars" aria-live="polite"></div><p id="description"></p>
+<section>
+<header><strong>同一段录音的切分</strong><nav id="cases"></nav></header>
+<div id="timeline"></div><p id="note"></p>
+</section>
+<script>
+const report={"fresh": [["逐窗", [90.85, 87.57, 94.38, 1747, 1851], [85.75, 85.7, 85.79, 1588, 1851]], ["逐段 · 0.3", [61.09, 61.03, 61.16, 307, 502], [66.89, 57.64, 79.68, 400, 502]], ["逐段 · 0.5", [44.98, 44.93, 45.02, 226, 502], [56.19, 48.41, 66.93, 336, 502]]], "no_known_overlap": [["逐窗", [90.74, 87.46, 94.28, 1715, 1819], [85.54, 85.54, 85.54, 1556, 1819]], ["逐段 · 0.3", [60.69, 60.69, 60.69, 301, 496], [66.61, 57.35, 79.44, 394, 496]], ["逐段 · 0.5", [44.35, 44.35, 44.35, 220, 496], [55.79, 48.03, 66.53, 330, 496]]], "test": [["逐窗", [91.5, 90.87, 92.13, 1663, 1805], [92.32, 92.02, 92.63, 1672, 1805]], ["逐段 · 0.3", [25.83, 38.71, 19.39, 120, 619], [75.46, 71.82, 79.48, 492, 619]], ["逐段 · 0.5", [10.98, 16.45, 8.24, 51, 619], [67.64, 64.38, 71.24, 441, 619]]]},samples={"25": ["6.20 秒和 7.32 秒开始的两段都和标注接近。2.36 秒附近另有一次检测，原表没有标出。", 10.0, [[0.551, 0.865], [3.371, 3.685], [4.629, 4.879], [6.202, 7.169], [7.36, 8.876]], [[0.0, 0.83], [1.91, 2.71], [3.34, 3.7], [4.6, 4.92], [6.15, 6.85], [7.31, 8.85], [9.89, 10.0]], [[0.0, 1.0], [2.36, 2.76], [2.92, 3.84], [4.6, 5.08], [6.2, 7.16], [7.32, 8.88]]], "32": ["开头 2.485 秒只标了一段，模型在中间两次停顿处分开，报了三段。", 10.0, [[0.0, 2.485], [2.659, 4.226], [4.737, 5.306], [5.538, 6.548], [7.117, 7.384], [7.535, 8.475], [8.638, 9.857]], [[0.0, 2.15], [2.59, 2.98], [3.46, 3.85], [4.72, 5.08], [5.43, 6.55], [7.05, 8.24], [8.590000000000002, 9.5]], [[0.0, 0.64], [0.76, 1.2], [1.28, 2.24], [2.64, 3.12], [3.48, 4.0], [4.72, 5.24], [5.36, 6.88], [6.96, 8.32], [8.64, 9.68]]], "58": ["7 个标注片段都在严格标准下匹配成功。", 10.0, [[0.0, 0.271], [2.065, 2.389], [2.998, 3.402], [4.672, 5.381], [6.248, 6.731], [7.651, 8.749], [9.557, 10.0]], [[0.0, 4.19], [4.59, 5.43], [5.84, 8.91], [9.200000000000001, 10.0]], [[0.0, 0.36], [2.04, 2.4], [2.96, 3.4], [4.68, 5.56], [6.24, 6.52], [6.68, 6.92], [7.76, 8.96], [9.56, 10.0]]], "36": ["标注只有开头的 0.102 秒。模型在 4.16 秒附近报了一段，两者没有重合。", 7.44, [[0.0, 0.10196]], [[1.5, 2.5], [3.5, 5.0], [5.5, 6.5]], [[4.16, 4.32]]]};
+const el=id=>document.getElementById(id);
+let part='fresh',id='25';
+function chart(){
+ const isTest=part==='test',i=Number(el('measure').value);
+ el('oldkey').textContent=isTest?'V8 犬吠专用':'V9 逐窗 / V9 加峰谷切分';
+ const pair=(x,c)=>'<div class="rail"><div class="track"><div class="bar" style="--clr:var(--'+c+');width:'+x+'%"></div></div><b>'+x.toFixed(2)+'%</b></div>';
+ el('bars').innerHTML=report[part].map(([t,a,b])=>{
+  const delta=b[i]-a[i];
+  return '<div class="row"><span>'+t+'</span><div class="pair">'+pair(a[i],'old')+pair(b[i],'new')+'</div><span class="delta">'+(delta>0?'+':'')+delta.toFixed(2)+'<small>百分点</small></span></div>'
+ }).join('');
+ const [,a,b]=report[part][2];
+ el('description').textContent='逐段按时间交并比一对一匹配。门槛为 0.5 时，'+b[4]+' 段标注中，旧版命中 '+a[3]+' 段，V10 命中 '+b[3]+' 段。'+(isTest?'V8 将连续阳性窗合并后计段。':'V9 逐段使用上一轮的峰谷切分及 250 毫秒合并规则。');
+}
+function zoom(){
+ const options=part==='test'?['36']:['25','32','58'];
+ if(!options.includes(id))id=options[0];
+ el('cases').innerHTML=options.map(k=>'<button data-id="'+k+'" aria-pressed="'+(k===id)+'">核查 '+k+'</button>').join('');
+ const [txt,duration,...rows]=samples[id],labels=['原标注',part==='test'?'V8 合并':'V9 峰谷','V10'];
+ el('timeline').innerHTML=rows.map((row,i)=>'<div>'+labels[i]+' · '+row.length+'</div><div class="axis" style="--clr:var(--'+['ref','old','new'][i]+')">'+row.map(([a,b])=>'<span class="seg" title="'+a.toFixed(3)+'–'+b.toFixed(3)+' 秒" style="left:'+100*a/duration+'%;width:'+100*(b-a)/duration+'%"></span>').join('')+'</div>').join('')+'<div>秒</div><div class="ruler">'+Array.from({length:6},(_,j)=>'<span>'+Number((duration*j/5).toFixed(2))+'</span>').join('')+'</div>';
+ el('note').textContent=txt;
+}
+el('parts').onclick=e=>{if(!e.target.dataset.p)return;part=e.target.dataset.p;for(const b of el('parts').children)b.setAttribute('aria-pressed',b.dataset.p===part);chart();zoom()};
+el('cases').onclick=e=>{if(e.target.dataset.id){id=e.target.dataset.id;zoom();}};
+el('measure').onchange=chart;chart();zoom();
+</script></main></body></html>

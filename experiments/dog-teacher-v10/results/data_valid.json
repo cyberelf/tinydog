@@ -1,0 +1,9 @@
+{
+  "files": 200,
+  "empty": 85,
+  "original_annotations": 340,
+  "before_dedup": 340,
+  "segments": 340,
+  "seconds": 273.528,
+  "positive_windows": 908
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "part": "fresh",
+    "recording": 256,
+    "samples": 160000,
+    "expected": 1,
+    "found": 1,
+    "exact": true
+  },
+  {
+    "part": "fresh",
+    "recording": 452,
+    "samples": 160000,
+    "expected": 5,
+    "found": 5,
+    "exact": true
+  },
+  {
+    "part": "fresh",
+    "recording": 631,
+    "samples": 154405,
+    "expected": 2,
+    "found": 2,
+    "exact": true
+  },
+  {
+    "part": "fresh",
+    "recording": 796,
+    "samples": 160000,
+    "expected": 6,
+    "found": 6,
+    "exact": true
+  },
+  {
+    "part": "fresh",
+    "recording": 667,
+    "samples": 160000,
+    "expected": 9,
+    "found": 9,
+    "exact": true
+  },
+  {
+    "part": "test",
+    "recording": 93,
+    "samples": 119040,
+    "expected": 1,
+    "found": 1,
+    "exact": true
+  },
+  {
+    "part": "test",
+    "recording": 66,
+    "samples": 1213011,
+    "expected": 2,
+    "found": 2,
+    "exact": true
+  }
+]
