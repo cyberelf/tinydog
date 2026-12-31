@@ -1,0 +1,2 @@
+-r requirements-infer.txt
+mlx==0.30.6

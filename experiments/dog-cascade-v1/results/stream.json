@@ -1,0 +1,171 @@
+{
+  "raw": {
+    "bytes": 1802,
+    "sections": {
+      ".literal.gate_reset": 4,
+      ".literal.gate_push": 24,
+      ".text.gate_reset": 18,
+      ".text.gate_push": 732,
+      ".rodata.delays$0": 16,
+      ".rodata.window_rules": 1008
+    },
+    "stack": {
+      "gate_reset": 32,
+      "gate_push": 368
+    },
+    "stack_upper": 400,
+    "undefined": "",
+    "object_sha256": "15a562ee707a7588d387bb83bc24e25e219d2923da88cdb2ae49b911f4651c35",
+    "streams": {
+      "990": {
+        "valid": {
+          "checked": 1903,
+          "neural_inputs_verified": 1881,
+          "full_fft_frames": 52375,
+          "executed_fft_frames": 51969,
+          "starts_after_rejection_or_reset": 206
+        },
+        "cal": {
+          "checked": 11168,
+          "neural_inputs_verified": 10132,
+          "full_fft_frames": 293384,
+          "executed_fft_frames": 273532,
+          "starts_after_rejection_or_reset": 843
+        },
+        "test": {
+          "checked": 3494,
+          "neural_inputs_verified": 3477,
+          "full_fft_frames": 95630,
+          "executed_fft_frames": 95373,
+          "starts_after_rejection_or_reset": 352
+        },
+        "fresh": {
+          "checked": 18724,
+          "neural_inputs_verified": 16331,
+          "full_fft_frames": 492028,
+          "executed_fft_frames": 444539,
+          "starts_after_rejection_or_reset": 1511
+        }
+      },
+      "1000": {
+        "valid": {
+          "checked": 1903,
+          "neural_inputs_verified": 1902,
+          "full_fft_frames": 52375,
+          "executed_fft_frames": 52374,
+          "starts_after_rejection_or_reset": 201
+        },
+        "cal": {
+          "checked": 11168,
+          "neural_inputs_verified": 10739,
+          "full_fft_frames": 293384,
+          "executed_fft_frames": 285275,
+          "starts_after_rejection_or_reset": 700
+        },
+        "test": {
+          "checked": 3494,
+          "neural_inputs_verified": 3492,
+          "full_fft_frames": 95630,
+          "executed_fft_frames": 95604,
+          "starts_after_rejection_or_reset": 346
+        },
+        "fresh": {
+          "checked": 18724,
+          "neural_inputs_verified": 17645,
+          "full_fft_frames": 492028,
+          "executed_fft_frames": 470789,
+          "starts_after_rejection_or_reset": 1236
+        }
+      }
+    },
+    "state_bytes": 1208,
+    "pipeline_bytes": 55256
+  },
+  "mel": {
+    "bytes": 2996,
+    "sections": {
+      ".literal.g_pool$constprop$0": 8,
+      ".literal.gate_reset": 4,
+      ".literal.gate_score": 8,
+      ".text.g_vote": 78,
+      ".text.g_pool$constprop$0": 270,
+      ".text.gate_reset": 10,
+      ".text.gate_score": 570,
+      ".rodata.window_rules": 1152,
+      ".rodata.frame_rules": 896
+    },
+    "stack": {
+      "g_vote": 32,
+      "g_pool.constprop": 64,
+      "gate_reset": 32,
+      "gate_score": 1936
+    },
+    "stack_upper": 2064,
+    "undefined": "",
+    "object_sha256": "64c57e6c993a29e463d1b0bd44b9d65e2190e13c636730157c32dddd2ff356a2",
+    "streams": {
+      "990": {
+        "valid": {
+          "checked": 1903,
+          "neural_inputs_verified": 1886,
+          "full_fft_frames": 52375,
+          "executed_fft_frames": 52375,
+          "starts_after_rejection_or_reset": 207
+        },
+        "cal": {
+          "checked": 11168,
+          "neural_inputs_verified": 9597,
+          "full_fft_frames": 293384,
+          "executed_fft_frames": 293384,
+          "starts_after_rejection_or_reset": 941
+        },
+        "test": {
+          "checked": 3494,
+          "neural_inputs_verified": 3464,
+          "full_fft_frames": 95630,
+          "executed_fft_frames": 95630,
+          "starts_after_rejection_or_reset": 352
+        },
+        "fresh": {
+          "checked": 18724,
+          "neural_inputs_verified": 15439,
+          "full_fft_frames": 492028,
+          "executed_fft_frames": 492028,
+          "starts_after_rejection_or_reset": 1663
+        }
+      },
+      "1000": {
+        "valid": {
+          "checked": 1903,
+          "neural_inputs_verified": 1903,
+          "full_fft_frames": 52375,
+          "executed_fft_frames": 52375,
+          "starts_after_rejection_or_reset": 200
+        },
+        "cal": {
+          "checked": 11168,
+          "neural_inputs_verified": 10399,
+          "full_fft_frames": 293384,
+          "executed_fft_frames": 293384,
+          "starts_after_rejection_or_reset": 799
+        },
+        "test": {
+          "checked": 3494,
+          "neural_inputs_verified": 3488,
+          "full_fft_frames": 95630,
+          "executed_fft_frames": 95630,
+          "starts_after_rejection_or_reset": 345
+        },
+        "fresh": {
+          "checked": 18724,
+          "neural_inputs_verified": 17093,
+          "full_fft_frames": 492028,
+          "executed_fft_frames": 492028,
+          "starts_after_rejection_or_reset": 1398
+        }
+      }
+    },
+    "state_bytes": 4,
+    "pipeline_bytes": 22044
+  }
+}

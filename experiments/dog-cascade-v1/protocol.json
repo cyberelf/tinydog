@@ -1,0 +1,8 @@
+{
+ "task":"Any dog/dog_noise or Dog overlap in 1 s including partial barks. Step 0.5 s. Causal ESP32. Counts are per window. Historical retest only.",
+ "priority":"Keep at least 99% gate recall separately on Barkopedia validation and DCASE training calibration, using a common threshold. Also report 100, 99.5, 98 and 95% on calibration. No test tuning.",
+ "training":"Use H2 train, room, extra, mix, cats. Optimize integer rules over cheap PCM statistics and over the existing ESP32 log-mel input separately, no neural network inside gate. Emphasize quiet/short positives and household hard negatives. Select on development data only.",
+ "primary":"Accuracy single INT8 detection network (no breed). Primary gate reuses the existing frontend. Primary comparison is identical NN, identical decision cutoff, with vs without the gate. Compare against H2 gates using the same gate recall constraints. Compact secondary. Also implement an alternate PCM-only gate. Bound rule bytes to 2 KiB for shared mel and 1 KiB for PCM, excluding code. No lookahead.",
+ "selection":"Prefer high mean skipped fraction over the two development sets at 99% gate recall, with secondary weight at 99.5% and 98%. Also compare a second, development-calibrated threshold and an additive combination with gate score using identical data and both domains. Evaluate all fixed options, do not select based on test results.",
+ "audit":"Freeze thresholds, source tables and model hashes before scoring test/fresh. Re-evaluate on historical splits. Separately replay V5 and V4 fusion historical predictions with block-aware accounting. Use paired bootstrap by channel and video. No inference of in-device time or power from skip fractions."
+}

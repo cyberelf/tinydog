@@ -1,0 +1,11 @@
+#pragma once
+#define PCM_CUT_1000 (-195)
+#define MEL_CUT_1000 (-319)
+#define PCM_CUT_995 (-141)
+#define MEL_CUT_995 (-282)
+#define PCM_CUT_990 (-133)
+#define MEL_CUT_990 (-256)
+#define PCM_CUT_980 (-116)
+#define MEL_CUT_980 (-242)
+#define PCM_CUT_950 (-89)
+#define MEL_CUT_950 (-215)

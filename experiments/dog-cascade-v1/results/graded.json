@@ -1,0 +1,15 @@
+{
+  "graded_utc": "2026-12-31T08:52:50.814538+00:00",
+  "hashes": {
+    "metrics.json": "0fe91ecbcb23834ddbd459de68353f32068dd2720d33031d7e0fac01dbb23f5f",
+    "predictions.json": "590b0cc931ef8ae24a8c744118392eaf5462d78198366ffd6d720ea93f3e7bf5",
+    "cal_truth.npz": "85b224e580347a872cdc492df61e125f80bc2480db1af943a9d6eef83fc37ca8",
+    "fresh_truth.npz": "8d4e024fdf9609c3bffe256c13e34f5c180736eceac03bf3a31d876dd3b787b7",
+    "test_truth.npz": "9f6e7688748079e799781c63c0743c78200cd3c8ea4f2b489cdc036d7f08a194",
+    "valid_truth.npz": "9f1e388b4c891eb5a847918f05737c41d5423582ce2ee209dd4d79174daa292b",
+    "cal_windows.csv": "c6cd131b627a4e652037fa4380ab3967fb19a7d515bd669d659eae1d1613823a",
+    "fresh_windows.csv": "5a89b057c0297e7153d40d51acfaf9cb7c72d9643cf2d4affd11ca7f4212c755",
+    "test_windows.csv": "0d0a530ca08d193a0d5d75f92ba4123cc383a38c0307cf44750a53954bfc5a92",
+    "valid_windows.csv": "0a7fc81e8173f07d4d12cdcbf910867de23d10fe011189c4bc3919fdbf33366e"
+  }
+}

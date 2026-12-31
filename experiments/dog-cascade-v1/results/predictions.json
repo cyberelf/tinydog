@@ -1,0 +1,94 @@
+{
+  "selection": "fab6bde7a3c34d7da63b5e6169489874bb243517bc67a193a28a2927a04cd6a9",
+  "sealed_utc": "2026-12-31T08:52:22.947912+00:00",
+  "entries": {
+    "valid": {
+      "sha256": "8f4065a64281550701e419216041779bbef2642122d6768837071439e946c9f5",
+      "windows": 1903,
+      "chunks": 231,
+      "measured_invocations": {
+        "accuracy": {
+          "full": 1903,
+          "raw": 1881,
+          "mel": 1886
+        },
+        "compact": {
+          "full": 1903,
+          "raw": 1881,
+          "mel": 1886
+        },
+        "adapted": {
+          "full": 1903,
+          "raw": 1881,
+          "mel": 1886
+        }
+      }
+    },
+    "cal": {
+      "sha256": "0fd65e2e5086fe7ea37758fefde85b6d603e55fbc1d748e7ce1e22a11eb19b5a",
+      "windows": 11168,
+      "chunks": 591,
+      "measured_invocations": {
+        "accuracy": {
+          "full": 11168,
+          "raw": 10132,
+          "mel": 9597
+        },
+        "compact": {
+          "full": 11168,
+          "raw": 10132,
+          "mel": 9597
+        },
+        "adapted": {
+          "full": 11168,
+          "raw": 10132,
+          "mel": 9597
+        }
+      }
+    },
+    "test": {
+      "sha256": "16016e9ee641028e911150057c329295c75e826ebebdefbcda50a3be5d6d2c62",
+      "windows": 3494,
+      "chunks": 410,
+      "measured_invocations": {
+        "accuracy": {
+          "full": 3494,
+          "raw": 3477,
+          "mel": 3464
+        },
+        "compact": {
+          "full": 3494,
+          "raw": 3477,
+          "mel": 3464
+        },
+        "adapted": {
+          "full": 3494,
+          "raw": 3477,
+          "mel": 3464
+        }
+      }
+    },
+    "fresh": {
+      "sha256": "368409659ca05e3f38991154def41a9e6c7240c6d75f9444305ce5d4efa74506",
+      "windows": 18724,
+      "chunks": 997,
+      "measured_invocations": {
+        "accuracy": {
+          "full": 18724,
+          "raw": 16331,
+          "mel": 15439
+        },
+        "compact": {
+          "full": 18724,
+          "raw": 16331,
+          "mel": 15439
+        },
+        "adapted": {
+          "full": 18724,
+          "raw": 16331,
+          "mel": 15439
+        }
+      }
+    }
+  }
+}

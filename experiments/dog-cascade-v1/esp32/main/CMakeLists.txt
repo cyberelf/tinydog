@@ -1,0 +1,17 @@
+set(profile_dir "${CMAKE_CURRENT_LIST_DIR}/../profiles/${DOG_PROFILE}")
+idf_component_register(SRCS "main.cc" "gate.c" INCLUDE_DIRS "${profile_dir}" "."
+                       REQUIRES esp_driver_i2s esp_timer
+                       EMBED_FILES "${profile_dir}/slot0.tflite")
+if(DOG_PROFILE STREQUAL "compact")
+  target_compile_definitions(${COMPONENT_LIB} PRIVATE DOG_COMPACT=1)
+endif()
+set(DOG_FRONT "mel" CACHE STRING "mel or raw")
+set(DOG_RECALL "990" CACHE STRING "1000, 995, 990, 980 or 950")
+if(NOT DOG_FRONT MATCHES "^(mel|raw)$" OR NOT DOG_RECALL MATCHES "^(1000|995|990|980|950)$")
+    message(FATAL_ERROR "Unknown front or recall target")
+endif()
+if(DOG_FRONT STREQUAL "raw")
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE DOG_RAW=1)
+endif()
+target_compile_definitions(${COMPONENT_LIB} PRIVATE DOG_RECALL=${DOG_RECALL})
+target_compile_options(${COMPONENT_LIB} PRIVATE -ffp-contract=off)

@@ -1,0 +1,6 @@
+{
+"status":"Added during development, before evaluation, after inspecting the first gate and original networks on validation/calibration only.",
+"gate":"Keep the first raw and mel models for comparison. Also try an integer frame classifier with 7 additional temporal statistics. Same operating goals and maximum 2048 total table bytes. Keep the higher development utility among shared frontend variants.",
+"network":"Secondary experiment only. Fine-tune the original Accuracy network on the same training sources with extra household, cat and mixed audio. Preserve the original model and its cutoff for the primary controlled comparison. Quantize to INT8. Report the new model on its own and gated. Select epoch by 0.60 Barkopedia validation best F1 plus 0.40 DCASE training calibration best F1. Select one common standalone cutoff for deployment. No teacher outputs.",
+"alternate_rules":"Recalibration and additive score fusion use the same two development sets. Maximize 60/40 weighted F1 under recall floor equal to each model's standalone recall minus 1 percentage point per set for 99% gated policies. Also use an ungated neural threshold-only comparison."
+}
