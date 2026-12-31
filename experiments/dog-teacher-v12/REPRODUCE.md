@@ -36,9 +36,9 @@ export DEVICE=mps
 export ASSETS="$V12/assets"
 python "$V12/assets12.py" --training
 python "$V11/animaldata.py" --audio
-python "$V11/animalprep.py"
 python "$V11/publicdata.py"
 python "$V11/reserve.py"
+python "$V11/animalprep.py"
 python "$V12/unseen12.py" --prepare
 python "$V11/encode11.py" animal supplement --assets "$ASSETS" --v8 "$V8" --device "$DEVICE"
 python "$V12/prep12.py" strong valid room extra animal supplement cal weak
