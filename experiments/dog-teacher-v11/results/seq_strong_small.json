@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "parts": [
+      "strong"
+    ],
+    "name": "seq_strong_small",
+    "dev": "valid",
+    "sources": [
+      "tag",
+      "yam"
+    ],
+    "drop": 0.22
+  },
+  "heads": [
+    "seq_strong_small_1101.pt",
+    "seq_strong_small_1103.pt",
+    "seq_strong_small_1109.pt"
+  ],
+  "metrics": {
+    "primary": {
+      "score": 0.9113044749076972,
+      "cut": -0.375,
+      "dev": {
+        "tp": 830,
+        "fp": 80,
+        "fn": 78,
+        "precision": 0.9120879120879121,
+        "recall": 0.9140969162995595,
+        "f1": 0.9130913091309131,
+        "achieved": false
+      },
+      "ap": 0.971367842431177
+    },
+    "union": {
+      "score": 0.9115149493656867,
+      "cut": -0.3,
+      "dev": {
+        "tp": 829,
+        "fp": 78,
+        "fn": 79,
+        "precision": 0.9140022050716649,
+        "recall": 0.9129955947136564,
+        "f1": 0.9134986225895316,
+        "achieved": false
+      },
+      "ap": 0.9707320955714343
+    },
+    "direct": {
+      "score": 0.9141058108878299,
+      "cut": -0.525,
+      "dev": {
+        "tp": 838,
+        "fp": 80,
+        "fn": 70,
+        "precision": 0.9128540305010894,
+        "recall": 0.9229074889867841,
+        "f1": 0.9178532311062432,
+        "achieved": false
+      },
+      "ap": 0.9722660762849449
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cfg": {
+    "name": "context_strong",
+    "cols": [
+      "basic",
+      "compact"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "dev": "valid",
+    "mode": "broad"
+  },
+  "heads": [
+    {
+      "file": "context_strong_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "context_strong_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "context_strong_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.9217176084038582,
+    "cut": -0.35,
+    "dev": {
+      "tp": 838,
+      "fp": 68,
+      "fn": 70,
+      "precision": 0.9249448123620309,
+      "recall": 0.9229074889867841,
+      "f1": 0.9239250275633958,
+      "achieved": false
+    },
+    "ap": 0.9791322998215644
+  }
+}

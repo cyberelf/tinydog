@@ -1,0 +1,65 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "weak"
+    ],
+    "name": "seq_plus_small",
+    "dev": "cal",
+    "sources": [
+      "tag",
+      "yam"
+    ],
+    "drop": 0.22
+  },
+  "heads": [
+    "seq_plus_small_1101.pt",
+    "seq_plus_small_1103.pt",
+    "seq_plus_small_1109.pt"
+  ],
+  "metrics": {
+    "primary": {
+      "score": 0.8241647541709005,
+      "cut": 0.575,
+      "dev": {
+        "tp": 713,
+        "fp": 155,
+        "fn": 138,
+        "precision": 0.8214285714285714,
+        "recall": 0.8378378378378378,
+        "f1": 0.8295520651541594,
+        "achieved": false
+      },
+      "ap": 0.8765815260414652
+    },
+    "union": {
+      "score": 0.8250131782640469,
+      "cut": 0.725,
+      "dev": {
+        "tp": 710,
+        "fp": 154,
+        "fn": 141,
+        "precision": 0.8217592592592593,
+        "recall": 0.8343125734430082,
+        "f1": 0.8279883381924198,
+        "achieved": false
+      },
+      "ap": 0.8766426118032149
+    },
+    "direct": {
+      "score": 0.8244936215914656,
+      "cut": 0.375,
+      "dev": {
+        "tp": 717,
+        "fp": 156,
+        "fn": 134,
+        "precision": 0.8213058419243986,
+        "recall": 0.8425381903642774,
+        "f1": 0.8317865429234339,
+        "achieved": false
+      },
+      "ap": 0.8758028821633475
+    }
+  }
+}

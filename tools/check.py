@@ -82,6 +82,11 @@ def main():
         [sys.executable, ROOT / "experiments/dog-teacher-v10/replay.py"],
         check=True,
     )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v11/replay11.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
     for tree in ("tools", "pilots", "experiments"):
         for path in (ROOT / tree).rglob("*.py"):
             compile(path.read_bytes(), str(path), "exec")

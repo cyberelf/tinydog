@@ -1,0 +1,1657 @@
+{
+  "primary": "local-veto-0.0",
+  "candidates": {
+    "all_context-open-0.0": {
+      "objective": 0.8556312305817682,
+      "cal": {
+        "tp": 733,
+        "fp": 119,
+        "fn": 118,
+        "precision": 0.8603286384976526,
+        "recall": 0.8613396004700352,
+        "f1": 0.8608338226658837,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.964824120603015,
+        "recall": 1.0,
+        "f1": 0.9820971867007673,
+        "achieved": true,
+        "alerts_in_negative_recordings": 33
+      },
+      "cuts": [
+        0.08,
+        0.0,
+        0.0,
+        0.28,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "all_context-veto-0.0": {
+      "objective": 0.8540394242068156,
+      "cal": {
+        "tp": 731,
+        "fp": 120,
+        "fn": 120,
+        "precision": 0.8589894242068156,
+        "recall": 0.8589894242068156,
+        "f1": 0.8589894242068156,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.9646464646464646,
+        "recall": 0.9947916666666666,
+        "f1": 0.9794871794871794,
+        "achieved": true,
+        "alerts_in_negative_recordings": 33
+      },
+      "cuts": [
+        0.08,
+        -0.08,
+        0.0,
+        0.28,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "all_context-veto-0.6": {
+      "objective": 0.8539931533835626,
+      "cal": {
+        "tp": 729,
+        "fp": 120,
+        "fn": 122,
+        "precision": 0.8586572438162544,
+        "recall": 0.8566392479435958,
+        "f1": 0.8576470588235294,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 5,
+        "fn": 1,
+        "precision": 0.9744897959183674,
+        "recall": 0.9947916666666666,
+        "f1": 0.9845360824742269,
+        "achieved": true,
+        "alerts_in_negative_recordings": 21
+      },
+      "cuts": [
+        0.04,
+        -0.08,
+        0.0,
+        0.28,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.6
+        },
+        "cut": 0.12
+      }
+    },
+    "all_context-limited-1.0": {
+      "objective": 0.8544982458799251,
+      "cal": {
+        "tp": 729,
+        "fp": 118,
+        "fn": 122,
+        "precision": 0.8606847697756789,
+        "recall": 0.8566392479435958,
+        "f1": 0.8586572438162544,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 190,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9743589743589743,
+        "recall": 0.9895833333333334,
+        "f1": 0.9819121447028424,
+        "achieved": true,
+        "alerts_in_negative_recordings": 21
+      },
+      "cuts": [
+        0.04,
+        -0.08,
+        -0.04,
+        0.28,
+        0.2
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "limited",
+          "shift": 1.0
+        },
+        "cut": 0.08
+      }
+    },
+    "all_context-soft-0.5": {
+      "objective": 0.8540394242068156,
+      "cal": {
+        "tp": 731,
+        "fp": 120,
+        "fn": 120,
+        "precision": 0.8589894242068156,
+        "recall": 0.8589894242068156,
+        "f1": 0.8589894242068156,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.964824120603015,
+        "recall": 1.0,
+        "f1": 0.9820971867007673,
+        "achieved": true,
+        "alerts_in_negative_recordings": 33
+      },
+      "cuts": [
+        0.08,
+        -0.08,
+        0.0,
+        0.28,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 0.5
+        },
+        "cut": 0.12
+      }
+    },
+    "all_context-soft-1.0": {
+      "objective": 0.8550894242068156,
+      "cal": {
+        "tp": 731,
+        "fp": 120,
+        "fn": 120,
+        "precision": 0.8589894242068156,
+        "recall": 0.8589894242068156,
+        "f1": 0.8589894242068156,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 7,
+        "fn": 0,
+        "precision": 0.964824120603015,
+        "recall": 1.0,
+        "f1": 0.9820971867007673,
+        "achieved": true,
+        "alerts_in_negative_recordings": 26
+      },
+      "cuts": [
+        0.04,
+        -0.08,
+        -0.08,
+        0.28,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3,
+          0,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "conditional-open-0.0": {
+      "objective": 0.7476007517327904,
+      "cal": {
+        "tp": 687,
+        "fp": 168,
+        "fn": 164,
+        "precision": 0.8035087719298246,
+        "recall": 0.8072855464159812,
+        "f1": 0.8053927315357562,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 109,
+        "fn": 0,
+        "precision": 0.6378737541528239,
+        "recall": 1.0,
+        "f1": 0.7789046653144016,
+        "achieved": false,
+        "alerts_in_negative_recordings": 379
+      },
+      "cuts": [
+        1.16,
+        1.12,
+        1.16,
+        1.16,
+        1.16
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 1.16
+      }
+    },
+    "conditional-veto-0.0": {
+      "objective": 0.8530871604283774,
+      "cal": {
+        "tp": 737,
+        "fp": 120,
+        "fn": 114,
+        "precision": 0.8599766627771295,
+        "recall": 0.8660399529964747,
+        "f1": 0.8629976580796253,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 11,
+        "fn": 1,
+        "precision": 0.9455445544554455,
+        "recall": 0.9947916666666666,
+        "f1": 0.9695431472081218,
+        "achieved": false,
+        "alerts_in_negative_recordings": 56
+      },
+      "cuts": [
+        0.4,
+        0.36,
+        0.36,
+        0.64,
+        0.72
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.48
+      }
+    },
+    "conditional-veto-0.6": {
+      "objective": 0.8535644789603034,
+      "cal": {
+        "tp": 736,
+        "fp": 123,
+        "fn": 115,
+        "precision": 0.8568102444703143,
+        "recall": 0.8648648648648649,
+        "f1": 0.8608187134502924,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.9646464646464646,
+        "recall": 0.9947916666666666,
+        "f1": 0.9794871794871794,
+        "achieved": true,
+        "alerts_in_negative_recordings": 35
+      },
+      "cuts": [
+        0.08,
+        0.32,
+        0.16,
+        0.44,
+        0.32
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.6
+        },
+        "cut": 0.32
+      }
+    },
+    "conditional-limited-1.0": {
+      "objective": 0.8534410525432266,
+      "cal": {
+        "tp": 729,
+        "fp": 121,
+        "fn": 122,
+        "precision": 0.8576470588235294,
+        "recall": 0.8566392479435958,
+        "f1": 0.8571428571428571,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 190,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9693877551020408,
+        "recall": 0.9895833333333334,
+        "f1": 0.979381443298969,
+        "achieved": true,
+        "alerts_in_negative_recordings": 23
+      },
+      "cuts": [
+        0.08,
+        -0.04,
+        0.0,
+        0.4,
+        0.32
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "limited",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "conditional-soft-0.5": {
+      "objective": 0.846162524295233,
+      "cal": {
+        "tp": 733,
+        "fp": 123,
+        "fn": 118,
+        "precision": 0.8563084112149533,
+        "recall": 0.8613396004700352,
+        "f1": 0.8588166373755126,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 19,
+        "fn": 0,
+        "precision": 0.909952606635071,
+        "recall": 1.0,
+        "f1": 0.9528535980148883,
+        "achieved": false,
+        "alerts_in_negative_recordings": 76
+      },
+      "cuts": [
+        0.56,
+        0.56,
+        0.52,
+        0.68,
+        0.76
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 0.5
+        },
+        "cut": 0.56
+      }
+    },
+    "conditional-soft-1.0": {
+      "objective": 0.8559098725075776,
+      "cal": {
+        "tp": 742,
+        "fp": 118,
+        "fn": 109,
+        "precision": 0.8627906976744186,
+        "recall": 0.8719153936545241,
+        "f1": 0.8673290473407365,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 16,
+        "fn": 0,
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.96,
+        "achieved": false,
+        "alerts_in_negative_recordings": 61
+      },
+      "cuts": [
+        0.44,
+        0.4,
+        0.36,
+        0.6,
+        0.56
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.48
+      }
+    },
+    "dual-open-0.0": {
+      "objective": 0.844304785770306,
+      "cal": {
+        "tp": 730,
+        "fp": 127,
+        "fn": 121,
+        "precision": 0.851808634772462,
+        "recall": 0.8578143360752056,
+        "f1": 0.8548009367681498,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 16,
+        "fn": 0,
+        "precision": 0.9230769230769231,
+        "recall": 1.0,
+        "f1": 0.96,
+        "achieved": false,
+        "alerts_in_negative_recordings": 60
+      },
+      "cuts": [
+        0.28,
+        0.24,
+        0.28,
+        0.44,
+        0.52
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 0.36
+      }
+    },
+    "dual-veto-0.0": {
+      "objective": 0.8546623258532341,
+      "cal": {
+        "tp": 739,
+        "fp": 121,
+        "fn": 112,
+        "precision": 0.8593023255813953,
+        "recall": 0.8683901292596945,
+        "f1": 0.863822326125073,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 10,
+        "fn": 1,
+        "precision": 0.9502487562189055,
+        "recall": 0.9947916666666666,
+        "f1": 0.9720101781170484,
+        "achieved": true,
+        "alerts_in_negative_recordings": 46
+      },
+      "cuts": [
+        0.08,
+        0.12,
+        0.12,
+        0.4,
+        0.4
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.2
+      }
+    },
+    "dual-veto-0.6": {
+      "objective": 0.8553993390974998,
+      "cal": {
+        "tp": 735,
+        "fp": 122,
+        "fn": 116,
+        "precision": 0.8576429404900817,
+        "recall": 0.863689776733255,
+        "f1": 0.860655737704918,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.9646464646464646,
+        "recall": 0.9947916666666666,
+        "f1": 0.9794871794871794,
+        "achieved": true,
+        "alerts_in_negative_recordings": 25
+      },
+      "cuts": [
+        0.04,
+        0.08,
+        0.08,
+        0.36,
+        0.36
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.6
+        },
+        "cut": 0.16
+      }
+    },
+    "dual-limited-1.0": {
+      "objective": 0.8537955509876896,
+      "cal": {
+        "tp": 729,
+        "fp": 119,
+        "fn": 122,
+        "precision": 0.8596698113207547,
+        "recall": 0.8566392479435958,
+        "f1": 0.8581518540317834,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 190,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9693877551020408,
+        "recall": 0.9895833333333334,
+        "f1": 0.979381443298969,
+        "achieved": true,
+        "alerts_in_negative_recordings": 24
+      },
+      "cuts": [
+        0.04,
+        -0.12,
+        -0.04,
+        0.36,
+        0.2
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "limited",
+          "shift": 1.0
+        },
+        "cut": 0.08
+      }
+    },
+    "dual-soft-0.5": {
+      "objective": 0.8549258594114646,
+      "cal": {
+        "tp": 740,
+        "fp": 121,
+        "fn": 111,
+        "precision": 0.859465737514518,
+        "recall": 0.8695652173913043,
+        "f1": 0.8644859813084113,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 11,
+        "fn": 0,
+        "precision": 0.9458128078817734,
+        "recall": 1.0,
+        "f1": 0.9721518987341772,
+        "achieved": false,
+        "alerts_in_negative_recordings": 47
+      },
+      "cuts": [
+        0.08,
+        0.12,
+        0.08,
+        0.4,
+        0.36
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 0.5
+        },
+        "cut": 0.16
+      }
+    },
+    "dual-soft-1.0": {
+      "objective": 0.8522310959753157,
+      "cal": {
+        "tp": 740,
+        "fp": 125,
+        "fn": 111,
+        "precision": 0.8554913294797688,
+        "recall": 0.8695652173913043,
+        "f1": 0.8624708624708625,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 10,
+        "fn": 0,
+        "precision": 0.9504950495049505,
+        "recall": 1.0,
+        "f1": 0.9746192893401016,
+        "achieved": true,
+        "alerts_in_negative_recordings": 45
+      },
+      "cuts": [
+        0.04,
+        0.04,
+        0.04,
+        0.12,
+        0.32
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0,
+          0.5,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "local-open-0.0": {
+      "objective": 0.8522331235406173,
+      "cal": {
+        "tp": 731,
+        "fp": 121,
+        "fn": 120,
+        "precision": 0.857981220657277,
+        "recall": 0.8589894242068156,
+        "f1": 0.8584850264239577,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 11,
+        "fn": 0,
+        "precision": 0.9458128078817734,
+        "recall": 1.0,
+        "f1": 0.9721518987341772,
+        "achieved": false,
+        "alerts_in_negative_recordings": 40
+      },
+      "cuts": [
+        0.28,
+        0.04,
+        0.12,
+        0.4,
+        0.4
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 0.28
+      }
+    },
+    "local-veto-0.0": {
+      "objective": 0.8563922652190814,
+      "cal": {
+        "tp": 737,
+        "fp": 119,
+        "fn": 114,
+        "precision": 0.860981308411215,
+        "recall": 0.8660399529964747,
+        "f1": 0.8635032220269478,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 9,
+        "fn": 1,
+        "precision": 0.955,
+        "recall": 0.9947916666666666,
+        "f1": 0.9744897959183674,
+        "achieved": true,
+        "alerts_in_negative_recordings": 39
+      },
+      "cuts": [
+        0.12,
+        0.0,
+        0.04,
+        0.4,
+        0.32
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "local-veto-0.6": {
+      "objective": 0.8544469417679095,
+      "cal": {
+        "tp": 732,
+        "fp": 122,
+        "fn": 119,
+        "precision": 0.8571428571428571,
+        "recall": 0.8601645123384254,
+        "f1": 0.8586510263929619,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.9695431472081218,
+        "recall": 0.9947916666666666,
+        "f1": 0.9820051413881749,
+        "achieved": true,
+        "alerts_in_negative_recordings": 23
+      },
+      "cuts": [
+        0.04,
+        0.0,
+        0.04,
+        0.32,
+        0.28
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.6
+        },
+        "cut": 0.12
+      }
+    },
+    "local-limited-1.0": {
+      "objective": 0.8551216765720349,
+      "cal": {
+        "tp": 730,
+        "fp": 118,
+        "fn": 121,
+        "precision": 0.8608490566037735,
+        "recall": 0.8578143360752056,
+        "f1": 0.859329017068864,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 190,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9693877551020408,
+        "recall": 0.9895833333333334,
+        "f1": 0.979381443298969,
+        "achieved": true,
+        "alerts_in_negative_recordings": 23
+      },
+      "cuts": [
+        0.04,
+        -0.04,
+        0.0,
+        0.32,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "limited",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "local-soft-0.5": {
+      "objective": 0.8552223299881193,
+      "cal": {
+        "tp": 736,
+        "fp": 120,
+        "fn": 115,
+        "precision": 0.8598130841121495,
+        "recall": 0.8648648648648649,
+        "f1": 0.862331575864089,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "achieved": true,
+        "alerts_in_negative_recordings": 39
+      },
+      "cuts": [
+        0.12,
+        0.0,
+        0.04,
+        0.32,
+        0.28
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 0.5
+        },
+        "cut": 0.16
+      }
+    },
+    "local-soft-1.0": {
+      "objective": 0.8542919196283931,
+      "cal": {
+        "tp": 731,
+        "fp": 119,
+        "fn": 120,
+        "precision": 0.86,
+        "recall": 0.8589894242068156,
+        "f1": 0.8594944150499706,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "achieved": true,
+        "alerts_in_negative_recordings": 33
+      },
+      "cuts": [
+        0.16,
+        0.04,
+        0.04,
+        0.32,
+        0.28
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5,
+          0,
+          0
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "compact-open-0.0": {
+      "objective": 0.8529243426954852,
+      "cal": {
+        "tp": 733,
+        "fp": 120,
+        "fn": 118,
+        "precision": 0.8593200468933178,
+        "recall": 0.8613396004700352,
+        "f1": 0.8603286384976526,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 11,
+        "fn": 0,
+        "precision": 0.9458128078817734,
+        "recall": 1.0,
+        "f1": 0.9721518987341772,
+        "achieved": false,
+        "alerts_in_negative_recordings": 46
+      },
+      "cuts": [
+        0.08,
+        0.0,
+        0.0,
+        0.2,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "compact-veto-0.0": {
+      "objective": 0.8521689321255159,
+      "cal": {
+        "tp": 733,
+        "fp": 121,
+        "fn": 118,
+        "precision": 0.8583138173302107,
+        "recall": 0.8613396004700352,
+        "f1": 0.8598240469208212,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 10,
+        "fn": 1,
+        "precision": 0.9502487562189055,
+        "recall": 0.9947916666666666,
+        "f1": 0.9720101781170484,
+        "achieved": true,
+        "alerts_in_negative_recordings": 46
+      },
+      "cuts": [
+        0.08,
+        -0.12,
+        0.0,
+        0.2,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "compact-veto-0.6": {
+      "objective": 0.8544831235406173,
+      "cal": {
+        "tp": 731,
+        "fp": 121,
+        "fn": 120,
+        "precision": 0.857981220657277,
+        "recall": 0.8589894242068156,
+        "f1": 0.8584850264239577,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 191,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.9646464646464646,
+        "recall": 0.9947916666666666,
+        "f1": 0.9794871794871794,
+        "achieved": true,
+        "alerts_in_negative_recordings": 25
+      },
+      "cuts": [
+        0.08,
+        -0.12,
+        0.0,
+        0.2,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.6
+        },
+        "cut": 0.08
+      }
+    },
+    "compact-limited-1.0": {
+      "objective": 0.8553894242068155,
+      "cal": {
+        "tp": 731,
+        "fp": 120,
+        "fn": 120,
+        "precision": 0.8589894242068156,
+        "recall": 0.8589894242068156,
+        "f1": 0.8589894242068156,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 190,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9693877551020408,
+        "recall": 0.9895833333333334,
+        "f1": 0.979381443298969,
+        "achieved": true,
+        "alerts_in_negative_recordings": 24
+      },
+      "cuts": [
+        0.08,
+        -0.12,
+        -0.04,
+        0.2,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "limited",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    },
+    "compact-soft-0.5": {
+      "objective": 0.8516331235406173,
+      "cal": {
+        "tp": 731,
+        "fp": 121,
+        "fn": 120,
+        "precision": 0.857981220657277,
+        "recall": 0.8589894242068156,
+        "f1": 0.8584850264239577,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 9,
+        "fn": 0,
+        "precision": 0.9552238805970149,
+        "recall": 1.0,
+        "f1": 0.9770992366412213,
+        "achieved": true,
+        "alerts_in_negative_recordings": 44
+      },
+      "cuts": [
+        0.08,
+        -0.12,
+        0.0,
+        0.16,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 0.5
+        },
+        "cut": 0.12
+      }
+    },
+    "compact-soft-1.0": {
+      "objective": 0.8523783008327417,
+      "cal": {
+        "tp": 731,
+        "fp": 122,
+        "fn": 120,
+        "precision": 0.8569753810082064,
+        "recall": 0.8589894242068156,
+        "f1": 0.857981220657277,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 192,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "achieved": true,
+        "alerts_in_negative_recordings": 34
+      },
+      "cuts": [
+        0.08,
+        -0.16,
+        -0.08,
+        0.2,
+        0.24
+      ],
+      "rule": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near",
+          "full_conditional",
+          "balanced_room"
+        ],
+        "weights": [
+          0.35,
+          0,
+          0.25,
+          0,
+          0.2,
+          0.2
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.12
+      }
+    }
+  },
+  "order": [
+    "local-veto-0.0",
+    "conditional-soft-1.0",
+    "all_context-open-0.0",
+    "dual-veto-0.6",
+    "compact-limited-1.0",
+    "local-soft-0.5",
+    "local-limited-1.0",
+    "all_context-soft-1.0",
+    "dual-soft-0.5",
+    "dual-veto-0.0",
+    "all_context-limited-1.0",
+    "compact-veto-0.6",
+    "local-veto-0.6",
+    "local-soft-1.0",
+    "all_context-veto-0.0",
+    "all_context-soft-0.5",
+    "all_context-veto-0.6",
+    "dual-limited-1.0",
+    "conditional-veto-0.6",
+    "conditional-limited-1.0",
+    "conditional-veto-0.0",
+    "compact-open-0.0",
+    "compact-soft-1.0",
+    "local-open-0.0",
+    "dual-soft-1.0",
+    "compact-veto-0.0",
+    "compact-soft-0.5",
+    "conditional-soft-0.5",
+    "dual-open-0.0",
+    "conditional-open-0.0"
+  ]
+}

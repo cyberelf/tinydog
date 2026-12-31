@@ -1,5 +1,9 @@
 # 运行与复核
 
+## 逐窗与整段声源
+
+执行 `python3 experiments/dog-teacher-v11/replay11.py` 校验锁定清单并从逐窗判定重新计算 V11 和旧版的结果。输入新音频需要另行准备权重，详见 [V11 运行说明](../experiments/dog-teacher-v11/REPRODUCE.md)。
+
 ## 完整发声片段
 
 执行 `python3 experiments/dog-teacher-v10/replay.py` 核对 V10 逐录音统计和源码哈希。仓库自检也包含这一步。重新从音频定位发声起止点需要完整模型，见 [V10 运行说明](../experiments/dog-teacher-v10/REPRODUCE.md)。

@@ -1,0 +1,48 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "dev": "cal",
+    "name": "balanced_room",
+    "cols": [
+      "instant"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    {
+      "file": "balanced_room_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "balanced_room_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "balanced_room_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.8416102242054413,
+    "cut": 0.075,
+    "dev": {
+      "tp": 720,
+      "fp": 134,
+      "fn": 131,
+      "precision": 0.8430913348946136,
+      "recall": 0.8460634547591069,
+      "f1": 0.844574780058651,
+      "achieved": false
+    },
+    "ap": 0.9086872897840073
+  }
+}

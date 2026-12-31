@@ -1,0 +1,192 @@
+{
+  "created": "2026-12-31T14:49:20.467508+00:00",
+  "criterion": "precision >= 0.95 AND recall >= 0.95 on positive one-second windows at 500 ms hop, any positive-duration overlap",
+  "rules": {
+    "primaries": {
+      "household": "room11",
+      "vocal": "vocal11",
+      "single": "unified11"
+    },
+    "selected": "local-veto-0.0",
+    "gated": {
+      "room11": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra",
+          "full_near"
+        ],
+        "weights": [
+          0.22,
+          0.13,
+          0.15,
+          0.5
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "veto",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      },
+      "soft11": {
+        "members": [
+          "full_conditional"
+        ],
+        "weights": [
+          1
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "soft",
+          "shift": 1.0
+        },
+        "cut": 0.48
+      },
+      "context11": {
+        "members": [
+          "extend_room",
+          "context_room",
+          "context_extra"
+        ],
+        "weights": [
+          0.45,
+          0.25,
+          0.3
+        ],
+        "scene": {
+          "weight_mobile": 0.25,
+          "cut": -0.56,
+          "style": "open",
+          "shift": 0.0
+        },
+        "cut": 0.12
+      }
+    },
+    "vocal": {
+      "members": [
+        "tag_strong",
+        "context_strong",
+        "extend_strong",
+        "dense_strong_bare",
+        "dense_strong_all",
+        "peak_strong"
+      ],
+      "model": {
+        "bias": 0.2132863113794107,
+        "weight": [
+          0.32205942000580134,
+          0.12779437726366458,
+          0.050164113659902726,
+          0.14622202645714275,
+          0.14186557867524296,
+          0.14806694068366474
+        ],
+        "cut": -0.025
+      }
+    },
+    "singles": {
+      "tag11": [
+        "tag_strong",
+        -0.45
+      ],
+      "unified11": [
+        "unified",
+        -0.44
+      ],
+      "extra11": [
+        "unified_extra",
+        -0.44
+      ]
+    },
+    "legacy_weight": 0.5
+  },
+  "hashes": {
+    "apply11.py": "d4675b6b059c3b9233821f2929a97ef1047dcf69cda497c072fbd2c621e6ae75",
+    "baselines.py": "b705d813771b8e5a77795fc813039004fc299346ede45d84df716a1e1ae5f4db",
+    "cache11.py": "5960ac82da4daaf3bf47473e6e05f00e3e662e5dadf1b4e3f5eef11c2cabb43a",
+    "canine.py": "3fd4d3243d4f069faf9014e3caca54500eb8c760471037ca12ec04873410af85",
+    "combine11.py": "85491bd1672c044e2115805fa1b07813bec6b1a317054a05b973c0b3412485e8",
+    "dense11.py": "ef5b51d51635c6f52ba1fea2b5ea2e4782b16c27606a2fb356eda6c4a8be681b",
+    "encode11.py": "d15a262685daadc8ce7d41f17603d07aea5c40b41e1dfbba0dceec111c1cc946",
+    "gate11.py": "758ce86f3d17dd8a995b391b69598194a8fb3411c6c65b99f2c6f20b7c42389a",
+    "halfgrid.py": "6c84ec87bef27ad03f56fa3fefbf98fa6371346092af6825623aeda27d565bd6",
+    "learning.py": "7168b73a9455b8437d0a29ab0927561ccc690d1d43d792323b885c10536564dc",
+    "models/context_extra_1101.cbm": "dd00d5b2208f652aad5a9ca149d2fba7a89762c21c831471c2e64632759ee41a",
+    "models/context_extra_1103.cbm": "edec5ee7df49eb43247945e0a34a6e00d6f578efe9655002609d3a36ca097c4f",
+    "models/context_extra_1109.cbm": "19f48e0260db81d2c063ba2e66d9631d3f1d63c934b45a4d9ce9f5aab443f06a",
+    "models/context_room_1101.cbm": "70e64ca68e971e593e55cb7146aaa69e11d052da1c7616928c26bac532c36723",
+    "models/context_room_1103.cbm": "5bf47c64ca78a6782db665b837eab7f716370cb37333aaad1478c63ed2c1da5e",
+    "models/context_room_1109.cbm": "51cb5a0e18c80581c7d4f101783f3457a83e662898527ae80d1b1808ef9b3c73",
+    "models/context_strong_1101.cbm": "b5a93493cd4e2332ab380ddf5f9915c20430b7f614314a6325f28b75fbb8132c",
+    "models/context_strong_1103.cbm": "69b48b2a008b178cbfba5542311b7b7c0133f2cb4a761c1b4ade42716a9f39f3",
+    "models/context_strong_1109.cbm": "2436b6a0a019d6756c94c495885232f6133f76300d3fdfecacf50089dc6cad6c",
+    "models/dense_strong_all_1111.pt": "8e5f2fd9e217632730efd27a270ae1c6da955a24518d4b74c6d5b1e4c113c824",
+    "models/dense_strong_all_1117.pt": "73e548f5d604ae3d379ae7cd4ef58ed8f8ea056e42a9f6c80b8f2ce49cf8d4f6",
+    "models/dense_strong_all_1123.pt": "f3f8704625676e3ee911dfb9689c0b2982eadf5ef6db4b4dceef00d13cbeb69e",
+    "models/dense_strong_bare_1111.pt": "45d14d1496d53a574bbb9e6edc47e302fef297e2f92dec8dd8c081cc024dcda0",
+    "models/dense_strong_bare_1117.pt": "638d57fc7fd86dc6bb5f8958d3759967e4f03f032505ea0ee76049c7e52084d5",
+    "models/dense_strong_bare_1123.pt": "7570c3fc655f9aa15cbb256dd5ccbf344973874e03c6528cb2957e40a07b0c26",
+    "models/extend_room_1101.cbm": "54fa74723cee33491b8b7201def0b34d3eea62135e19f95e07a688d54237ee3c",
+    "models/extend_room_1103.cbm": "4f014d15834cca03160a140380c5e0a29d7c7e7069502c9195865903390ab696",
+    "models/extend_room_1109.cbm": "0784523b76f5ae48329d148310ac6c6e90a5346bfd3f9a0f931dd450fb5ad509",
+    "models/extend_strong_1101.cbm": "91ae053af962102d1ee030bf40a3097c394cbe64947374dae78f5efcad3e288d",
+    "models/extend_strong_1103.cbm": "5f7966d0086a2f2bd6d2d1dc16085f45b1ed27a946afd33766823c39efb7c807",
+    "models/extend_strong_1109.cbm": "35a61b1d8a97a023504ac7676f58e3d668d534976353133eb1338d0f50f05172",
+    "models/full_conditional_1101.cbm": "438d7149d31163abba33224697928e3506fb072a6d007195a8c7413a1825056e",
+    "models/full_conditional_1103.cbm": "e50e8a5d4f108d969d7a14342732802e81e7eb27b727dd0d1864ddda1d192b9b",
+    "models/full_conditional_1109.cbm": "141e592147709b180d4dced58d38457e9dfb550ceb4c82cd5316426dbbf0b081",
+    "models/full_near_1101.cbm": "346951e8dd1ee13a94b12b0b3d68bb563718eb0311fce835d7f9f3f72fdaa5af",
+    "models/full_near_1103.cbm": "c0ac3feda9ccd2e47ce964ef65093d40dab7ad881c9ded0c6bfc652a215e38af",
+    "models/full_near_1109.cbm": "625c65c24a01bc927d5206cacb77c22038dba27552ecd2e26f5da718a61c8b45",
+    "models/scene_full_curated_1141.cbm": "e7cfefdfaa37e32ad45b8ca77781dbae792ca763e1bdeaed2eb1b1748618c8c9",
+    "models/scene_full_curated_1147.cbm": "aa5a951b0750c19971ec70c62691f879deede39a1c331f6b8c29878ac597e65b",
+    "models/scene_full_curated_1151.cbm": "ca987a5821bbbe62ed6c292a3eeab0021c2611864fdeb6ca005cce9a9a80de00",
+    "models/scene_mobile_curated_1141.cbm": "8c3261a101f58ace03b5d0d1a658f08ed3de100c477d28eccbf4319dbd01c76a",
+    "models/scene_mobile_curated_1147.cbm": "fcea1e53c18ce519296f1278fa40836a6f24623429f6fbd72269a03a598ab350",
+    "models/scene_mobile_curated_1151.cbm": "63c367dfd4fd096224898d0e08285416cbde77bb86ab051d5281bce27947bcbe",
+    "models/tag_strong_1101.cbm": "e898687804430f55cb2dcc16d01de6187c71e49ca867cd651b97424d9e35bd7b",
+    "models/tag_strong_1103.cbm": "6e78b9ff77318c85e04803047f4f170ebecaea524321c76dd3612a68228f8671",
+    "models/tag_strong_1109.cbm": "33f3da0d92fa8bd6293a7c6ebe928dce9720e308dada44274e91ca315701b111",
+    "models/unified_1101.cbm": "23b95fea3138dec7349112c9ca0d7332601a2efc07855145d6e4d7d1827b5c53",
+    "models/unified_1103.cbm": "228375128584606bc655784f79474c43b068e01236197f2781837f2f68f71e5e",
+    "models/unified_1109.cbm": "f653cedbeab8a9aa9ec76975ee481fc755162d2fd7b3ddd58edcbe635a3e0755",
+    "models/unified_extra_1101.cbm": "aebf4c239fefb44ef096af57ddf77141cc63111ea4c52beb223068a77c7fd4eb",
+    "models/unified_extra_1103.cbm": "8c6340f6cbe05cd25c1661c9231adbfc9b0ec94199cd0d08239b587990c280ef",
+    "models/unified_extra_1109.cbm": "472f48acd8b454eaf7d0712f5eb9d0b85ca90529b410046ca41c48e6d0c7f56f",
+    "predict11.py": "74717c4b8d9613eae26f8f00305cc1c80a9856f2229073bb1c3a2caa55363d53",
+    "prepare11.py": "e739361cdde6128f6afc291dbb1a1b37f1f46ea1dfc07d122f6d890216d3e765",
+    "results/context_extra.json": "ee6ace4215c4a87532e75975b9bffa590670eb09397882d8ce40bd4777ad8eb5",
+    "results/context_room.json": "940a655a24505fed5f58d93e439f9a19b4a518e8a96df47f66a42d55b6c13699",
+    "results/context_strong.json": "391ffe0d243c03a86e3d2d5b8ce2cad549a4ec3eebd06a117e467f391cea5978",
+    "results/dense_strong_all.json": "fc382fe6bc3701773f0cfcb8706d3c7b87d127ae4df7be81cb2bcad874b2f064",
+    "results/dense_strong_bare.json": "d5602b085c75378db561f03d94480654e2ec5c056dd2aa5ab395fee8f748d8c9",
+    "results/extend_room.json": "825766cd942dd81ad4a0d9a678126919c9dab4ef7ad8ea7fafe3d45e4a72a828",
+    "results/extend_strong.json": "1e78f1933d81291872bd526830a4a592651eda10472dd0301604a79ae1bcab99",
+    "results/full_conditional.json": "ff4d9bde99cbe64c8ecd9d6ae58462e3afb2d73e5d463b1ccf0d881093cdef50",
+    "results/full_near.json": "034b3b7b5d1ca29007e56da6b76aef622754b8f1fad0909edd4efb3fdcb0e958",
+    "results/gate_research.json": "63da7b993484ac52a8031a6e6c2f976fc6b3bf10543bb2269284ee216a32b412",
+    "results/mix_valid.json": "70f6f7532d717bd7bb48f1c724fd72f00160aa9b64d71c332a95c0781b9f3fd1",
+    "results/scene_full.json": "1e5d479e3c030f90cdbaeb1d5862a2bfd453dc77e21ae5b7fb62a71a8e24d9ae",
+    "results/scene_mobile.json": "df1b7237b69a245e80e88798b1e2addcc14d44cb93da704e82e9d9dcc2b629ac",
+    "results/tag_strong.json": "5aa683bd061db5847bca99b52e7d3a9d33d2f25d0bc32953086539a7e0d0be53",
+    "results/unified.json": "da0b6cfc3a481ac23098c643c03828e1da8f9cb09d8642c18c789c812b6ed991",
+    "results/unified_extra.json": "727ab3164d79f887e229e8a275d2c44f9be170dc5eda2df5088d03c9af18d954",
+    "results/unified_extra_operating.json": "3d0ad6a821af837cad0299823ca5cf8fffb3b90ff9bbd4b7683cc244285c5abe",
+    "results/unified_operating.json": "2715ebf3349b25d58ceb53d0ef72612a72c0d898c1d45ba69466e4b3d605a6f7",
+    "scene11.py": "0a441fbf3ed1f44113e1e8fd2aed954768c6f294cf416476812e5d0f851290a3",
+    "selection11.py": "0287a6cd18611967914fa32dd8143ed8629a0d01a74253fe5cd340e5f0f03008",
+    "sequence11.py": "319575595d687a62e41e9d63f36459c991dad8e064be58683112fe9d9220b152",
+    "shared11.py": "55e551035c5c870430988740b304b13920a968c610f4b1d212905b74a9733c6b",
+    "soundtags.py": "663b2555f6202acf42892741a2c91ea59a9beedd322855021a162673caa90b1f",
+    "tables11.py": "46f9dcdc4acd36402757df9288e9be0c54be910401efa28237ed9fc854ffeb5c",
+    "tracks11.py": "1371725a103a93a7fd21631fe870a21dc82133d369264195799a013a0c7fe920"
+  },
+  "encoders": {
+    "asbeats": "db13a79ae90a0cfd0f9911a6a1d8cdb89324322bee642dcfe32de022123b8b54",
+    "m2d": "5b467fe2980f90b7f6ee720440f8e87110f7a0cdf627376a32d80816b1a8e58a",
+    "asit": "7e5a9aee191260475e55e4fee71605945427d6bc6151312ffbad805f534b8590"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "cfg": {
+    "parts": [
+      "room"
+    ],
+    "name": "enhanced_room",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "ced"
+    ],
+    "mode": "broad",
+    "dev": "cal"
+  },
+  "heads": [
+    {
+      "file": "enhanced_room_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "enhanced_room_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "enhanced_room_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.853001228996481,
+    "cut": 0.075,
+    "dev": {
+      "tp": 727,
+      "fp": 119,
+      "fn": 124,
+      "precision": 0.859338061465721,
+      "recall": 0.854289071680376,
+      "f1": 0.8568061284619918,
+      "achieved": false
+    },
+    "ap": 0.8929490562977197
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "cfg": {
+    "name": "dense_strong_all",
+    "part": "strong",
+    "dev": "valid",
+    "kinds": [
+      "tag",
+      "wide",
+      "mobile",
+      "cp"
+    ],
+    "batch": 48
+  },
+  "heads": [
+    "dense_strong_all_1111.pt",
+    "dense_strong_all_1117.pt",
+    "dense_strong_all_1123.pt"
+  ],
+  "metrics": {
+    "primary": {
+      "score": 0.924387558715039,
+      "cut": -0.7,
+      "dev": {
+        "tp": 843,
+        "fp": 70,
+        "fn": 65,
+        "precision": 0.9233296823658269,
+        "recall": 0.9284140969162996,
+        "f1": 0.9258649093904449,
+        "achieved": false
+      },
+      "ap": 0.9761115854407529
+    },
+    "direct": {
+      "score": 0.922888480576104,
+      "cut": -0.65,
+      "dev": {
+        "tp": 840,
+        "fp": 69,
+        "fn": 68,
+        "precision": 0.9240924092409241,
+        "recall": 0.9251101321585903,
+        "f1": 0.9246009906439185,
+        "achieved": false
+      },
+      "ap": 0.9751543975889871
+    },
+    "frame_peak": {
+      "score": 0.9234231257488579,
+      "cut": -0.15,
+      "dev": {
+        "tp": 842,
+        "fp": 70,
+        "fn": 66,
+        "precision": 0.9232456140350878,
+        "recall": 0.9273127753303965,
+        "f1": 0.9252747252747253,
+        "achieved": false
+      },
+      "ap": 0.9799258855119427
+    },
+    "frame_smooth": {
+      "score": 0.9223637573917998,
+      "cut": -0.775,
+      "dev": {
+        "tp": 841,
+        "fp": 71,
+        "fn": 67,
+        "precision": 0.9221491228070176,
+        "recall": 0.9262114537444934,
+        "f1": 0.9241758241758242,
+        "achieved": false
+      },
+      "ap": 0.9775616323259454
+    }
+  }
+}

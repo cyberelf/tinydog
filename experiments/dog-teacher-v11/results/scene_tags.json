@@ -1,0 +1,99 @@
+{
+  "curated": {
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "heads": [
+      "scene_tags_curated_1141.cbm",
+      "scene_tags_curated_1147.cbm",
+      "scene_tags_curated_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.9123597631327318,
+        "cut": -0.5,
+        "dev": {
+          "tp": 70,
+          "fp": 6,
+          "fn": 7,
+          "precision": 0.9210526315789473,
+          "recall": 0.9090909090909091,
+          "f1": 0.9150326797385621,
+          "achieved": false
+        },
+        "ap": 0.973282794592383
+      },
+      "weak": {
+        "score": 0.9472685184490508,
+        "cut": 1.85,
+        "dev": {
+          "tp": 186,
+          "fp": 7,
+          "fn": 11,
+          "precision": 0.9637305699481865,
+          "recall": 0.9441624365482234,
+          "f1": 0.9538461538461539,
+          "achieved": false
+        },
+        "ap": 0.9900551864991523
+      }
+    }
+  },
+  "expanded": {
+    "parts": [
+      "room",
+      "extra",
+      "weak"
+    ],
+    "heads": [
+      "scene_tags_expanded_1141.cbm",
+      "scene_tags_expanded_1147.cbm",
+      "scene_tags_expanded_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.903784604568284,
+        "cut": -0.725,
+        "dev": {
+          "tp": 69,
+          "fp": 3,
+          "fn": 8,
+          "precision": 0.9583333333333334,
+          "recall": 0.8961038961038961,
+          "f1": 0.9261744966442953,
+          "achieved": false
+        },
+        "ap": 0.9741397127435337
+      }
+    }
+  },
+  "cats": {
+    "parts": [
+      "room",
+      "extra",
+      "weak"
+    ],
+    "heads": [
+      "scene_tags_cats_1141.cbm",
+      "scene_tags_cats_1147.cbm",
+      "scene_tags_cats_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.8742798801067391,
+        "cut": -1.025,
+        "dev": {
+          "tp": 23,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.8846153846153846,
+          "recall": 0.8846153846153846,
+          "f1": 0.8846153846153846,
+          "achieved": false
+        },
+        "ap": 0.9428156978156977
+      }
+    }
+  }
+}

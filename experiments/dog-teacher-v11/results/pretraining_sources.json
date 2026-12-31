@@ -1,0 +1,56 @@
+{
+  "videos": 78714,
+  "segmented_videos": 46917,
+  "regions": 318442,
+  "strong": {
+    "files": 1268,
+    "videos": 1109,
+    "in_video_index": 1268,
+    "in_segment_index": 1268,
+    "same_region_id": 1268
+  },
+  "valid": {
+    "files": 200,
+    "videos": 185,
+    "in_video_index": 200,
+    "in_segment_index": 200,
+    "same_region_id": 200
+  },
+  "test": {
+    "files": 345,
+    "videos": 323,
+    "in_video_index": 345,
+    "in_segment_index": 345,
+    "same_region_id": 345
+  },
+  "room": {
+    "files": 886,
+    "videos": 886,
+    "in_video_index": 0,
+    "in_segment_index": 0
+  },
+  "extra": {
+    "files": 1871,
+    "videos": 1871,
+    "in_video_index": 0,
+    "in_segment_index": 0
+  },
+  "weak": {
+    "files": 1213,
+    "videos": 1213,
+    "in_video_index": 0,
+    "in_segment_index": 0
+  },
+  "cal": {
+    "files": 591,
+    "videos": 591,
+    "in_video_index": 1,
+    "in_segment_index": 1
+  },
+  "fresh": {
+    "files": 997,
+    "videos": 997,
+    "in_video_index": 0,
+    "in_segment_index": 0
+  }
+}

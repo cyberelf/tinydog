@@ -1,0 +1,49 @@
+{
+  "cfg": {
+    "parts": [
+      "strong"
+    ],
+    "dev": "valid",
+    "name": "tag_strong",
+    "cols": [
+      "instant",
+      "compact",
+      "additional"
+    ],
+    "mode": "broad"
+  },
+  "heads": [
+    {
+      "file": "tag_strong_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "tag_strong_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "tag_strong_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.927884112847289,
+    "cut": -0.45,
+    "dev": {
+      "tp": 848,
+      "fp": 68,
+      "fn": 60,
+      "precision": 0.925764192139738,
+      "recall": 0.933920704845815,
+      "f1": 0.9298245614035088,
+      "achieved": false
+    },
+    "ap": 0.978788011651871
+  }
+}

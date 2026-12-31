@@ -1,0 +1,56 @@
+{
+  "fresh": {
+    "current": "room11",
+    "previous": "joint9",
+    "changes": {
+      "both_false_alarm": 177,
+      "both_miss": 76,
+      "new_alarm": 30,
+      "new_miss": 18,
+      "avoided_alarm": 71,
+      "recovered": 28
+    },
+    "false_alarms": {
+      "adjacent_100ms": 25,
+      "farther": 44,
+      "adjacent_500ms": 17,
+      "no_reference": 102,
+      "adjacent_250ms": 19
+    },
+    "misses": {
+      "up_to_100ms": 16,
+      "up_to_250ms": 10,
+      "up_to_500ms": 8,
+      "longer": 24,
+      "no_alert": 36
+    },
+    "recordings_with_error": 92
+  },
+  "test": {
+    "current": "vocal11",
+    "previous": "confirmed10",
+    "changes": {
+      "both_false_alarm": 108,
+      "both_miss": 100,
+      "new_alarm": 35,
+      "new_miss": 24,
+      "avoided_alarm": 37,
+      "recovered": 33
+    },
+    "false_alarms": {
+      "farther": 33,
+      "adjacent_500ms": 10,
+      "adjacent_250ms": 17,
+      "adjacent_100ms": 25,
+      "no_reference": 58
+    },
+    "misses": {
+      "no_alert": 46,
+      "up_to_100ms": 34,
+      "up_to_250ms": 13,
+      "up_to_500ms": 20,
+      "longer": 11
+    },
+    "recordings_with_error": 113
+  }
+}

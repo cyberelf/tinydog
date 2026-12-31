@@ -1,0 +1,74 @@
+{
+  "cfg": {
+    "name": "dense_strong_bare",
+    "part": "strong",
+    "dev": "valid",
+    "kinds": [
+      "tag",
+      "wide"
+    ]
+  },
+  "heads": [
+    "dense_strong_bare_1111.pt",
+    "dense_strong_bare_1117.pt",
+    "dense_strong_bare_1123.pt"
+  ],
+  "metrics": {
+    "primary": {
+      "score": 0.9144965250379029,
+      "cut": -1.125,
+      "dev": {
+        "tp": 834,
+        "fp": 77,
+        "fn": 74,
+        "precision": 0.9154774972557629,
+        "recall": 0.9185022026431718,
+        "f1": 0.9169873556899395,
+        "achieved": false
+      },
+      "ap": 0.9741124449401242
+    },
+    "direct": {
+      "score": 0.9122834311903023,
+      "cut": -1.175,
+      "dev": {
+        "tp": 831,
+        "fp": 79,
+        "fn": 77,
+        "precision": 0.9131868131868132,
+        "recall": 0.9151982378854625,
+        "f1": 0.9141914191419142,
+        "achieved": false
+      },
+      "ap": 0.9734504401237929
+    },
+    "frame_peak": {
+      "score": 0.9155952984339186,
+      "cut": -0.425,
+      "dev": {
+        "tp": 835,
+        "fp": 78,
+        "fn": 73,
+        "precision": 0.9145673603504929,
+        "recall": 0.9196035242290749,
+        "f1": 0.9170785282811642,
+        "achieved": false
+      },
+      "ap": 0.9763039684912821
+    },
+    "frame_smooth": {
+      "score": 0.917588362820169,
+      "cut": -0.975,
+      "dev": {
+        "tp": 834,
+        "fp": 72,
+        "fn": 74,
+        "precision": 0.9205298013245033,
+        "recall": 0.9185022026431718,
+        "f1": 0.9195148842337376,
+        "achieved": false
+      },
+      "ap": 0.9744922243678772
+    }
+  }
+}

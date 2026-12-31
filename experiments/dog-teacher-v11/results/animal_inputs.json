@@ -1,0 +1,35 @@
+{
+  "requested": 2127,
+  "held_out_video": 3,
+  "identical_pcm": 0,
+  "quality_removed": 50,
+  "no_visible_event": 0,
+  "animal": {
+    "files": 1638,
+    "positive_windows": 13572,
+    "windows": 30791,
+    "classes": {
+      "original": 303,
+      "broad": 1168,
+      "cat": 373,
+      "bark": 727,
+      "rough": 505,
+      "pant": 105,
+      "speech": 647
+    }
+  },
+  "animaldev": {
+    "files": 436,
+    "positive_windows": 3414,
+    "windows": 8202,
+    "classes": {
+      "original": 75,
+      "broad": 306,
+      "cat": 106,
+      "bark": 199,
+      "rough": 115,
+      "pant": 23,
+      "speech": 172
+    }
+  }
+}

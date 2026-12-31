@@ -1,0 +1,49 @@
+{
+  "cfg": {
+    "parts": [
+      "room"
+    ],
+    "dev": "cal",
+    "name": "extend_room",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "broad"
+  },
+  "heads": [
+    {
+      "file": "extend_room_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "extend_room_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "extend_room_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.8587058485381363,
+    "cut": 0.2,
+    "dev": {
+      "tp": 732,
+      "fp": 116,
+      "fn": 119,
+      "precision": 0.8632075471698113,
+      "recall": 0.8601645123384254,
+      "f1": 0.8616833431430253,
+      "achieved": false
+    },
+    "ap": 0.9011246342597589
+  }
+}

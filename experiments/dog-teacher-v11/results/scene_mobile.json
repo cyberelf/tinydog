@@ -1,0 +1,99 @@
+{
+  "curated": {
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "heads": [
+      "scene_mobile_curated_1141.cbm",
+      "scene_mobile_curated_1147.cbm",
+      "scene_mobile_curated_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.9313605857230017,
+        "cut": 0.2,
+        "dev": {
+          "tp": 71,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.9861111111111112,
+          "recall": 0.922077922077922,
+          "f1": 0.9530201342281879,
+          "achieved": false
+        },
+        "ap": 0.9754907534833973
+      },
+      "weak": {
+        "score": 0.955909555552994,
+        "cut": 1.225,
+        "dev": {
+          "tp": 188,
+          "fp": 7,
+          "fn": 9,
+          "precision": 0.9641025641025641,
+          "recall": 0.9543147208121827,
+          "f1": 0.9591836734693877,
+          "achieved": true
+        },
+        "ap": 0.9894406748916893
+      }
+    }
+  },
+  "expanded": {
+    "parts": [
+      "room",
+      "extra",
+      "weak"
+    ],
+    "heads": [
+      "scene_mobile_expanded_1141.cbm",
+      "scene_mobile_expanded_1147.cbm",
+      "scene_mobile_expanded_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.9145093317278749,
+        "cut": -0.525,
+        "dev": {
+          "tp": 70,
+          "fp": 4,
+          "fn": 7,
+          "precision": 0.9459459459459459,
+          "recall": 0.9090909090909091,
+          "f1": 0.9271523178807947,
+          "achieved": false
+        },
+        "ap": 0.9735189543714321
+      }
+    }
+  },
+  "cats": {
+    "parts": [
+      "room",
+      "extra",
+      "weak"
+    ],
+    "heads": [
+      "scene_mobile_cats_1141.cbm",
+      "scene_mobile_cats_1147.cbm",
+      "scene_mobile_cats_1151.cbm"
+    ],
+    "results": {
+      "cal": {
+        "score": 0.8563076923076925,
+        "cut": -0.85,
+        "dev": {
+          "tp": 22,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.9166666666666666,
+          "recall": 0.8461538461538461,
+          "f1": 0.88,
+          "achieved": false
+        },
+        "ap": 0.9262607959416468
+      }
+    }
+  }
+}

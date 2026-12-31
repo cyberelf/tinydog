@@ -1,0 +1,47 @@
+{
+  "cfg": {
+    "parts": [
+      "room"
+    ],
+    "name": "ced_room",
+    "cols": [
+      "ced"
+    ],
+    "mode": "broad",
+    "dev": "cal"
+  },
+  "heads": [
+    {
+      "file": "ced_room_1101.cbm",
+      "iterations": 250,
+      "depth": 5,
+      "seed": 1101
+    },
+    {
+      "file": "ced_room_1103.cbm",
+      "iterations": 290,
+      "depth": 6,
+      "seed": 1103
+    },
+    {
+      "file": "ced_room_1109.cbm",
+      "iterations": 325,
+      "depth": 7,
+      "seed": 1109
+    }
+  ],
+  "metrics": {
+    "score": 0.7811945742805548,
+    "cut": -0.125,
+    "dev": {
+      "tp": 668,
+      "fp": 175,
+      "fn": 183,
+      "precision": 0.7924080664294187,
+      "recall": 0.7849588719153937,
+      "f1": 0.7886658795749705,
+      "achieved": false
+    },
+    "ap": 0.8227023768770528
+  }
+}

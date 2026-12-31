@@ -13,6 +13,10 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## V11 结合整段声源与逐窗判断
+
+家庭录音相对 V9 少了 41 个误报窗和 10 个漏检窗。犬吠专用模型在另一批录音上也有小幅提升，两个分支均未达到双 95%。[方法与误差](experiments/dog-teacher-v11/) · [复核和运行](experiments/dog-teacher-v11/REPRODUCE.md) · [匿名计数](experiments/dog-teacher-v11/results/metrics.json)
+
 ## V10 完整发声片段
 
 [训练与取舍](experiments/dog-teacher-v10/) · [切分时间轴（下载后打开）](experiments/dog-teacher-v10/results/comparison.html) · [推理与复算](experiments/dog-teacher-v10/REPRODUCE.md)
@@ -30,13 +34,15 @@ V10 使用整段标注训练，再从波形预测起止时间。在 997 份家�
 |家庭 997 段 · V9 主模式|87.57%|94.38%|90.85%|248|104|
 |家庭 997 段 · V9 精确率优先|93.85%|84.98%|89.20%|103|278|
 |家庭 997 段 · V10 整段转逐窗|85.70%|85.79%|85.75%|265|263|
+|家庭 997 段 · V11 家庭分支|89.46%|94.92%|92.11%|207|94|
 |Barkopedia 345 段 · V8 犬吠专用|90.87%|92.13%|91.50%|167|142|
 |Barkopedia 345 段 · V10 整段转逐窗|92.02%|92.63%|92.32%|145|133|
+|Barkopedia 345 段 · V11 犬吠分支|92.16%|93.13%|92.64%|143|124|
 
-最后两行对应单独的检测目标。两批数据均已用于多轮研究，结果属于历史复测。家庭集排除 75 段已知上游训练来源重合后，V9 主模式 F1 为 90.74%。听审未改动任何评测标签。
+Barkopedia 和家庭集的标签范围有差异，表中分支按部署场景预先指定。两批数据均已用于多轮研究，结果属于历史复测。家庭集排除 75 段已知上游训练来源重合后，V11 家庭分支 F1 为 92.02%。听审未改动任何评测标签。
 
 **[交互对照图（下载后打开）](experiments/dog-teacher-v8/results/comparison.html) · [V8 / V9 对照与局限](experiments/dog-teacher-v8/) · [62 段录音核查](experiments/dog-teacher-v8/audit/) · [训练命令](experiments/dog-teacher-v8/REPRODUCE.md)**
 
-执行 `python3 experiments/dog-teacher-v8/replay.py` 和 `python3 experiments/dog-teacher-v10/replay.py` 即可核对两轮分数，无需录音或第三方权重。
+执行 `python3 experiments/dog-teacher-v8/replay.py`、`python3 experiments/dog-teacher-v10/replay.py` 和 `python3 experiments/dog-teacher-v11/replay11.py` 即可核对各轮分数，无需录音或第三方权重。
 
 代码归档不上传原始录音、第三方权重或历史训练产物。要核对数据、权重依赖和历史评测限制，请先读[运行说明](docs/replay.md)。各版本按本次归档时间分别提交，实验过程见[研究记录](docs/history.md)。
