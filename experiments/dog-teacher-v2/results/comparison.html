@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>犬声教师模型对照</title>
+<style>
+:root{--old:color-mix(in srgb,var(--foreground,#24313d) 46%,var(--background,#fff));--now:var(--chart-2,#05806e);--mid:var(--muted-foreground,#586671);--line:var(--border,#d7dce1);--rail:var(--muted,#eef1f3)}
+html,body{margin:0;padding:0;font-family:var(--font-sans,system-ui,sans-serif);color:var(--foreground,#17242c);font-size:13px;font-variant-numeric:tabular-nums}
+main{max-width:850px;margin:auto}button{background:transparent;color:var(--mid);padding:5px 11px;font:inherit;border:0;cursor:pointer;border-radius:calc(var(--radius,9px) * .68)}
+button[aria-pressed=true]{background:var(--card,white);color:var(--foreground,#192d39);box-shadow:0 1px 3px var(--line);font-weight:650}
+nav,.legend,header,.h,.foot{display:flex;align-items:center;gap:12px}
+nav{gap:1px;padding:3px;background:var(--rail);border-radius:var(--radius,9px)} header,.h{justify-content:space-between;flex-wrap:wrap}header{padding:3px 0 4px;gap:8px}
+.legend,.h small,.foot{font-size:12px;color:var(--mid)}.legend i{display:inline-block;vertical-align:1px;width:11px;height:8px;margin-right:5px;border-radius:2px;background:var(--old)}.legend i.new,.new .bar{background:var(--now)}.legend i.goal{height:12px;width:0;background:none;border-left:1px dashed currentColor;vertical-align:-2px}
+section{margin-top:11px;border-top:1px solid var(--line);padding-top:12px}.h{gap:4px}.h b{font-size:14px}.row{display:grid;grid-template-columns:54px minmax(32px,1fr) 62px;align-items:center;column-gap:10px;margin:9px 0 0}
+.rail{height:11px;background:var(--rail);border-radius:2px;position:relative}.bar{background:var(--old);height:11px;border-radius:2px}
+.bars{height:40px;display:grid;align-items:center;grid-template-rows:20px 20px;position:relative}
+.bars:after{content:"";position:absolute;top:0;bottom:0;left:90%;border-left:1px dashed var(--foreground,#162831);opacity:.86}
+.nums{line-height:20px;text-align:right;color:var(--mid);font-size:12px}.nums strong{font-size:13px;color:var(--foreground,#17242c)}.foot{gap:6px 16px;flex-wrap:wrap;padding-top:8px}.foot em{font-style:normal;color:var(--foreground,#17242c)}.h small{white-space:nowrap}.caption{font-size:12px;line-height:1.55;color:var(--mid);padding:13px 0 1px}
+@media(max-width:500px){.foot{gap:4px 9px;font-size:11.5px}.h{align-items:start;flex-direction:column}.row{column-gap:7px;grid-template-columns:44px 1fr 56px}header{padding-top:1px}.legend{gap:12px}}
+</style></head><body><main>
+<header><nav aria-label="输入范围"><button data-mode="context" aria-pressed="true">带前后文</button><button data-mode="single" aria-pressed="false">只听一秒</button></nav>
+<div class="legend"><span><i></i>上一版</span><span><i class="new"></i>本轮</span><span><i class="goal"></i>目标 90%</span></div></header>
+<div id="content" aria-live="polite"></div><div class="caption" id="caption"></div></main>
+<script>
+const data={"valid":{"counts":[1903,908],"v1_context_published":[0.9170403587443946,0.9008810572687225,0.9088888888888889,74,90],"v2_context_recall90":[0.936,0.9019823788546255,0.9186763881099271,56,89],"v2_context_quiet":[0.9917525773195877,0.5297356828193832,0.6905958363244795,4,427],"v1_single_published":[0.8919514884233738,0.8909691629955947,0.8914600550964187,98,99],"v2_single_recall90":[0.8891304347826087,0.9008810572687225,0.8949671772428884,102,90],"v2_single_quiet":[0.9881656804733728,0.36784140969163,0.536115569823435,4,574]},"test":{"counts":[3494,1805],"v1_context_published":[0.8912925905895078,0.9130193905817174,0.9020251778872469,201,157],"v2_context_recall90":[0.9156895589056393,0.9085872576177285,0.9121245828698554,151,165],"v2_context_quiet":[0.9989637305699481,0.5340720221606648,0.696028880866426,1,841],"v1_single_published":[0.8589607635206787,0.8975069252077562,0.8778108913573557,266,185],"v2_single_recall90":[0.8558653340347185,0.9013850415512465,0.8780356179168916,274,178],"v2_single_quiet":[0.9984639016897081,0.3601108033240997,0.5293159609120521,1,1155]},"clips_test":{"counts":[80,32],"v1_single_published":[0.49230769230769234,1,0.6597938144329897,33,0],"v2_single_recall90":[0.7575757575757576,0.78125,0.7692307692307693,8,7],"v2_single_quiet":[0,0,0,0,32]},"clips_validation":{"counts":[955,50],"v1_single_published":[0.27710843373493976,0.92,0.42592592592592593,120,4],"v2_single_recall90":[0.9,0.72,0.8,4,14],"v2_single_quiet":[1,0.04,0.07692307692307693,0,48]},"desed":{"counts":[13022,1097],"v1_context_published":[0.5185972369819342,0.8896991795806746,0.6552534407519301,906,121],"v2_context_recall90":[0.9,0.6235186873290793,0.7366720516962844,76,413],"v2_context_quiet":[0.9816849816849816,0.24430264357338194,0.39124087591240875,5,829],"v1_single_published":[0.37057938299473286,0.8979033728350045,0.5246338215712384,1673,112],"v2_single_recall90":[0.6566820276497696,0.7793983591613491,0.712796998749479,447,242],"v2_single_quiet":[0.9928825622775801,0.2543299908842297,0.40493468795355586,2,818]}};
+const pct=x=>(100*x+1e-9).toFixed(2)+'%';
+const fmt=x=>x.toLocaleString('en-US');
+function draw(mode){
+ const block=(id,title)=>{
+ const d=data[id],a=d['v1_'+mode+'_published'],b=d['v2_'+mode+'_recall90'];
+ const row=(i,name)=>'<div class="row"><span>'+name+'</span><div class="bars">'+[a,b].map((v,j)=>'<div class="rail '+(j?'new':'')+'" title="'+(j?'本轮':'上一版')+' · '+name+' '+pct(v[i])+'"><div class="bar" style="width:'+pct(v[i])+'"></div></div>').join('')+'</div><div class="nums">'+pct(a[i])+'<br><strong>'+pct(b[i])+'</strong></div></div>';
+ const line=(label,i,f)=>'<span>'+label+' '+f(a[i])+' → <em>'+f(b[i])+'</em></span>';
+ return '<section><div class="h"><b>'+title+'</b><small>'+fmt(d.counts[0])+' 个窗口，含犬声 '+fmt(d.counts[1])+' 个</small></div>'+row(0,'精确率')+row(1,'召回率')+'<div class="foot">'+line('F1',2,pct)+line('误报',3,fmt)+line('漏检',4,fmt)+'</div></section>';};
+ let extra=mode==='single'?block('clips_test','独立一秒片段 · 官方测试')+block('clips_validation','独立一秒片段 · 官方验证'):'';
+ document.getElementById('content').innerHTML=block('test','Barkopedia · 历史测试')+block('desed','DESED · 家庭录音盲测')+extra;
+ document.getElementById('caption').textContent=mode==='context'?'每次判断中间一秒，可听到前后各半秒。两个版本都使用各自在验证集上选定的召回率约束阈值。':'单秒模式不使用相邻录音。上一版采用默认平衡阈值，本轮采用召回率约束阈值。后两组均只用于外部评估。';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode?'true':'false'));
+}
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>draw(b.dataset.mode)));draw('context');
+</script></body></html>

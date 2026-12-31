@@ -1,0 +1,15 @@
+{
+  "task":"Window contains any part of a dog vocalization, including mixed noise. Breed and emotion are out of scope.",
+  "sample_rate":16000, "window_samples":16000,"hop_samples":8000,
+  "train":"Barkopedia train + ESC-50 negative examples",
+  "development":"Barkopedia valid. Checkpoints, mixture, and thresholds selected here.",
+  "historical":"Barkopedia test has been reported previously. Only a comparison, not a new blind test.",
+  "external_primary":"DESED public evaluation, all WAVs. Any positive duration overlap with Dog. All unlabeled windows count negative. Report precision and recall jointly at >=0.90 for context mode.",
+  "external_secondary":"rmarcosg/bark-detection official test and validation, separately, single mode only.",
+  "isolation":"Discard file on Barkopedia video ID match or exact active 16 kHz PCM window overlap with Barkopedia or ESC-50. Keep within-set duplicates but report counts.",
+  "selection":"Select teacher by validation only. Prioritize the weaker of precision and recall, precision at 90% recall and average precision. Freeze all choices before external predictions. No cross-file context.",
+  "primary":"recall90, highest validation precision subject to >=90% recall, choosing the higher threshold on ties.",
+  "secondary":"quiet, allow <=0.5% false positive windows among validation negatives, highest achievable validation recall under this constraint.",
+  "reference":"Previous recommended V1 context recall90, and V1 single balanced threshold.",
+  "grading":"Save predictions, weights digest and threshold lock before reading external event labels, score once. Never pool the external datasets. Report TP, FP, FN, TN, P, R, F1 and FP per 1000 negative windows."
+}
