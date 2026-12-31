@@ -1,0 +1,34 @@
+{
+  "cfg": {
+    "key": "b18_mobile",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "basic",
+      "compact",
+      "additional",
+      "eff18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "b18_mobile_1201.cbm",
+    "b18_mobile_1213.cbm",
+    "b18_mobile_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.9238774305267428,
+    "cut": -0.325,
+    "dev": {
+      "tp": 841,
+      "fp": 68,
+      "fn": 67,
+      "precision": 0.9251925192519251,
+      "recall": 0.9262114537444934,
+      "f1": 0.9257017061089708,
+      "achieved": false
+    },
+    "ap": 0.9777985288302039
+  }
+}

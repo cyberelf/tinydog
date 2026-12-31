@@ -1,0 +1,34 @@
+{
+  "cfg": {
+    "key": "b18_match",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "basic",
+      "compact",
+      "additional",
+      "repeat18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "b18_match_1201.cbm",
+    "b18_match_1213.cbm",
+    "b18_match_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.922300263300788,
+    "cut": -0.35,
+    "dev": {
+      "tp": 842,
+      "fp": 71,
+      "fn": 66,
+      "precision": 0.9222343921139102,
+      "recall": 0.9273127753303965,
+      "f1": 0.9247666117517848,
+      "achieved": false
+    },
+    "ap": 0.9785374417182835
+  }
+}

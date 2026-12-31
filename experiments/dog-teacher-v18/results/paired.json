@@ -1,0 +1,440 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "b18_rpt": {
+        "source": [
+          "repeatedvoice18",
+          "b18_rpt",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          656,
+          993,
+          994,
+          1144,
+          1157,
+          1185,
+          1335,
+          1509,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 6,
+          "incorrect_fn": 2
+        }
+      },
+      "b18_match": {
+        "source": [
+          "repeatedvoice18",
+          "b18_match",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          656,
+          1335,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "b18_chain": {
+        "source": [
+          "repeatedvoice18",
+          "b18_chain",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          5,
+          176,
+          264,
+          346,
+          420,
+          448,
+          490,
+          656,
+          738,
+          915,
+          1143,
+          1185,
+          1309,
+          1334,
+          1335,
+          1419,
+          1528,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 5,
+          "incorrect_fp": 7,
+          "incorrect_fn": 7
+        }
+      },
+      "confirmed": {
+        "source": [
+          "switchvoice18",
+          "results",
+          "confirmed",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          656,
+          915
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "extend": {
+        "source": [
+          "switchvoice18",
+          "results",
+          "extend",
+          "oof"
+        ],
+        "flip": [
+          448,
+          490,
+          656,
+          915,
+          1143,
+          1335,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "b18_eff": {
+        "source": [
+          "mobilevoice18",
+          "b18_eff",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          176
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "b18_mobile": {
+        "source": [
+          "mobilevoice18",
+          "b18_mobile",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          1626
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "b18_paired": {
+        "source": [
+          "mobilevoice18",
+          "b18_paired",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          176,
+          264,
+          445,
+          448,
+          490,
+          656,
+          738,
+          915,
+          1035,
+          1036,
+          1143,
+          1157,
+          1309,
+          1334,
+          1335,
+          1419,
+          1528
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 4,
+          "incorrect_fp": 8,
+          "incorrect_fn": 5
+        }
+      },
+      "b18_inside": {
+        "source": [
+          "mobilevoice18",
+          "b18_inside",
+          "record",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          5,
+          6,
+          22,
+          37,
+          38,
+          176,
+          264,
+          346,
+          420,
+          445,
+          448,
+          490,
+          656,
+          678,
+          681,
+          684,
+          738,
+          848,
+          915,
+          1035,
+          1036,
+          1143,
+          1145,
+          1146,
+          1157,
+          1309,
+          1334,
+          1335,
+          1419,
+          1456,
+          1528,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 6,
+          "incorrect_fp": 12,
+          "incorrect_fn": 13
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "w18_rpt": {
+        "source": [
+          "repeatedhome18",
+          "w18_rpt",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "w18_match": {
+        "source": [
+          "repeatedhome18",
+          "w18_match",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "w18_chain": {
+        "source": [
+          "repeatedhome18",
+          "w18_chain",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          717,
+          1236,
+          6502
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      },
+      "confirmed": {
+        "source": [
+          "switchhome18",
+          "results",
+          "confirmed",
+          "oof"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "extend": {
+        "source": [
+          "switchhome18",
+          "results",
+          "extend",
+          "oof"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "w18_eff": {
+        "source": [
+          "mobilehome18",
+          "w18_eff",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "w18_mobile": {
+        "source": [
+          "mobilehome18",
+          "w18_mobile",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "w18_paired": {
+        "source": [
+          "mobilehome18",
+          "w18_paired",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          2413,
+          6502
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "w18_inside": {
+        "source": [
+          "mobilehome18",
+          "w18_inside",
+          "record",
+          "cal"
+        ],
+        "flip": [
+          717,
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1235,
+          1236,
+          2413,
+          3315,
+          3469,
+          5821,
+          6502,
+          6708
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 22
+        }
+      }
+    }
+  }
+}

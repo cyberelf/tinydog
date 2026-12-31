@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "key": "w17_inside",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "additional",
+      "skill12"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "generic": 2.0,
+    "inside": 0.075
+  },
+  "heads": [
+    "w17_inside_1201.cbm",
+    "w17_inside_1213.cbm",
+    "w17_inside_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8558441710915273,
+    "cut": 0.75,
+    "dev": {
+      "tp": 734,
+      "fp": 120,
+      "fn": 117,
+      "precision": 0.8594847775175644,
+      "recall": 0.8625146886016452,
+      "f1": 0.8609970674486803,
+      "achieved": false
+    },
+    "ap": 0.9041870268607103
+  }
+}

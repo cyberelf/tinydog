@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w18_chain",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "basic",
+      "additional",
+      "repeat18"
+    ],
+    "mode": "near"
+  },
+  "heads": [
+    "w18_chain_1201.cbm",
+    "w18_chain_1213.cbm",
+    "w18_chain_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8505331780801247,
+    "cut": 0.475,
+    "dev": {
+      "tp": 733,
+      "fp": 128,
+      "fn": 118,
+      "precision": 0.851335656213705,
+      "recall": 0.8613396004700352,
+      "f1": 0.8563084112149533,
+      "achieved": false
+    },
+    "ap": 0.9055016090197224
+  }
+}

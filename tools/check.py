@@ -107,6 +107,16 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
+    for version in (16, 17, 18):
+        subprocess.run(
+            [
+                sys.executable,
+                ROOT / "experiments/dog-teacher-v16/paired16.py",
+                ROOT / f"experiments/dog-teacher-v{version}",
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
     for tree in ("tools", "pilots", "experiments"):
         for path in (ROOT / tree).rglob("*.py"):
             compile(path.read_bytes(), str(path), "exec")

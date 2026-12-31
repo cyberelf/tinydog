@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b18_chain",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "basic",
+      "additional",
+      "repeat18"
+    ],
+    "mode": "near"
+  },
+  "heads": [
+    "b18_chain_1201.cbm",
+    "b18_chain_1213.cbm",
+    "b18_chain_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.9160110336778607,
+    "cut": 0.6,
+    "dev": {
+      "tp": 841,
+      "fp": 76,
+      "fn": 67,
+      "precision": 0.9171210468920392,
+      "recall": 0.9262114537444934,
+      "f1": 0.9216438356164384,
+      "achieved": false
+    },
+    "ap": 0.9778816570467415
+  }
+}

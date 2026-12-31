@@ -1,0 +1,232 @@
+{
+  "room": {
+    "broad": {
+      "recordings": 416,
+      "windows": 4868
+    },
+    "original": {
+      "recordings": 410,
+      "windows": 3274
+    },
+    "bark": {
+      "recordings": 161,
+      "windows": 1208
+    },
+    "rough": {
+      "recordings": 102,
+      "windows": 831
+    },
+    "pant": {
+      "recordings": 50,
+      "windows": 407
+    },
+    "speech": {
+      "recordings": 865,
+      "windows": 8336
+    },
+    "cat": {
+      "recordings": 142,
+      "windows": 1277
+    },
+    "typed": {
+      "recordings": 244,
+      "windows": 2278
+    },
+    "generic": {
+      "recordings": 370,
+      "windows": 2597
+    },
+    "added": {
+      "recordings": 229,
+      "windows": 1594
+    },
+    "related": {
+      "recordings": 363,
+      "windows": 2327
+    }
+  },
+  "extra": {
+    "broad": {
+      "recordings": 28,
+      "windows": 159
+    },
+    "original": {
+      "recordings": 0,
+      "windows": 0
+    },
+    "bark": {
+      "recordings": 21,
+      "windows": 95
+    },
+    "rough": {
+      "recordings": 6,
+      "windows": 57
+    },
+    "pant": {
+      "recordings": 6,
+      "windows": 30
+    },
+    "speech": {
+      "recordings": 1849,
+      "windows": 18384
+    },
+    "cat": {
+      "recordings": 5,
+      "windows": 38
+    },
+    "typed": {
+      "recordings": 30,
+      "windows": 173
+    },
+    "generic": {
+      "recordings": 2,
+      "windows": 2
+    },
+    "added": {
+      "recordings": 28,
+      "windows": 159
+    },
+    "related": {
+      "recordings": 21,
+      "windows": 65
+    }
+  },
+  "animal": {
+    "broad": {
+      "recordings": 1163,
+      "windows": 13514
+    },
+    "original": {
+      "recordings": 300,
+      "windows": 2792
+    },
+    "bark": {
+      "recordings": 726,
+      "windows": 6353
+    },
+    "rough": {
+      "recordings": 502,
+      "windows": 5574
+    },
+    "pant": {
+      "recordings": 105,
+      "windows": 921
+    },
+    "speech": {
+      "recordings": 636,
+      "windows": 6330
+    },
+    "cat": {
+      "recordings": 357,
+      "windows": 4138
+    },
+    "typed": {
+      "recordings": 1033,
+      "windows": 11501
+    },
+    "generic": {
+      "recordings": 264,
+      "windows": 2074
+    },
+    "added": {
+      "recordings": 1012,
+      "windows": 10722
+    },
+    "related": {
+      "recordings": 401,
+      "windows": 2558
+    }
+  },
+  "background": {
+    "broad": {
+      "recordings": 257,
+      "windows": 2753
+    },
+    "original": {
+      "recordings": 66,
+      "windows": 635
+    },
+    "bark": {
+      "recordings": 127,
+      "windows": 907
+    },
+    "rough": {
+      "recordings": 128,
+      "windows": 1373
+    },
+    "pant": {
+      "recordings": 22,
+      "windows": 130
+    },
+    "speech": {
+      "recordings": 1684,
+      "windows": 18215
+    },
+    "cat": {
+      "recordings": 86,
+      "windows": 907
+    },
+    "typed": {
+      "recordings": 230,
+      "windows": 2221
+    },
+    "generic": {
+      "recordings": 61,
+      "windows": 552
+    },
+    "added": {
+      "recordings": 220,
+      "windows": 2118
+    },
+    "related": {
+      "recordings": 41,
+      "windows": 136
+    }
+  },
+  "cal": {
+    "broad": {
+      "recordings": 77,
+      "windows": 851
+    },
+    "original": {
+      "recordings": 70,
+      "windows": 556
+    },
+    "bark": {
+      "recordings": 35,
+      "windows": 260
+    },
+    "rough": {
+      "recordings": 18,
+      "windows": 144
+    },
+    "pant": {
+      "recordings": 4,
+      "windows": 46
+    },
+    "speech": {
+      "recordings": 587,
+      "windows": 5769
+    },
+    "cat": {
+      "recordings": 24,
+      "windows": 192
+    },
+    "typed": {
+      "recordings": 46,
+      "windows": 419
+    },
+    "generic": {
+      "recordings": 65,
+      "windows": 436
+    },
+    "added": {
+      "recordings": 45,
+      "windows": 295
+    },
+    "related": {
+      "recordings": 64,
+      "windows": 381
+    }
+  }
+}

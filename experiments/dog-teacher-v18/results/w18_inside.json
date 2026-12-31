@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "key": "w18_inside",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "basic",
+      "eff18",
+      "repeat18"
+    ],
+    "mode": "conditional"
+  },
+  "heads": [
+    "w18_inside_1201.cbm",
+    "w18_inside_1213.cbm",
+    "w18_inside_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.778942181832166,
+    "cut": 1.125,
+    "dev": {
+      "tp": 664,
+      "fp": 170,
+      "fn": 187,
+      "precision": 0.7961630695443646,
+      "recall": 0.7802585193889542,
+      "f1": 0.7881305637982196,
+      "achieved": false
+    },
+    "ap": 0.8491742078321152
+  }
+}

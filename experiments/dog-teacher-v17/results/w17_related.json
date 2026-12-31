@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "key": "w17_related",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "voice": 1.4,
+    "related": 2.1
+  },
+  "heads": [
+    "w17_related_1201.cbm",
+    "w17_related_1213.cbm",
+    "w17_related_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8587390893928657,
+    "cut": 0.5,
+    "dev": {
+      "tp": 737,
+      "fp": 123,
+      "fn": 114,
+      "precision": 0.8569767441860465,
+      "recall": 0.8660399529964747,
+      "f1": 0.8614845119812975,
+      "achieved": false
+    },
+    "ap": 0.9290279057456368
+  }
+}

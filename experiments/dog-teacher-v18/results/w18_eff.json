@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "w18_eff",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "eff18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "w18_eff_1201.cbm",
+    "w18_eff_1213.cbm",
+    "w18_eff_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8331396262701753,
+    "cut": -0.475,
+    "dev": {
+      "tp": 710,
+      "fp": 130,
+      "fn": 141,
+      "precision": 0.8452380952380952,
+      "recall": 0.8343125734430082,
+      "f1": 0.8397397989355411,
+      "achieved": false
+    },
+    "ap": 0.8906677159724329
+  }
+}

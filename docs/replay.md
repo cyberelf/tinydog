@@ -40,3 +40,16 @@ python3 tools/detect.py mono16.wav --size eight --home
 ## V14 和 V15 的开发结果
 
 `python3 experiments/dog-teacher-v14/replay14.py` 检查查重记录、分组和三个分区的匿名折外结果。`python3 experiments/dog-teacher-v15/replay15.py` 对照同一批犬声录音，逐窗核对两个方案的差异。详见 [V14 重训步骤](../experiments/dog-teacher-v14/REPRODUCE.md) 和 [V15 重训步骤](../experiments/dog-teacher-v15/REPRODUCE.md)。
+
+## V16 至 V18 的开发结果
+
+在仓库根目录运行下列命令，按 [V14 的匿名逐窗判断](../experiments/dog-teacher-v14/results/)和每版的差异清单复算。脚本只依赖 Python 3.11 标准库，不需要权重、网络连接或原始录音。
+
+```sh
+for v in 16 17 18
+do
+    python3 experiments/dog-teacher-v16/paired16.py "experiments/dog-teacher-v$v"
+done
+```
+
+重新提取声学特征和训练模型请按各版本说明准备数据与依赖。[V16 音频模型](../experiments/dog-teacher-v16/) · [V17 联合训练](../experiments/dog-teacher-v17/) · [V18 重复声音与边界](../experiments/dog-teacher-v18/)

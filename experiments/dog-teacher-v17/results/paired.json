@@ -1,0 +1,168 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "joint17_1703": {
+        "source": [
+          "splitvalid17",
+          "options",
+          "joint17_1703_conditional_soft",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          261,
+          848,
+          912,
+          993,
+          994,
+          1051,
+          1157,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 1,
+          "incorrect_fp": 3,
+          "incorrect_fn": 3
+        }
+      },
+      "voice17_1703": {
+        "source": [
+          "splitvalid17",
+          "options",
+          "voice17_1703_conditional_soft",
+          "estimate",
+          "oof"
+        ],
+        "flip": [
+          1143
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "jointcal17_timing_conditional_bounded": {
+        "source": [
+          "jointcal17",
+          "rules",
+          "timing_conditional_bounded",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "splithome17_timing_conditional_bounded": {
+        "source": [
+          "splithome17",
+          "rules",
+          "timing_conditional_bounded",
+          "cal"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "focusall17_timing_conditional_bounded": {
+        "source": [
+          "focusall17",
+          "rules",
+          "timing_conditional_bounded",
+          "cal"
+        ],
+        "flip": [
+          1131,
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "jointcal17_timing_conditional_bounded": {
+        "source": [
+          "jointcal17",
+          "rules",
+          "timing_conditional_bounded",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "splithome17_timing_conditional_bounded": {
+        "source": [
+          "splithome17",
+          "rules",
+          "timing_conditional_bounded",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "focusall17_timing_conditional_bounded": {
+        "source": [
+          "focusall17",
+          "rules",
+          "timing_conditional_bounded",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

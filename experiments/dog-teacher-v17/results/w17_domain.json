@@ -1,0 +1,45 @@
+{
+  "cfg": {
+    "key": "w17_domain",
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "generic": 2.0,
+    "typed": 0.85,
+    "voice": 1.35,
+    "scale": {
+      "animal": 0.4,
+      "background": 0.35,
+      "extra": 0.71
+    }
+  },
+  "heads": [
+    "w17_domain_1201.cbm",
+    "w17_domain_1213.cbm",
+    "w17_domain_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.846401272578797,
+    "cut": 0.2,
+    "dev": {
+      "tp": 723,
+      "fp": 128,
+      "fn": 128,
+      "precision": 0.8495887191539365,
+      "recall": 0.8495887191539365,
+      "f1": 0.8495887191539365,
+      "achieved": false
+    },
+    "ap": 0.9212252320691727
+  }
+}

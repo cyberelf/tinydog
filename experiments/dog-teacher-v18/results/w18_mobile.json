@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "w18_mobile",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "basic",
+      "compact",
+      "additional",
+      "eff18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "w18_mobile_1201.cbm",
+    "w18_mobile_1213.cbm",
+    "w18_mobile_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.863858298141767,
+    "cut": 0.075,
+    "dev": {
+      "tp": 735,
+      "fp": 115,
+      "fn": 116,
+      "precision": 0.8647058823529412,
+      "recall": 0.863689776733255,
+      "f1": 0.8641975308641975,
+      "achieved": false
+    },
+    "ap": 0.9250326049345612
+  }
+}

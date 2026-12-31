@@ -1,0 +1,31 @@
+{
+  "cfg": {
+    "key": "b18_rpt",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "repeat18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "b18_rpt_1201.cbm",
+    "b18_rpt_1213.cbm",
+    "b18_rpt_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.9152609605501408,
+    "cut": -0.425,
+    "dev": {
+      "tp": 832,
+      "fp": 75,
+      "fn": 76,
+      "precision": 0.9173098125689085,
+      "recall": 0.9162995594713657,
+      "f1": 0.9168044077134986,
+      "achieved": false
+    },
+    "ap": 0.9763642236107901
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "w17_phone",
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "generic": 1.7,
+    "voice": 2.0
+  },
+  "heads": [
+    "w17_phone_1201.cbm",
+    "w17_phone_1213.cbm",
+    "w17_phone_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8530950878246353,
+    "cut": 0.525,
+    "dev": {
+      "tp": 732,
+      "fp": 126,
+      "fn": 119,
+      "precision": 0.8531468531468531,
+      "recall": 0.8601645123384254,
+      "f1": 0.8566413107080164,
+      "achieved": false
+    },
+    "ap": 0.8919841769160786
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "b18_inside",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "basic",
+      "eff18",
+      "repeat18"
+    ],
+    "mode": "conditional"
+  },
+  "heads": [
+    "b18_inside_1201.cbm",
+    "b18_inside_1213.cbm",
+    "b18_inside_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.9024161482268938,
+    "cut": 1.375,
+    "dev": {
+      "tp": 829,
+      "fp": 90,
+      "fn": 79,
+      "precision": 0.9020674646354734,
+      "recall": 0.9129955947136564,
+      "f1": 0.9074986316365626,
+      "achieved": false
+    },
+    "ap": 0.9687280982637736
+  }
+}

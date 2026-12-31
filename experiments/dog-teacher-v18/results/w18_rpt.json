@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "key": "w18_rpt",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "repeat18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "w18_rpt_1201.cbm",
+    "w18_rpt_1213.cbm",
+    "w18_rpt_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8576054879954303,
+    "cut": 0.025,
+    "dev": {
+      "tp": 742,
+      "fp": 126,
+      "fn": 109,
+      "precision": 0.8548387096774194,
+      "recall": 0.8719153936545241,
+      "f1": 0.8632926119837114,
+      "achieved": false
+    },
+    "ap": 0.9229752297346449
+  }
+}

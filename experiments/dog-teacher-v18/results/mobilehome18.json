@@ -1,0 +1,880 @@
+{
+  "reference": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30,
+      "rank": 0.9422183191742155,
+      "cuts": [
+        0.2,
+        0.15000000000000002,
+        0.25,
+        0.2,
+        0.15000000000000002
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34551466964755806,
+          0.3386940772066526,
+          0.12566923334343047,
+          0.3582168772136523,
+          0.05370137837847122
+        ],
+        "cut": 0.2
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 0,
+      "fixed_fp": 0,
+      "fixed_fn": 0
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 143,
+          "fp": 46,
+          "fn": 22,
+          "precision": 0.7566137566137566,
+          "recall": 0.8666666666666667,
+          "f1": 0.807909604519774,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 196,
+          "fp": 30,
+          "fn": 15,
+          "precision": 0.8672566371681416,
+          "recall": 0.9289099526066351,
+          "f1": 0.897025171624714,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 401,
+          "fp": 30,
+          "fn": 74,
+          "precision": 0.9303944315545244,
+          "recall": 0.8442105263157895,
+          "f1": 0.8852097130242825,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      }
+    }
+  },
+  "w18_eff": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26,
+      "rank": 0.9420814981846451,
+      "cuts": [
+        0.25,
+        0.15000000000000002,
+        0.25,
+        0.2,
+        0.15000000000000002
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.34420268623138345,
+          0.336715832938164,
+          0.13011188935769558,
+          0.3583789285423815,
+          0.0505035147683983
+        ],
+        "cut": 0.2
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 2,
+      "fixed_fp": 0,
+      "fixed_fn": 0
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 142,
+          "fp": 46,
+          "fn": 23,
+          "precision": 0.7553191489361702,
+          "recall": 0.8606060606060606,
+          "f1": 0.8045325779036827,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 196,
+          "fp": 30,
+          "fn": 15,
+          "precision": 0.8672566371681416,
+          "recall": 0.9289099526066351,
+          "f1": 0.897025171624714,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 400,
+          "fp": 30,
+          "fn": 75,
+          "precision": 0.9302325581395349,
+          "recall": 0.8421052631578947,
+          "f1": 0.8839779005524862,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      }
+    }
+  },
+  "w18_mobile": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 738,
+        "fp": 114,
+        "fn": 113,
+        "precision": 0.8661971830985915,
+        "recall": 0.8672150411280846,
+        "f1": 0.8667058132706987,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26,
+      "rank": 0.9420814981846451,
+      "cuts": [
+        0.25,
+        0.15000000000000002,
+        0.25,
+        0.2,
+        0.15000000000000002
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3440942411372716,
+          0.33669057131698266,
+          0.130175888569668,
+          0.3582946436599086,
+          0.05054151043470531
+        ],
+        "cut": 0.2
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 2,
+      "fixed_fp": 0,
+      "fixed_fn": 0
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 142,
+          "fp": 46,
+          "fn": 23,
+          "precision": 0.7553191489361702,
+          "recall": 0.8606060606060606,
+          "f1": 0.8045325779036827,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 196,
+          "fp": 30,
+          "fn": 15,
+          "precision": 0.8672566371681416,
+          "recall": 0.9289099526066351,
+          "f1": 0.897025171624714,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 400,
+          "fp": 30,
+          "fn": 75,
+          "precision": 0.9302325581395349,
+          "recall": 0.8421052631578947,
+          "f1": 0.8839779005524862,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      }
+    }
+  },
+  "w18_paired": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 738,
+        "fp": 113,
+        "fn": 113,
+        "precision": 0.8672150411280846,
+        "recall": 0.8672150411280846,
+        "f1": 0.8672150411280846,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26,
+      "rank": 0.9428450411280845,
+      "cuts": [
+        0.25,
+        0.2,
+        0.25,
+        0.2,
+        0.15000000000000002
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w18_paired"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.33588994179650505,
+          0.31918537674103215,
+          0.09487120187992315,
+          0.3289844748997735,
+          0.026443176724279014,
+          0.10740524461389761
+        ],
+        "cut": 0.2
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 2,
+      "fixed_fp": 1,
+      "fixed_fn": 0
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 142,
+          "fp": 46,
+          "fn": 23,
+          "precision": 0.7553191489361702,
+          "recall": 0.8606060606060606,
+          "f1": 0.8045325779036827,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 196,
+          "fp": 30,
+          "fn": 15,
+          "precision": 0.8672566371681416,
+          "recall": 0.9289099526066351,
+          "f1": 0.897025171624714,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 400,
+          "fp": 29,
+          "fn": 75,
+          "precision": 0.9324009324009324,
+          "recall": 0.8421052631578947,
+          "f1": 0.8849557522123894,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 1,
+          "fixed_fp": 1,
+          "fixed_fn": 0
+        }
+      }
+    }
+  },
+  "w18_inside": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 719,
+        "fp": 111,
+        "fn": 132,
+        "precision": 0.8662650602409638,
+        "recall": 0.8448883666274971,
+        "f1": 0.8554431885782272,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 22,
+      "rank": 0.9262757776028622,
+      "cuts": [
+        0.30000000000000004,
+        0.2,
+        0.30000000000000004,
+        0.30000000000000004,
+        0.25
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w18_inside"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.32919862410897865,
+          0.3199100413205493,
+          0.020350956255950705,
+          0.15207837154497794,
+          0.041800393241657206,
+          0.35029919980629853
+        ],
+        "cut": 0.25
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 22,
+      "fixed_fp": 3,
+      "fixed_fn": 1
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 141,
+          "fp": 45,
+          "fn": 24,
+          "precision": 0.7580645161290323,
+          "recall": 0.8545454545454545,
+          "f1": 0.8034188034188035,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 2,
+          "fixed_fp": 1,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 178,
+          "fp": 30,
+          "fn": 33,
+          "precision": 0.8557692307692307,
+          "recall": 0.8436018957345972,
+          "f1": 0.8496420047732697,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 18,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 400,
+          "fp": 28,
+          "fn": 75,
+          "precision": 0.9345794392523364,
+          "recall": 0.8421052631578947,
+          "f1": 0.8859357696566998,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 2,
+          "fixed_fp": 2,
+          "fixed_fn": 1
+        }
+      }
+    }
+  },
+  "combined": {
+    "style": "conditional_bounded",
+    "record": {
+      "cal": {
+        "tp": 718,
+        "fp": 110,
+        "fn": 133,
+        "precision": 0.8671497584541062,
+        "recall": 0.8437132784958872,
+        "f1": 0.8552709946396665,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 22,
+      "rank": 0.9256021365677768,
+      "cuts": [
+        0.30000000000000004,
+        0.15000000000000002,
+        0.30000000000000004,
+        0.30000000000000004,
+        0.25
+      ],
+      "rule": {
+        "kind": "factor14",
+        "style": "bounded",
+        "scene": [
+          "s14_tag",
+          "s14_ced",
+          "s14_wild",
+          "s14_eco",
+          "s14_zoo",
+          "tag13_eat",
+          "tag13_aves"
+        ],
+        "local": [
+          "w14_aux",
+          "w14_near",
+          "w14_event",
+          "w14_all",
+          "w18_paired",
+          "w18_inside"
+        ],
+        "file": [
+          -3.711822219440043e-05,
+          0.0549473266464224,
+          0.2673882234391699,
+          0.18153274957220725,
+          0.2152079145877334,
+          0.06229989799991319,
+          0.1231032462209753,
+          0.25157598399896897
+        ],
+        "window": [
+          0.3261940106107727,
+          0.3149688745875875,
+          0.025702761941883492,
+          0.15101379612530258,
+          0.034439021622580356,
+          0.008685810395713447,
+          0.34860629675840693
+        ],
+        "cut": 0.25
+      }
+    },
+    "change": {
+      "incorrect_fp": 0,
+      "incorrect_fn": 22,
+      "fixed_fp": 4,
+      "fixed_fn": 0
+    },
+    "groups": {
+      "absent": {
+        "score": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 0,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "one": {
+        "score": {
+          "tp": 141,
+          "fp": 45,
+          "fn": 24,
+          "precision": 0.7580645161290323,
+          "recall": 0.8545454545454545,
+          "f1": 0.8034188034188035,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 2,
+          "fixed_fp": 1,
+          "fixed_fn": 0
+        }
+      },
+      "two": {
+        "score": {
+          "tp": 178,
+          "fp": 30,
+          "fn": 33,
+          "precision": 0.8557692307692307,
+          "recall": 0.8436018957345972,
+          "f1": 0.8496420047732697,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 18,
+          "fixed_fp": 0,
+          "fixed_fn": 0
+        }
+      },
+      "several": {
+        "score": {
+          "tp": 399,
+          "fp": 27,
+          "fn": 76,
+          "precision": 0.9366197183098591,
+          "recall": 0.84,
+          "f1": 0.8856825749167592,
+          "achieved": false
+        },
+        "delta": {
+          "incorrect_fp": 0,
+          "incorrect_fn": 2,
+          "fixed_fp": 3,
+          "fixed_fn": 0
+        }
+      }
+    }
+  }
+}

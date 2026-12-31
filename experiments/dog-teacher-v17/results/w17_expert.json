@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "key": "w17_expert",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "generic": 1.8,
+    "typed": 0.28,
+    "inside": 0.12
+  },
+  "heads": [
+    "w17_expert_1201.cbm",
+    "w17_expert_1213.cbm",
+    "w17_expert_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8439304862126122,
+    "cut": 0.025,
+    "dev": {
+      "tp": 729,
+      "fp": 132,
+      "fn": 122,
+      "precision": 0.8466898954703833,
+      "recall": 0.8566392479435958,
+      "f1": 0.8516355140186916,
+      "achieved": false
+    },
+    "ap": 0.9068078173666378
+  }
+}

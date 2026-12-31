@@ -1,0 +1,31 @@
+{
+  "cfg": {
+    "key": "b18_eff",
+    "parts": [
+      "strong"
+    ],
+    "columns": [
+      "eff18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "b18_eff_1201.cbm",
+    "b18_eff_1213.cbm",
+    "b18_eff_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.9129447313839072,
+    "cut": -0.35,
+    "dev": {
+      "tp": 833,
+      "fp": 77,
+      "fn": 75,
+      "precision": 0.9153846153846154,
+      "recall": 0.9174008810572687,
+      "f1": 0.9163916391639164,
+      "achieved": false
+    },
+    "ap": 0.966795017520591
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "cfg": {
+    "key": "w18_match",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "columns": [
+      "basic",
+      "compact",
+      "additional",
+      "repeat18"
+    ],
+    "mode": "full"
+  },
+  "heads": [
+    "w18_match_1201.cbm",
+    "w18_match_1213.cbm",
+    "w18_match_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8637723111628945,
+    "cut": 0.1,
+    "dev": {
+      "tp": 740,
+      "fp": 116,
+      "fn": 111,
+      "precision": 0.8644859813084113,
+      "recall": 0.8695652173913043,
+      "f1": 0.8670181605155243,
+      "achieved": false
+    },
+    "ap": 0.9322082860613327
+  }
+}

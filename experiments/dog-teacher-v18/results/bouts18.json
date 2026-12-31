@@ -1,0 +1,94 @@
+{
+  "cal": {
+    "absent": {
+      "tp": 0,
+      "fp": 8,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "achieved": false,
+      "files": 510,
+      "windows": 9651
+    },
+    "one": {
+      "tp": 143,
+      "fp": 46,
+      "fn": 22,
+      "precision": 0.7566137566137566,
+      "recall": 0.8666666666666667,
+      "f1": 0.807909604519774,
+      "achieved": false,
+      "files": 23,
+      "windows": 428
+    },
+    "two": {
+      "tp": 196,
+      "fp": 30,
+      "fn": 15,
+      "precision": 0.8672566371681416,
+      "recall": 0.9289099526066351,
+      "f1": 0.897025171624714,
+      "achieved": false,
+      "files": 18,
+      "windows": 338
+    },
+    "several": {
+      "tp": 401,
+      "fp": 30,
+      "fn": 74,
+      "precision": 0.9303944315545244,
+      "recall": 0.8442105263157895,
+      "f1": 0.8852097130242825,
+      "achieved": false,
+      "files": 36,
+      "windows": 676
+    }
+  },
+  "valid": {
+    "absent": {
+      "tp": 0,
+      "fp": 21,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "achieved": false,
+      "files": 85,
+      "windows": 622
+    },
+    "one": {
+      "tp": 224,
+      "fp": 12,
+      "fn": 37,
+      "precision": 0.9491525423728814,
+      "recall": 0.8582375478927203,
+      "f1": 0.9014084507042254,
+      "achieved": false,
+      "files": 68,
+      "windows": 455
+    },
+    "two": {
+      "tp": 185,
+      "fp": 11,
+      "fn": 2,
+      "precision": 0.9438775510204082,
+      "recall": 0.9893048128342246,
+      "f1": 0.9660574412532638,
+      "achieved": false,
+      "files": 27,
+      "windows": 237
+    },
+    "several": {
+      "tp": 445,
+      "fp": 11,
+      "fn": 15,
+      "precision": 0.9758771929824561,
+      "recall": 0.967391304347826,
+      "f1": 0.9716157205240175,
+      "achieved": true,
+      "files": 20,
+      "windows": 589
+    }
+  }
+}

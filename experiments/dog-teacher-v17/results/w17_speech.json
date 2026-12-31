@@ -1,0 +1,37 @@
+{
+  "cfg": {
+    "key": "w17_speech",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "voice": 1.95
+  },
+  "heads": [
+    "w17_speech_1201.cbm",
+    "w17_speech_1213.cbm",
+    "w17_speech_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8641382585314672,
+    "cut": 0.2,
+    "dev": {
+      "tp": 737,
+      "fp": 113,
+      "fn": 114,
+      "precision": 0.8670588235294118,
+      "recall": 0.8660399529964747,
+      "f1": 0.866549088771311,
+      "achieved": false
+    },
+    "ap": 0.9298877747297086
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "cfg": {
+    "key": "w17_generic",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "target": "broad",
+    "mode": "full",
+    "generic": 1.9
+  },
+  "heads": [
+    "w17_generic_1201.cbm",
+    "w17_generic_1213.cbm",
+    "w17_generic_1217.cbm"
+  ],
+  "metrics": {
+    "score": 0.8634881806168274,
+    "cut": 0.4,
+    "dev": {
+      "tp": 738,
+      "fp": 116,
+      "fn": 113,
+      "precision": 0.8641686182669789,
+      "recall": 0.8672150411280846,
+      "f1": 0.8656891495601173,
+      "achieved": false
+    },
+    "ap": 0.9239598655461215
+  }
+}
