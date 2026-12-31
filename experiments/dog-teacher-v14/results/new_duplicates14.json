@@ -1,0 +1,78 @@
+{
+  "left": [
+    "synthetic",
+    "domestic"
+  ],
+  "right": [
+    "test",
+    "fresh",
+    "external",
+    "public",
+    "cal",
+    "valid",
+    "weak",
+    "animaldev"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 8215,
+  "pairs": 46,
+  "overlaps": [
+    {
+      "left": "domestic",
+      "right": "animaldev",
+      "possible": 4,
+      "high_corr": 4,
+      "left_files": 3,
+      "right_files": 4,
+      "max_correlation": 0.989851
+    },
+    {
+      "left": "domestic",
+      "right": "cal",
+      "possible": 19,
+      "high_corr": 19,
+      "left_files": 7,
+      "right_files": 8,
+      "max_correlation": 0.999999
+    },
+    {
+      "left": "domestic",
+      "right": "external",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 1,
+      "max_correlation": 0.987437
+    },
+    {
+      "left": "domestic",
+      "right": "fresh",
+      "possible": 12,
+      "high_corr": 10,
+      "left_files": 10,
+      "right_files": 9,
+      "max_correlation": 0.997665
+    },
+    {
+      "left": "domestic",
+      "right": "public",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.922726
+    },
+    {
+      "left": "domestic",
+      "right": "weak",
+      "possible": 8,
+      "high_corr": 7,
+      "left_files": 7,
+      "right_files": 6,
+      "max_correlation": 0.998027
+    }
+  ]
+}

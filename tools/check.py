@@ -97,6 +97,11 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v14/auditcheck14.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
     for tree in ("tools", "pilots", "experiments"):
         for path in (ROOT / tree).rglob("*.py"):
             compile(path.read_bytes(), str(path), "exec")

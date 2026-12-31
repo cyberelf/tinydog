@@ -1,0 +1,123 @@
+{
+  "left": [
+    "strong",
+    "room",
+    "extra",
+    "animal",
+    "background",
+    "supplement"
+  ],
+  "right": [
+    "cal",
+    "valid",
+    "weak",
+    "animaldev"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 10521,
+  "pairs": 206,
+  "overlaps": [
+    {
+      "left": "animal",
+      "right": "animaldev",
+      "possible": 16,
+      "high_corr": 16,
+      "left_files": 12,
+      "right_files": 8,
+      "max_correlation": 0.997899
+    },
+    {
+      "left": "animal",
+      "right": "cal",
+      "possible": 5,
+      "high_corr": 4,
+      "left_files": 4,
+      "right_files": 2,
+      "max_correlation": 0.992764
+    },
+    {
+      "left": "animal",
+      "right": "weak",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 1,
+      "max_correlation": 0.983768
+    },
+    {
+      "left": "background",
+      "right": "animaldev",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 0.973262
+    },
+    {
+      "left": "background",
+      "right": "cal",
+      "possible": 14,
+      "high_corr": 12,
+      "left_files": 4,
+      "right_files": 7,
+      "max_correlation": 0.99968
+    },
+    {
+      "left": "background",
+      "right": "weak",
+      "possible": 3,
+      "high_corr": 3,
+      "left_files": 3,
+      "right_files": 3,
+      "max_correlation": 0.996749
+    },
+    {
+      "left": "extra",
+      "right": "cal",
+      "possible": 98,
+      "high_corr": 87,
+      "left_files": 28,
+      "right_files": 10,
+      "max_correlation": 0.999833
+    },
+    {
+      "left": "extra",
+      "right": "weak",
+      "possible": 10,
+      "high_corr": 7,
+      "left_files": 6,
+      "right_files": 6,
+      "max_correlation": 0.999198
+    },
+    {
+      "left": "room",
+      "right": "animaldev",
+      "possible": 5,
+      "high_corr": 3,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 0.974817
+    },
+    {
+      "left": "room",
+      "right": "cal",
+      "possible": 48,
+      "high_corr": 42,
+      "left_files": 17,
+      "right_files": 12,
+      "max_correlation": 0.999642
+    },
+    {
+      "left": "room",
+      "right": "weak",
+      "possible": 3,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 0.987541
+    }
+  ]
+}

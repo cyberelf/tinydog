@@ -1,0 +1,17 @@
+{
+  "left": [
+    "supplement",
+    "strong"
+  ],
+  "right": [
+    "valid",
+    "test"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.81,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 23168,
+  "pairs": 0,
+  "overlaps": []
+}

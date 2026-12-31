@@ -1,0 +1,56 @@
+[
+  {
+    "right": "external",
+    "total_pairs": 45,
+    "above_90": 35,
+    "above_90_files": 7,
+    "wide_pairs": 13,
+    "wide_left": 9,
+    "wide_right": 7,
+    "half_second": 13,
+    "narrow": 24,
+    "source_counts": {
+      "room": 6,
+      "extra": 1,
+      "animal": 5,
+      "weak": 1
+    }
+  },
+  {
+    "right": "fresh",
+    "total_pairs": 88,
+    "above_90": 74,
+    "above_90_files": 31,
+    "wide_pairs": 62,
+    "wide_left": 40,
+    "wide_right": 24,
+    "half_second": 54,
+    "narrow": 25,
+    "source_counts": {
+      "cal": 4,
+      "animal": 15,
+      "extra": 9,
+      "weak": 9,
+      "animaldev": 6,
+      "room": 17,
+      "background": 2
+    }
+  },
+  {
+    "right": "public",
+    "total_pairs": 7,
+    "above_90": 7,
+    "above_90_files": 5,
+    "wide_pairs": 5,
+    "wide_left": 5,
+    "wide_right": 5,
+    "half_second": 4,
+    "narrow": 3,
+    "source_counts": {
+      "weak": 2,
+      "background": 1,
+      "room": 1,
+      "extra": 1
+    }
+  }
+]

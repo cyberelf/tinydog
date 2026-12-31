@@ -1,0 +1,84 @@
+[
+  {
+    "right": "animaldev",
+    "total_pairs": 4,
+    "above_90": 4,
+    "above_90_files": 4,
+    "wide_pairs": 3,
+    "wide_left": 3,
+    "wide_right": 3,
+    "half_second": 3,
+    "narrow": 0,
+    "source_counts": {
+      "domestic": 3
+    }
+  },
+  {
+    "right": "cal",
+    "total_pairs": 19,
+    "above_90": 19,
+    "above_90_files": 8,
+    "wide_pairs": 4,
+    "wide_left": 4,
+    "wide_right": 3,
+    "half_second": 4,
+    "narrow": 15,
+    "source_counts": {
+      "domestic": 4
+    }
+  },
+  {
+    "right": "external",
+    "total_pairs": 2,
+    "above_90": 2,
+    "above_90_files": 1,
+    "wide_pairs": 0,
+    "wide_left": 0,
+    "wide_right": 0,
+    "half_second": 0,
+    "narrow": 2,
+    "source_counts": {}
+  },
+  {
+    "right": "fresh",
+    "total_pairs": 12,
+    "above_90": 10,
+    "above_90_files": 9,
+    "wide_pairs": 9,
+    "wide_left": 9,
+    "wide_right": 7,
+    "half_second": 9,
+    "narrow": 3,
+    "source_counts": {
+      "domestic": 9
+    }
+  },
+  {
+    "right": "public",
+    "total_pairs": 1,
+    "above_90": 1,
+    "above_90_files": 1,
+    "wide_pairs": 1,
+    "wide_left": 1,
+    "wide_right": 1,
+    "half_second": 1,
+    "narrow": 0,
+    "source_counts": {
+      "domestic": 1
+    }
+  },
+  {
+    "right": "weak",
+    "total_pairs": 8,
+    "above_90": 7,
+    "above_90_files": 6,
+    "wide_pairs": 6,
+    "wide_left": 6,
+    "wide_right": 5,
+    "half_second": 6,
+    "narrow": 1,
+    "source_counts": {
+      "domestic": 6
+    }
+  }
+]

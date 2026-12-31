@@ -1,0 +1,16 @@
+[
+  {
+    "right": "supplement",
+    "total_pairs": 72,
+    "above_90": 72,
+    "above_90_files": 17,
+    "wide_pairs": 72,
+    "wide_left": 17,
+    "wide_right": 17,
+    "half_second": 5,
+    "narrow": 0,
+    "source_counts": {
+      "supplement": 72
+    }
+  }
+]

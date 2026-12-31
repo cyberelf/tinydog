@@ -1,0 +1,52 @@
+[
+  {
+    "right": "animaldev",
+    "total_pairs": 23,
+    "above_90": 21,
+    "above_90_files": 9,
+    "wide_pairs": 23,
+    "wide_left": 17,
+    "wide_right": 9,
+    "half_second": 21,
+    "narrow": 0,
+    "source_counts": {
+      "animal": 16,
+      "room": 5,
+      "background": 2
+    }
+  },
+  {
+    "right": "cal",
+    "total_pairs": 165,
+    "above_90": 145,
+    "above_90_files": 17,
+    "wide_pairs": 46,
+    "wide_left": 30,
+    "wide_right": 8,
+    "half_second": 18,
+    "narrow": 104,
+    "source_counts": {
+      "extra": 25,
+      "background": 1,
+      "room": 15,
+      "animal": 5
+    }
+  },
+  {
+    "right": "weak",
+    "total_pairs": 18,
+    "above_90": 14,
+    "above_90_files": 11,
+    "wide_pairs": 9,
+    "wide_left": 8,
+    "wide_right": 9,
+    "half_second": 7,
+    "narrow": 6,
+    "source_counts": {
+      "extra": 4,
+      "background": 3,
+      "animal": 1,
+      "room": 1
+    }
+  }
+]

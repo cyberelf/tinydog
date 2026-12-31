@@ -1,0 +1,25 @@
+{
+  "left": [
+    "supplement"
+  ],
+  "right": [
+    "supplement"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.81,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 11336,
+  "pairs": 72,
+  "overlaps": [
+    {
+      "left": "supplement",
+      "right": "supplement",
+      "possible": 72,
+      "high_corr": 72,
+      "left_files": 17,
+      "right_files": 17,
+      "max_correlation": 0.999998
+    }
+  ]
+}

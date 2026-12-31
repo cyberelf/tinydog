@@ -1,0 +1,67 @@
+{
+  "left": [
+    "cal",
+    "valid",
+    "weak",
+    "animaldev"
+  ],
+  "right": [
+    "cal",
+    "valid",
+    "weak",
+    "animaldev"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 2035,
+  "pairs": 27,
+  "overlaps": [
+    {
+      "left": "animaldev",
+      "right": "animaldev",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.983064
+    },
+    {
+      "left": "cal",
+      "right": "animaldev",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.918082
+    },
+    {
+      "left": "cal",
+      "right": "cal",
+      "possible": 12,
+      "high_corr": 12,
+      "left_files": 7,
+      "right_files": 7,
+      "max_correlation": 0.998648
+    },
+    {
+      "left": "cal",
+      "right": "weak",
+      "possible": 4,
+      "high_corr": 3,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 0.993174
+    },
+    {
+      "left": "weak",
+      "right": "weak",
+      "possible": 9,
+      "high_corr": 4,
+      "left_files": 4,
+      "right_files": 4,
+      "max_correlation": 0.99583
+    }
+  ]
+}
