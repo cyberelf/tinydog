@@ -1,0 +1,584 @@
+{
+  "strong": {
+    "train": 75,
+    "eval": 707
+  },
+  "cp_also_in_strong_train": 57,
+  "matched_windows": 14674,
+  "without_known_train_files": 922,
+  "without_known_train_positives": 1819,
+  "without_known_train_windows": 17322,
+  "models": {
+    "v6": {
+      "fp": {
+        "windows": 205,
+        "files": 58,
+        "matched": 164,
+        "canine": 53,
+        "cat": 22,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 330,
+        "files": 49,
+        "matched": 293,
+        "canine": 132,
+        "cat": 13,
+        "pant": 127
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8795038393384524,
+        "recall": 0.8185816382627817,
+        "f1": 0.8479498861047836,
+        "accuracy": 0.969172151021822,
+        "tp": 1489,
+        "fp": 204,
+        "fn": 330,
+        "tn": 15299
+      }
+    },
+    "balanced": {
+      "fp": {
+        "windows": 144,
+        "files": 41,
+        "matched": 112,
+        "canine": 39,
+        "cat": 12,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 433,
+        "files": 67,
+        "matched": 389,
+        "canine": 208,
+        "cat": 16,
+        "pant": 132
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.9060052219321149,
+        "recall": 0.7630566245189665,
+        "f1": 0.8284094300208893,
+        "accuracy": 0.9668052187969056,
+        "tp": 1388,
+        "fp": 144,
+        "fn": 431,
+        "tn": 15359
+      }
+    },
+    "vocal": {
+      "fp": {
+        "windows": 147,
+        "files": 42,
+        "matched": 114,
+        "canine": 40,
+        "cat": 12,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 426,
+        "files": 67,
+        "matched": 382,
+        "canine": 201,
+        "cat": 16,
+        "pant": 132
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.9046692607003891,
+        "recall": 0.7669048927982408,
+        "f1": 0.8301100862838441,
+        "accuracy": 0.9670361390139707,
+        "tp": 1395,
+        "fp": 147,
+        "fn": 424,
+        "tn": 15356
+      }
+    },
+    "home_dev": {
+      "fp": {
+        "windows": 132,
+        "files": 39,
+        "matched": 102,
+        "canine": 38,
+        "cat": 10,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 485,
+        "files": 71,
+        "matched": 432,
+        "canine": 243,
+        "cat": 16,
+        "pant": 133
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.9100817438692098,
+        "recall": 0.7344694887300715,
+        "f1": 0.8128993002738059,
+        "accuracy": 0.9644960166262556,
+        "tp": 1336,
+        "fp": 132,
+        "fn": 483,
+        "tn": 15371
+      }
+    },
+    "breath": {
+      "fp": {
+        "windows": 210,
+        "files": 60,
+        "matched": 169,
+        "canine": 53,
+        "cat": 22,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 280,
+        "files": 49,
+        "matched": 248,
+        "canine": 117,
+        "cat": 10,
+        "pant": 100
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8804347826086957,
+        "recall": 0.8460692688290269,
+        "f1": 0.862910008410429,
+        "accuracy": 0.9717700034638033,
+        "tp": 1539,
+        "fp": 209,
+        "fn": 280,
+        "tn": 15294
+      }
+    },
+    "bark": {
+      "fp": {
+        "windows": 205,
+        "files": 58,
+        "matched": 164,
+        "canine": 53,
+        "cat": 22,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 319,
+        "files": 48,
+        "matched": 282,
+        "canine": 123,
+        "cat": 13,
+        "pant": 127
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8802816901408451,
+        "recall": 0.8246289169873557,
+        "f1": 0.8515469770082317,
+        "accuracy": 0.9698071816187507,
+        "tp": 1500,
+        "fp": 204,
+        "fn": 319,
+        "tn": 15299
+      }
+    },
+    "rough": {
+      "fp": {
+        "windows": 206,
+        "files": 58,
+        "matched": 165,
+        "canine": 53,
+        "cat": 23,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 314,
+        "files": 49,
+        "matched": 280,
+        "canine": 123,
+        "cat": 12,
+        "pant": 123
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8801169590643275,
+        "recall": 0.8273776800439802,
+        "f1": 0.8529328421649193,
+        "accuracy": 0.9700381018358157,
+        "tp": 1505,
+        "fp": 205,
+        "fn": 314,
+        "tn": 15298
+      }
+    },
+    "home": {
+      "fp": {
+        "windows": 211,
+        "files": 60,
+        "matched": 170,
+        "canine": 53,
+        "cat": 23,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 263,
+        "files": 48,
+        "matched": 233,
+        "canine": 104,
+        "cat": 10,
+        "pant": 100
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8810872027180068,
+        "recall": 0.8554150632215503,
+        "f1": 0.8680613668061367,
+        "accuracy": 0.9726936843320633,
+        "tp": 1556,
+        "fp": 210,
+        "fn": 263,
+        "tn": 15293
+      }
+    },
+    "combined": {
+      "fp": {
+        "windows": 151,
+        "files": 45,
+        "matched": 119,
+        "canine": 40,
+        "cat": 13,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 355,
+        "files": 67,
+        "matched": 320,
+        "canine": 172,
+        "cat": 13,
+        "pant": 105
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.9071782178217822,
+        "recall": 0.805937328202309,
+        "f1": 0.853566229985444,
+        "accuracy": 0.9709617827040757,
+        "tp": 1466,
+        "fp": 150,
+        "fn": 353,
+        "tn": 15353
+      }
+    },
+    "recall": {
+      "fp": {
+        "windows": 228,
+        "files": 67,
+        "matched": 184,
+        "canine": 53,
+        "cat": 28,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 222,
+        "files": 47,
+        "matched": 205,
+        "canine": 93,
+        "cat": 10,
+        "pant": 85
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8755482456140351,
+        "recall": 0.8779549202858714,
+        "f1": 0.8767499313752402,
+        "accuracy": 0.9740792056344533,
+        "tp": 1597,
+        "fp": 227,
+        "fn": 222,
+        "tn": 15276
+      }
+    },
+    "guarded": {
+      "fp": {
+        "windows": 196,
+        "files": 60,
+        "matched": 167,
+        "canine": 53,
+        "cat": 20,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 265,
+        "files": 49,
+        "matched": 235,
+        "canine": 106,
+        "cat": 10,
+        "pant": 100
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.888507718696398,
+        "recall": 0.8543155579989005,
+        "f1": 0.8710762331838565,
+        "accuracy": 0.9734441750375246,
+        "tp": 1554,
+        "fp": 195,
+        "fn": 265,
+        "tn": 15308
+      }
+    },
+    "base8": {
+      "fp": {
+        "windows": 284,
+        "files": 75,
+        "matched": 234,
+        "canine": 65,
+        "cat": 36,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 259,
+        "files": 33,
+        "matched": 225,
+        "canine": 91,
+        "cat": 9,
+        "pant": 118
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8473655621944596,
+        "recall": 0.8576140736668499,
+        "f1": 0.8524590163934426,
+        "accuracy": 0.9688257706962244,
+        "tp": 1560,
+        "fp": 281,
+        "fn": 259,
+        "tn": 15222
+      }
+    },
+    "wide8": {
+      "fp": {
+        "windows": 237,
+        "files": 69,
+        "matched": 190,
+        "canine": 49,
+        "cat": 28,
+        "pant": 1
+      },
+      "fn": {
+        "windows": 124,
+        "files": 31,
+        "matched": 120,
+        "canine": 47,
+        "cat": 6,
+        "pant": 44
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8782383419689119,
+        "recall": 0.9318306761957119,
+        "f1": 0.9042411309682582,
+        "accuracy": 0.9792749105184159,
+        "tp": 1695,
+        "fp": 235,
+        "fn": 124,
+        "tn": 15268
+      }
+    },
+    "same_rules8": {
+      "fp": {
+        "windows": 177,
+        "files": 51,
+        "matched": 140,
+        "canine": 46,
+        "cat": 13,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 374,
+        "files": 59,
+        "matched": 335,
+        "canine": 162,
+        "cat": 16,
+        "pant": 131
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8914919852034525,
+        "recall": 0.7949422759758109,
+        "f1": 0.8404533565823888,
+        "accuracy": 0.9683062002078282,
+        "tp": 1446,
+        "fp": 176,
+        "fn": 373,
+        "tn": 15327
+      }
+    },
+    "hybrid8": {
+      "fp": {
+        "windows": 241,
+        "files": 78,
+        "matched": 204,
+        "canine": 49,
+        "cat": 30,
+        "pant": 1
+      },
+      "fn": {
+        "windows": 117,
+        "files": 33,
+        "matched": 114,
+        "canine": 46,
+        "cat": 6,
+        "pant": 39
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.8768675940236991,
+        "recall": 0.9356789444749862,
+        "f1": 0.9053191489361702,
+        "accuracy": 0.9794481006812147,
+        "tp": 1702,
+        "fp": 239,
+        "fn": 117,
+        "tn": 15264
+      }
+    },
+    "vocal8": {
+      "fp": {
+        "windows": 591,
+        "files": 115,
+        "matched": 495,
+        "canine": 57,
+        "cat": 351,
+        "pant": 0
+      },
+      "fn": {
+        "windows": 349,
+        "files": 46,
+        "matched": 310,
+        "canine": 129,
+        "cat": 13,
+        "pant": 136
+      },
+      "without_known_train": {
+        "threshold": 0.0,
+        "precision": 0.7150485436893204,
+        "recall": 0.8097855964815833,
+        "f1": 0.7594740912606341,
+        "accuracy": 0.9461378593695878,
+        "tp": 1473,
+        "fp": 587,
+        "fn": 346,
+        "tn": 14916
+      }
+    }
+  },
+  "signal": {
+    "fresh": {
+      "long_zero": {
+        "files": 23,
+        "v6": {
+          "fp": 0,
+          "fn": 14
+        },
+        "wide8": {
+          "fp": 3,
+          "fn": 4
+        },
+        "vocal8": {
+          "fp": 17,
+          "fn": 12
+        }
+      },
+      "near_full_scale": {
+        "files": 10,
+        "v6": {
+          "fp": 2,
+          "fn": 0
+        },
+        "wide8": {
+          "fp": 3,
+          "fn": 0
+        },
+        "vocal8": {
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "quiet": {
+        "files": 0,
+        "v6": {
+          "fp": 0,
+          "fn": 0
+        },
+        "wide8": {
+          "fp": 0,
+          "fn": 0
+        },
+        "vocal8": {
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "test": {
+      "long_zero": {
+        "files": 1,
+        "v6": {
+          "fp": 0,
+          "fn": 0
+        },
+        "wide8": {
+          "fp": 0,
+          "fn": 0
+        },
+        "vocal8": {
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "near_full_scale": {
+        "files": 0,
+        "v6": {
+          "fp": 0,
+          "fn": 0
+        },
+        "wide8": {
+          "fp": 0,
+          "fn": 0
+        },
+        "vocal8": {
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "quiet": {
+        "files": 1,
+        "v6": {
+          "fp": 0,
+          "fn": 0
+        },
+        "wide8": {
+          "fp": 0,
+          "fn": 0
+        },
+        "vocal8": {
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    "cal": {
+      "long_zero": {
+        "files": 16
+      },
+      "near_full_scale": {
+        "files": 6
+      },
+      "quiet": {
+        "files": 0
+      }
+    }
+  }
+}

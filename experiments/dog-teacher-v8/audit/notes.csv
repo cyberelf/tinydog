@@ -1,0 +1,63 @@
+id,split,path,finding,listening,source_context
+0,fresh,Y4sXEkabHrvA_30.000_40.000.wav,非吠犬声,全段密集、有规律的气流摩擦声，疑似喘气，难单凭声音确认物种。,来源标题明确提到狗急喘。原表标注覆盖整段。
+1,fresh,YHyX9bWXA3Bk_40.000_50.000.wav,混合声源,呼唤与快速喘气交替，后半有门或碰撞声，喘气再次出现。,来源同时提到犬和山羊，喘气的实际来源有歧义。
+2,fresh,YV3zM2JFHN3Q_40.000_50.000.wav,非吠犬声,前段有水声和物体响动，约 4 秒后快速连续的颤响，近似喘气也像机械声。,来源提到狗急促呼吸，支持气流声解释。
+3,fresh,Y7LQOu6zQjfM_50.000_60.000.wav,非吠犬声,约 2 秒后反复喘气，夹杂男声、底噪和短促尖响。,来源与犬相关，呼吸声和环境声的界线难定。
+4,fresh,YCu3D2_yZsls_40.000_50.000.wav,非吠犬声,前半近距离急喘很明显，后半以说话声为主，仍有较轻气声。,来源明确与犬相关，更像遗漏了非吠声。
+5,fresh,Y4iFnpH_6Ds4_30.000_40.000.wav,非吠犬声,水声中有短促的鼻音和粗重气声，后段转为连续急喘。,来源与犬玩水有关，水声有干扰。
+6,fresh,Y5ixvBFzG0kc_28.000_38.000.wav,混合声源,低沉有起伏的喉音、喷鼻声和呼吸，夹有人声，声音来源需复核。,来源同时出现猫、犬，不能凭低吼确定是哪一个。
+7,fresh,Y9cAeyIVi67U_20.000_30.000.wav,边界待审,开头尖叫样音效，旁白及配乐遮盖短促气声，无法可靠分离。,来源为犬类节目。可能有喘气或音效，0–6 秒连续标注的范围值得复查。
+8,fresh,YKn-WVGzPVZg_20.000_30.000.wav,非吠犬声,开头及后半都有喘气，人声重叠，中间减弱。,来源为犬生产场景，支持非犬吠的呼吸声解释。
+9,fresh,Y6U_1_DAL7mY_3.000_13.000.wav,边界待审,开头约 1 秒有较远的一声疑似犬吠，随后金属撞击占主导。,来源与犬有关，尤其应复查 3–6 秒的金属声区间。
+10,fresh,YIUdIAuoqEbM_0.000_10.000.wav,非吠犬声,开头有一大段近静音，之后车流和说话声中可听见两阵急喘。,来源与犬用胸背带有关。静音结束于 3.55 秒，早于第一段标注。
+11,fresh,YMUJmWnjGEBk_0.000_10.000.wav,声源不明,说话占主导，底下偶见轻微气声和摩擦，凭音频难确认。,来源提到犬进食，3.6 秒前的复合声音需要第二人判听。
+12,fresh,Y3lsNtH_m7kw_70.000_80.000.wav,非吠犬声,多人说话和环境底噪，尾段出现持续低沉颤响，疑似鼾声或低吼。,来源指向犬睡觉打鼾，模型对这种声音支持不足。
+13,fresh,YTim7zUFj1f4_50.000_60.000.wav,声源不明,说话、容器碰撞和舔水样声，未听清明确犬吠。,标题对声源帮助很小。水和餐具同时有标注。
+14,fresh,Y-OeV4dPAQiw_30.000_40.000.wav,短吠漏检,旁白和配乐下有短促吠声，约 4 秒最明显，确有值得检出的短事件。,未取得标题，时间短且被配乐遮盖。
+15,fresh,Y-RLILmQmubM_30.000_40.000.wav,声源不明,全段反复带鼻音的拟说话样叫声，有类似吠声的起音，需排查模仿或其他动物。,来源提示制作音效，存在人声模仿可能，不能确认是犬。
+16,fresh,Y0OFlTh2_Obo_30.000_40.000.wav,疑似漏标,约 1 秒后连续上扬的短嚎和长嚎，末尾有笑声，需排除人模仿。,来源标题提到婴儿听狗叫。原表仅有 Speech。值得复核是现场、回放还是模仿。
+17,fresh,YOtA_FyCE9Pc_30.000_40.000.wav,猫声误报,安静底噪上反复数次低沉的呜咽，单凭声音不能定种。,来源指向猫打鼾，与 Cat 标注一致。
+18,fresh,Y-21_SXelVNo_30.000_40.000.wav,声源不明,人声、细碎金属声和舔舐、呼吸样声为主，后半偶有尖细声音。,标题提到犬，但声音不足以确认是犬发声。
+19,fresh,Y75PJeJ2hGcw_30.000_40.000.wav,猫声误报,反复高音拖长的哭叫声，婴儿、猫与犬的声源容易混淆。,来源指向猫冲突，与 Cat 标注一致。
+20,fresh,YJQwirnKysXI_30.000_40.000.wav,边界待审,开始有多声粗哑短叫，末尾有一声较清晰的短吠，中段男声突出。,来源指向犬求关注，前段的短叫没有对应标注。
+21,fresh,Y4GxRRVp3hD4_18.000_28.000.wav,边界待审,多人讲话间穿插数次极尖的叫声，音色也可能来自鸟或玩具。,来源指向犬哭声。部分尖叫已标，需区分漏标和延长误报。
+22,fresh,Y--4gqARaEJE_0.000_10.000.wav,边界待审,数次尖细变调的叫声连着呜咽，物种不确定。,来源指向幼犬，短叫间的空隙可能造成误报。
+23,fresh,Y1D4LxbOVn1I_30.000_40.000.wav,边界待审,前半低吼与说话声重叠，约 4 秒后多次清楚犬吠。,来源指向两犬。4 秒后的犬吠已标，开头低吼没有对应事件。
+24,fresh,Y2I0ns0crmrA_6.000_16.000.wav,猫声误报,约 2 秒和 3 秒两声短促似吠声，背景有水声和鸟声。,来源指向猫咳嗽，支持 Cat 标注，属于困难负例。
+25,fresh,Y4qYFfG3og0M_10.000_20.000.wav,疑似漏标,开头与多声清晰犬吠之间还有较低的喉音，间隔需对齐标注。,来源为犬，约 2.4 秒有单独一声短吠，处于相邻标注之间。
+26,fresh,YF2FjmfvmRa0_20.000_30.000.wav,回放待审,有短吠和两段长嚎，后半有类似人工模仿的音色。,来源提到播放模拟犬吠，需要区分现场犬声与回放。
+27,fresh,Y2Ssh4YWMroo_30.000_40.000.wav,混合声源,开头低音、快速喘气及后半长低鸣相连，声源有变化。,来源涉及猫与狗，标注同时包含 Cat 与 Dog。
+28,fresh,Y2tBRn4xKmzM_30.000_40.000.wav,混合声源,前段低吼、短吠、扑动和急喘，后段说话时仍可闻喘气。,来源提到犬与浣熊，不能把所有粗喘归于一种动物。
+29,fresh,YWdIsOZQHeBY_30.000_40.000.wav,非吠犬声,整段反复喘气、短促喉音和敲击摩擦声。,来源为犬咬轮胎，混有咬物和气声。
+30,fresh,Y5UUgV7-Bg3c_30.000_40.000.wav,混合声源,前段物体碰撞，中段一声短吠，后段呼唤声下还有喘气。,来源为宠物门测试，门声和喘气相连。
+31,fresh,Y5rSpIXAOjgk_50.000_60.000.wav,混合声源,人发出逗弄声，伴随短叫和局部喘气，多处声源重叠。,来源指向犬哭声，标注覆盖较连续。
+32,fresh,Y3AzacBprTzU_60.000_70.000.wav,犬吠漏检,前半反复响亮犬吠，后半说话声和低音短叫交织，又转为清晰犬吠。,来源指向犬吠，开头的明显漏检属于识别器问题。
+33,fresh,Y5-SzNKBcPWs_30.000_40.000.wav,弱声漏检,前半较远的喘气和短叫，后半低吼后有一串清楚的犬吠。,来源指向犬，前段较远处的犬声较弱。
+34,fresh,YUC3J31Brgnw_22.000_32.000.wav,非吠犬声,说话间可闻多段低沉且延长的喉音，尾段再次增强。,来源指向犬低吼，需提升延长低频声的识别。
+35,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+V6OCBqgTZwc+00008_german_shepherd.wav,弱声漏检,约 3、6、8 秒有较细的短鸣和喉音，夹着男声和水样声，前景犬声较弱。,
+36,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+lSW1W2OzNpM+00008_german_shepherd.wav,疑似漏标,开头的极短正标注难辨，约 2 至 6 秒却反复有清晰短吠和喘气，优先复查漏标或时间错位。,
+37,test,test_audios/UCD3Q-W7F7CLfhc0wFQ9oLog+EW3pVu8Q-0s+00000_shiba_inu.wav,混合声源,抽听 21.5–25.5、30–34、57–62 秒。前两处喘气中夹有顿挫声和碰撞，后者仍有喘气。,
+38,test,test_audios/UCsUZwRTbGPCdwFqXAnRFEtA+8YIUysLrxkg+00000_chihuahua.wav,混合声源,有摩擦碰撞和数声短喘，约 1.5 秒及 3 秒有粗短气流声。,
+39,test,test_audios/UC6PRRJ7-Rcc99xIcPZecVPA+Hp3BewciuVo+00004_shiba_inu.wav,短吠漏检,约 1.5 秒有明显的一声短吠，周围人声、笑声和碰撞声很响。,
+40,test,test_audios/UC9uD1xFtxbu_8rKu6edbKEg+g93X894f3BA+00003_husky.wav,声源不明,约 1 秒处有低沉短声，被交叠人声遮盖。,
+41,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+F1MYmciqW2k+00000_german_shepherd.wav,短吠漏检,约 1 秒有短吠，水声和敲击紧贴起止点。,
+42,test,test_audios/UC_9EXcw4PlVlaklxx12cDqA+0VeNVmhTy94+00002_husky.wav,弱声漏检,说话后是呼吸和移动声，约 1.5 秒有短促喉音。,
+43,test,test_audios/UCgjULi89KwwEFcYHvsDRyXw+tlL6xgfsEY4+00000_shiba_inu.wav,声源不明,可听到喘气和突然的喷鼻声，未能确认是否犬发声。,
+44,test,test_audios/UC8eHL__p342mdPEsBdLyStA+JYSM18eLnZ0+00003_shiba_inu.wav,声源不明,说笑后有短促气声，重叠位置难定种。,
+45,test,test_audios/UCSKA_KHKva5nLF74y3hDlAA+H988UbGog0I+00000_chihuahua.wav,弱声漏检,约 1 秒有一声很短的高音，强持续背景声遮盖。,
+46,test,test_audios/UCtq-YnnMcvIB3MFF8zfl1-Q+iywOLtSwV-g+00005_shiba_inu.wav,短吠漏检,约 1.3 秒说话声中有一次明确短吠，随后喘气。,
+47,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+bBJzO_QqeCU+00000_german_shepherd.wav,声源不明,正标注在开头，低频人声与其他声源重叠，稍后又有短气声。,
+48,test,test_audios/UCuyxna3qJSjqP6BFrTyS6lQ+ap2qdEXlfk8+00010_shiba_inu.wav,边界待审,抽听 0–8、10–17、18–26 秒。连续粗喘与低吼、短叫交替，部分短叫超出标注。,
+49,test,test_audios/UC_9EXcw4PlVlaklxx12cDqA+C9NdEiU8ppI+00010_husky.wav,边界待审,抽听 4–12 和 15–23 秒。多处喘气与低嚎相接，另有尖叫和物体撞击，边界难分。,
+50,test,test_audios/UC9M43fP6GEkPcq-ypWfoLwg+TuhHfHQPDzA+00000_german_shepherd.wav,声源不明,约 2.5 秒有轻微短叫样声，后半喘气、脚步和女声交织，短叫需复查。,
+52,test,test_audios/UC76NmG6rzQ1ib4Xb_n7DT8Q+cbKhlL6QTLA+00000_chihuahua.wav,边界待审,抽听 0–7 和 11–19 秒。除明显低吼外，有多次低强度的哼气和短促气声。,
+53,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+TBdwwvCzym8+00001_german_shepherd.wav,声源不明,连续高音尖叫可能是玩具，约 3 秒和尾部另有低音吠声样声响，需分辨声源。,
+54,test,test_audios/UC_9EXcw4PlVlaklxx12cDqA+XncpkprwgiU+00010_husky.wav,疑似漏标,说话及笑声中，约 2 秒和 5.5 秒可闻多声短吠，建议复核无正标注的原因。,
+55,test,test_audios/UC_9EXcw4PlVlaklxx12cDqA+rY8PNucIKp8+00006_husky.wav,边界待审,抽听 0–7 和 13–20 秒。喘气、短吠与低鸣相连，很多气声落在标注之外。,
+56,test,test_audios/UCnyKEjKRdw86DYHj2p4_hdA+4qGUASJ7Vv0+00000_shiba_inu.wav,边界待审,抽听 0–8 和 16 秒至结尾。犬低吼与尖叫明确，后段有喘气和金属声。,
+57,test,test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+jHArkzRIlSo+00001_german_shepherd.wav,疑似漏标,约 3–6 秒有重复吠声与细小呜咽，夹有车辆声，建议复核未标事件。,
+58,fresh,Y7-htobm4qu0_30.000_40.000.wav,接近满幅,男声和高音犬叫交替，有一部分满幅采样，声音仍然可辨。,
+59,fresh,Y-8pCMgGKZY8_12.000_22.000.wav,长静音,前段有音乐、说话和笑声，约 3 秒有一声高叫，结尾有明显长静音。,
+60,test,test_audios/UCgjULi89KwwEFcYHvsDRyXw+dUF2ompwA80+00002_shiba_inu.wav,低电平,电平极低，增益后可听到轻微的移动和碰撞声，未听清犬吠。,
+61,cal,Y0mj1zUxzpzc_30.000_40.000.wav,标签映射,可闻反复喉音与短吠，结尾短吠与原始 Bark 区间吻合。旧开发集没有犬声事件。,
+62,cal,YPtnJ7TtPoJA_10.000_20.000.wav,标签映射,有金属碰撞和人声，约 1.5、5 秒低吼，后半有清晰犬吠。旧开发集没有犬声事件。,
