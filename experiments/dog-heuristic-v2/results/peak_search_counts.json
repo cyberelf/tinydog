@@ -1,0 +1,10 @@
+{
+  "runs": 64,
+  "generations": 3000,
+  "initial": 10000,
+  "per_generation": 128,
+  "proposal_evaluations": 25216000,
+  "audit_period": 20,
+  "mini_windows": 96,
+  "large_panel_windows": 1024
+}

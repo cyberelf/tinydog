@@ -1,0 +1,18 @@
+{
+  "bytes": 233,
+  "sections": {
+    ".text.lagval": 64,
+    ".text.dog_reset": 15,
+    ".text.dog_feed": 154
+  },
+  "stack": {
+    "lagval": 32,
+    "dog_reset": 32,
+    "dog_feed": 32
+  },
+  "stack_upper": 96,
+  "undefined": "",
+  "state_bytes": 4,
+  "input_bytes": 640,
+  "object_sha256": "166e6646c707f56a8dfb29d29fe2b672a157a22e1d7ce517371ed364e50d5c2c"
+}

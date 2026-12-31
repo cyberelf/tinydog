@@ -1,0 +1,33 @@
+{
+  "grammars": {
+    "short": [
+      64,
+      4,
+      8
+    ],
+    "lags": [
+      64,
+      8,
+      9
+    ],
+    "shape": [
+      68,
+      10,
+      9
+    ],
+    "time": [
+      80,
+      16,
+      9
+    ]
+  },
+  "seeds_per_grammar": 32,
+  "runs": 128,
+  "generations": 3000,
+  "initial": 10000,
+  "per_generation": 128,
+  "proposal_evaluations": 50432000,
+  "audit_period": 20,
+  "mini_samples": 512,
+  "large_panel_samples": 8192
+}

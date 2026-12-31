@@ -1,0 +1,23 @@
+{
+  "grammars": {
+    "band": [
+      80,
+      6,
+      9
+    ],
+    "timbre": [
+      80,
+      13,
+      9
+    ]
+  },
+  "seeds_per_grammar": 32,
+  "runs": 64,
+  "generations": 3000,
+  "initial": 10000,
+  "per_generation": 128,
+  "proposal_evaluations": 25216000,
+  "audit_period": 20,
+  "mini_samples": 512,
+  "large_panel_samples": 8192
+}

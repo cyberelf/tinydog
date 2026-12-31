@@ -1,0 +1,29 @@
+{
+  "bytes": 7915,
+  "sections": {
+    ".literal.sine": 4,
+    ".literal.dog_feed": 112,
+    ".text.sine": 34,
+    ".text.execute": 91,
+    ".text.log8": 34,
+    ".text.dog_reset": 16,
+    ".text.dog_feed": 2372,
+    ".rodata.frules": 2380,
+    ".rodata.wrules": 2664,
+    ".rodata.select_feature": 53,
+    ".rodata.edges": 25,
+    ".rodata.qs": 130
+  },
+  "stack": {
+    "sine": 32,
+    "execute": 32,
+    "log8": 32,
+    "dog_reset": 32,
+    "dog_feed": 2336
+  },
+  "stack_upper": 2464,
+  "undefined": "",
+  "state_bytes": 3728,
+  "input_bytes": 640,
+  "object_sha256": "3ba99a697c3f0938aac84ad05f3c70b3fc61a8ed8a66427171f234433902d7df"
+}

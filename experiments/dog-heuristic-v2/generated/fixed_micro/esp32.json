@@ -1,0 +1,20 @@
+{
+  "bytes": 635,
+  "sections": {
+    ".literal.dog_feed": 20,
+    ".text.dog_reset": 13,
+    ".text.dog_feed": 474,
+    ".rodata.wrules": 112,
+    ".rodata.select_feature": 9,
+    ".rodata.lags": 7
+  },
+  "stack": {
+    "dog_reset": 32,
+    "dog_feed": 96
+  },
+  "stack_upper": 128,
+  "undefined": "",
+  "state_bytes": 76,
+  "input_bytes": 640,
+  "object_sha256": "60e1a1162a50a84d21fb9aaed4b850ebd4ed5ba32d472597da118d0f128529b0"
+}
