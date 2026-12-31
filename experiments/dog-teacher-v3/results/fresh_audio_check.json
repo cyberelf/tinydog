@@ -1,0 +1,33 @@
+{
+  "files": [
+    "Y-BY64_p-vtM_30.000_40.000.wav",
+    "Y097K1uMIPyQ_30.000_40.000.wav",
+    "Y0Mba3BS1oRM_30.000_40.000.wav",
+    "Y2tXE7snh6Ak_30.000_40.000.wav",
+    "Y446etGsnI_E_30.000_40.000.wav",
+    "Y4l3JJm8sqIs_21.000_31.000.wav",
+    "Y5ixvBFzG0kc_28.000_38.000.wav",
+    "Y8TWtLCjUI5I_0.000_7.000.wav",
+    "YAsTZm7QtY84_30.000_40.000.wav",
+    "YCFQQgBvv2xQ_100.000_110.000.wav",
+    "YEeGWe8e_2jg_30.000_40.000.wav",
+    "YMUJmWnjGEBk_0.000_10.000.wav",
+    "YN6e5C5sXdBI_0.000_10.000.wav",
+    "YNyIzowSEuqQ_10.000_20.000.wav",
+    "YTNo-Rtxix7s_220.000_230.000.wav",
+    "Ye0SHMVK7cec_170.000_180.000.wav",
+    "YmzcLIsIS050_490.000_500.000.wav",
+    "Yn0sxrohD_TI_7.000_14.000.wav"
+  ],
+  "windows": 325,
+  "flips": {
+    "context": 0,
+    "wide": 0,
+    "single": 0
+  },
+  "max_error": {
+    "context": 4.76837158203125e-07,
+    "wide": 4.76837158203125e-07,
+    "single": 2.384185791015625e-07
+  }
+}

@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>犬声检测 · 同一批窗口下的结果</title><style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#1b2931);font:14px/1.55 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+nav{display:flex;gap:18px;border-bottom:1px solid var(--border,#ced5db)}
+button{background:none;font:inherit;font-weight:500;color:inherit;cursor:pointer;border:0;padding:6px 0 9px;border-bottom:2px solid transparent;opacity:.72}
+button[aria-pressed=true]{border-color:var(--chart-2,#08817b);opacity:1;font-weight:650}
+#meta,.note{font-size:12px;color:var(--muted-foreground,#65737e)}
+#meta{margin:10px 0 14px}.note{margin-top:9px}table{table-layout:fixed;width:100%;border-collapse:collapse;font-size:13px}
+td,th{text-align:right;font-weight:500;padding:6px 0 7px 12px}th{font-weight:600;font-size:12px}td:first-child,th:first-child{text-align:left;width:19%;padding-left:0}td:nth-last-child(-n+2),th:nth-last-child(-n+2){width:11%}
+tr:not(:last-child) td{border-bottom:1px solid var(--border,#e2e5e8)}
+.track{position:relative;height:7px;margin:5px 0 2px;background:var(--secondary,#ebeff2);border-radius:2px}
+.line{height:7px;border-radius:2px;background:var(--chart-1,#567bb0)}.v3 .line{background:var(--chart-2,#078478)}.tiny .line{background:var(--chart-4,#b07c30)}
+td:nth-child(2) .track:after,td:nth-child(3) .track:after{content:"";position:absolute;left:90%;top:-2px;height:11px;border-left:1px dashed var(--foreground,#354248);opacity:.8}
+b{font-weight:650}.tiny td:first-child,.v3 td:first-child{font-weight:600}
+@media(max-width:520px){nav{gap:14px}body{font-size:13px}td,th{padding-left:6px;font-size:12px}td:first-child,th:first-child{width:21%}td:nth-last-child(-n+2),th:nth-last-child(-n+2){width:11%}#meta,.note{font-size:11px}}
+</style></head>
+<body><nav aria-label="选择评测数据"></nav><div id="meta" aria-live="polite"></div><table aria-label="教师与学生模型检测指标"><thead><tr><th>输入时长</th><th>精确率</th><th>召回率</th><th>F1</th><th>误报</th><th>漏检</th></tr></thead><tbody></tbody></table>
+<div class="note">竖线标出 90% 目标。误报和漏检按 1 秒窗口计，每 0.5 秒判定一次。<br>V2、V3 为教师。INT8 为 16.8 KiB 的实验版学生，已看过首轮评测再改进。</div>
+<script>
+const data=[["新家庭录音",997,18724,1851,[[76.7,54.94,64.02,309,834],[86.67,59,70.2,168,759],[55.11,68.99,61.28,1040,574],[75.88,71.91,73.84,423,520],[81.05,65.15,72.24,282,645],[26.39,66.83,37.84,3450,614]]],["旧家庭录音",692,13022,1097,[[90,62.35,73.67,76,413],[94.89,62.63,75.45,37,410],[65.67,77.94,71.28,447,242],[87.49,85.41,86.44,134,160],[92.72,70.83,80.31,61,320],[30.71,86.24,45.3,2134,151]]],["Barkopedia",345,3494,1805,[[91.57,90.86,91.21,151,165],[89.13,89.97,89.55,198,181],[85.59,90.14,87.8,274,178],[86.14,89.86,87.96,261,183],[90.76,89.25,90,164,194],[76.29,83.43,79.7,468,299]]]],labels=["V2 · 2 秒","V3 · 2 秒","V2 · 1 秒","V3 · 1 秒","V3 · 5 秒","INT8 · 1 秒"];
+const nav=document.querySelector('nav');
+const fmt=x=>x.toLocaleString("en-US");
+function show(i){
+ const [name,n,w,d,m]=data[i];
+ Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ document.getElementById("meta").textContent=(i===0?"教师盲测":"历史复测")+"  ·  "+fmt(n)+" 段录音  ·  "+fmt(w)+" 个窗口中有 "+fmt(d)+" 个含犬声";
+ document.querySelector('tbody').innerHTML=m.map((r,j)=>'<tr class="'+(j===5?'tiny':labels[j].slice(0,2).toLowerCase())+'"><td>'+labels[j]+'</td>'+r.slice(0,3).map(x=>'<td>'+x.toFixed(2)+'%<div class="track"><div class="line" style="width:'+x+'%"></div></div></td>').join('')+'<td>'+fmt(r[3])+'</td><td>'+fmt(r[4])+'</td></tr>').join('');
+}
+data.forEach(([name],i)=>{const b=document.createElement("button");b.textContent=name;b.onclick=()=>show(i);nav.appendChild(b)});show(0);
+</script></body></html>

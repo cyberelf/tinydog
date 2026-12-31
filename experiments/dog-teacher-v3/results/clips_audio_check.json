@@ -1,0 +1,28 @@
+{
+  "files": [
+    "045833582ae8ceb8488c1a3c",
+    "0ab1134c38dedd4b1f3b8d6d",
+    "193a5d90840950a27ece79de",
+    "1bcf4fbd68818f2d8cb8b718",
+    "2eea7bcdab326635a41ea220",
+    "34c7c85d9cd809a8c496be51",
+    "3de92e64e6932c7fa5c80556",
+    "6883e0110858558672fbeafe",
+    "6d76a6d52a43adfc69a2832f",
+    "93fc0f2cfd7b4bf57358b6f4",
+    "97f6272e9e237845b143f610",
+    "9a8e1531d56293d6114b034c",
+    "b206007fc7ec09fb69c04e5e",
+    "cf32757ceb0d0dc053a0158e",
+    "e17db65b548242bf84e3692c",
+    "e25345f60519d9a93112fc41",
+    "fd63c18be41caea1525c0ad2"
+  ],
+  "windows": 17,
+  "flips": {
+    "single": 0
+  },
+  "max_error": {
+    "single": 0.001477763056755066
+  }
+}

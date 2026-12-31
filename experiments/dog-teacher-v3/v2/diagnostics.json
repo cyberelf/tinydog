@@ -1,0 +1,129 @@
+{
+  "test": {
+    "-120_-40_dBFS": {
+      "positive": 373,
+      "detected": 282,
+      "missed": 91,
+      "negative": 1014,
+      "false_positive": 63,
+      "recall": 0.7560321715817694
+    },
+    "-40_-30_dBFS": {
+      "positive": 428,
+      "detected": 378,
+      "missed": 50,
+      "negative": 420,
+      "false_positive": 44,
+      "recall": 0.883177570093458
+    },
+    "-30_-20_dBFS": {
+      "positive": 762,
+      "detected": 742,
+      "missed": 20,
+      "negative": 229,
+      "false_positive": 42,
+      "recall": 0.973753280839895
+    },
+    "-20_1_dBFS": {
+      "positive": 242,
+      "detected": 238,
+      "missed": 4,
+      "negative": 26,
+      "false_positive": 2,
+      "recall": 0.9834710743801653
+    },
+    "positive_level_median_dbfs": -28.023113250732422,
+    "negative_level_median_dbfs": -42.694801330566406,
+    "omitted_whole_positive_files": 16,
+    "positive_files": 227,
+    "v1_missed_v2_gained": 33,
+    "v1_hit_v2_lost": 41,
+    "v1_fp_v2_correct": 84,
+    "v1_correct_v2_fp": 34
+  },
+  "desed": {
+    "-120_-40_dBFS": {
+      "positive": 76,
+      "detected": 34,
+      "missed": 42,
+      "negative": 1896,
+      "false_positive": 32,
+      "recall": 0.4473684210526316
+    },
+    "-40_-30_dBFS": {
+      "positive": 133,
+      "detected": 78,
+      "missed": 55,
+      "negative": 2757,
+      "false_positive": 27,
+      "recall": 0.5864661654135338
+    },
+    "-30_-20_dBFS": {
+      "positive": 491,
+      "detected": 324,
+      "missed": 167,
+      "negative": 4515,
+      "false_positive": 11,
+      "recall": 0.659877800407332
+    },
+    "-20_1_dBFS": {
+      "positive": 397,
+      "detected": 248,
+      "missed": 149,
+      "negative": 2757,
+      "false_positive": 6,
+      "recall": 0.6246851385390428
+    },
+    "positive_level_median_dbfs": -22.039997100830078,
+    "negative_level_median_dbfs": -26.813562393188477,
+    "omitted_whole_positive_files": 13,
+    "positive_files": 82,
+    "v1_missed_v2_gained": 0,
+    "v1_hit_v2_lost": 292,
+    "v1_fp_v2_correct": 832,
+    "v1_correct_v2_fp": 2,
+    "speech": {
+      "positive": 168,
+      "detected": 53,
+      "missed": 115,
+      "negative": 3329,
+      "false_positive": 0,
+      "recall": 0.31547619047619047
+    },
+    "no_speech": {
+      "positive": 929,
+      "detected": 631,
+      "missed": 298,
+      "negative": 8596,
+      "false_positive": 76,
+      "recall": 0.6792249730893434
+    },
+    "other_events": {
+      "positive": 248,
+      "detected": 100,
+      "missed": 148,
+      "negative": 10670,
+      "false_positive": 67,
+      "recall": 0.4032258064516129
+    },
+    "no_other_events": {
+      "positive": 849,
+      "detected": 584,
+      "missed": 265,
+      "negative": 1255,
+      "false_positive": 9,
+      "recall": 0.6878680800942285
+    },
+    "fp_other_events": {
+      "Alarm_bell_ringing": 0,
+      "Blender": 0,
+      "Cat": 61,
+      "Dishes": 5,
+      "Electric_shaver_toothbrush": 1,
+      "Frying": 0,
+      "Running_water": 0,
+      "Speech": 0,
+      "Vacuum_cleaner": 0
+    }
+  }
+}

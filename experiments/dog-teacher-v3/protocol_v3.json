@@ -1,0 +1,11 @@
+{
+  "goal": "At least 90% precision and 90% recall for presence of any dog vocalization in a 1 s window with hop 0.5 s.",
+  "primary": "context, same latency as V2. Report both P and R at one fixed threshold across real corpora. No operating point search on evaluation data.",
+  "secondary": "single, no neighboring window, and wide, at most +/- 2 s extra. All three modes are locked before grading. Only single can be used for the isolated one-second clips.",
+  "positive": "Nonempty positive duration intersection with Dog, or dog/dog_noise on Barkopedia. Partial final windows omitted. Clips shorter than one second zero-padded. No cross-file context.",
+  "development": "Barkopedia train and valid kept apart by channel. DCASE Task 4 real strong training data split by source video for training and calibration. Extra negatives, cat overlays and speech overlays only for training.",
+  "known": "Barkopedia test, DESED public evaluation and rmarcosg test and validation were all seen in V2. No V3 choice uses V3 scores on them. Retest only.",
+  "unseen": "All available audio in the DCASE 2022 Task 4 real validation archive after source and duplicate removal. The external validation labels will be used once for evaluation, after saved predictions. No raw trial results from that split in training, calibration or model selection.",
+  "selection": "Select training epochs by AP and precision-recall statistics. In each mode choose a mixture with high F1, AP, dog-with-speech recall and few cat false alarms on the two development splits. Preserve at least 90% recall on Barkopedia valid and prioritize solutions reaching both targets there. Never pool corpora to report success.",
+  "verification": "Save hashes of models and ungraded predictions before reading the new reference labels. Describe paired uncertainty by resampling source groups."
+}

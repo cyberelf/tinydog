@@ -1,0 +1,17 @@
+{
+  "model": "fast_distilled",
+  "detector_bytes": 30696,
+  "logits": 5120,
+  "logit_mismatch": 0,
+  "logit_max_diff": 0,
+  "windows": {
+    "count": 1024,
+    "max_score_error": 0.00500941276550293,
+    "flips": 0
+  },
+  "stream": {
+    "count": 63,
+    "max_score_error": 0.0025048255920410156,
+    "flips": 0
+  }
+}

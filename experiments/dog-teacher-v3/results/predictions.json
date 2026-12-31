@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-30T22:02:29.831473+00:00",
+  "lock_hash": "cbb90bda724e0c7881916e42f5e315f90c29ba1aaa6ae91c1289bdcd493baa4b",
+  "scores": {
+    "valid": "96a39eaf0baca24a3f2356fc71c1f37af4ddb4ccf0fe505729ca20771e092bc3",
+    "cal": "b3e501d0e0c1237ce608625f6429ec41cf0f2ff1ab826971b63fac4d8c297b22",
+    "test": "e980f47fa1620265f7e87f36540a7e69916615f402457f8188d1520de6aef519",
+    "desed": "03649d73fe9f0ef439830e2077cdb55fc2a13fc3f7fdb7fb955d5d44b4c14a1b",
+    "clips": "c687ff7aaf1a9a68025efa66ce0d7079a18f8e673e695b21fc6850d61c33acaa",
+    "fresh": "3f30e9bc9e4a5b897014adb1050557547bf1a1048bf6c60cffcda787608ea308"
+  }
+}
