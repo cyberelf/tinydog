@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w27_raw",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "raw"
+  },
+  "models": [
+    "w27_raw_1901.txt",
+    "w27_raw_1907.txt",
+    "w27_raw_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.6952500080612993,
+    "cut": -0.2,
+    "dev": {
+      "tp": 597,
+      "fp": 253,
+      "fn": 254,
+      "precision": 0.7023529411764706,
+      "recall": 0.7015276145710928,
+      "f1": 0.7019400352733686,
+      "achieved": false
+    },
+    "ap": 0.7794638356711032
+  }
+}

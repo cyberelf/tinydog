@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w27room_full",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "w27room_full_1901.txt",
+    "w27room_full_1907.txt",
+    "w27room_full_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8455774549007539,
+    "cut": 0.225,
+    "dev": {
+      "tp": 722,
+      "fp": 130,
+      "fn": 129,
+      "precision": 0.8474178403755869,
+      "recall": 0.8484136310223267,
+      "f1": 0.8479154433352907,
+      "achieved": false
+    },
+    "ap": 0.8915500338577146
+  }
+}

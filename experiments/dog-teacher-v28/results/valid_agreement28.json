@@ -1,0 +1,294 @@
+{
+  "baseline": {
+    "tp": 857,
+    "fp": 54,
+    "fn": 51,
+    "precision": 0.9407244785949506,
+    "recall": 0.9438325991189427,
+    "f1": 0.9422759758108851,
+    "achieved": false
+  },
+  "votes": {
+    "tp": 841,
+    "fp": 65,
+    "fn": 67,
+    "precision": 0.9282560706401766,
+    "recall": 0.9262114537444934,
+    "f1": 0.9272326350606395,
+    "achieved": false
+  },
+  "models": {
+    "timing": {
+      "keys": [
+        "b14_shape",
+        "b14_tracks"
+      ],
+      "score": {
+        "tp": 842,
+        "fp": 69,
+        "fn": 66,
+        "precision": 0.9242590559824369,
+        "recall": 0.9273127753303965,
+        "f1": 0.925783397471138,
+        "achieved": false
+      },
+      "fixed": 15,
+      "added": 45
+    },
+    "text": {
+      "keys": [
+        "b16_a12",
+        "b16_a23"
+      ],
+      "score": {
+        "tp": 783,
+        "fp": 129,
+        "fn": 125,
+        "precision": 0.8585526315789473,
+        "recall": 0.8623348017621145,
+        "f1": 0.8604395604395605,
+        "achieved": false
+      },
+      "fixed": 31,
+      "added": 180
+    },
+    "temporal": {
+      "keys": [
+        "b18_chain",
+        "b18_eff",
+        "b18_rpt"
+      ],
+      "score": {
+        "tp": 835,
+        "fp": 68,
+        "fn": 73,
+        "precision": 0.9246954595791805,
+        "recall": 0.9196035242290749,
+        "f1": 0.9221424627277747,
+        "achieved": false
+      },
+      "fixed": 14,
+      "added": 50
+    },
+    "interaction": {
+      "keys": [
+        "b19_review",
+        "b19_agree"
+      ],
+      "score": {
+        "tp": 841,
+        "fp": 70,
+        "fn": 67,
+        "precision": 0.9231613611416026,
+        "recall": 0.9262114537444934,
+        "f1": 0.9246838922484881,
+        "achieved": false
+      },
+      "fixed": 11,
+      "added": 43
+    },
+    "slices": {
+      "keys": [
+        "b21_full1_or",
+        "b21_full2"
+      ],
+      "score": {
+        "tp": 846,
+        "fp": 64,
+        "fn": 62,
+        "precision": 0.9296703296703297,
+        "recall": 0.9317180616740088,
+        "f1": 0.9306930693069307,
+        "achieved": false
+      },
+      "fixed": 13,
+      "added": 34
+    },
+    "species": {
+      "keys": [
+        "b22_dog",
+        "b22_dual"
+      ],
+      "score": {
+        "tp": 839,
+        "fp": 71,
+        "fn": 69,
+        "precision": 0.921978021978022,
+        "recall": 0.9240088105726872,
+        "f1": 0.922992299229923,
+        "achieved": false
+      },
+      "fixed": 35,
+      "added": 70
+    },
+    "mix": {
+      "keys": [
+        "b24_ref",
+        "b24_light",
+        "b24_cb"
+      ],
+      "score": {
+        "tp": 846,
+        "fp": 71,
+        "fn": 62,
+        "precision": 0.9225736095965104,
+        "recall": 0.9317180616740088,
+        "f1": 0.9271232876712329,
+        "achieved": false
+      },
+      "fixed": 15,
+      "added": 43
+    },
+    "interval": {
+      "keys": [
+        "b25_direct",
+        "b25_crf_mix",
+        "b25_hazard_mix"
+      ],
+      "score": {
+        "tp": 835,
+        "fp": 76,
+        "fn": 73,
+        "precision": 0.9165751920965971,
+        "recall": 0.9196035242290749,
+        "f1": 0.9180868609125893,
+        "achieved": false
+      },
+      "fixed": 24,
+      "added": 68
+    },
+    "sources": {
+      "keys": [
+        "b27_addon",
+        "b27_full"
+      ],
+      "score": {
+        "tp": 847,
+        "fp": 67,
+        "fn": 61,
+        "precision": 0.9266958424507659,
+        "recall": 0.9328193832599119,
+        "f1": 0.9297475301866082,
+        "achieved": false
+      },
+      "fixed": 15,
+      "added": 38
+    }
+  },
+  "errors": {
+    "all": {
+      "total": 105,
+      "files": 50,
+      "no_correction": 35,
+      "files_no_correction": 20,
+      "rescued_by_majority": 6,
+      "counts": [
+        35,
+        20,
+        22,
+        16,
+        6,
+        2,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "empty": {
+      "total": 20,
+      "files": 7,
+      "no_correction": 6,
+      "files_no_correction": 2,
+      "rescued_by_majority": 1,
+      "counts": [
+        6,
+        4,
+        4,
+        4,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "near": {
+      "total": 22,
+      "files": 18,
+      "no_correction": 11,
+      "files_no_correction": 8,
+      "rescued_by_majority": 3,
+      "counts": [
+        11,
+        2,
+        2,
+        3,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    "far": {
+      "total": 12,
+      "files": 6,
+      "no_correction": 7,
+      "files_no_correction": 3,
+      "rescued_by_majority": 1,
+      "counts": [
+        7,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "short": {
+      "total": 38,
+      "files": 26,
+      "no_correction": 10,
+      "files_no_correction": 9,
+      "rescued_by_majority": 1,
+      "counts": [
+        10,
+        11,
+        11,
+        4,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "long": {
+      "total": 13,
+      "files": 9,
+      "no_correction": 1,
+      "files_no_correction": 1,
+      "rescued_by_majority": 0,
+      "counts": [
+        1,
+        3,
+        4,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

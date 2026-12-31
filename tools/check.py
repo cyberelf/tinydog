@@ -112,7 +112,12 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    for version in range(16, 27):
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v28/replay28.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    for version in range(16, 29):
         subprocess.run(
             [
                 sys.executable,

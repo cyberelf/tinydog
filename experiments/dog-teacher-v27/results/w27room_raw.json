@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w27room_raw",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "raw"
+  },
+  "models": [
+    "w27room_raw_1901.txt",
+    "w27room_raw_1907.txt",
+    "w27room_raw_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.6821111708888584,
+    "cut": -0.025,
+    "dev": {
+      "tp": 591,
+      "fp": 275,
+      "fn": 260,
+      "precision": 0.6824480369515011,
+      "recall": 0.6944770857814336,
+      "f1": 0.6884100174723354,
+      "achieved": false
+    },
+    "ap": 0.7326904766665728
+  }
+}

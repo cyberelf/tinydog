@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b27_full_cat",
+    "tree": "cat",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "b27_full_cat_1901.cbm",
+    "b27_full_cat_1907.cbm",
+    "b27_full_cat_1913.cbm"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9271225291163395,
+    "cut": -0.375,
+    "dev": {
+      "tp": 847,
+      "fp": 66,
+      "fn": 61,
+      "precision": 0.927710843373494,
+      "recall": 0.9328193832599119,
+      "f1": 0.9302580999450851,
+      "achieved": false
+    },
+    "ap": 0.9788013394565438
+  }
+}

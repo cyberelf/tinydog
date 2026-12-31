@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b27_raw",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "raw"
+  },
+  "models": [
+    "b27_raw_1901.txt",
+    "b27_raw_1907.txt",
+    "b27_raw_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8617143245780533,
+    "cut": -0.525,
+    "dev": {
+      "tp": 793,
+      "fp": 128,
+      "fn": 115,
+      "precision": 0.8610206297502715,
+      "recall": 0.8733480176211453,
+      "f1": 0.8671405139420448,
+      "achieved": false
+    },
+    "ap": 0.9386173539880135
+  }
+}

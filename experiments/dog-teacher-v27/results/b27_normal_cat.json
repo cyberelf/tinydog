@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b27_normal_cat",
+    "tree": "cat",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "raw"
+  },
+  "models": [
+    "b27_normal_cat_1901.cbm",
+    "b27_normal_cat_1907.cbm",
+    "b27_normal_cat_1913.cbm"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9220539076006027,
+    "cut": -0.3,
+    "dev": {
+      "tp": 842,
+      "fp": 71,
+      "fn": 66,
+      "precision": 0.9222343921139102,
+      "recall": 0.9273127753303965,
+      "f1": 0.9247666117517848,
+      "achieved": false
+    },
+    "ap": 0.9789162112940452
+  }
+}

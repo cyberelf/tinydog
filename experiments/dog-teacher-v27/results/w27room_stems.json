@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w27room_stems",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "w27room_stems_1901.txt",
+    "w27room_stems_1907.txt",
+    "w27room_stems_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7114070786020514,
+    "cut": 0.125,
+    "dev": {
+      "tp": 608,
+      "fp": 234,
+      "fn": 243,
+      "precision": 0.7220902612826603,
+      "recall": 0.7144535840188014,
+      "f1": 0.7182516243354992,
+      "achieved": false
+    },
+    "ap": 0.7573999605831567
+  }
+}

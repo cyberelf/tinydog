@@ -1,0 +1,692 @@
+{
+  "baseline": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 590,
+        "fp": 82,
+        "fn": 69,
+        "precision": 0.8779761904761905,
+        "recall": 0.8952959028831563,
+        "f1": 0.8865514650638617,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 740,
+        "fp": 0,
+        "fn": 111,
+        "precision": 1.0,
+        "recall": 0.8695652173913043,
+        "f1": 0.9302325581395349,
+        "achieved": false
+      }
+    }
+  },
+  "raw": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 99,
+        "fp": 85,
+        "fn": 93,
+        "precision": 0.5380434782608695,
+        "recall": 0.515625,
+        "f1": 0.526595744680851,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 491,
+        "fp": 197,
+        "fn": 168,
+        "precision": 0.7136627906976745,
+        "recall": 0.7450682852807283,
+        "f1": 0.7290274684484038,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 93,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 189,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 590,
+        "fp": 0,
+        "fn": 261,
+        "precision": 1.0,
+        "recall": 0.6933019976498237,
+        "f1": 0.8188757807078417,
+        "achieved": false
+      }
+    }
+  },
+  "stems": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 102,
+        "fp": 63,
+        "fn": 90,
+        "precision": 0.6181818181818182,
+        "recall": 0.53125,
+        "f1": 0.5714285714285714,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 510,
+        "fp": 178,
+        "fn": 149,
+        "precision": 0.7412790697674418,
+        "recall": 0.7738998482549317,
+        "f1": 0.7572383073496659,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 94,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 147,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 612,
+        "fp": 0,
+        "fn": 239,
+        "precision": 1.0,
+        "recall": 0.7191539365452408,
+        "f1": 0.836637047163363,
+        "achieved": false
+      }
+    }
+  },
+  "normal": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 145,
+        "fp": 30,
+        "fn": 47,
+        "precision": 0.8285714285714286,
+        "recall": 0.7552083333333334,
+        "f1": 0.7901907356948229,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 578,
+        "fp": 102,
+        "fn": 81,
+        "precision": 0.85,
+        "recall": 0.8770864946889226,
+        "f1": 0.8633308439133682,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 17,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 115,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 723,
+        "fp": 0,
+        "fn": 128,
+        "precision": 1.0,
+        "recall": 0.8495887191539365,
+        "f1": 0.9186785260482846,
+        "achieved": false
+      }
+    }
+  },
+  "full": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 143,
+        "fp": 30,
+        "fn": 49,
+        "precision": 0.8265895953757225,
+        "recall": 0.7447916666666666,
+        "f1": 0.7835616438356164,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 577,
+        "fp": 101,
+        "fn": 82,
+        "precision": 0.8510324483775811,
+        "recall": 0.8755690440060698,
+        "f1": 0.8631264023934181,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 18,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 113,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 720,
+        "fp": 0,
+        "fn": 131,
+        "precision": 1.0,
+        "recall": 0.8460634547591069,
+        "f1": 0.916613621896881,
+        "achieved": false
+      }
+    }
+  },
+  "addon": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 142,
+        "fp": 31,
+        "fn": 50,
+        "precision": 0.8208092485549133,
+        "recall": 0.7395833333333334,
+        "f1": 0.7780821917808219,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 582,
+        "fp": 99,
+        "fn": 77,
+        "precision": 0.8546255506607929,
+        "recall": 0.8831562974203339,
+        "f1": 0.8686567164179104,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 15,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 115,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 724,
+        "fp": 0,
+        "fn": 127,
+        "precision": 1.0,
+        "recall": 0.8507638072855465,
+        "f1": 0.9193650793650794,
+        "achieved": false
+      }
+    }
+  },
+  "ref": {
+    "oof": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 150,
+        "fp": 32,
+        "fn": 42,
+        "precision": 0.8241758241758241,
+        "recall": 0.78125,
+        "f1": 0.8021390374331551,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 588,
+        "fp": 82,
+        "fn": 71,
+        "precision": 0.8776119402985074,
+        "recall": 0.8922610015174507,
+        "f1": 0.8848758465011287,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 106,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 738,
+        "fp": 0,
+        "fn": 113,
+        "precision": 1.0,
+        "recall": 0.8672150411280846,
+        "f1": 0.9288860918816866,
+        "achieved": false
+      }
+    },
+    "single": {
+      "high_voice": {
+        "windows": 3466,
+        "tp": 144,
+        "fp": 34,
+        "fn": 48,
+        "precision": 0.8089887640449438,
+        "recall": 0.75,
+        "f1": 0.7783783783783784,
+        "achieved": false
+      },
+      "low_voice": {
+        "windows": 7627,
+        "tp": 578,
+        "fp": 102,
+        "fn": 81,
+        "precision": 0.85,
+        "recall": 0.8770864946889226,
+        "f1": 0.8633308439133682,
+        "achieved": false
+      },
+      "empty": {
+        "windows": 9651,
+        "tp": 0,
+        "fp": 18,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "other_in_dog": {
+        "windows": 591,
+        "tp": 0,
+        "fp": 118,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "dog": {
+        "windows": 851,
+        "tp": 722,
+        "fp": 0,
+        "fn": 129,
+        "precision": 1.0,
+        "recall": 0.8484136310223267,
+        "f1": 0.9179910998092816,
+        "achieved": false
+      }
+    }
+  }
+}

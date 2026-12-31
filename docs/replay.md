@@ -84,3 +84,7 @@ python3 experiments/dog-teacher-v23/replay23.py
 ## V26 家庭录音的折外判定
 
 运行 `python3 experiments/dog-teacher-v16/paired16.py experiments/dog-teacher-v26`，分别复算单模型和组合结果。[训练步骤](../experiments/dog-teacher-v26/)说明如何检查未知时间的整段标签和补齐位置。
+
+## V27 至 V28 分离声源和复听共错窗口
+
+两个版本都支持在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`。另在 [V28](../experiments/dog-teacher-v28/) 执行 `python3 replay28.py`，复核不同组共同出错的次数。[V27](../experiments/dog-teacher-v27/) 提供 TensorFlow 原始分离网络与本地推理代码的数值核对方法。

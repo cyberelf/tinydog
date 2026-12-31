@@ -1,0 +1,111 @@
+{
+  "windows": 1903,
+  "speech": 217,
+  "views": {
+    "raw": {
+      "overall": {
+        "tp": 447,
+        "fp": 146,
+        "fn": 461,
+        "precision": 0.7537942664418212,
+        "recall": 0.4922907488986784,
+        "f1": 0.5956029313790806,
+        "achieved": false
+      },
+      "high_speech": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 80,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "achieved": false
+      },
+      "false_on_empty": 120
+    },
+    "stems": {
+      "overall": {
+        "tp": 545,
+        "fp": 330,
+        "fn": 363,
+        "precision": 0.6228571428571429,
+        "recall": 0.6002202643171806,
+        "f1": 0.6113292204150308,
+        "achieved": false
+      },
+      "high_speech": {
+        "tp": 30,
+        "fp": 23,
+        "fn": 50,
+        "precision": 0.5660377358490566,
+        "recall": 0.375,
+        "f1": 0.45112781954887216,
+        "achieved": false
+      },
+      "false_on_empty": 226
+    },
+    "either": {
+      "overall": {
+        "tp": 593,
+        "fp": 369,
+        "fn": 315,
+        "precision": 0.6164241164241164,
+        "recall": 0.6530837004405287,
+        "f1": 0.6342245989304813,
+        "achieved": false
+      },
+      "high_speech": {
+        "tp": 30,
+        "fp": 23,
+        "fn": 50,
+        "precision": 0.5660377358490566,
+        "recall": 0.375,
+        "f1": 0.45112781954887216,
+        "achieved": false
+      },
+      "false_on_empty": 264
+    },
+    "pooled": {
+      "overall": {
+        "tp": 537,
+        "fp": 297,
+        "fn": 371,
+        "precision": 0.6438848920863309,
+        "recall": 0.5914096916299559,
+        "f1": 0.616532721010333,
+        "achieved": false
+      },
+      "high_speech": {
+        "tp": 25,
+        "fp": 23,
+        "fn": 55,
+        "precision": 0.5208333333333334,
+        "recall": 0.3125,
+        "f1": 0.390625,
+        "achieved": false
+      },
+      "false_on_empty": 204
+    },
+    "rest": {
+      "overall": {
+        "tp": 71,
+        "fp": 54,
+        "fn": 837,
+        "precision": 0.568,
+        "recall": 0.07819383259911894,
+        "f1": 0.13746369796708616,
+        "achieved": false
+      },
+      "high_speech": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 79,
+        "precision": 1.0,
+        "recall": 0.0125,
+        "f1": 0.024691358024691357,
+        "achieved": false
+      },
+      "false_on_empty": 40
+    }
+  }
+}

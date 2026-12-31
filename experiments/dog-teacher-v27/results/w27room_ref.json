@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w27room_ref",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": ""
+  },
+  "models": [
+    "w27room_ref_1901.txt",
+    "w27room_ref_1907.txt",
+    "w27room_ref_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8445569990539132,
+    "cut": 0.2,
+    "dev": {
+      "tp": 723,
+      "fp": 134,
+      "fn": 128,
+      "precision": 0.8436406067677946,
+      "recall": 0.8495887191539365,
+      "f1": 0.8466042154566745,
+      "achieved": false
+    },
+    "ap": 0.9000399067214134
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w27_stems",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "w27_stems_1901.txt",
+    "w27_stems_1907.txt",
+    "w27_stems_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7148661585053347,
+    "cut": -0.225,
+    "dev": {
+      "tp": 609,
+      "fp": 232,
+      "fn": 242,
+      "precision": 0.7241379310344828,
+      "recall": 0.7156286721504113,
+      "f1": 0.7198581560283688,
+      "achieved": false
+    },
+    "ap": 0.7856365198278672
+  }
+}

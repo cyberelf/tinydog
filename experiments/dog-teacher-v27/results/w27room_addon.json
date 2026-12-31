@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w27room_addon",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "narrow"
+  },
+  "models": [
+    "w27room_addon_1901.txt",
+    "w27room_addon_1907.txt",
+    "w27room_addon_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8482600632758506,
+    "cut": 0.25,
+    "dev": {
+      "tp": 723,
+      "fp": 124,
+      "fn": 128,
+      "precision": 0.8536009445100354,
+      "recall": 0.8495887191539365,
+      "f1": 0.8515901060070671,
+      "achieved": false
+    },
+    "ap": 0.9005918266475579
+  }
+}

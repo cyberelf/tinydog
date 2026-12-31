@@ -1,0 +1,96 @@
+{
+  "sources": 48,
+  "branch": "mlx",
+  "results": {
+    "-6": {
+      "n": 48,
+      "sisdr_db": {
+        "original": -12.331039465982622,
+        "score": 2.187167435730549,
+        "oracle": 5.471017572291962
+      },
+      "median_change": 15.135355131901061,
+      "better": 39,
+      "dog_score": {
+        "before": 0.003605895908549428,
+        "after": 0.7057937383651733
+      },
+      "dog_over_half": {
+        "before": 5,
+        "after": 31
+      }
+    },
+    "0": {
+      "n": 48,
+      "sisdr_db": {
+        "original": -6.338775053792277,
+        "score": 6.626082727549341,
+        "oracle": 8.07544948021224
+      },
+      "median_change": 13.580320276622373,
+      "better": 40,
+      "dog_score": {
+        "before": 0.0599919892847538,
+        "after": 0.871558666229248
+      },
+      "dog_over_half": {
+        "before": 11,
+        "after": 37
+      }
+    },
+    "9": {
+      "n": 48,
+      "sisdr_db": {
+        "original": 2.6562062996691322,
+        "score": 13.589981617079474,
+        "oracle": 13.752685137618887
+      },
+      "median_change": 11.84802236378523,
+      "better": 36,
+      "dog_score": {
+        "before": 0.7521393001079559,
+        "after": 0.9003746509552002
+      },
+      "dog_over_half": {
+        "before": 32,
+        "after": 40
+      }
+    },
+    "short": {
+      "n": 12,
+      "sisdr_db": {
+        "original": -16.382453927403652,
+        "score": -5.924535185503272,
+        "oracle": 8.256096429630738
+      },
+      "median_change": 13.162059361685092,
+      "better": 8,
+      "dog_score": {
+        "before": 0.0029289908707141876,
+        "after": 0.38045454025268555
+      },
+      "dog_over_half": {
+        "before": 0,
+        "after": 5
+      }
+    },
+    "long": {
+      "n": 132,
+      "sisdr_db": {
+        "original": -6.159955078239433,
+        "score": 6.1751662595052705,
+        "oracle": 7.945842936634895
+      },
+      "median_change": 13.322633277181922,
+      "better": 107,
+      "dog_score": {
+        "before": 0.09529514610767365,
+        "after": 0.8605949580669403
+      },
+      "dog_over_half": {
+        "before": 48,
+        "after": 103
+      }
+    }
+  }
+}
