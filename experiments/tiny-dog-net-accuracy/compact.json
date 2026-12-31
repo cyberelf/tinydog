@@ -1,0 +1,95 @@
+{
+  "models": {
+    "d_light-level-frame_134": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.053711213171482086,
+        -31
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 8832,
+      "sha256": "464739040391409612821e7572e6922ef710e357815dfaf270eb3d85c405e3bb",
+      "arch": "light",
+      "mode": "level",
+      "kind": "frame",
+      "error": 1.430511474609375e-06,
+      "parameters": 4897,
+      "macs": 365448,
+      "f1": 0.8266237251744498,
+      "precision": 0.806282722513089,
+      "recall": 0.8480176211453745,
+      "threshold": -0.8916061520576477,
+      "history": [
+        {
+          "weight": 0.0,
+          "f1": 0.8266237251744498,
+          "precision": 0.806282722513089,
+          "recall": 0.8480176211453745,
+          "threshold": -0.8916061520576477
+        },
+        {
+          "weight": 0.15,
+          "f1": 0.8275493860117459,
+          "precision": 0.8031088082901554,
+          "recall": 0.8535242290748899,
+          "threshold": -0.9095994830131531
+        },
+        {
+          "weight": 0.3,
+          "f1": 0.827012987012987,
+          "precision": 0.7826941986234022,
+          "recall": 0.8766519823788547,
+          "threshold": -1.0795953273773193
+        }
+      ],
+      "weight": 1.0,
+      "recipe": "light-level-frame_134"
+    },
+    "b_micro-mel-1-more": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.032602086663246155,
+        4
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "AVERAGE_POOL_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 13456,
+      "sha256": "79a3861dc3dcdf65ff5f5e43d9fd7588cc4b09218c1f6c8a64c7dad27576b8b7",
+      "arch": "micro",
+      "mode": "mel",
+      "kind": "breed",
+      "error": 8.344650268554688e-07,
+      "parameters": 8325,
+      "macs": 423768,
+      "weight": 1.0,
+      "recipe": "micro-mel-1-more"
+    }
+  },
+  "threshold": -0.8942916989326477,
+  "history_threshold": -1.0108451843261719,
+  "alternate": {
+    "precision": 0.9104050993919373,
+    "recall": -1.4273755550384521
+  },
+  "bytes": 22288,
+  "macs": 789216
+}

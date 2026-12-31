@@ -1,0 +1,52 @@
+{
+  "accuracy": {
+    "models": {
+      "d_fast-level-frame_134": {
+        "differences": 18,
+        "total": 23370,
+        "max_error": 1
+      },
+      "b_large-mel-2-more": {
+        "differences": 39,
+        "total": 23370,
+        "max_error": 1
+      },
+      "b_light-edge-1-more": {
+        "differences": 30,
+        "total": 23370,
+        "max_error": 1
+      },
+      "b_micro-mel-1-more": {
+        "differences": 25,
+        "total": 23370,
+        "max_error": 1
+      }
+    },
+    "decision_differences": 0,
+    "breed_order_differences": 0,
+    "original_top1": 267,
+    "original_top2": 437,
+    "tp": 1529,
+    "fp": 445
+  },
+  "compact": {
+    "models": {
+      "d_light-level-frame_134": {
+        "differences": 9,
+        "total": 23370,
+        "max_error": 1
+      },
+      "b_micro-mel-1-more": {
+        "differences": 25,
+        "total": 23370,
+        "max_error": 1
+      }
+    },
+    "decision_differences": 0,
+    "breed_order_differences": 0,
+    "original_top1": 260,
+    "original_top2": 430,
+    "tp": 1542,
+    "fp": 545
+  }
+}

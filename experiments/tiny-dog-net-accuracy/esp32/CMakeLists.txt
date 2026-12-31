@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+set(DOG_PROFILE "accuracy" CACHE STRING "accuracy or compact")
+if(NOT DOG_PROFILE MATCHES "^(accuracy|compact)$")
+    message(FATAL_ERROR "Choose accuracy or compact")
+endif()
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(COMPONENTS main)
+project(tiny_dog)

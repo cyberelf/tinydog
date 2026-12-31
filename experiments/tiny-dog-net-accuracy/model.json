@@ -1,0 +1,154 @@
+{
+  "models": {
+    "d_fast-level-frame_134": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.06381945312023163,
+        -19
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 17216,
+      "sha256": "b17c7e470b6eb338bd976b070c52c6c2b8faee18e41a6e7752a1494daa450b43",
+      "arch": "fast",
+      "mode": "level",
+      "kind": "frame",
+      "error": 1.430511474609375e-06,
+      "parameters": 11993,
+      "macs": 627408,
+      "f1": 0.8403908794788274,
+      "precision": 0.828693790149893,
+      "recall": 0.8524229074889867,
+      "threshold": -0.9381459951400757,
+      "history": [
+        {
+          "weight": 0.0,
+          "f1": 0.8403908794788274,
+          "precision": 0.828693790149893,
+          "recall": 0.8524229074889867,
+          "threshold": -0.9381459951400757
+        },
+        {
+          "weight": 0.15,
+          "f1": 0.83991462113127,
+          "precision": 0.8146997929606625,
+          "recall": 0.8667400881057269,
+          "threshold": -1.1364648342132568
+        },
+        {
+          "weight": 0.3,
+          "f1": 0.8382513661202186,
+          "precision": 0.8318872017353579,
+          "recall": 0.8447136563876652,
+          "threshold": -0.7390292882919312
+        }
+      ],
+      "weight": 1.0,
+      "recipe": "fast-level-frame_134"
+    },
+    "b_large-mel-2-more": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.03006819076836109,
+        -13
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "AVERAGE_POOL_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 51712,
+      "sha256": "bb9853a7f34572e3c4c259eb7b5acd06ac1e2316553fb83033ead24d98850c88",
+      "arch": "large",
+      "mode": "mel",
+      "kind": "breed",
+      "error": 1.430511474609375e-06,
+      "parameters": 43465,
+      "macs": 3020496,
+      "weight": 0.3333333333333333,
+      "recipe": "large-mel-2-more"
+    },
+    "b_light-edge-1-more": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.028292056173086166,
+        7
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "AVERAGE_POOL_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 9848,
+      "sha256": "8ac6ced8cd2f76453a4196c6e1df3bcd7cb828812e84fc7ca5b0b3d270c021ce",
+      "arch": "light",
+      "mode": "edge",
+      "kind": "breed",
+      "error": 9.5367431640625e-07,
+      "parameters": 5573,
+      "macs": 365448,
+      "weight": 0.3333333333333333,
+      "recipe": "light-edge-1-more"
+    },
+    "b_micro-mel-1-more": {
+      "input": [
+        0.007843137718737125,
+        -1
+      ],
+      "output": [
+        0.032602086663246155,
+        4
+      ],
+      "ops": [
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "CONV_2D",
+        "AVERAGE_POOL_2D",
+        "RESHAPE",
+        "FULLY_CONNECTED"
+      ],
+      "bytes": 13456,
+      "sha256": "79a3861dc3dcdf65ff5f5e43d9fd7588cc4b09218c1f6c8a64c7dad27576b8b7",
+      "arch": "micro",
+      "mode": "mel",
+      "kind": "breed",
+      "error": 8.344650268554688e-07,
+      "parameters": 8325,
+      "macs": 423768,
+      "weight": 0.3333333333333333,
+      "recipe": "micro-mel-1-more"
+    }
+  },
+  "threshold": -0.9477189183235168,
+  "history_threshold": -1.158323049545288,
+  "alternate": {
+    "precision": 0.41642194986343384,
+    "recall": -1.6050591468811035
+  },
+  "bytes": 92232,
+  "macs": 4437120
+}

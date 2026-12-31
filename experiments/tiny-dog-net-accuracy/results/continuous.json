@@ -1,0 +1,24 @@
+{
+  "accuracy": {
+    "positive_five_breed_files": 225,
+    "first_detection_hits": 54,
+    "first_detection_hits2": 100,
+    "files_with_trio": 134,
+    "trio_hits": 51,
+    "trio_hits2": 73,
+    "background_files": 118,
+    "background_any": 84,
+    "background_trio": 21
+  },
+  "compact": {
+    "positive_five_breed_files": 225,
+    "first_detection_hits": 54,
+    "first_detection_hits2": 104,
+    "files_with_trio": 131,
+    "trio_hits": 45,
+    "trio_hits2": 71,
+    "background_files": 118,
+    "background_any": 85,
+    "background_trio": 25
+  }
+}

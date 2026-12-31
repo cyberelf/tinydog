@@ -1,0 +1,36 @@
+{
+  "accuracy": {
+    "d_fast-level-frame_134": {
+      "count": 404544,
+      "differences": 4,
+      "max": 1
+    },
+    "b_large-mel-2-more": {
+      "count": 404544,
+      "differences": 5,
+      "max": 1
+    },
+    "b_light-edge-1-more": {
+      "count": 404544,
+      "differences": 7,
+      "max": 1
+    },
+    "b_micro-mel-1-more": {
+      "count": 404544,
+      "differences": 5,
+      "max": 1
+    }
+  },
+  "compact": {
+    "d_light-level-frame_134": {
+      "count": 404544,
+      "differences": 4,
+      "max": 1
+    },
+    "b_micro-mel-1-more": {
+      "count": 404544,
+      "differences": 5,
+      "max": 1
+    }
+  }
+}
