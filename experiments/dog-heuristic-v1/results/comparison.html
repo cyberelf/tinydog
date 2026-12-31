@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>犬声检测的代码体积和识别率</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--foreground, #242d37);font:14px/1.5 var(--font-sans,system-ui,sans-serif);font-variant-numeric:tabular-nums}
+main{max-width:860px;margin:auto}
+header,.sub,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+button,select{color:inherit;cursor:pointer;font:inherit;font-size:13px;min-height:31px;border:1px solid var(--border,#d1d5db);border-radius:7px;padding:4px 9px;background:transparent}
+select{background:var(--background,Canvas)}
+nav{display:flex;gap:5px}
+button[aria-pressed=true]{background:var(--secondary,#eef1f6);font-weight:650;box-shadow:inset 0 0 0 1px var(--foreground,#354154)}
+.sub,footer{font-size:12px;color:color-mix(in srgb,currentColor 76%,transparent)}
+.sub{margin:12px 0 4px}.sub span+span{white-space:nowrap}
+.row{display:grid;grid-template-columns:minmax(91px,1.3fr) minmax(66px,.95fr) minmax(66px,.95fr) minmax(80px,3.7fr) minmax(65px,1fr);column-gap:8px;align-items:center;border-bottom:1px solid var(--border,#dde3e8);min-height:47px}
+.head{font-size:12px;min-height:30px;opacity:.76}
+.right{text-align:right;white-space:nowrap}
+.name{font-size:13px;font-weight:600}
+.size{font-size:11px;opacity:.76;font-weight:400;white-space:nowrap}
+.track{position:relative;height:11px;border-radius:3px;background:var(--secondary,#edf1f5)}
+.track::after{content:"";position:absolute;top:-3px;bottom:-3px;left:95%;border-left:1px dashed color-mix(in srgb,currentColor 68%,transparent)}
+.fill{height:100%;border-radius:3px;background:var(--chart-2,#4c9396)}
+.primary .fill{background:var(--chart-1,#376ec0)}
+.teacher .fill{background:color-mix(in srgb,currentColor 48%,transparent)}
+.primary{font-weight:650}
+footer{margin-top:10px}
+@media(max-width:525px){.row{grid-template-columns:69px 53px 53px minmax(20px,1fr) 53px;column-gap:4px;font-size:12px}.name,.head{font-size:12px}.size{font-size:11px}button,select{font-size:12px;padding:4px 7px}header{gap:6px}.sub,footer{font-size:11px;gap:2px 8px}.head div:nth-child(4){font-size:0}.row{min-height:45px}.head{min-height:28px}}
+</style></head>
+<body><main>
+<header><nav aria-label="切换数据集">
+<button data-p="test" aria-pressed="true">犬声测试</button><button data-p="fresh" aria-pressed="false">家庭录音</button><button data-p="valid" aria-pressed="false">验证集</button>
+</nav><select id="mode" aria-label="阈值选择"><option value="0">默认阈值</option><option value="1">家庭阈值</option></select></header>
+<div class="sub"><span id="summary"></span><span>单窗 1 秒 · 步长 0.5 秒</span></div>
+<div class="row head"><div>版本 / 体积</div><div class="right">精确率</div><div class="right">召回率</div><div>F1 分数</div><div class="right">F1</div></div>
+<div id="body"></div>
+<footer><span>虚线标出 95%。达标要求精确率和召回率均 ≥95%。</span><span id="caption"></span></footer>
+</main><script>
+const input={"valid":{"count":1903,"pos":908,"values":[["peak","峰值公式",253,[75.63,75.55,75.59,221,222],[88.89,18.5,30.63,21,740]],["evo_nano","时域进化",480,[74.59,75.33,74.96,233,224],[88.89,15.86,26.92,18,764]],["evo_micro","时域进化",870,[79.38,79.3,79.34,187,188],[92.34,26.54,41.23,20,667]],["micro","时域主版",1021,[79.74,79.74,79.74,184,184],[92.56,34.25,50.0,25,597]],["four","频谱规则",4061,[81.5,81.5,81.5,168,168],[96.59,43.61,60.09,14,512]],["evo_eight","频谱进化",5492,[82.51,82.6,82.55,159,158],[97.09,44.16,60.71,12,507]],["full","频谱规则",12384,[84.07,84.25,84.16,145,143],[97.97,47.8,64.25,9,474]],["v5","V5 教师",0,[92.74,92.84,92.79,66,65],[92.74,92.84,92.79,66,65]]]},"test":{"count":3494,"pos":1805,"values":[["peak","峰值公式",253,[72.01,73.68,72.84,517,475],[93.38,21.88,35.46,28,1410]],["evo_nano","时域进化",480,[71.95,77.01,74.39,542,415],[94.49,19.94,32.94,21,1445]],["evo_micro","时域进化",870,[76.63,77.95,77.29,429,398],[96.06,26.98,42.13,20,1318]],["micro","时域主版",1021,[77.33,78.23,77.77,414,393],[94.82,35.51,51.67,35,1164]],["four","频谱规则",4061,[77.98,79.67,78.82,406,367],[95.98,38.39,54.85,29,1112]],["evo_eight","频谱进化",5492,[78.43,81.61,79.99,405,332],[96.67,36.95,53.47,23,1138]],["full","频谱规则",12384,[77.61,81.05,79.3,422,342],[95.67,40.44,56.85,33,1075]],["v5","V5 教师",0,[90.61,91.91,91.25,172,146],[90.61,91.91,91.25,172,146]]]},"fresh":{"count":18724,"pos":1851,"values":[["peak","峰值公式",253,[18.13,67.64,28.59,5654,599],[29.68,16.1,20.88,706,1553]],["evo_nano","时域进化",480,[16.8,67.75,26.92,6210,597],[33.44,16.91,22.46,623,1538]],["evo_micro","时域进化",870,[19.22,69.64,30.13,5416,562],[44.65,22.53,29.95,517,1434]],["micro","时域主版",1021,[21.34,66.02,32.26,4503,629],[47.07,26.04,33.53,542,1369]],["four","频谱规则",4061,[18.27,72.83,29.22,6029,503],[43.09,30.31,35.59,741,1290]],["evo_eight","频谱进化",5492,[19.14,73.47,30.36,5747,491],[47.04,29.17,36.01,608,1311]],["full","频谱规则",12384,[18.75,72.34,29.79,5801,512],[45.09,28.04,34.58,632,1332]],["v5","V5 教师",0,[83.0,80.44,81.7,305,362],[83.0,80.44,81.7,305,362]]]}};
+let part="test";
+const el=id=>document.getElementById(id), fmt=n=>n.toLocaleString("en-US");
+function render(){
+ const entry=input[part], mode=Number(el("mode").value);
+ el("summary").textContent=(part==="fresh"?"DCASE":"Barkopedia")+" · "+fmt(entry.count)+" 窗，其中 "+fmt(entry.pos)+" 窗含犬声";
+ el("body").innerHTML=entry.values.map(([id,label,bytes,a,b])=>{
+ const [p,r,f,fp,fn]=mode?b:a;
+ const size=bytes?fmt(bytes)+" B":"服务器";
+ return '<div class="row '+(id==="micro"?"primary":id==="v5"?"teacher":"")+'" title="'+id+' · 误报 '+fmt(fp)+' 窗 · 漏检 '+fmt(fn)+' 窗"><div class="name">'+label+'<div class="size">'+size+'</div></div><div class="right">'+p.toFixed(2)+'%</div><div class="right">'+r.toFixed(2)+'%</div><div aria-hidden="true" class="track"><div class="fill" style="width:'+f+'%"></div></div><div class="right"><b>'+f.toFixed(2)+'%</b></div></div>';
+ }).join("");
+ el("caption").textContent=mode?"家庭阈值由独立的训练录音确定。教师沿用原阈值。":"体积包含 ESP32 代码和常量。";
+}
+document.querySelectorAll("button").forEach(btn=>btn.onclick=()=>{part=btn.dataset.p;document.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b===btn)));render()});
+el("mode").onchange=render;render();
+</script></body></html>

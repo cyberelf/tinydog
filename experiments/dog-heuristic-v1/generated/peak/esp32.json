@@ -1,0 +1,20 @@
+{
+  "bytes": 243,
+  "sections": {
+    ".literal.dog_reset": 4,
+    ".literal.dog_push": 12,
+    ".text.dog_reset": 10,
+    ".text.dog_push": 201,
+    ".rodata.center": 8,
+    ".rodata.coef": 8
+  },
+  "stack": {
+    "dog_reset": 32,
+    "dog_push": 48
+  },
+  "stack_upper": 80,
+  "undefined": "",
+  "state_bytes": 4,
+  "input_bytes": 16000,
+  "object_sha256": "5ca6fda1af8d684bce5c22c326972f6f8a6c0a37ed5c130cece98bfa412585c2"
+}

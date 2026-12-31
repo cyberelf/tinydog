@@ -1,0 +1,13 @@
+{
+  "graded_utc": "2026-12-31T06:08:52.316748+00:00",
+  "sha256": {
+    "metrics.json": "86ac711d6652c0d031bd23b50e1787f0257e51b58006c1d19783307a09c64b5d",
+    "predictions.json": "8a9a5535a9511194a351539d006987d95ed764943b84e0666081a2fd71b97f2d",
+    "valid_truth.npz": "281028b9b486e9b78c1cb3f9325ab3b95befdda76dc2dc20f263ad80560da7b2",
+    "valid_windows.csv": "94eb4705a1ab90a737bc7c76f021518c19485630759d36dfd8bf1c3f2b1ee186",
+    "test_truth.npz": "ae44289850b88f20f97c0a41e867973d246a6e1002bf97b25f20b65967de8971",
+    "test_windows.csv": "209952d670e58567a60eb6aca9c69088fc10d4bbd84bd8e2d6814a158ca30a3b",
+    "fresh_truth.npz": "3434dfd46d43ef6d29929729383c714ed4c6305151e2aacb347bedc215f7c839",
+    "fresh_windows.csv": "96f852d613de5e0b88a92726e92a563a357cba601773b311cde298adca20b5c7"
+  }
+}

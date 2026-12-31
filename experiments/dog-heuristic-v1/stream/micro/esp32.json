@@ -1,0 +1,25 @@
+{
+  "bytes": 1021,
+  "sections": {
+    ".literal.dog_feed": 12,
+    ".text.log8": 34,
+    ".text.dog_reset": 13,
+    ".text.dog_feed": 472,
+    ".rodata.wrules": 490
+  },
+  "stack": {
+    "log8": 32,
+    "dog_reset": 32,
+    "dog_feed": 128
+  },
+  "stack_upper": 192,
+  "undefined": "",
+  "state_bytes": 132,
+  "input_bytes": 640,
+  "object_sha256": "8063f9fa35302a5113cfd0ba91afc17503476219b0b35edfe8ec54899f445558",
+  "identical_windows": {
+    "valid": 1903,
+    "test": 3494,
+    "fresh": 18724
+  }
+}

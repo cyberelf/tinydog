@@ -1,0 +1,24 @@
+{
+  "bytes": 253,
+  "sections": {
+    ".literal.dog_feed": 8,
+    ".text.dog_reset": 18,
+    ".text.dog_feed": 211,
+    ".rodata.center": 8,
+    ".rodata.coef": 8
+  },
+  "stack": {
+    "dog_reset": 32,
+    "dog_feed": 32
+  },
+  "stack_upper": 64,
+  "undefined": "",
+  "state_bytes": 6,
+  "input_bytes": 640,
+  "object_sha256": "bbc0a0c3c5a3a04a1c924a2e8a196f9cbc35510f9ae266e47133e3c0e78bc0d8",
+  "identical_windows": {
+    "valid": 1903,
+    "test": 3494,
+    "fresh": 18724
+  }
+}

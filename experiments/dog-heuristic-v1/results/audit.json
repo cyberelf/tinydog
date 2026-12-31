@@ -1,0 +1,68 @@
+{
+  "train": {
+    "files": 1268,
+    "chunks": 1508,
+    "groups": 179,
+    "windows": 13179,
+    "positives": 6788
+  },
+  "valid": {
+    "files": 200,
+    "chunks": 231,
+    "groups": 41,
+    "windows": 1903
+  },
+  "test": {
+    "files": 345,
+    "chunks": 410,
+    "groups": 84,
+    "windows": 3494
+  },
+  "room": {
+    "files": 886,
+    "chunks": 886,
+    "groups": 886,
+    "windows": 16673,
+    "positives": 3284
+  },
+  "cal": {
+    "files": 591,
+    "chunks": 591,
+    "groups": 591,
+    "windows": 11168
+  },
+  "fresh": {
+    "files": 997,
+    "chunks": 997,
+    "groups": 997,
+    "windows": 18724
+  },
+  "extra": {
+    "files": 587,
+    "chunks": 587,
+    "groups": 587,
+    "windows": 11116,
+    "positives": 0
+  },
+  "mix": {
+    "files": 760,
+    "chunks": 760,
+    "groups": 122,
+    "windows": 14440,
+    "positives": 6336
+  },
+  "cats": {
+    "files": 440,
+    "chunks": 440,
+    "groups": 288,
+    "windows": 8360,
+    "positives": 0
+  },
+  "gain": {
+    "files": 650,
+    "chunks": 650,
+    "groups": 128,
+    "windows": 6714,
+    "positives": 3598
+  }
+}
