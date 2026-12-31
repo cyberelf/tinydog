@@ -80,3 +80,7 @@ python3 experiments/dog-teacher-v23/replay23.py
 ```
 
 训练依赖和完整运行顺序见 [V22](../experiments/dog-teacher-v22/)、[V23](../experiments/dog-teacher-v23/)、[V24](../experiments/dog-teacher-v24/)和 [V25](../experiments/dog-teacher-v25/)。匿名判定复核只需标准库。重新训练需另行获取相应数据及模型。
+
+## V26 家庭录音的折外判定
+
+运行 `python3 experiments/dog-teacher-v16/paired16.py experiments/dog-teacher-v26`，分别复算单模型和组合结果。[训练步骤](../experiments/dog-teacher-v26/)说明如何检查未知时间的整段标签和补齐位置。

@@ -1,0 +1,43 @@
+{
+  "cfg": {
+    "key": "w26_lgb_soft",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": false,
+    "weight": 0.46,
+    "weak": "soft",
+    "tree": "lgb"
+  },
+  "models": [
+    "w26_lgb_soft_1901.txt",
+    "w26_lgb_soft_1907.txt",
+    "w26_lgb_soft_1913.txt"
+  ],
+  "rows": 121013,
+  "positive_weight": 23710.87109375,
+  "metrics": {
+    "score": 0.8600187403923425,
+    "cut": 0.275,
+    "dev": {
+      "tp": 735,
+      "fp": 117,
+      "fn": 116,
+      "precision": 0.8626760563380281,
+      "recall": 0.863689776733255,
+      "f1": 0.8631826189078098,
+      "achieved": false
+    },
+    "ap": 0.9220884629835712
+  }
+}

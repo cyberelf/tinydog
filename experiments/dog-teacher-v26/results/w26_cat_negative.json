@@ -1,0 +1,43 @@
+{
+  "cfg": {
+    "key": "w26_cat_negative",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "play": true,
+    "weight": 0.46,
+    "weak": "negative",
+    "tree": "cat"
+  },
+  "models": [
+    "w26_cat_negative_1901.cbm",
+    "w26_cat_negative_1907.cbm",
+    "w26_cat_negative_1913.cbm"
+  ],
+  "rows": 126382,
+  "positive_weight": 28186.0,
+  "metrics": {
+    "score": 0.8665740460311327,
+    "cut": -0.05,
+    "dev": {
+      "tp": 744,
+      "fp": 113,
+      "fn": 107,
+      "precision": 0.868144690781797,
+      "recall": 0.8742655699177438,
+      "f1": 0.8711943793911007,
+      "achieved": false
+    },
+    "ap": 0.9290895005169503
+  }
+}

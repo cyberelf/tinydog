@@ -112,7 +112,7 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    for version in range(16, 26):
+    for version in range(16, 27):
         subprocess.run(
             [
                 sys.executable,

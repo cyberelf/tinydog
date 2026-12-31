@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "key": "w26_bag_file",
+    "seeds": [
+      2609,
+      2617,
+      2621
+    ],
+    "epochs": 14,
+    "budget": 7200,
+    "parts": [
+      "room",
+      "animal",
+      "extra",
+      "domestic"
+    ],
+    "mode": "file",
+    "weights": [
+      0.42,
+      0.0
+    ]
+  },
+  "metrics": {
+    "score": 0.8364632528793262,
+    "cut": -0.125,
+    "dev": {
+      "tp": 716,
+      "fp": 137,
+      "fn": 135,
+      "precision": 0.839390386869871,
+      "recall": 0.8413631022326674,
+      "f1": 0.8403755868544601,
+      "achieved": false
+    },
+    "ap": 0.85959541680495
+  },
+  "files": 6449
+}
