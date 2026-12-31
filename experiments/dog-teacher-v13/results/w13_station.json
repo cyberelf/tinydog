@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "name": "w13_station",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "f13_station_atst_local"
+    ],
+    "parts": [
+      "room"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8532327888393537,
+      "cut": 0.15,
+      "dev": {
+        "tp": 727,
+        "fp": 121,
+        "fn": 124,
+        "precision": 0.8573113207547169,
+        "recall": 0.854289071680376,
+        "f1": 0.8557975279576221,
+        "achieved": false
+      },
+      "ap": 0.901495405441606
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9860664494418032,
+        "cut": 1.0,
+        "dev": {
+          "tp": 191,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9845360824742269,
+          "recall": 0.9947916666666666,
+          "f1": 0.9896373056994818,
+          "achieved": true
+        },
+        "ap": 0.9966597209390613
+      },
+      "spurious": 43
+    }
+  },
+  "heads": [
+    "w13_station_1301.cbm",
+    "w13_station_1303.cbm",
+    "w13_station_1307.cbm"
+  ]
+}

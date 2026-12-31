@@ -13,6 +13,10 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## V13 开发集实验
+
+V13 在家庭开发集上逐窗精确率为 87.02%，召回率为 87.43%。在犬声开发集上分别为 93.85% 和 94.05%。这一轮没有重测历史测试集。下表仍列出 V12 及更早的历史复测结果。[听审与方法](experiments/dog-teacher-v13/) · [复算与训练](experiments/dog-teacher-v13/REPRODUCE.md)
+
 ## V12 改进背景识别和发声定位
 
 家庭录音逐窗精确率 89.84%，召回率 94.60%。犬声集精确率 92.07%，召回率 93.24%。与 V11 的差距处于抽样波动范围内。两套离线模型均未达到双 95%。[方法与录音核查](experiments/dog-teacher-v12/) · [复算和训练](experiments/dog-teacher-v12/REPRODUCE.md) · [误差来源](experiments/dog-teacher-v12/results/errors.json)

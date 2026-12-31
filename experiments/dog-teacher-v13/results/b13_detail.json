@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "name": "b13_detail",
+    "parts": [
+      "strong"
+    ],
+    "style": "edge",
+    "target": "broad",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "basic",
+      "skill12",
+      "additional"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.906146048801197,
+      "cut": 0.85,
+      "dev": {
+        "tp": 831,
+        "fp": 84,
+        "fn": 77,
+        "precision": 0.9081967213114754,
+        "recall": 0.9151982378854625,
+        "f1": 0.911684037301152,
+        "achieved": false
+      },
+      "ap": 0.9708792949817898
+    }
+  },
+  "heads": [
+    "b13_detail_1301.cbm",
+    "b13_detail_1303.cbm",
+    "b13_detail_1307.cbm"
+  ]
+}

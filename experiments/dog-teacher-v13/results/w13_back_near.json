@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "name": "w13_back_near",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "broad",
+    "style": "near",
+    "dev": [
+      "cal",
+      "weak"
+    ],
+    "scale": {
+      "background": 0.63
+    }
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8528508140207599,
+      "cut": 0.35,
+      "dev": {
+        "tp": 738,
+        "fp": 129,
+        "fn": 113,
+        "precision": 0.8512110726643599,
+        "recall": 0.8672150411280846,
+        "f1": 0.8591385331781141,
+        "achieved": false
+      },
+      "ap": 0.9231892359270558
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9644728807468007,
+        "cut": 1.35,
+        "dev": {
+          "tp": 186,
+          "fp": 7,
+          "fn": 6,
+          "precision": 0.9637305699481865,
+          "recall": 0.96875,
+          "f1": 0.9662337662337662,
+          "achieved": true
+        },
+        "ap": 0.9899869636781545
+      },
+      "spurious": 147
+    }
+  },
+  "heads": [
+    "w13_back_near_1301.cbm",
+    "w13_back_near_1303.cbm",
+    "w13_back_near_1307.cbm"
+  ]
+}

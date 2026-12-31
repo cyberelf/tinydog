@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "name": "v13_dur",
+    "parts": [
+      "strong"
+    ],
+    "style": "duration",
+    "target": "dog",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "scene12",
+      "eat13_scene",
+      "aves13_scene"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.8977749637392463,
+      "cut": -0.925,
+      "dev": {
+        "tp": 109,
+        "fp": 14,
+        "fn": 6,
+        "precision": 0.8861788617886179,
+        "recall": 0.9478260869565217,
+        "f1": 0.9159663865546218,
+        "achieved": false
+      },
+      "ap": 0.9759411168774342
+    }
+  },
+  "heads": [
+    "v13_dur_1301.cbm",
+    "v13_dur_1303.cbm",
+    "v13_dur_1307.cbm"
+  ]
+}

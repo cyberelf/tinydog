@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "b13_aves",
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "aves13_local"
+    ],
+    "style": "full",
+    "target": "broad",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9269443942042602,
+      "cut": -0.2,
+      "dev": {
+        "tp": 843,
+        "fp": 65,
+        "fn": 65,
+        "precision": 0.9284140969162996,
+        "recall": 0.9284140969162996,
+        "f1": 0.9284140969162996,
+        "achieved": false
+      },
+      "ap": 0.9786564872364678
+    }
+  },
+  "heads": [
+    "b13_aves_1301.cbm",
+    "b13_aves_1303.cbm",
+    "b13_aves_1307.cbm"
+  ]
+}

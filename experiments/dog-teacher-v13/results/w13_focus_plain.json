@@ -1,0 +1,73 @@
+{
+  "cfg": {
+    "name": "w13_focus_plain",
+    "cols": [
+      "basic",
+      "additional",
+      "skill12"
+    ],
+    "parts": [
+      "room",
+      "animal"
+    ],
+    "style": "conditional",
+    "target": "broad",
+    "dev": [
+      "cal",
+      "weak",
+      "animaldev"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.793221696069124,
+      "cut": 0.975,
+      "dev": {
+        "tp": 682,
+        "fp": 172,
+        "fn": 169,
+        "precision": 0.7985948477751756,
+        "recall": 0.8014101057579318,
+        "f1": 0.8,
+        "achieved": false
+      },
+      "ap": 0.8602902527613459
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9385744152126908,
+        "cut": 2.025,
+        "dev": {
+          "tp": 182,
+          "fp": 10,
+          "fn": 10,
+          "precision": 0.9479166666666666,
+          "recall": 0.9479166666666666,
+          "f1": 0.9479166666666666,
+          "achieved": false
+        },
+        "ap": 0.9857859919212055
+      },
+      "spurious": 1526
+    },
+    "animaldev": {
+      "score": 0.8087479206468253,
+      "cut": 1.325,
+      "dev": {
+        "tp": 2804,
+        "fp": 646,
+        "fn": 610,
+        "precision": 0.8127536231884058,
+        "recall": 0.8213239601640304,
+        "f1": 0.817016317016317,
+        "achieved": false
+      },
+      "ap": 0.8808953803053141
+    }
+  },
+  "heads": [
+    "w13_focus_plain_1301.cbm",
+    "w13_focus_plain_1303.cbm",
+    "w13_focus_plain_1307.cbm"
+  ]
+}

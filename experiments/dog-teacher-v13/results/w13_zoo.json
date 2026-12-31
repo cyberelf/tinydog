@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "name": "w13_zoo",
+    "parts": [
+      "room",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "additional",
+      "aves13_local"
+    ],
+    "style": "near",
+    "target": "broad",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8528228858714221,
+      "cut": 0.375,
+      "dev": {
+        "tp": 732,
+        "fp": 125,
+        "fn": 119,
+        "precision": 0.8541423570595099,
+        "recall": 0.8601645123384254,
+        "f1": 0.8571428571428571,
+        "achieved": false
+      },
+      "ap": 0.9118967605026954
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9690864388122642,
+        "cut": 1.475,
+        "dev": {
+          "tp": 187,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.9689119170984456,
+          "recall": 0.9739583333333334,
+          "f1": 0.9714285714285714,
+          "achieved": true
+        },
+        "ap": 0.995040760444269
+      },
+      "spurious": 151
+    }
+  },
+  "heads": [
+    "w13_zoo_1301.cbm",
+    "w13_zoo_1303.cbm",
+    "w13_zoo_1307.cbm"
+  ]
+}

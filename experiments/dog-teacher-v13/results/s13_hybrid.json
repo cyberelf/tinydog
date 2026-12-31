@@ -1,0 +1,56 @@
+{
+  "cfg": {
+    "name": "s13_hybrid",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "scene12",
+      "aves13_scene",
+      "eat13_scene"
+    ],
+    "style": "full",
+    "target": "dog",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.924863523573201,
+      "cut": 0.05,
+      "dev": {
+        "tp": 72,
+        "fp": 6,
+        "fn": 5,
+        "precision": 0.9230769230769231,
+        "recall": 0.935064935064935,
+        "f1": 0.9290322580645162,
+        "achieved": false
+      },
+      "ap": 0.9812956863644287
+    },
+    "weak": {
+      "score": 0.97993363794604,
+      "cut": 2.2,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9842931937172775,
+        "recall": 0.9791666666666666,
+        "f1": 0.9817232375979112,
+        "achieved": true
+      },
+      "ap": 0.9989984895653158
+    }
+  },
+  "heads": [
+    "s13_hybrid_1301.cbm",
+    "s13_hybrid_1303.cbm",
+    "s13_hybrid_1307.cbm"
+  ]
+}

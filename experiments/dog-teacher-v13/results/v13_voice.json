@@ -1,0 +1,37 @@
+{
+  "cfg": {
+    "name": "v13_voice",
+    "parts": [
+      "strong"
+    ],
+    "style": "full",
+    "target": "dog",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "scene12"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9101043999280102,
+      "cut": -0.325,
+      "dev": {
+        "tp": 107,
+        "fp": 11,
+        "fn": 8,
+        "precision": 0.9067796610169492,
+        "recall": 0.9304347826086956,
+        "f1": 0.9184549356223176,
+        "achieved": false
+      },
+      "ap": 0.9741987337086713
+    }
+  },
+  "heads": [
+    "v13_voice_1301.cbm",
+    "v13_voice_1303.cbm",
+    "v13_voice_1307.cbm"
+  ]
+}

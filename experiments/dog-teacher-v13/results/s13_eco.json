@@ -1,0 +1,55 @@
+{
+  "cfg": {
+    "name": "s13_eco",
+    "cols": [
+      "scene12",
+      "eat13_combo"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "dog",
+    "style": "full",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.9309998379517095,
+      "cut": 0.2,
+      "dev": {
+        "tp": 72,
+        "fp": 5,
+        "fn": 5,
+        "precision": 0.935064935064935,
+        "recall": 0.935064935064935,
+        "f1": 0.935064935064935,
+        "achieved": false
+      },
+      "ap": 0.9811763095070242
+    },
+    "weak": {
+      "score": 0.97993363794604,
+      "cut": 2.55,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9842931937172775,
+        "recall": 0.9791666666666666,
+        "f1": 0.9817232375979112,
+        "achieved": true
+      },
+      "ap": 0.998850615011124
+    }
+  },
+  "heads": [
+    "s13_eco_1301.cbm",
+    "s13_eco_1303.cbm",
+    "s13_eco_1307.cbm"
+  ]
+}

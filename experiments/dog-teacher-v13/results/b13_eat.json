@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "b13_eat",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "eat13_local"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.921227243895016,
+      "cut": -0.4,
+      "dev": {
+        "tp": 838,
+        "fp": 70,
+        "fn": 70,
+        "precision": 0.9229074889867841,
+        "recall": 0.9229074889867841,
+        "f1": 0.9229074889867841,
+        "achieved": false
+      },
+      "ap": 0.9791559873919364
+    }
+  },
+  "heads": [
+    "b13_eat_1301.cbm",
+    "b13_eat_1303.cbm",
+    "b13_eat_1307.cbm"
+  ]
+}

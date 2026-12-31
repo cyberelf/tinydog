@@ -1,0 +1,55 @@
+{
+  "cfg": {
+    "name": "s13_duration",
+    "cols": [
+      "scene12"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "dog",
+    "style": "duration",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.9146779048765804,
+      "cut": -0.35,
+      "dev": {
+        "tp": 70,
+        "fp": 4,
+        "fn": 7,
+        "precision": 0.9459459459459459,
+        "recall": 0.9090909090909091,
+        "f1": 0.9271523178807947,
+        "achieved": false
+      },
+      "ap": 0.9739735107207393
+    },
+    "weak": {
+      "score": 0.9652239545383923,
+      "cut": 1.625,
+      "dev": {
+        "tp": 186,
+        "fp": 7,
+        "fn": 6,
+        "precision": 0.9637305699481865,
+        "recall": 0.96875,
+        "f1": 0.9662337662337662,
+        "achieved": true
+      },
+      "ap": 0.9967399840416253
+    }
+  },
+  "heads": [
+    "s13_duration_1301.cbm",
+    "s13_duration_1303.cbm",
+    "s13_duration_1307.cbm"
+  ]
+}

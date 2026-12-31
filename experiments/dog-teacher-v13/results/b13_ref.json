@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "name": "b13_ref",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9262831519002255,
+      "cut": -0.3,
+      "dev": {
+        "tp": 845,
+        "fp": 66,
+        "fn": 63,
+        "precision": 0.9275521405049396,
+        "recall": 0.9306167400881057,
+        "f1": 0.9290819131390874,
+        "achieved": false
+      },
+      "ap": 0.9794448824183523
+    }
+  },
+  "heads": [
+    "b13_ref_1301.cbm",
+    "b13_ref_1303.cbm",
+    "b13_ref_1307.cbm"
+  ]
+}

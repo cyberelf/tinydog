@@ -1,0 +1,20 @@
+{
+  "obvious": {
+    "windows": 299,
+    "files": 41,
+    "four_or_more": 32,
+    "distance_ge_1s": 254
+  },
+  "repeat": {
+    "windows": 372,
+    "files": 38,
+    "four_or_more": 37,
+    "distance_ge_1s": 324
+  },
+  "broad": {
+    "windows": 574,
+    "files": 82,
+    "four_or_more": 54,
+    "distance_ge_1s": 421
+  }
+}

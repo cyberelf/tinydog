@@ -1,0 +1,46 @@
+{
+  "cfg": {
+    "name": "b13_mixed",
+    "cols": [
+      "basic",
+      "additional",
+      "skill12",
+      "semantic12"
+    ],
+    "parts": [
+      "strong",
+      "animal",
+      "room"
+    ],
+    "target": "broad",
+    "style": "boundary",
+    "dev": [
+      "valid"
+    ],
+    "scale": {
+      "room": 0.07,
+      "animal": 0.115
+    }
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9224171643627388,
+      "cut": -0.0,
+      "dev": {
+        "tp": 840,
+        "fp": 69,
+        "fn": 68,
+        "precision": 0.9240924092409241,
+        "recall": 0.9251101321585903,
+        "f1": 0.9246009906439185,
+        "achieved": false
+      },
+      "ap": 0.978678530201723
+    }
+  },
+  "heads": [
+    "b13_mixed_1301.cbm",
+    "b13_mixed_1303.cbm",
+    "b13_mixed_1307.cbm"
+  ]
+}

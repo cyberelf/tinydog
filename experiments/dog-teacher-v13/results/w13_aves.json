@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "name": "w13_aves",
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "aves13_local"
+    ],
+    "style": "full",
+    "target": "broad",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8576288833137784,
+      "cut": 0.05,
+      "dev": {
+        "tp": 735,
+        "fp": 120,
+        "fn": 116,
+        "precision": 0.8596491228070176,
+        "recall": 0.863689776733255,
+        "f1": 0.861664712778429,
+        "achieved": false
+      },
+      "ap": 0.9115672762743271
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9859126850175546,
+        "cut": 0.95,
+        "dev": {
+          "tp": 191,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9845360824742269,
+          "recall": 0.9947916666666666,
+          "f1": 0.9896373056994818,
+          "achieved": true
+        },
+        "ap": 0.9967219517689077
+      },
+      "spurious": 40
+    }
+  },
+  "heads": [
+    "w13_aves_1301.cbm",
+    "w13_aves_1303.cbm",
+    "w13_aves_1307.cbm"
+  ]
+}

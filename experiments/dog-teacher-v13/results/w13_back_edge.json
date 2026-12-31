@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "name": "w13_back_edge",
+    "cols": [
+      "basic",
+      "additional",
+      "skill12"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "broad",
+    "style": "edge",
+    "dev": [
+      "cal",
+      "weak"
+    ],
+    "scale": {
+      "background": 0.63
+    }
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8341652778935238,
+      "cut": 0.525,
+      "dev": {
+        "tp": 721,
+        "fp": 141,
+        "fn": 130,
+        "precision": 0.8364269141531323,
+        "recall": 0.8472385428907168,
+        "f1": 0.8417980151780502,
+        "achieved": false
+      },
+      "ap": 0.9059047337261767
+    },
+    "weak": {
+      "clip": {
+        "score": 0.955107611397105,
+        "cut": 1.55,
+        "dev": {
+          "tp": 186,
+          "fp": 9,
+          "fn": 6,
+          "precision": 0.9538461538461539,
+          "recall": 0.96875,
+          "f1": 0.9612403100775194,
+          "achieved": true
+        },
+        "ap": 0.9888505465983745
+      },
+      "spurious": 257
+    }
+  },
+  "heads": [
+    "w13_back_edge_1301.cbm",
+    "w13_back_edge_1303.cbm",
+    "w13_back_edge_1307.cbm"
+  ]
+}

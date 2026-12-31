@@ -1,0 +1,75 @@
+{
+  "cfg": {
+    "name": "w13_near_wide",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "style": "near",
+    "target": "broad",
+    "dev": [
+      "cal",
+      "weak",
+      "animaldev"
+    ],
+    "conflict": "wide"
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8493573978908314,
+      "cut": 0.8,
+      "dev": {
+        "tp": 733,
+        "fp": 130,
+        "fn": 118,
+        "precision": 0.8493626882966396,
+        "recall": 0.8613396004700352,
+        "f1": 0.8553092182030338,
+        "achieved": false
+      },
+      "ap": 0.891774058883916
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9696669133974837,
+        "cut": 1.75,
+        "dev": {
+          "tp": 187,
+          "fp": 6,
+          "fn": 5,
+          "precision": 0.9689119170984456,
+          "recall": 0.9739583333333334,
+          "f1": 0.9714285714285714,
+          "achieved": true
+        },
+        "ap": 0.9967347951891826
+      },
+      "spurious": 149
+    },
+    "animaldev": {
+      "score": 0.84467256166285,
+      "cut": 2.125,
+      "dev": {
+        "tp": 2923,
+        "fp": 546,
+        "fn": 491,
+        "precision": 0.8426059383107524,
+        "recall": 0.8561804335090802,
+        "f1": 0.8493389510387912,
+        "achieved": false
+      },
+      "ap": 0.8814490420656914
+    }
+  },
+  "heads": [
+    "w13_near_wide_1301.cbm",
+    "w13_near_wide_1303.cbm",
+    "w13_near_wide_1307.cbm"
+  ]
+}

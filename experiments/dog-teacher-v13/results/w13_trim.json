@@ -1,0 +1,57 @@
+{
+  "cfg": {
+    "name": "w13_trim",
+    "cols": [
+      "f13_paired_atst_local",
+      "skill12",
+      "basic"
+    ],
+    "parts": [
+      "room"
+    ],
+    "target": "broad",
+    "style": "edge",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8379323239936064,
+      "cut": 0.35,
+      "dev": {
+        "tp": 717,
+        "fp": 137,
+        "fn": 134,
+        "precision": 0.8395784543325527,
+        "recall": 0.8425381903642774,
+        "f1": 0.8410557184750733,
+        "achieved": false
+      },
+      "ap": 0.8680170809768815
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9845217573323164,
+        "cut": 1.525,
+        "dev": {
+          "tp": 190,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.9844559585492227,
+          "recall": 0.9895833333333334,
+          "f1": 0.987012987012987,
+          "achieved": true
+        },
+        "ap": 0.9967676402597463
+      },
+      "spurious": 222
+    }
+  },
+  "heads": [
+    "w13_trim_1301.cbm",
+    "w13_trim_1303.cbm",
+    "w13_trim_1307.cbm"
+  ]
+}

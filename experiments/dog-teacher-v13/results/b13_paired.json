@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "b13_paired",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "f13_paired_atst_local"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9225629539111643,
+      "cut": -0.325,
+      "dev": {
+        "tp": 842,
+        "fp": 71,
+        "fn": 66,
+        "precision": 0.9222343921139102,
+        "recall": 0.9273127753303965,
+        "f1": 0.9247666117517848,
+        "achieved": false
+      },
+      "ap": 0.9787456464674095
+    }
+  },
+  "heads": [
+    "b13_paired_1301.cbm",
+    "b13_paired_1303.cbm",
+    "b13_paired_1307.cbm"
+  ]
+}

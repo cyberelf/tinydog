@@ -1,0 +1,73 @@
+{
+  "cfg": {
+    "name": "w13_only_clip",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "parts": [
+      "animal"
+    ],
+    "style": "full",
+    "target": "broad",
+    "dev": [
+      "cal",
+      "weak",
+      "animaldev"
+    ],
+    "conflict": "clip"
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.847651372412355,
+      "cut": -0.15,
+      "dev": {
+        "tp": 731,
+        "fp": 134,
+        "fn": 120,
+        "precision": 0.8450867052023121,
+        "recall": 0.8589894242068156,
+        "f1": 0.8519813519813519,
+        "achieved": false
+      },
+      "ap": 0.9010026390018256
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9655445646092491,
+        "cut": 1.0,
+        "dev": {
+          "tp": 187,
+          "fp": 7,
+          "fn": 5,
+          "precision": 0.9639175257731959,
+          "recall": 0.9739583333333334,
+          "f1": 0.9689119170984456,
+          "achieved": true
+        },
+        "ap": 0.9974116957601283
+      },
+      "spurious": 56
+    },
+    "animaldev": {
+      "score": 0.8514851596511896,
+      "cut": 0.775,
+      "dev": {
+        "tp": 2944,
+        "fp": 523,
+        "fn": 470,
+        "precision": 0.8491491202768965,
+        "recall": 0.862331575864089,
+        "f1": 0.8556895800029065,
+        "achieved": false
+      },
+      "ap": 0.8866978245098458
+    }
+  },
+  "heads": [
+    "w13_only_clip_1301.cbm",
+    "w13_only_clip_1303.cbm",
+    "w13_only_clip_1307.cbm"
+  ]
+}

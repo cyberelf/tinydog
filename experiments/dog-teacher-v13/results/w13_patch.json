@@ -1,0 +1,59 @@
+{
+  "cfg": {
+    "name": "w13_patch",
+    "cols": [
+      "basic",
+      "additional",
+      "eat13_local"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "broad",
+    "style": "near",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.851788298289335,
+      "cut": 0.425,
+      "dev": {
+        "tp": 733,
+        "fp": 127,
+        "fn": 118,
+        "precision": 0.8523255813953489,
+        "recall": 0.8613396004700352,
+        "f1": 0.8568088836937463,
+        "achieved": false
+      },
+      "ap": 0.9141123568173173
+    },
+    "weak": {
+      "clip": {
+        "score": 0.969183510649588,
+        "cut": 1.55,
+        "dev": {
+          "tp": 186,
+          "fp": 5,
+          "fn": 6,
+          "precision": 0.9738219895287958,
+          "recall": 0.96875,
+          "f1": 0.9712793733681462,
+          "achieved": true
+        },
+        "ap": 0.9957845749316945
+      },
+      "spurious": 132
+    }
+  },
+  "heads": [
+    "w13_patch_1301.cbm",
+    "w13_patch_1303.cbm",
+    "w13_patch_1307.cbm"
+  ]
+}

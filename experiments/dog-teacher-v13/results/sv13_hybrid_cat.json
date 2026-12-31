@@ -1,0 +1,50 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "cat",
+    "cols": [
+      "aves13_cls",
+      "eat13_cls",
+      "scores"
+    ]
+  },
+  "heads": [
+    "sv13_hybrid_cat_aves13_cls.npz",
+    "sv13_hybrid_cat_eat13_cls.npz",
+    "sv13_hybrid_cat_scores.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8713765619425997,
+      "cut": -0.875,
+      "dev": {
+        "tp": 23,
+        "fp": 4,
+        "fn": 3,
+        "precision": 0.8518518518518519,
+        "recall": 0.8846153846153846,
+        "f1": 0.8679245283018868,
+        "achieved": false
+      },
+      "ap": 0.9345527155639811
+    },
+    "weak": {
+      "score": 0.9831941773037243,
+      "cut": -0.125,
+      "dev": {
+        "tp": 149,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.9802631578947368,
+        "f1": 0.9900332225913622,
+        "achieved": true
+      },
+      "ap": 0.9974900011422121
+    }
+  }
+}

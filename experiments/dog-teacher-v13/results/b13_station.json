@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "b13_station",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "f13_station_atst_local"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9215306773170504,
+      "cut": -0.25,
+      "dev": {
+        "tp": 839,
+        "fp": 69,
+        "fn": 69,
+        "precision": 0.9240088105726872,
+        "recall": 0.9240088105726872,
+        "f1": 0.9240088105726872,
+        "achieved": false
+      },
+      "ap": 0.978581244632651
+    }
+  },
+  "heads": [
+    "b13_station_1301.cbm",
+    "b13_station_1303.cbm",
+    "b13_station_1307.cbm"
+  ]
+}

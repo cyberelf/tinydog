@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "name": "w13_paired",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "f13_paired_atst_local"
+    ],
+    "parts": [
+      "room"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8563054547727267,
+      "cut": 0.1,
+      "dev": {
+        "tp": 734,
+        "fp": 125,
+        "fn": 117,
+        "precision": 0.8544819557625145,
+        "recall": 0.8625146886016452,
+        "f1": 0.8584795321637427,
+        "achieved": false
+      },
+      "ap": 0.892347728868216
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9837378957874475,
+        "cut": 1.15,
+        "dev": {
+          "tp": 190,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.9844559585492227,
+          "recall": 0.9895833333333334,
+          "f1": 0.987012987012987,
+          "achieved": true
+        },
+        "ap": 0.9957211969199502
+      },
+      "spurious": 47
+    }
+  },
+  "heads": [
+    "w13_paired_1301.cbm",
+    "w13_paired_1303.cbm",
+    "w13_paired_1307.cbm"
+  ]
+}

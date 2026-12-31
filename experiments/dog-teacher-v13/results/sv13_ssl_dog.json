@@ -1,0 +1,53 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "dog",
+    "cols": [
+      "atst",
+      "passt",
+      "yam",
+      "scores"
+    ]
+  },
+  "heads": [
+    "sv13_ssl_dog_atst.npz",
+    "sv13_ssl_dog_passt.npz",
+    "sv13_ssl_dog_yam.npz",
+    "sv13_ssl_dog_scores.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9149479927979065,
+      "cut": -1.525,
+      "dev": {
+        "tp": 71,
+        "fp": 7,
+        "fn": 6,
+        "precision": 0.9102564102564102,
+        "recall": 0.922077922077922,
+        "f1": 0.9161290322580645,
+        "achieved": false
+      },
+      "ap": 0.9688970664465891
+    },
+    "weak": {
+      "score": 0.9678482133338665,
+      "cut": 1.475,
+      "dev": {
+        "tp": 185,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.9946236559139785,
+        "recall": 0.9635416666666666,
+        "f1": 0.9788359788359788,
+        "achieved": true
+      },
+      "ap": 0.9951157363255431
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "cfg": {
+    "name": "s13_bgcat",
+    "cols": [
+      "scene12"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "cat",
+    "style": "species",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8846153846153846,
+      "cut": -2.925,
+      "dev": {
+        "tp": 23,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.8846153846153846,
+        "recall": 0.8846153846153846,
+        "f1": 0.8846153846153846,
+        "achieved": false
+      },
+      "ap": 0.9103912650030465
+    },
+    "weak": {
+      "score": 0.9878191766545077,
+      "cut": -0.8,
+      "dev": {
+        "tp": 150,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9933774834437086,
+        "recall": 0.9868421052631579,
+        "f1": 0.9900990099009901,
+        "achieved": true
+      },
+      "ap": 0.9994786530018234
+    }
+  },
+  "heads": [
+    "s13_bgcat_1301.cbm",
+    "s13_bgcat_1303.cbm",
+    "s13_bgcat_1307.cbm"
+  ]
+}

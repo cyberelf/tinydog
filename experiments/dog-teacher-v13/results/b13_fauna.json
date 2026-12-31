@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "b13_fauna",
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "skill12",
+      "aves13_local",
+      "eat13_local"
+    ],
+    "style": "full",
+    "target": "broad",
+    "dev": [
+      "valid"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9223149462852146,
+      "cut": -0.375,
+      "dev": {
+        "tp": 839,
+        "fp": 65,
+        "fn": 69,
+        "precision": 0.9280973451327433,
+        "recall": 0.9240088105726872,
+        "f1": 0.9260485651214128,
+        "achieved": false
+      },
+      "ap": 0.9785935045618162
+    }
+  },
+  "heads": [
+    "b13_fauna_1301.cbm",
+    "b13_fauna_1303.cbm",
+    "b13_fauna_1307.cbm"
+  ]
+}

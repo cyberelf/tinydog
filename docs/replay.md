@@ -1,5 +1,9 @@
 # 运行与复核
 
+## V13 开发集
+
+执行 `python3 experiments/dog-teacher-v13/replay13.py`，从三份匿名折外决策重算两套开发集的逐窗分数和额外一套录音级结果。详见 [V13 说明](../experiments/dog-teacher-v13/REPRODUCE.md)。
+
 ## V12 逐窗与录音指标
 
 执行 `python3 experiments/dog-teacher-v12/replay12.py` 比较与 V11 共享的每一行判定，重算原始分数及去掉已知训练来源重合后的分数。见 [V12 依赖和训练步骤](../experiments/dog-teacher-v12/REPRODUCE.md)。

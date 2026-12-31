@@ -1,0 +1,48 @@
+{
+  "cfg": {
+    "parts": [
+      "room"
+    ],
+    "target": "dog",
+    "cols": [
+      "aves13_cls",
+      "aves13_scene",
+      "eat13_cls"
+    ]
+  },
+  "heads": [
+    "sv13_aud_dog_aves13_cls.npz",
+    "sv13_aud_dog_aves13_scene.npz",
+    "sv13_aud_dog_eat13_cls.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9192302918747632,
+      "cut": 0.15,
+      "dev": {
+        "tp": 71,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.922077922077922,
+        "recall": 0.922077922077922,
+        "f1": 0.922077922077922,
+        "achieved": false
+      },
+      "ap": 0.9622191513306408
+    },
+    "weak": {
+      "score": 0.9670162108330412,
+      "cut": 0.7,
+      "dev": {
+        "tp": 189,
+        "fp": 7,
+        "fn": 3,
+        "precision": 0.9642857142857143,
+        "recall": 0.984375,
+        "f1": 0.9742268041237113,
+        "achieved": true
+      },
+      "ap": 0.9955709343647906
+    }
+  }
+}

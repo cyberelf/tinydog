@@ -1,0 +1,21 @@
+{
+  "files": 2721,
+  "excluded": {
+    "unavailable": 86,
+    "duplicate_pcm": 1
+  },
+  "classes": {
+    "call": 399,
+    "animal": 503,
+    "breath": 543,
+    "child": 468,
+    "room": 460,
+    "feline": 87,
+    "canine": 261
+  },
+  "windows": {
+    "positive_windows": 2816,
+    "windows": 51185
+  },
+  "training_only": true
+}

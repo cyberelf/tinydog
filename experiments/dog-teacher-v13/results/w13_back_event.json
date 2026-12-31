@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "name": "w13_back_event",
+    "cols": [
+      "basic",
+      "additional",
+      "skill12"
+    ],
+    "parts": [
+      "room",
+      "extra",
+      "animal",
+      "background"
+    ],
+    "target": "broad",
+    "style": "conditional",
+    "dev": [
+      "cal",
+      "weak"
+    ],
+    "scale": {
+      "background": 0.63
+    }
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.7999406469399303,
+      "cut": 1.0,
+      "dev": {
+        "tp": 687,
+        "fp": 163,
+        "fn": 164,
+        "precision": 0.808235294117647,
+        "recall": 0.8072855464159812,
+        "f1": 0.8077601410934744,
+        "achieved": false
+      },
+      "ap": 0.8574995969009241
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9047787006101748,
+        "cut": 1.95,
+        "dev": {
+          "tp": 174,
+          "fp": 15,
+          "fn": 18,
+          "precision": 0.9206349206349206,
+          "recall": 0.90625,
+          "f1": 0.9133858267716536,
+          "achieved": false
+        },
+        "ap": 0.9631190976940662
+      },
+      "spurious": 1737
+    }
+  },
+  "heads": [
+    "w13_back_event_1301.cbm",
+    "w13_back_event_1303.cbm",
+    "w13_back_event_1307.cbm"
+  ]
+}

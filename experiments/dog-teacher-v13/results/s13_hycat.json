@@ -1,0 +1,56 @@
+{
+  "cfg": {
+    "name": "s13_hycat",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "scene12",
+      "aves13_scene",
+      "eat13_scene"
+    ],
+    "style": "species",
+    "target": "cat",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8939203354297693,
+      "cut": -2.625,
+      "dev": {
+        "tp": 24,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.8888888888888888,
+        "recall": 0.9230769230769231,
+        "f1": 0.9056603773584906,
+        "achieved": false
+      },
+      "ap": 0.9420697153405962
+    },
+    "weak": {
+      "score": 0.9944412300439304,
+      "cut": -1.45,
+      "dev": {
+        "tp": 152,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9934640522875817,
+        "recall": 1.0,
+        "f1": 0.9967213114754099,
+        "achieved": true
+      },
+      "ap": 0.999957000343997
+    }
+  },
+  "heads": [
+    "s13_hycat_1301.cbm",
+    "s13_hycat_1303.cbm",
+    "s13_hycat_1307.cbm"
+  ]
+}

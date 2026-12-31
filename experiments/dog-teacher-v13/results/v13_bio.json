@@ -1,0 +1,39 @@
+{
+  "cfg": {
+    "name": "v13_bio",
+    "parts": [
+      "strong"
+    ],
+    "style": "full",
+    "target": "dog",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "scene12",
+      "eat13_scene",
+      "aves13_scene"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.905532561230302,
+      "cut": -0.175,
+      "dev": {
+        "tp": 104,
+        "fp": 10,
+        "fn": 11,
+        "precision": 0.9122807017543859,
+        "recall": 0.9043478260869565,
+        "f1": 0.9082969432314411,
+        "achieved": false
+      },
+      "ap": 0.975850757359963
+    }
+  },
+  "heads": [
+    "v13_bio_1301.cbm",
+    "v13_bio_1303.cbm",
+    "v13_bio_1307.cbm"
+  ]
+}

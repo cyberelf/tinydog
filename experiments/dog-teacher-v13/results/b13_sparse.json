@@ -1,0 +1,41 @@
+{
+  "cfg": {
+    "name": "b13_sparse",
+    "parts": [
+      "strong"
+    ],
+    "style": "near",
+    "target": "broad",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "basic",
+      "skill12",
+      "additional",
+      "eat13_local",
+      "aves13_local"
+    ]
+  },
+  "metrics": {
+    "valid": {
+      "score": 0.9084498774540827,
+      "cut": 0.375,
+      "dev": {
+        "tp": 830,
+        "fp": 86,
+        "fn": 78,
+        "precision": 0.9061135371179039,
+        "recall": 0.9140969162995595,
+        "f1": 0.9100877192982456,
+        "achieved": false
+      },
+      "ap": 0.9750037879821126
+    }
+  },
+  "heads": [
+    "b13_sparse_1301.cbm",
+    "b13_sparse_1303.cbm",
+    "b13_sparse_1307.cbm"
+  ]
+}

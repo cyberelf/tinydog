@@ -1,0 +1,57 @@
+{
+  "cfg": {
+    "name": "w13_ref",
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "parts": [
+      "room"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.8536957743514489,
+      "cut": 0.125,
+      "dev": {
+        "tp": 733,
+        "fp": 124,
+        "fn": 118,
+        "precision": 0.8553092182030338,
+        "recall": 0.8613396004700352,
+        "f1": 0.8583138173302107,
+        "achieved": false
+      },
+      "ap": 0.9017757488712673
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9852230670883522,
+        "cut": 1.25,
+        "dev": {
+          "tp": 190,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.9844559585492227,
+          "recall": 0.9895833333333334,
+          "f1": 0.987012987012987,
+          "achieved": true
+        },
+        "ap": 0.9960206738679465
+      },
+      "spurious": 42
+    }
+  },
+  "heads": [
+    "w13_ref_1301.cbm",
+    "w13_ref_1303.cbm",
+    "w13_ref_1307.cbm"
+  ]
+}

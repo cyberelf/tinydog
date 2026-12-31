@@ -1,0 +1,55 @@
+{
+  "cfg": {
+    "name": "s13_zoo",
+    "parts": [
+      "room",
+      "animal"
+    ],
+    "cols": [
+      "scene12",
+      "aves13_scene",
+      "eat13_scene"
+    ],
+    "style": "full",
+    "target": "dog",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.9346988643217182,
+      "cut": 1.375,
+      "dev": {
+        "tp": 72,
+        "fp": 4,
+        "fn": 5,
+        "precision": 0.9473684210526315,
+        "recall": 0.935064935064935,
+        "f1": 0.9411764705882353,
+        "achieved": false
+      },
+      "ap": 0.9799710982414703
+    },
+    "weak": {
+      "score": 0.97993363794604,
+      "cut": 3.25,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9842931937172775,
+        "recall": 0.9791666666666666,
+        "f1": 0.9817232375979112,
+        "achieved": true
+      },
+      "ap": 0.9983676880178426
+    }
+  },
+  "heads": [
+    "s13_zoo_1301.cbm",
+    "s13_zoo_1303.cbm",
+    "s13_zoo_1307.cbm"
+  ]
+}

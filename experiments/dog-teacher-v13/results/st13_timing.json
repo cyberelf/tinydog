@@ -1,0 +1,48 @@
+{
+  "cfg": {
+    "cols": [
+      "w12_aux",
+      "w12_near",
+      "w12_all",
+      "w12_strict",
+      "w12_event",
+      "w12_veto",
+      "w12_edge",
+      "extend_room",
+      "full_conditional",
+      "full_near"
+    ],
+    "table": "detail",
+    "mode": "linear",
+    "parts": [
+      "cal",
+      "animaldev"
+    ],
+    "animal_weight": 0.5,
+    "negative_weight": 0.0,
+    "calibrated": true
+  },
+  "heads": [
+    "st13_timing_0.npz"
+  ],
+  "conditional": {
+    "cal": {
+      "tp": 758,
+      "fp": 117,
+      "fn": 93,
+      "precision": 0.8662857142857143,
+      "recall": 0.8907168037602821,
+      "f1": 0.8783314020857474,
+      "achieved": false
+    },
+    "animaldev": {
+      "tp": 3148,
+      "fp": 640,
+      "fn": 266,
+      "precision": 0.8310454065469906,
+      "recall": 0.9220855301698887,
+      "f1": 0.8742016106637045,
+      "achieved": false
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "cfg": {
+    "name": "w13_eat",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "eat13_local"
+    ],
+    "parts": [
+      "room"
+    ],
+    "target": "broad",
+    "style": "full",
+    "dev": [
+      "cal",
+      "weak"
+    ]
+  },
+  "metrics": {
+    "cal": {
+      "score": 0.849269366886553,
+      "cut": 0.15,
+      "dev": {
+        "tp": 727,
+        "fp": 128,
+        "fn": 124,
+        "precision": 0.8502923976608188,
+        "recall": 0.854289071680376,
+        "f1": 0.8522860492379836,
+        "achieved": false
+      },
+      "ap": 0.9060453935962981
+    },
+    "weak": {
+      "clip": {
+        "score": 0.9831565436423249,
+        "cut": 1.075,
+        "dev": {
+          "tp": 189,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.984375,
+          "recall": 0.984375,
+          "f1": 0.984375,
+          "achieved": true
+        },
+        "ap": 0.9954163678346557
+      },
+      "spurious": 39
+    }
+  },
+  "heads": [
+    "w13_eat_1301.cbm",
+    "w13_eat_1303.cbm",
+    "w13_eat_1307.cbm"
+  ]
+}
