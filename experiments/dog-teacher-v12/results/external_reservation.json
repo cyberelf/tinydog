@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "files": 820,
+    "samples": 130916534,
+    "windows": 15527,
+    "unavailable": 9
+  },
+  "reference_free": true,
+  "source_sha256": "1c44e7d0de8ce3c38c91614f88f89fcc61fb25828d75d0c0f34904aac6f78af7"
+}

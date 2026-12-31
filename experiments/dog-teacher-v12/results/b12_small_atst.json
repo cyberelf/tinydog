@@ -1,0 +1,52 @@
+{
+  "cfg": {
+    "name": "b12_small_atst",
+    "parts": [
+      "strong"
+    ],
+    "mode": "full",
+    "dev": [
+      "valid"
+    ],
+    "cols": [
+      "semantic12",
+      "isolate12_atst"
+    ]
+  },
+  "heads": [
+    {
+      "file": "b12_small_atst_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "b12_small_atst_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "b12_small_atst_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "valid": {
+      "score": 0.8592477190681882,
+      "cut": -0.45,
+      "dev": {
+        "tp": 784,
+        "fp": 125,
+        "fn": 124,
+        "precision": 0.8624862486248625,
+        "recall": 0.8634361233480177,
+        "f1": 0.8629609246009906,
+        "achieved": false
+      },
+      "ap": 0.9444875968687998
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "cfg": {
+    "name": "w12_small_both",
+    "parts": [
+      "room"
+    ],
+    "mode": "conditional",
+    "cols": [
+      "basic",
+      "semantic12",
+      "isolate12_atst_passt"
+    ]
+  },
+  "heads": [
+    {
+      "file": "w12_small_both_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "w12_small_both_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "w12_small_both_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.7887252616458684,
+      "cut": 1.1,
+      "dev": {
+        "tp": 676,
+        "fp": 175,
+        "fn": 175,
+        "precision": 0.7943595769682726,
+        "recall": 0.7943595769682726,
+        "f1": 0.7943595769682726,
+        "achieved": false
+      },
+      "ap": 0.8251771724008953
+    },
+    "weak": {
+      "files": {
+        "tp": 192,
+        "fp": 279,
+        "fn": 0,
+        "precision": 0.40764331210191085,
+        "recall": 1.0,
+        "f1": 0.579185520361991,
+        "achieved": false
+      },
+      "false_windows": 1260
+    }
+  }
+}

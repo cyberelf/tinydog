@@ -1,0 +1,386 @@
+{
+  "fresh": {
+    "recordings": 997,
+    "sources": 997,
+    "windows": 18724,
+    "positive": 1851,
+    "positive_files": 136,
+    "metrics": {
+      "room11": {
+        "windows": {
+          "tp": 1757,
+          "fp": 207,
+          "fn": 94,
+          "precision": 0.8946028513238289,
+          "recall": 0.949216639654241,
+          "f1": 0.9211009174311927,
+          "both95": false
+        },
+        "files": {
+          "tp": 132,
+          "fp": 14,
+          "fn": 4,
+          "precision": 0.9041095890410958,
+          "recall": 0.9705882352941176,
+          "f1": 0.9361702127659575,
+          "both95": false
+        },
+        "spurious_windows": 102
+      },
+      "vocal11": {
+        "windows": {
+          "tp": 1526,
+          "fp": 1022,
+          "fn": 325,
+          "precision": 0.5989010989010989,
+          "recall": 0.8244192328471097,
+          "f1": 0.693794044100932,
+          "both95": false
+        },
+        "files": {
+          "tp": 120,
+          "fp": 104,
+          "fn": 16,
+          "precision": 0.5357142857142857,
+          "recall": 0.8823529411764706,
+          "f1": 0.6666666666666666,
+          "both95": false
+        },
+        "spurious_windows": 925
+      },
+      "unified11": {
+        "windows": {
+          "tp": 1611,
+          "fp": 239,
+          "fn": 240,
+          "precision": 0.8708108108108108,
+          "recall": 0.8703403565640194,
+          "f1": 0.8705755201296946,
+          "both95": false
+        },
+        "files": {
+          "tp": 125,
+          "fp": 17,
+          "fn": 11,
+          "precision": 0.8802816901408451,
+          "recall": 0.9191176470588235,
+          "f1": 0.8992805755395683,
+          "both95": false
+        },
+        "spurious_windows": 121
+      },
+      "room12": {
+        "windows": {
+          "tp": 1751,
+          "fp": 198,
+          "fn": 100,
+          "precision": 0.8984094407388404,
+          "recall": 0.9459751485683414,
+          "f1": 0.921578947368421,
+          "both95": false
+        },
+        "files": {
+          "tp": 133,
+          "fp": 12,
+          "fn": 3,
+          "precision": 0.9172413793103448,
+          "recall": 0.9779411764705882,
+          "f1": 0.9466192170818505,
+          "both95": false
+        },
+        "spurious_windows": 91
+      },
+      "alt12": {
+        "windows": {
+          "tp": 1747,
+          "fp": 201,
+          "fn": 104,
+          "precision": 0.8968172484599589,
+          "recall": 0.9438141545110751,
+          "f1": 0.9197157146617531,
+          "both95": false
+        },
+        "files": {
+          "tp": 133,
+          "fp": 12,
+          "fn": 3,
+          "precision": 0.9172413793103448,
+          "recall": 0.9779411764705882,
+          "f1": 0.9466192170818505,
+          "both95": false
+        },
+        "spurious_windows": 100
+      },
+      "common12": {
+        "windows": {
+          "tp": 1613,
+          "fp": 225,
+          "fn": 238,
+          "precision": 0.8775843307943417,
+          "recall": 0.8714208535926526,
+          "f1": 0.8744917321767417,
+          "both95": false
+        },
+        "files": {
+          "tp": 126,
+          "fp": 16,
+          "fn": 10,
+          "precision": 0.8873239436619719,
+          "recall": 0.9264705882352942,
+          "f1": 0.9064748201438849,
+          "both95": false
+        },
+        "spurious_windows": 123
+      }
+    }
+  },
+  "no_known_overlap": {
+    "recordings": 922,
+    "sources": 922,
+    "windows": 17322,
+    "positive": 1819,
+    "positive_files": 134,
+    "metrics": {
+      "room11": {
+        "windows": {
+          "tp": 1725,
+          "fp": 205,
+          "fn": 94,
+          "precision": 0.8937823834196891,
+          "recall": 0.9483232545354591,
+          "f1": 0.9202453987730062,
+          "both95": false
+        },
+        "files": {
+          "tp": 130,
+          "fp": 14,
+          "fn": 4,
+          "precision": 0.9027777777777778,
+          "recall": 0.9701492537313433,
+          "f1": 0.935251798561151,
+          "both95": false
+        },
+        "spurious_windows": 102
+      },
+      "vocal11": {
+        "windows": {
+          "tp": 1495,
+          "fp": 988,
+          "fn": 324,
+          "precision": 0.6020942408376964,
+          "recall": 0.8218801539307312,
+          "f1": 0.695025569502557,
+          "both95": false
+        },
+        "files": {
+          "tp": 118,
+          "fp": 100,
+          "fn": 16,
+          "precision": 0.5412844036697247,
+          "recall": 0.8805970149253731,
+          "f1": 0.6704545454545454,
+          "both95": false
+        },
+        "spurious_windows": 892
+      },
+      "unified11": {
+        "windows": {
+          "tp": 1579,
+          "fp": 238,
+          "fn": 240,
+          "precision": 0.8690148596587782,
+          "recall": 0.8680593732820231,
+          "f1": 0.8685368536853685,
+          "both95": false
+        },
+        "files": {
+          "tp": 123,
+          "fp": 17,
+          "fn": 11,
+          "precision": 0.8785714285714286,
+          "recall": 0.917910447761194,
+          "f1": 0.8978102189781022,
+          "both95": false
+        },
+        "spurious_windows": 121
+      },
+      "room12": {
+        "windows": {
+          "tp": 1719,
+          "fp": 196,
+          "fn": 100,
+          "precision": 0.8976501305483029,
+          "recall": 0.9450247388675096,
+          "f1": 0.920728441349759,
+          "both95": false
+        },
+        "files": {
+          "tp": 131,
+          "fp": 12,
+          "fn": 3,
+          "precision": 0.916083916083916,
+          "recall": 0.9776119402985075,
+          "f1": 0.9458483754512635,
+          "both95": false
+        },
+        "spurious_windows": 91
+      },
+      "alt12": {
+        "windows": {
+          "tp": 1715,
+          "fp": 200,
+          "fn": 104,
+          "precision": 0.8955613577023499,
+          "recall": 0.94282572842221,
+          "f1": 0.9185859667916444,
+          "both95": false
+        },
+        "files": {
+          "tp": 131,
+          "fp": 12,
+          "fn": 3,
+          "precision": 0.916083916083916,
+          "recall": 0.9776119402985075,
+          "f1": 0.9458483754512635,
+          "both95": false
+        },
+        "spurious_windows": 100
+      },
+      "common12": {
+        "windows": {
+          "tp": 1581,
+          "fp": 224,
+          "fn": 238,
+          "precision": 0.8759002770083103,
+          "recall": 0.8691588785046729,
+          "f1": 0.8725165562913907,
+          "both95": false
+        },
+        "files": {
+          "tp": 124,
+          "fp": 16,
+          "fn": 10,
+          "precision": 0.8857142857142857,
+          "recall": 0.9253731343283582,
+          "f1": 0.9051094890510949,
+          "both95": false
+        },
+        "spurious_windows": 123
+      }
+    }
+  },
+  "test": {
+    "recordings": 345,
+    "sources": 84,
+    "windows": 3494,
+    "positive": 1805,
+    "positive_files": 227,
+    "metrics": {
+      "room11": {
+        "windows": {
+          "tp": 1757,
+          "fp": 1199,
+          "fn": 48,
+          "precision": 0.5943843031123139,
+          "recall": 0.9734072022160665,
+          "f1": 0.7380802352446965,
+          "both95": false
+        },
+        "files": {
+          "tp": 224,
+          "fp": 105,
+          "fn": 3,
+          "precision": 0.6808510638297872,
+          "recall": 0.986784140969163,
+          "f1": 0.8057553956834532,
+          "both95": false
+        },
+        "spurious_windows": 720
+      },
+      "vocal11": {
+        "windows": {
+          "tp": 1681,
+          "fp": 143,
+          "fn": 124,
+          "precision": 0.9216008771929824,
+          "recall": 0.9313019390581717,
+          "f1": 0.9264260126756683,
+          "both95": false
+        },
+        "files": {
+          "tp": 214,
+          "fp": 19,
+          "fn": 13,
+          "precision": 0.9184549356223176,
+          "recall": 0.9427312775330396,
+          "f1": 0.9304347826086956,
+          "both95": false
+        },
+        "spurious_windows": 58
+      },
+      "unified11": {
+        "windows": {
+          "tp": 1703,
+          "fp": 216,
+          "fn": 102,
+          "precision": 0.887441375716519,
+          "recall": 0.9434903047091413,
+          "f1": 0.9146079484425349,
+          "both95": false
+        },
+        "files": {
+          "tp": 216,
+          "fp": 24,
+          "fn": 11,
+          "precision": 0.9,
+          "recall": 0.9515418502202643,
+          "f1": 0.9250535331905781,
+          "both95": false
+        },
+        "spurious_windows": 84
+      },
+      "vocal12": {
+        "windows": {
+          "tp": 1683,
+          "fp": 145,
+          "fn": 122,
+          "precision": 0.9206783369803063,
+          "recall": 0.932409972299169,
+          "f1": 0.9265070189925682,
+          "both95": false
+        },
+        "files": {
+          "tp": 214,
+          "fp": 19,
+          "fn": 13,
+          "precision": 0.9184549356223176,
+          "recall": 0.9427312775330396,
+          "f1": 0.9304347826086956,
+          "both95": false
+        },
+        "spurious_windows": 60
+      },
+      "common12": {
+        "windows": {
+          "tp": 1705,
+          "fp": 215,
+          "fn": 100,
+          "precision": 0.8880208333333334,
+          "recall": 0.9445983379501385,
+          "f1": 0.9154362416107382,
+          "both95": false
+        },
+        "files": {
+          "tp": 217,
+          "fp": 25,
+          "fn": 10,
+          "precision": 0.8966942148760331,
+          "recall": 0.9559471365638766,
+          "f1": 0.9253731343283582,
+          "both95": false
+        },
+        "spurious_windows": 79
+      }
+    }
+  }
+}

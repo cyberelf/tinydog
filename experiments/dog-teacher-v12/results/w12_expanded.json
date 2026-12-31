@@ -1,0 +1,64 @@
+{
+  "cfg": {
+    "name": "w12_expanded",
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad"
+  },
+  "heads": [
+    {
+      "file": "w12_expanded_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "w12_expanded_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "w12_expanded_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8553081712547098,
+      "cut": 0.225,
+      "dev": {
+        "tp": 728,
+        "fp": 121,
+        "fn": 123,
+        "precision": 0.8574793875147232,
+        "recall": 0.8554641598119859,
+        "f1": 0.8564705882352941,
+        "achieved": false
+      },
+      "ap": 0.8926690464640674
+    },
+    "weak": {
+      "files": {
+        "tp": 192,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1": 0.9795918367346939,
+        "achieved": true
+      },
+      "false_windows": 47
+    }
+  }
+}

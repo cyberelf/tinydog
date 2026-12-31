@@ -1,0 +1,51 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "target": "dog",
+    "pools": [
+      "yam",
+      "scores",
+      "atst",
+      "passt"
+    ]
+  },
+  "heads": [
+    "lin12_dogs_yam.npz",
+    "lin12_dogs_scores.npz",
+    "lin12_dogs_atst.npz",
+    "lin12_dogs_passt.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9172597808383814,
+      "cut": -0.3,
+      "dev": {
+        "tp": 70,
+        "fp": 5,
+        "fn": 7,
+        "precision": 0.9333333333333333,
+        "recall": 0.9090909090909091,
+        "f1": 0.9210526315789473,
+        "achieved": false
+      },
+      "ap": 0.9743606692057889
+    },
+    "weak": {
+      "score": 0.9688879658200809,
+      "cut": 1.6,
+      "dev": {
+        "tp": 186,
+        "fp": 6,
+        "fn": 6,
+        "precision": 0.96875,
+        "recall": 0.96875,
+        "f1": 0.96875,
+        "achieved": true
+      },
+      "ap": 0.9950820661147947
+    }
+  }
+}

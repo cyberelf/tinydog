@@ -1,0 +1,81 @@
+{
+  "eligible": false,
+  "reason": "No supervised source split available. All historical vocal test region IDs found in the acoustic index. Not used in any deployment branch.",
+  "operating": 0.7140706502745321,
+  "validation": {
+    "score": 0.9719139315466595,
+    "cut": -0.6,
+    "dev": {
+      "tp": 886,
+      "fp": 26,
+      "fn": 22,
+      "precision": 0.9714912280701754,
+      "recall": 0.9757709251101322,
+      "f1": 0.9736263736263736,
+      "achieved": true
+    },
+    "ap": 0.9905172741270626
+  },
+  "diagnostics": {
+    "strong": {
+      "published_cut": {
+        "tp": 6420,
+        "fp": 96,
+        "fn": 368,
+        "precision": 0.9852670349907919,
+        "recall": 0.9457866823806718,
+        "f1": 0.9651232711966325,
+        "achieved": false
+      },
+      "development_cut": {
+        "tp": 6578,
+        "fp": 197,
+        "fn": 210,
+        "precision": 0.9709225092250923,
+        "recall": 0.9690630524454921,
+        "f1": 0.9699918896999189,
+        "achieved": true
+      }
+    },
+    "valid": {
+      "published_cut": {
+        "tp": 836,
+        "fp": 14,
+        "fn": 72,
+        "precision": 0.9835294117647059,
+        "recall": 0.920704845814978,
+        "f1": 0.9510807736063709,
+        "achieved": false
+      },
+      "development_cut": {
+        "tp": 886,
+        "fp": 26,
+        "fn": 22,
+        "precision": 0.9714912280701754,
+        "recall": 0.9757709251101322,
+        "f1": 0.9736263736263736,
+        "achieved": true
+      }
+    },
+    "cal": {
+      "published_cut": {
+        "tp": 737,
+        "fp": 2376,
+        "fn": 114,
+        "precision": 0.23674911660777384,
+        "recall": 0.8660399529964747,
+        "f1": 0.37184661957618564,
+        "achieved": false
+      },
+      "development_cut": {
+        "tp": 770,
+        "fp": 4988,
+        "fn": 81,
+        "precision": 0.1337269885376867,
+        "recall": 0.9048178613396005,
+        "f1": 0.23301558480859433,
+        "achieved": false
+      }
+    }
+  }
+}

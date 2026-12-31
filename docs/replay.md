@@ -1,5 +1,9 @@
 # 运行与复核
 
+## V12 逐窗与录音指标
+
+执行 `python3 experiments/dog-teacher-v12/replay12.py` 比较与 V11 共享的每一行判定，重算原始分数及去掉已知训练来源重合后的分数。见 [V12 依赖和训练步骤](../experiments/dog-teacher-v12/REPRODUCE.md)。
+
 ## 逐窗与整段声源
 
 执行 `python3 experiments/dog-teacher-v11/replay11.py` 校验锁定清单并从逐窗判定重新计算 V11 和旧版的结果。输入新音频需要另行准备权重，详见 [V11 运行说明](../experiments/dog-teacher-v11/REPRODUCE.md)。

@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "name": "w12_flex",
+    "parts": [
+      "room"
+    ],
+    "mode": "full",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "flex12window"
+    ]
+  },
+  "heads": [
+    {
+      "file": "w12_flex_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "w12_flex_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "w12_flex_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.856228243859267,
+      "cut": 0.175,
+      "dev": {
+        "tp": 730,
+        "fp": 120,
+        "fn": 121,
+        "precision": 0.8588235294117647,
+        "recall": 0.8578143360752056,
+        "f1": 0.8583186360964139,
+        "achieved": false
+      },
+      "ap": 0.9002482669828114
+    },
+    "weak": {
+      "files": {
+        "tp": 192,
+        "fp": 9,
+        "fn": 0,
+        "precision": 0.9552238805970149,
+        "recall": 1.0,
+        "f1": 0.9770992366412213,
+        "achieved": true
+      },
+      "false_windows": 47
+    }
+  }
+}

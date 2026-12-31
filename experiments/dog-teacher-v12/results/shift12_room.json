@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "train": "room",
+    "aux": false,
+    "step": 2000
+  },
+  "heads": [
+    {
+      "file": "shift12_room_1283.cbm",
+      "seed": 1283,
+      "depth": 5,
+      "it": 275,
+      "extra_weight": 0
+    },
+    {
+      "file": "shift12_room_1289.cbm",
+      "seed": 1289,
+      "depth": 6,
+      "it": 300,
+      "extra_weight": 1.5
+    },
+    {
+      "file": "shift12_room_1291.cbm",
+      "seed": 1291,
+      "depth": 7,
+      "it": 345,
+      "extra_weight": 0.6
+    }
+  ],
+  "metrics": {
+    "score": 0.8576087183949194,
+    "cut": 0.375,
+    "dev": {
+      "tp": 731,
+      "fp": 120,
+      "fn": 120,
+      "precision": 0.8589894242068156,
+      "recall": 0.8589894242068156,
+      "f1": 0.8589894242068156,
+      "achieved": false
+    },
+    "ap": 0.9086148680051754
+  }
+}

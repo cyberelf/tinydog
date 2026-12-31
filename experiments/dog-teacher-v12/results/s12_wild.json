@@ -1,0 +1,65 @@
+{
+  "cfg": {
+    "name": "s12_wild",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "scene12"
+    ],
+    "mode": "full",
+    "target": "dog"
+  },
+  "heads": [
+    {
+      "file": "s12_wild_1201.cbm",
+      "seed": 1201,
+      "depth": 4,
+      "iterations": 165
+    },
+    {
+      "file": "s12_wild_1213.cbm",
+      "seed": 1213,
+      "depth": 5,
+      "iterations": 215
+    },
+    {
+      "file": "s12_wild_1217.cbm",
+      "seed": 1217,
+      "depth": 6,
+      "iterations": 250
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9233928282056622,
+      "cut": 0.7,
+      "dev": {
+        "tp": 71,
+        "fp": 5,
+        "fn": 6,
+        "precision": 0.9342105263157895,
+        "recall": 0.922077922077922,
+        "f1": 0.9281045751633987,
+        "achieved": false
+      },
+      "ap": 0.9793688751208198
+    },
+    "weak": {
+      "score": 0.9798639132842789,
+      "cut": 2.9,
+      "dev": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9842931937172775,
+        "recall": 0.9791666666666666,
+        "f1": 0.9817232375979112,
+        "achieved": true
+      },
+      "ap": 0.9985524973810322
+    }
+  }
+}

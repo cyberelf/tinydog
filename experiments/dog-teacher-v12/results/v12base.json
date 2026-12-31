@@ -1,0 +1,157 @@
+{
+  "name": "v12base",
+  "dev": "valid",
+  "members": [
+    "tag_strong",
+    "context_strong",
+    "extend_strong",
+    "dense_strong_bare",
+    "dense_strong_all",
+    "dense_strong_embed",
+    "dense_strong_complete",
+    "seq_strong_embed",
+    "seq_strong_all",
+    "enhanced_strong",
+    "join12_strong",
+    "b12_edge",
+    "b12_skill",
+    "b12_transfer",
+    "t12_full",
+    "t12_cp",
+    "t12_as"
+  ],
+  "model": {
+    "bias": 0.27452365134119117,
+    "weight": [
+      0.2582609018826837,
+      0.008961217371096364,
+      0.0,
+      0.06202804521244686,
+      0.013861387743925434,
+      0.10050233876233357,
+      0.0,
+      0.0,
+      0.0,
+      0.11454406069131524,
+      0.0,
+      0.09415968897526099,
+      0.0,
+      0.0,
+      0.057840861921528826,
+      0.13890323659786505,
+      0.042811416507352235
+    ],
+    "cut": -0.15
+  },
+  "penalty": 0.006,
+  "fit": {
+    "tp": 853,
+    "fp": 58,
+    "fn": 55,
+    "precision": 0.9363336992316136,
+    "recall": 0.9394273127753304,
+    "f1": 0.9378779549202859,
+    "achieved": false
+  },
+  "oof": {
+    "tp": 850,
+    "fp": 61,
+    "fn": 58,
+    "precision": 0.9330406147091108,
+    "recall": 0.9361233480176211,
+    "f1": 0.9345794392523364,
+    "achieved": false
+  },
+  "repeats": [
+    {
+      "tp": 850,
+      "fp": 58,
+      "fn": 58,
+      "precision": 0.9361233480176211,
+      "recall": 0.9361233480176211,
+      "f1": 0.9361233480176211,
+      "achieved": false
+    },
+    {
+      "tp": 847,
+      "fp": 59,
+      "fn": 61,
+      "precision": 0.934878587196468,
+      "recall": 0.9328193832599119,
+      "f1": 0.9338478500551268,
+      "achieved": false
+    },
+    {
+      "tp": 847,
+      "fp": 60,
+      "fn": 61,
+      "precision": 0.9338478500551268,
+      "recall": 0.9328193832599119,
+      "f1": 0.9333333333333333,
+      "achieved": false
+    }
+  ],
+  "errors": {
+    "categories": {
+      "fp_absent": 25,
+      "miss_no-file": 21,
+      "fp_far": 12,
+      "miss_medium": 13,
+      "fp_near": 10,
+      "miss_short": 12,
+      "miss_interior": 12,
+      "fp_close": 14
+    },
+    "affected": 56,
+    "worst": [
+      [
+        37,
+        5
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        38,
+        4
+      ],
+      [
+        40,
+        4
+      ],
+      [
+        81,
+        4
+      ],
+      [
+        160,
+        4
+      ],
+      [
+        174,
+        4
+      ],
+      [
+        184,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        17,
+        3
+      ]
+    ]
+  }
+}

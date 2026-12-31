@@ -1,0 +1,63 @@
+{
+  "cfg": {
+    "name": "w12_edge",
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "skill12",
+      "basic",
+      "semantic12"
+    ],
+    "mode": "onset",
+    "target": "broad"
+  },
+  "heads": [
+    {
+      "file": "w12_edge_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "w12_edge_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "w12_edge_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8555978606856611,
+      "cut": -0.0,
+      "dev": {
+        "tp": 731,
+        "fp": 122,
+        "fn": 120,
+        "precision": 0.8569753810082064,
+        "recall": 0.8589894242068156,
+        "f1": 0.857981220657277,
+        "achieved": false
+      },
+      "ap": 0.9044812897973113
+    },
+    "weak": {
+      "files": {
+        "tp": 192,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.9696969696969697,
+        "recall": 1.0,
+        "f1": 0.9846153846153847,
+        "achieved": true
+      },
+      "false_windows": 25
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "eligible": {
+    "breath": 9525,
+    "call": 2476,
+    "animal": 2417,
+    "child": 1748,
+    "room": 1802,
+    "feline": 94,
+    "canine": 274
+  },
+  "retained": {
+    "breath": 550,
+    "call": 420,
+    "animal": 520,
+    "child": 480,
+    "room": 470,
+    "feline": 94,
+    "canine": 274
+  },
+  "sha256": "78ad7d7e7536db8351e3ce3c51981d6e0c69c514faebfb2ac0d6116d31b7fdf1"
+}

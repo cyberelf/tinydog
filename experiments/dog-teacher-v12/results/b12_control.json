@@ -1,0 +1,51 @@
+{
+  "cfg": {
+    "name": "b12_control",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "skill12"
+    ],
+    "parts": [
+      "strong"
+    ],
+    "pseudo_scale": 0.0
+  },
+  "heads": [
+    {
+      "file": "b12_control_1223.cbm",
+      "seed": 1223,
+      "depth": 5,
+      "iterations": 225
+    },
+    {
+      "file": "b12_control_1229.cbm",
+      "seed": 1229,
+      "depth": 6,
+      "iterations": 265
+    },
+    {
+      "file": "b12_control_1231.cbm",
+      "seed": 1231,
+      "depth": 7,
+      "iterations": 290
+    }
+  ],
+  "metrics": {
+    "valid": {
+      "score": 0.9263786680629263,
+      "cut": -0.325,
+      "dev": {
+        "tp": 841,
+        "fp": 65,
+        "fn": 67,
+        "precision": 0.9282560706401766,
+        "recall": 0.9262114537444934,
+        "f1": 0.9272326350606395,
+        "achieved": false
+      },
+      "ap": 0.9780306971326357
+    }
+  }
+}

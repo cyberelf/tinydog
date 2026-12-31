@@ -1,0 +1,52 @@
+{
+  "cfg": {
+    "name": "b12_dilute",
+    "cols": [
+      "basic",
+      "compact",
+      "additional",
+      "skill12"
+    ],
+    "parts": [
+      "strong",
+      "supplement"
+    ],
+    "pseudo_scale": 0.35
+  },
+  "heads": [
+    {
+      "file": "b12_dilute_1223.cbm",
+      "seed": 1223,
+      "depth": 5,
+      "iterations": 225
+    },
+    {
+      "file": "b12_dilute_1229.cbm",
+      "seed": 1229,
+      "depth": 6,
+      "iterations": 265
+    },
+    {
+      "file": "b12_dilute_1231.cbm",
+      "seed": 1231,
+      "depth": 7,
+      "iterations": 290
+    }
+  ],
+  "metrics": {
+    "valid": {
+      "score": 0.9273575876586027,
+      "cut": -0.4,
+      "dev": {
+        "tp": 845,
+        "fp": 66,
+        "fn": 63,
+        "precision": 0.9275521405049396,
+        "recall": 0.9306167400881057,
+        "f1": 0.9290819131390874,
+        "achieved": false
+      },
+      "ap": 0.9784915600365921
+    }
+  }
+}

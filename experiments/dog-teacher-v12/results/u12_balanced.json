@@ -1,0 +1,75 @@
+{
+  "cfg": {
+    "name": "u12_balanced",
+    "parts": [
+      "room",
+      "strong",
+      "extra",
+      "animal"
+    ],
+    "dev": [
+      "cal",
+      "valid"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "scale": {
+      "strong": 1.45,
+      "animal": 0.65
+    }
+  },
+  "heads": [
+    {
+      "file": "u12_balanced_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "u12_balanced_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "u12_balanced_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.842741163101983,
+      "cut": -0.5,
+      "dev": {
+        "tp": 731,
+        "fp": 138,
+        "fn": 120,
+        "precision": 0.8411967779056386,
+        "recall": 0.8589894242068156,
+        "f1": 0.85,
+        "achieved": false
+      },
+      "ap": 0.921319053383431
+    },
+    "valid": {
+      "score": 0.9174923823585915,
+      "cut": 0.1,
+      "dev": {
+        "tp": 834,
+        "fp": 69,
+        "fn": 74,
+        "precision": 0.9235880398671097,
+        "recall": 0.9185022026431718,
+        "f1": 0.921038100496963,
+        "achieved": false
+      },
+      "ap": 0.9722819118678996
+    }
+  }
+}

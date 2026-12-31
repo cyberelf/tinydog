@@ -1,0 +1,75 @@
+{
+  "cfg": {
+    "name": "u12_boundary",
+    "parts": [
+      "room",
+      "strong",
+      "animal"
+    ],
+    "dev": [
+      "cal",
+      "valid"
+    ],
+    "cols": [
+      "basic",
+      "additional",
+      "skill12",
+      "semantic12"
+    ],
+    "mode": "onset",
+    "scale": {
+      "strong": 1.8,
+      "animal": 0.28
+    }
+  },
+  "heads": [
+    {
+      "file": "u12_boundary_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "u12_boundary_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "u12_boundary_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8387092867521195,
+      "cut": -0.475,
+      "dev": {
+        "tp": 726,
+        "fp": 140,
+        "fn": 125,
+        "precision": 0.8383371824480369,
+        "recall": 0.8531139835487661,
+        "f1": 0.8456610366919045,
+        "achieved": false
+      },
+      "ap": 0.9191034399042197
+    },
+    "valid": {
+      "score": 0.9196099233173786,
+      "cut": 0.025,
+      "dev": {
+        "tp": 836,
+        "fp": 68,
+        "fn": 72,
+        "precision": 0.9247787610619469,
+        "recall": 0.920704845814978,
+        "f1": 0.9227373068432672,
+        "achieved": false
+      },
+      "ap": 0.9769400502177841
+    }
+  }
+}

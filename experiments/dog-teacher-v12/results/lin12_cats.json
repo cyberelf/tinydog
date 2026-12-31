@@ -1,0 +1,51 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "target": "cat",
+    "pools": [
+      "yam",
+      "scores",
+      "atst",
+      "passt"
+    ]
+  },
+  "heads": [
+    "lin12_cats_yam.npz",
+    "lin12_cats_scores.npz",
+    "lin12_cats_atst.npz",
+    "lin12_cats_passt.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8278846153846151,
+      "cut": 1.3,
+      "dev": {
+        "tp": 21,
+        "fp": 1,
+        "fn": 5,
+        "precision": 0.9545454545454546,
+        "recall": 0.8076923076923077,
+        "f1": 0.875,
+        "achieved": false
+      },
+      "ap": 0.9199321656627159
+    },
+    "weak": {
+      "score": 0.9809690179544268,
+      "cut": -0.475,
+      "dev": {
+        "tp": 149,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.9867549668874173,
+        "recall": 0.9802631578947368,
+        "f1": 0.9834983498349835,
+        "achieved": true
+      },
+      "ap": 0.9976455615356685
+    }
+  }
+}

@@ -13,6 +13,10 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## V12 改进背景识别和发声定位
+
+家庭录音逐窗精确率 89.84%，召回率 94.60%。犬声集精确率 92.07%，召回率 93.24%。与 V11 的差距处于抽样波动范围内。两套离线模型均未达到双 95%。[方法与录音核查](experiments/dog-teacher-v12/) · [复算和训练](experiments/dog-teacher-v12/REPRODUCE.md) · [误差来源](experiments/dog-teacher-v12/results/errors.json)
+
 ## V11 结合整段声源与逐窗判断
 
 家庭录音相对 V9 少了 41 个误报窗和 10 个漏检窗。犬吠专用模型在另一批录音上也有小幅提升，两个分支均未达到双 95%。[方法与误差](experiments/dog-teacher-v11/) · [复核和运行](experiments/dog-teacher-v11/REPRODUCE.md) · [匿名计数](experiments/dog-teacher-v11/results/metrics.json)
@@ -25,7 +29,7 @@ V10 使用整段标注训练，再从波形预测起止时间。在 997 份家�
 
 ## 逐窗结果
 
-家庭录音上，V9 让 136 段含犬声录音中的 132 段至少命中一个正窗。主指标仍按一秒窗口打分，精确率和召回率没有同时达到 95%。
+家庭录音里有 136 段含犬声标注，V12 在其中 133 段发出了报警。主指标仍按一秒窗口打分，精确率和召回率没有同时达到 95%。
 
 |评测与模式|精确率|召回率|F1|误报|漏检|
 |---|---:|---:|---:|---:|---:|
@@ -35,14 +39,16 @@ V10 使用整段标注训练，再从波形预测起止时间。在 997 份家�
 |家庭 997 段 · V9 精确率优先|93.85%|84.98%|89.20%|103|278|
 |家庭 997 段 · V10 整段转逐窗|85.70%|85.79%|85.75%|265|263|
 |家庭 997 段 · V11 家庭分支|89.46%|94.92%|92.11%|207|94|
+|家庭 997 段 · V12 家庭分支|89.84%|94.60%|92.16%|198|100|
 |Barkopedia 345 段 · V8 犬吠专用|90.87%|92.13%|91.50%|167|142|
 |Barkopedia 345 段 · V10 整段转逐窗|92.02%|92.63%|92.32%|145|133|
 |Barkopedia 345 段 · V11 犬吠分支|92.16%|93.13%|92.64%|143|124|
+|Barkopedia 345 段 · V12 犬吠分支|92.07%|93.24%|92.65%|145|122|
 
-Barkopedia 和家庭集的标签范围有差异，表中分支按部署场景预先指定。两批数据均已用于多轮研究，结果属于历史复测。家庭集排除 75 段已知上游训练来源重合后，V11 家庭分支 F1 为 92.02%。听审未改动任何评测标签。
+Barkopedia 和家庭集的标签范围有差异，表中分支按部署场景预先指定。两批数据均已用于多轮研究，结果属于历史复测。家庭集排除 75 段已知上游训练来源重合后，V12 家庭分支 F1 为 92.07%。听审未改动任何评测标签。
 
 **[交互对照图（下载后打开）](experiments/dog-teacher-v8/results/comparison.html) · [V8 / V9 对照与局限](experiments/dog-teacher-v8/) · [62 段录音核查](experiments/dog-teacher-v8/audit/) · [训练命令](experiments/dog-teacher-v8/REPRODUCE.md)**
 
-执行 `python3 experiments/dog-teacher-v8/replay.py`、`python3 experiments/dog-teacher-v10/replay.py` 和 `python3 experiments/dog-teacher-v11/replay11.py` 即可核对各轮分数，无需录音或第三方权重。
+执行 `python3 experiments/dog-teacher-v8/replay.py`、`python3 experiments/dog-teacher-v10/replay.py`、`python3 experiments/dog-teacher-v11/replay11.py` 和 `python3 experiments/dog-teacher-v12/replay12.py` 即可核对各轮分数，无需录音或第三方权重。
 
 代码归档不上传原始录音、第三方权重或历史训练产物。要核对数据、权重依赖和历史评测限制，请先读[运行说明](docs/replay.md)。各版本按本次归档时间分别提交，实验过程见[研究记录](docs/history.md)。

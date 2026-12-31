@@ -1,0 +1,15 @@
+{
+  "used_for": "training only, no inherited weak labels",
+  "fetched": 1034,
+  "excluded": {
+    "known_channel": 14980
+  },
+  "retained": 1033,
+  "duration_seconds": 6021.9165625,
+  "channels": 473,
+  "videos": 784,
+  "split": {
+    "unlabeled_audios": 926,
+    "weak_audios": 107
+  }
+}

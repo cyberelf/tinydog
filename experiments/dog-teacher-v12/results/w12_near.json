@@ -1,0 +1,65 @@
+{
+  "cfg": {
+    "name": "w12_near",
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "near",
+    "target": "broad"
+  },
+  "heads": [
+    {
+      "file": "w12_near_1201.cbm",
+      "seed": 1201,
+      "depth": 5,
+      "iterations": 245
+    },
+    {
+      "file": "w12_near_1213.cbm",
+      "seed": 1213,
+      "depth": 6,
+      "iterations": 290
+    },
+    {
+      "file": "w12_near_1217.cbm",
+      "seed": 1217,
+      "depth": 7,
+      "iterations": 310
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8502571571874424,
+      "cut": 0.5,
+      "dev": {
+        "tp": 724,
+        "fp": 124,
+        "fn": 127,
+        "precision": 0.8537735849056604,
+        "recall": 0.8507638072855465,
+        "f1": 0.8522660388463802,
+        "achieved": false
+      },
+      "ap": 0.9096325586732733
+    },
+    "weak": {
+      "files": {
+        "tp": 192,
+        "fp": 26,
+        "fn": 0,
+        "precision": 0.8807339449541285,
+        "recall": 1.0,
+        "f1": 0.9365853658536586,
+        "achieved": false
+      },
+      "false_windows": 139
+    }
+  }
+}

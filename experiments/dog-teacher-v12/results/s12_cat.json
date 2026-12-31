@@ -1,0 +1,64 @@
+{
+  "cfg": {
+    "name": "s12_cat",
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "cols": [
+      "scene12"
+    ],
+    "mode": "full",
+    "target": "cat"
+  },
+  "heads": [
+    {
+      "file": "s12_cat_1201.cbm",
+      "seed": 1201,
+      "depth": 4,
+      "iterations": 165
+    },
+    {
+      "file": "s12_cat_1213.cbm",
+      "seed": 1213,
+      "depth": 5,
+      "iterations": 215
+    },
+    {
+      "file": "s12_cat_1217.cbm",
+      "seed": 1217,
+      "depth": 6,
+      "iterations": 250
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8846153846153846,
+      "cut": -1.05,
+      "dev": {
+        "tp": 23,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.8846153846153846,
+        "recall": 0.8846153846153846,
+        "f1": 0.8846153846153846,
+        "achieved": false
+      },
+      "ap": 0.9287432788585959
+    },
+    "weak": {
+      "score": 0.9944412300439304,
+      "cut": -1.625,
+      "dev": {
+        "tp": 152,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9934640522875817,
+        "recall": 1.0,
+        "f1": 0.9967213114754099,
+        "achieved": true
+      },
+      "ap": 0.9998262889585275
+    }
+  }
+}

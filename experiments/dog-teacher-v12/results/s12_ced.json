@@ -1,0 +1,65 @@
+{
+  "cfg": {
+    "name": "s12_ced",
+    "parts": [
+      "room",
+      "extra"
+    ],
+    "cols": [
+      "scene12",
+      "cedscene12"
+    ],
+    "mode": "full",
+    "target": "dog"
+  },
+  "heads": [
+    {
+      "file": "s12_ced_1201.cbm",
+      "seed": 1201,
+      "depth": 4,
+      "iterations": 165
+    },
+    {
+      "file": "s12_ced_1213.cbm",
+      "seed": 1213,
+      "depth": 5,
+      "iterations": 215
+    },
+    {
+      "file": "s12_ced_1217.cbm",
+      "seed": 1217,
+      "depth": 6,
+      "iterations": 250
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9321659764384223,
+      "cut": -0.525,
+      "dev": {
+        "tp": 72,
+        "fp": 4,
+        "fn": 5,
+        "precision": 0.9473684210526315,
+        "recall": 0.935064935064935,
+        "f1": 0.9411764705882353,
+        "achieved": false
+      },
+      "ap": 0.9800963565457339
+    },
+    "weak": {
+      "score": 0.9843749999999999,
+      "cut": 1.7,
+      "dev": {
+        "tp": 189,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.984375,
+        "recall": 0.984375,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "ap": 0.9989852765651219
+    }
+  }
+}

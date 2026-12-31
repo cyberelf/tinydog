@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "name": "bis12_full",
+    "part": "strong",
+    "keys": [
+      "as12",
+      "cp12",
+      "de12",
+      "atst",
+      "passt",
+      "mel12",
+      "tags"
+    ],
+    "seeds": [
+      1249,
+      1259,
+      1277
+    ],
+    "epochs": 17
+  },
+  "heads": [
+    "bis12_full_1249.pt",
+    "bis12_full_1259.pt",
+    "bis12_full_1277.pt"
+  ],
+  "metrics": {
+    "score": 0.9346685573724963,
+    "cut": -0.175,
+    "dev": {
+      "tp": 851,
+      "fp": 60,
+      "fn": 57,
+      "precision": 0.9341383095499451,
+      "recall": 0.9372246696035242,
+      "f1": 0.9356789444749862,
+      "achieved": false
+    },
+    "ap": 0.97350498918001
+  }
+}

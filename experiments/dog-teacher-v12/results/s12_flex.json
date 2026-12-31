@@ -1,0 +1,64 @@
+{
+  "cfg": {
+    "name": "s12_flex",
+    "parts": [
+      "room"
+    ],
+    "mode": "full",
+    "target": "dog",
+    "cols": [
+      "scene12",
+      "flex12scene"
+    ]
+  },
+  "heads": [
+    {
+      "file": "s12_flex_1201.cbm",
+      "seed": 1201,
+      "depth": 4,
+      "iterations": 165
+    },
+    {
+      "file": "s12_flex_1213.cbm",
+      "seed": 1213,
+      "depth": 5,
+      "iterations": 215
+    },
+    {
+      "file": "s12_flex_1217.cbm",
+      "seed": 1217,
+      "depth": 6,
+      "iterations": 250
+    }
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.9100653310475995,
+      "cut": 0.8,
+      "dev": {
+        "tp": 70,
+        "fp": 7,
+        "fn": 7,
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091,
+        "f1": 0.9090909090909091,
+        "achieved": false
+      },
+      "ap": 0.9752732221494855
+    },
+    "weak": {
+      "score": 0.9852230670883522,
+      "cut": 2.15,
+      "dev": {
+        "tp": 190,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.9844559585492227,
+        "recall": 0.9895833333333334,
+        "f1": 0.987012987012987,
+        "achieved": true
+      },
+      "ap": 0.9987942508049958
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "fresh": {
+    "fp": {
+      "within_100ms": 29,
+      "far": 41,
+      "within_500ms": 37,
+      "no_reference": 91
+    },
+    "fn": {
+      "up_to_100ms": 17,
+      "up_to_250ms": 13,
+      "long": 53,
+      "no_alert": 17
+    },
+    "changes": {
+      "new_fp": 30,
+      "new_fn": 27,
+      "removed_fp": 39,
+      "recovered_fn": 21
+    },
+    "affected": 91,
+    "missed_files": 3,
+    "spurious_files": 12,
+    "worst": [
+      {
+        "recording": 773,
+        "fp": 19,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 452,
+        "fp": 18,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 194,
+        "fp": 0,
+        "fn": 14,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 619,
+        "fp": 12,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 575,
+        "fp": 11,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 936,
+        "fp": 10,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 382,
+        "fp": 0,
+        "fn": 8,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 881,
+        "fp": 0,
+        "fn": 8,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 27,
+        "fp": 0,
+        "fn": 6,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 346,
+        "fp": 0,
+        "fn": 6,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 847,
+        "fp": 6,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 279,
+        "fp": 0,
+        "fn": 5,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 343,
+        "fp": 1,
+        "fn": 4,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 516,
+        "fp": 5,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 531,
+        "fp": 5,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 631,
+        "fp": 5,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 675,
+        "fp": 5,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 796,
+        "fp": 5,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 898,
+        "fp": 4,
+        "fn": 1,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 91,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 171,
+        "fp": 1,
+        "fn": 3,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 268,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 450,
+        "fp": 4,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 620,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      }
+    ]
+  },
+  "test": {
+    "fp": {
+      "far": 36,
+      "within_500ms": 26,
+      "within_100ms": 23,
+      "no_reference": 60
+    },
+    "fn": {
+      "up_to_100ms": 29,
+      "up_to_250ms": 12,
+      "no_alert": 48,
+      "long": 33
+    },
+    "changes": {
+      "new_fp": 18,
+      "new_fn": 13,
+      "removed_fp": 16,
+      "recovered_fn": 15
+    },
+    "affected": 105,
+    "missed_files": 13,
+    "spurious_files": 19,
+    "worst": [
+      {
+        "recording": 320,
+        "fp": 4,
+        "fn": 13,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 84,
+        "fp": 0,
+        "fn": 10,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 91,
+        "fp": 9,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 182,
+        "fp": 7,
+        "fn": 1,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 66,
+        "fp": 0,
+        "fn": 7,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 213,
+        "fp": 6,
+        "fn": 1,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 276,
+        "fp": 0,
+        "fn": 6,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 177,
+        "fp": 3,
+        "fn": 2,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 194,
+        "fp": 5,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 1,
+        "fp": 4,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 30,
+        "fp": 0,
+        "fn": 4,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 47,
+        "fp": 0,
+        "fn": 4,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 83,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 164,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 189,
+        "fp": 1,
+        "fn": 3,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 191,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 214,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 227,
+        "fp": 2,
+        "fn": 2,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 291,
+        "fp": 4,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 323,
+        "fp": 0,
+        "fn": 4,
+        "empty": false,
+        "silent": true
+      },
+      {
+        "recording": 325,
+        "fp": 0,
+        "fn": 4,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 14,
+        "fp": 3,
+        "fn": 0,
+        "empty": true,
+        "silent": false
+      },
+      {
+        "recording": 19,
+        "fp": 3,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      },
+      {
+        "recording": 28,
+        "fp": 3,
+        "fn": 0,
+        "empty": false,
+        "silent": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "target": "cat",
+    "pools": [
+      "yam",
+      "scores",
+      "atst",
+      "passt"
+    ]
+  },
+  "heads": [
+    "lin12_cats_plus_yam.npz",
+    "lin12_cats_plus_scores.npz",
+    "lin12_cats_plus_atst.npz",
+    "lin12_cats_plus_passt.npz"
+  ],
+  "metrics": {
+    "cal": {
+      "score": 0.8479638009049777,
+      "cut": 0.15,
+      "dev": {
+        "tp": 22,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "f1": 0.8461538461538461,
+        "achieved": false
+      },
+      "ap": 0.9209616371412385
+    },
+    "weak": {
+      "score": 0.9816777996203244,
+      "cut": 0.15,
+      "dev": {
+        "tp": 149,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.9867549668874173,
+        "recall": 0.9802631578947368,
+        "f1": 0.9834983498349835,
+        "achieved": true
+      },
+      "ap": 0.994793570164565
+    }
+  }
+}

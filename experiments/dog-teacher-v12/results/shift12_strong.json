@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "train": "strong",
+    "aux": false,
+    "step": 2000
+  },
+  "heads": [
+    {
+      "file": "shift12_strong_1283.cbm",
+      "seed": 1283,
+      "depth": 5,
+      "it": 275,
+      "extra_weight": 0
+    },
+    {
+      "file": "shift12_strong_1289.cbm",
+      "seed": 1289,
+      "depth": 6,
+      "it": 300,
+      "extra_weight": 1.5
+    },
+    {
+      "file": "shift12_strong_1291.cbm",
+      "seed": 1291,
+      "depth": 7,
+      "it": 345,
+      "extra_weight": 0.6
+    }
+  ],
+  "metrics": {
+    "score": 0.931712106577052,
+    "cut": -0.225,
+    "dev": {
+      "tp": 849,
+      "fp": 62,
+      "fn": 59,
+      "precision": 0.9319429198682766,
+      "recall": 0.9350220264317181,
+      "f1": 0.9334799340296867,
+      "achieved": false
+    },
+    "ap": 0.9786572963415702
+  }
+}
