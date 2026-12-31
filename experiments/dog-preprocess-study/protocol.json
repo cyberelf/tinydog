@@ -1,0 +1,37 @@
+{
+  "task": "Presence of dog vocalization in a 1 second window, 0.5 second hop, exactly the V3 archived partitions. Per-file input processing can use whole recordings, including future frames. Model context sizes describe only their neural network.",
+  "primary": [
+    "v2_context",
+    "v3_context"
+  ],
+  "exploratory": [
+    "v2_single",
+    "v3_single",
+    "v3_wide"
+  ],
+  "operating_point": "Each model uses its published recall90 (V2) or selection (V3) threshold in all fixed comparisons. Scan additional thresholds on development data only and report the best minimum of precision and recall as an optimistic diagnostic.",
+  "paired": [
+    "raw",
+    "peak",
+    "rms",
+    "highpass",
+    "denoise",
+    "chain",
+    "agc"
+  ],
+  "additional": [
+    "raw_rms",
+    "raw_chain",
+    "ensemble"
+  ],
+  "development": [
+    "valid"
+  ],
+  "goal": "Both precision and recall >= 0.95 at the same operating point within each corpus. Do not pool windows across corpora.",
+  "subgroup": "Files below -40 dBFS RMS on original waveform vs other files. Loudness is measured at file level, not isolated bark level.",
+  "recheck": "Screen six transforms on the full Barkopedia validation split. Rank individual transforms by equal-weighted mean fixed-cut F1 of the two context teachers. Lock the leading individual transform before scoring the full household development split and the old Barkopedia test split. Check that transform and its 50:50 score average with raw there. Measure the simple RMS control on household development as well. No new blind-test claim. No threshold search on the retest. Leave the old household test sets untouched.",
+  "interval": "Paired bootstrap of original channel or video, 4000 resamples. Treat overlapping time windows as dependent.",
+  "rationale": "Keep the household development split out of transform selection to check whether the direction holds on a different source. Only the raw control and audio-level distributions have been inspected so far.",
+  "created_utc": "2026-12-31T00:26:44.368401+00:00",
+  "frontend_sha256": "c31f41f0b57f7faef3c91c75eadb3dddf128071de2c421c4a76358432b7fb6e4"
+}

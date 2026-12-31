@@ -1,0 +1,39 @@
+{
+  "files": [
+    "test_audios/UC-N_7HFKrSsYxCSA_kfdRSA+82-vRaJQKgo+00005_husky.wav",
+    "test_audios/UC4W-saRyA-RC7KuEKIMPtpA+3p7jqqK_AyI+00012_husky.wav",
+    "test_audios/UC6PRRJ7-Rcc99xIcPZecVPA+OIdG9TCRzXY+00006_shiba_inu.wav",
+    "test_audios/UC9M43fP6GEkPcq-ypWfoLwg+l3VwCwhir5A+00006_german_shepherd.wav",
+    "test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+9FcCRH1SIp8+00001_german_shepherd.wav",
+    "test_audios/UCDlsDrIuyeBtAVaPUXBeLKA+iregJdWwRqE+00000_german_shepherd.wav",
+    "test_audios/UCLixIM8ZIGs6DJFKzQxPYqQ+1Y0EpsTq3LY+00001_husky.wav",
+    "test_audios/UCPByqQHYwQ-EfJ5IQDUlE0A+FtztRR4Mdcc+00003_labrador.wav",
+    "test_audios/UCSntK7DIN9NT2B0P3moqoWw+vZ7B_7z4kL0+00012_husky.wav",
+    "test_audios/UCX3mbEqkO5400Rch7vP7ijw+ju3iOCQDJf8+00010_chihuahua.wav",
+    "test_audios/UC_9EXcw4PlVlaklxx12cDqA+AxT1xnvMD2U+00002_husky.wav",
+    "test_audios/UC_9EXcw4PlVlaklxx12cDqA+fpEXmdt11Yk+00014_husky.wav",
+    "test_audios/UC_9EXcw4PlVlaklxx12cDqA+uUvDDwYy5hU+00003_husky.wav",
+    "test_audios/UCgjULi89KwwEFcYHvsDRyXw+xkqxnDNMjgQ+00311_shiba_inu.wav",
+    "test_audios/UCl20Me2MJC_gQRYWtYv55bA+N2x2quY2y8A+00000_chihuahua.wav",
+    "test_audios/UCqmQX9NbwCe8Es38HSJQQZw+-0pAMqv0F5s+00000_shiba_inu.wav",
+    "test_audios/UCtpSJXc1MqM2X4hVI-ASk9w+6RSmqwJV2kg+00028_german_shepherd.wav",
+    "test_audios/UCuhfGGWfBowHv6L4kBFkIOw+5CD_hQ6-EU0+00003_german_shepherd.wav",
+    "test_audios/UCx0QjKM7GtaeRsBFB7ViWOw+Mw1eN1Ui5WU+00003_husky.wav",
+    "test_audios/UCzpQs-PsFuN3x_EC2OuLhXA+OMX9u0WxqzI+00008_german_shepherd.wav"
+  ],
+  "windows": 156,
+  "flips": {
+    "v2_context": 0,
+    "v3_context": 0,
+    "v2_single": 0,
+    "v3_single": 0,
+    "v3_wide": 0
+  },
+  "max_error": {
+    "v2_context": 1.1920928955078125e-07,
+    "v3_context": 2.384185791015625e-07,
+    "v2_single": 1.1920928955078125e-07,
+    "v3_single": 1.1920928955078125e-07,
+    "v3_wide": 1.1920928955078125e-07
+  }
+}

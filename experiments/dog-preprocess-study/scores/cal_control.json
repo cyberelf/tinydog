@@ -1,0 +1,39 @@
+{
+  "files": [
+    "YVw0so8J6Nm0_0.000_10.000.wav",
+    "YPgxKyHJ27vs_30.000_40.000.wav",
+    "YImbjIyIKM_Q_0.000_10.000.wav",
+    "YQvDx8DSyCSI_190.000_200.000.wav",
+    "YEDN5WE_lKFU_100.000_110.000.wav",
+    "YMqarxivoigc_30.000_40.000.wav",
+    "Y71iXgJIvlTg_80.000_90.000.wav",
+    "YiXFYj4U9RKA_10.000_20.000.wav",
+    "YS6LtIA_Ymuc_60.000_70.000.wav",
+    "YNZrOC56bfns_0.000_10.000.wav",
+    "YYZ0fIuDlecE_440.000_450.000.wav",
+    "YM82tO6erP8Y_160.000_170.000.wav",
+    "YD-7eJYn3J7E_250.000_260.000.wav",
+    "YikoOixsPWl4_350.000_360.000.wav",
+    "YFz1wR4QVCcA_180.000_190.000.wav",
+    "Y8vuTgV73O2o_390.000_400.000.wav",
+    "YfL1PBAHmQBs_50.000_60.000.wav",
+    "YF5R27yMD0_s_220.000_230.000.wav",
+    "Yf4JEP6AIKFE_30.000_40.000.wav",
+    "YUrJoT7vNIQo_120.000_130.000.wav"
+  ],
+  "windows": 380,
+  "flips": {
+    "v2_context": 0,
+    "v3_context": 0,
+    "v2_single": 0,
+    "v3_single": 0,
+    "v3_wide": 0
+  },
+  "max_error": {
+    "v2_context": 1.1920928955078125e-07,
+    "v3_context": 2.384185791015625e-07,
+    "v2_single": 5.960464477539063e-08,
+    "v3_single": 1.1920928955078125e-07,
+    "v3_wide": 3.5762786865234375e-07
+  }
+}

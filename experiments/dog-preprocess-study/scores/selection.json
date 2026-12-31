@@ -1,0 +1,29 @@
+{
+  "selected": "rms",
+  "f1_mean": {
+    "rms": 0.915121506870278,
+    "peak": 0.915025962933337,
+    "highpass": 0.9096354366564072,
+    "denoise": 0.9103792165451086,
+    "chain": 0.9120904392957547,
+    "agc": 0.9039557837117291
+  },
+  "cutoffs": {
+    "v2_context": -0.07009076699614525,
+    "v3_context": -0.04968268796801567,
+    "v2_single": -0.17820452898740768,
+    "v3_single": -0.218507319688797,
+    "v3_wide": -0.09285492077469826
+  },
+  "protocol": "d32c03dc2e3e0ca73d317ee5134a0da1d85e599ed34d0d9ef2d6168adb313c37",
+  "inputs": {
+    "raw": "2708874f9765329f797a6fc3f1ea7bb225c52212f49b0cd7ee6d2b58dcd356ec",
+    "rms": "b7b25538240fc9cd5b44eb983cb7713efdf20d23d2c33f5942c4a6dce7a3b309",
+    "peak": "096d57c4bf01a80a661bf073c28d56326f96ff3c720bfc2b5e179266e59d4b38",
+    "highpass": "83152c9766d6a683c94d6ccee851d370ef983645e9bfe046b9eae0ceb72e6dd3",
+    "denoise": "1454a4eee496adcabb274079d771467df7cb8edcc3461f859a32e514c5f47015",
+    "chain": "488077daf5ff2c568d63383b5931b2c30ad02ae9fca489ebc1570b211dae105a",
+    "agc": "22e6b8c1f42120b2bb444fe48a47271db16ab8a3543f2ee659b8939bfe77365a"
+  },
+  "frozen_utc": "2026-12-31T00:28:50.929469+00:00"
+}

@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>犬声时长与召回率</title><style>
+*{box-sizing:border-box}body{margin:0;font:13px/1.5 var(--font-sans,system-ui,sans-serif);color:var(--foreground,#24333f);font-variant-numeric:tabular-nums}
+header{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+nav{display:flex;gap:8px}button{font:inherit;background:none;color:inherit;border:1px solid var(--border,#d4dce3);border-radius:var(--radius,6px);cursor:pointer;padding:3px 9px}
+button[aria-pressed=true]{font-weight:600;background:var(--secondary,#eff4f9);border-color:var(--chart-2,#008375)}
+.grid{display:grid;grid-template-columns:23% 1fr 1fr;align-items:center;gap:18px;padding:8px 0}
+.cap{font-size:12px;opacity:.82}.grid:not(.cap){border-top:1px solid var(--border,#dee3e9)}
+.metric{display:flex;align-items:center;gap:12px}.text{text-align:right}.text b{font-size:14px}
+small{display:block;opacity:.72;font-size:11.5px}
+.track{flex:1;position:relative;height:9px;border-radius:2px;background:var(--secondary,#edf0f5)}
+.track:after{content:"";position:absolute;left:95%;height:15px;top:-3px;border-left:1px dashed currentColor}
+.track i{display:block;height:100%;border-radius:2px;background:var(--chart-1,#3c70b7)}.metric:last-child .track i{background:var(--chart-2,#008375)}
+footer{font-size:12px;opacity:.74;padding-top:3px}
+@media(max-width:520px){body{font-size:12px}header{gap:6px}button{padding:2px 7px}.grid{gap:12px;grid-template-columns:28% 1fr 1fr}.metric{display:block}.track{height:6px;margin:4px 0}.track:after{height:12px}.text{text-align:left}.cap{font-size:11px}.text b{font-size:13px}small{font-size:11px}footer{font-size:11px}}
+</style></head><body>
+<header><b>Barkopedia 历史测试 · 1,805 个含犬声窗口</b><nav><button>V2</button><button>V3</button></nav></header>
+<div class="grid cap"><span>窗内犬声时长</span><span>原音召回率</span><span>归一化后召回率</span></div>
+<section aria-live="polite"></section>
+<footer>每个窗口 1 秒，按犬声累计时长分组。竖线标出 95% 目标。两组均使用各版两秒教师的原阈值。</footer>
+<script>
+const d={"v2_context":{"duration":{"up_to_100ms":{"n":128,"missed":{"raw":49,"rms":49},"missed_in_all":47},"100_to_500ms":{"n":693,"missed":{"raw":91,"rms":86},"missed_in_all":81},"over_500ms":{"n":984,"missed":{"raw":25,"rms":25},"missed_in_all":21}},"persistent_misses":149,"persistent_fp":141},"v3_context":{"duration":{"up_to_100ms":{"n":128,"missed":{"raw":68,"rms":59},"missed_in_all":57},"100_to_500ms":{"n":693,"missed":{"raw":89,"rms":72},"missed_in_all":67},"over_500ms":{"n":984,"missed":{"raw":24,"rms":21},"missed_in_all":20}},"persistent_misses":144,"persistent_fp":189}},labels=["≤ 0.1 秒","0.1 至 0.5 秒","> 0.5 秒"],btns=document.querySelectorAll("button");
+function metric(n,m){let v=(100*(n-m)/n).toFixed(2);return '<div class="metric"><div class="track"><i style="width:'+v+'%"></i></div><div class="text"><b>'+v+'%</b><small>漏 '+m+' 个</small></div></div>'}
+function show(i){btns.forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));document.querySelector('section').innerHTML=Object.values(d[i===0?'v2_context':'v3_context'].duration).map(({n,missed},j)=>'<div class="grid"><div>'+labels[j]+'<small>'+n+' 个窗口</small></div>'+metric(n,missed.raw)+metric(n,missed.rms)+'</div>').join('')}
+btns.forEach((b,i)=>b.onclick=()=>show(i));show(0)
+</script></body></html>
