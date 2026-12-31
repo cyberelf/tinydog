@@ -1,4 +1,4 @@
-"""Prepare untouched public evaluation waveforms and flag known prior exposure.
+"""Prepare V2 historical evaluation waveforms and flag known prior exposure.
 
 This module never reads the event TSV. Keep all originals and define source
 exclusions before any benchmark labels can be processed.

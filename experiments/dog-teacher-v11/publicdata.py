@@ -1,4 +1,4 @@
-"""Reserve an additional previously unused real-world collection for a frozen run."""
+"""Retrieve the V2 public evaluation archive for a repeat comparison."""
 
 import hashlib
 import tarfile
