@@ -1,0 +1,18 @@
+{
+  "atst": {
+    "files": 5,
+    "frames": 1250,
+    "max_delta_float": 9.5367431640625e-06,
+    "max_delta_half": 0.007483482360839844,
+    "mean_delta_half": 0.0017727396916598082,
+    "mean_feature_cos": 0.9999998211860657
+  },
+  "passt": {
+    "files": 5,
+    "frames": 1250,
+    "max_delta_float": 1.1444091796875e-05,
+    "max_delta_half": 0.025315284729003906,
+    "mean_delta_half": 0.0033901436254382133,
+    "mean_feature_cos": 0.9999998211860657
+  }
+}

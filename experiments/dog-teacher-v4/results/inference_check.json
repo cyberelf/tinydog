@@ -1,0 +1,343 @@
+{
+  "device": "cpu",
+  "torch": "2.8.0",
+  "selection_sha256": "aae8f37ab38824277448613a3177503f34b67e57ae6362fe73e0e7c71c46ec91",
+  "models": {
+    "fusion": {
+      "recordings": 20,
+      "windows": 463,
+      "max_abs": 0.0009391903877258301,
+      "flips": 0,
+      "files": [
+        {
+          "part": "valid",
+          "path": "valid_audios/UC2BgCUp6zFMbnZrpwX0ZdEQ+-rVfSfE9pYI+00005_pitbull.wav",
+          "windows": 3,
+          "max_abs": 0.00030350685119628906,
+          "mae": 0.00019037723541259766,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCB6hbV10qLmSGHnBnO2zZ2g+WGrqbmkJ3T0+00013_german_shepherd.wav",
+          "windows": 11,
+          "max_abs": 0.0005567371845245361,
+          "mae": 0.00020268018124625087,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCMMhK-o0Txrl_a7ta4YvuQQ+DSrD6xAtfQE+00013_shiba_inu.wav",
+          "windows": 4,
+          "max_abs": 0.0003217458724975586,
+          "mae": 0.0001806318759918213,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCQwug8A0MnUy5sILT1KMEIg+DMgjzwvPY1I+00002_shiba_inu.wav",
+          "windows": 6,
+          "max_abs": 0.0009391903877258301,
+          "mae": 0.00047841170453466475,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+SRizfABLdQk+00005_husky.wav",
+          "windows": 6,
+          "max_abs": 0.00038611888885498047,
+          "mae": 0.000154152512550354,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+VDCgclPxuR8+00003_husky.wav",
+          "windows": 93,
+          "max_abs": 0.0005036965012550354,
+          "mae": 0.00013044972729403526,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCzJlxqImMwjNCwUD1wxWWSA+a5cw6NyaEfA+00013_shiba_inu.wav",
+          "windows": 8,
+          "max_abs": 0.0004018843173980713,
+          "mae": 0.0002031051553785801,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UC-N_7HFKrSsYxCSA_kfdRSA+82-vRaJQKgo+00005_husky.wav",
+          "windows": 6,
+          "max_abs": 0.0002523958683013916,
+          "mae": 0.00011758506298065186,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCD3Q-W7F7CLfhc0wFQ9oLog+EW3pVu8Q-0s+00000_shiba_inu.wav",
+          "windows": 150,
+          "max_abs": 0.0005501508712768555,
+          "mae": 0.00016486665117554367,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCDeH8IeKqvzn8x_iZPAuIfA+xypXwV4vZxA+00000_chihuahua.wav",
+          "windows": 29,
+          "max_abs": 0.0003485679626464844,
+          "mae": 0.00013280737039167434,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCSntK7DIN9NT2B0P3moqoWw+ODnEpfSc8o0+00002_husky.wav",
+          "windows": 9,
+          "max_abs": 0.00011181831359863281,
+          "mae": 4.951159280608408e-05,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UC_9EXcw4PlVlaklxx12cDqA+kzXrAA8lGcI+00012_husky.wav",
+          "windows": 6,
+          "max_abs": 0.00018201768398284912,
+          "mae": 7.182111585279927e-05,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCs9lMw1O7fF1gp2VRyAOC_Q+3B9SETP4AHg+00001_german_shepherd.wav",
+          "windows": 4,
+          "max_abs": 0.00023570656776428223,
+          "mae": 0.00013240426778793335,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCzpQs-PsFuN3x_EC2OuLhXA+OMX9u0WxqzI+00008_german_shepherd.wav",
+          "windows": 14,
+          "max_abs": 0.0003407001495361328,
+          "mae": 0.00012948470248375088,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y--4gqARaEJE_0.000_10.000.wav",
+          "windows": 19,
+          "max_abs": 0.00032639503479003906,
+          "mae": 0.00012790999608114362,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y39IZIbmQPzA_40.000_50.000.wav",
+          "windows": 19,
+          "max_abs": 0.0003077983856201172,
+          "mae": 9.989424870582297e-05,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YAE6gWkABu8E_40.000_50.000.wav",
+          "windows": 19,
+          "max_abs": 0.0003706216812133789,
+          "mae": 0.00015906283806543797,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YMr2kGT6i7e4_20.000_30.000.wav",
+          "windows": 19,
+          "max_abs": 0.0006984472274780273,
+          "mae": 0.0003191142459399998,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y_HDolAn2_us_60.000_70.000.wav",
+          "windows": 19,
+          "max_abs": 0.00025725364685058594,
+          "mae": 7.889145490480587e-05,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YzmEIzXrDprw_0.000_10.000.wav",
+          "windows": 19,
+          "max_abs": 0.00016862154006958008,
+          "mae": 5.972699000267312e-05,
+          "flips": 0
+        }
+      ]
+    },
+    "standard": {
+      "recordings": 20,
+      "windows": 463,
+      "max_abs": 0.0011497698724269867,
+      "flips": 0,
+      "files": [
+        {
+          "part": "valid",
+          "path": "valid_audios/UC2BgCUp6zFMbnZrpwX0ZdEQ+-rVfSfE9pYI+00005_pitbull.wav",
+          "windows": 3,
+          "max_abs": 0.0006895884871482849,
+          "mae": 0.00044540813541971147,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCB6hbV10qLmSGHnBnO2zZ2g+WGrqbmkJ3T0+00013_german_shepherd.wav",
+          "windows": 11,
+          "max_abs": 0.0007391870021820068,
+          "mae": 0.00019661133410409093,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCMMhK-o0Txrl_a7ta4YvuQQ+DSrD6xAtfQE+00013_shiba_inu.wav",
+          "windows": 4,
+          "max_abs": 0.00010007619857788086,
+          "mae": 8.285045623779297e-05,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCQwug8A0MnUy5sILT1KMEIg+DMgjzwvPY1I+00002_shiba_inu.wav",
+          "windows": 6,
+          "max_abs": 0.000617682933807373,
+          "mae": 0.0004016806778963655,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+SRizfABLdQk+00005_husky.wav",
+          "windows": 6,
+          "max_abs": 0.00043952465057373047,
+          "mae": 0.0003082329931203276,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCj9pk54KCzfvTs9gnMKJYSg+VDCgclPxuR8+00003_husky.wav",
+          "windows": 93,
+          "max_abs": 0.0011497698724269867,
+          "mae": 0.00018525714403949678,
+          "flips": 0
+        },
+        {
+          "part": "valid",
+          "path": "valid_audios/UCzJlxqImMwjNCwUD1wxWWSA+a5cw6NyaEfA+00013_shiba_inu.wav",
+          "windows": 8,
+          "max_abs": 0.00017774105072021484,
+          "mae": 0.00013450533151626587,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UC-N_7HFKrSsYxCSA_kfdRSA+82-vRaJQKgo+00005_husky.wav",
+          "windows": 6,
+          "max_abs": 0.0002149343490600586,
+          "mae": 0.00014254947018343955,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCD3Q-W7F7CLfhc0wFQ9oLog+EW3pVu8Q-0s+00000_shiba_inu.wav",
+          "windows": 150,
+          "max_abs": 0.0006821751594543457,
+          "mae": 0.00015808403259143233,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCDeH8IeKqvzn8x_iZPAuIfA+xypXwV4vZxA+00000_chihuahua.wav",
+          "windows": 29,
+          "max_abs": 0.0002429485321044922,
+          "mae": 0.00013900830526836216,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCSntK7DIN9NT2B0P3moqoWw+ODnEpfSc8o0+00002_husky.wav",
+          "windows": 9,
+          "max_abs": 0.0003808140754699707,
+          "mae": 9.355942165711895e-05,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UC_9EXcw4PlVlaklxx12cDqA+kzXrAA8lGcI+00012_husky.wav",
+          "windows": 6,
+          "max_abs": 0.00020396709442138672,
+          "mae": 6.0563284932868555e-05,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCs9lMw1O7fF1gp2VRyAOC_Q+3B9SETP4AHg+00001_german_shepherd.wav",
+          "windows": 4,
+          "max_abs": 0.0006665363907814026,
+          "mae": 0.0005142856389284134,
+          "flips": 0
+        },
+        {
+          "part": "test",
+          "path": "test_audios/UCzpQs-PsFuN3x_EC2OuLhXA+OMX9u0WxqzI+00008_german_shepherd.wav",
+          "windows": 14,
+          "max_abs": 0.0003933906555175781,
+          "mae": 0.00010255404777126387,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y--4gqARaEJE_0.000_10.000.wav",
+          "windows": 19,
+          "max_abs": 0.0008514523506164551,
+          "mae": 0.0002067528257612139,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y39IZIbmQPzA_40.000_50.000.wav",
+          "windows": 19,
+          "max_abs": 0.0005143880844116211,
+          "mae": 0.0001928837737068534,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YAE6gWkABu8E_40.000_50.000.wav",
+          "windows": 19,
+          "max_abs": 0.00022161006927490234,
+          "mae": 0.00010832359839696437,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YMr2kGT6i7e4_20.000_30.000.wav",
+          "windows": 19,
+          "max_abs": 0.0007143020629882812,
+          "mae": 0.0004147628496866673,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "Y_HDolAn2_us_60.000_70.000.wav",
+          "windows": 19,
+          "max_abs": 0.00013458728790283203,
+          "mae": 5.079884431324899e-05,
+          "flips": 0
+        },
+        {
+          "part": "fresh",
+          "path": "YzmEIzXrDprw_0.000_10.000.wav",
+          "windows": 19,
+          "max_abs": 0.0007579922676086426,
+          "mae": 0.0002183349570259452,
+          "flips": 0
+        }
+      ]
+    }
+  }
+}

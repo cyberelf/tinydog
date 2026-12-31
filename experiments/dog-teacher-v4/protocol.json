@@ -1,0 +1,15 @@
+{
+  "goal": "Both precision and recall >=0.95 for a dog's vocalization in a one-second window, stride 500 ms. Use the exact V3 windows. Do not exclude partial events or merge adjacent decisions.",
+  "development": "Use Barkopedia train, room and training-only augmentations. Fit normalizers on train only. Select neural heads, combinations and operating points only on Barkopedia valid. No edits based on retest outcomes.",
+  "evaluation": "After freezing predictions, report Barkopedia test and DCASE real validation (fresh in the V3 manifests), both previously evaluated. No claim of new blind testing. Do not pool. No candidate ranking by retest scores. Prior AudioSet Strong pretraining may overlap DCASE sources. The V3 cal split is not independent of these checkpoints, exclude it from selection.",
+  "models": "ATST-Frame and fPaSST AS-Strong are frozen. Compare regular training, multiscale heads and training targeted at short dog labels with RMS and quiet mixtures. Predict on 10 s encoder chunks with no cross-recording context. Evaluate standalone and optional fusion with the published two-second teacher.",
+  "selection": "Prefer a single fixed threshold that raises the lower of precision and recall on valid. Consider AP, F1, short-window recall and stability. Compare to unmodified V2 and V3. Report the best balance diagnostic on valid only.",
+  "breakdown": "Duration is the union of annotated dog intervals within the window. Report <=100ms, (100,500]ms, >500ms and all. Compare paired deltas by resampling source channels/videos 4000 times.",
+  "additional_training": "After the first 12 heads, train three paired-encoder heads. The two 100 ms offset experiments and three joint experiments are validated before evaluating the public retests.",
+  "fixed_splits": {
+    "valid": "Barkopedia 200 files in 41 channels",
+    "test": "Barkopedia 345 files in 84 channels",
+    "fresh": "DCASE 2022 real validation, 997 files in 997 videos, previously scored by V3"
+  },
+  "fixed_comparison": "Use published V2 and V3 default thresholds. Original frozen scores loaded from hashed predictions. Primary, standard, fusion and two alternative target-specific thresholds fixed at selection. Standard = new model(s) only. Fusion = also uses previous weights. All candidate and threshold choices use valid only."
+}

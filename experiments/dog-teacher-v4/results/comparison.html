@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TinyDog V4 犬声检测对比</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--foreground,CanvasText);--sub:color-mix(in srgb,var(--ink) 70%,transparent);--line:var(--border,color-mix(in srgb,var(--ink) 18%,transparent));--track:color-mix(in srgb,var(--ink) 9%,transparent);--p:var(--chart-1,#147fba);--r:var(--chart-2,#1e9980)}
+*{box-sizing:border-box}body,html{margin:0;padding:0}body{font:14px/1.5 var(--font-sans,system-ui),sans-serif;font-variant-numeric:tabular-nums;color:var(--ink)}main{max-width:830px;margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}nav>div{display:flex;gap:4px}
+button,select{font:inherit;color:inherit;font-size:13px;border-radius:7px;background:transparent;border:1px solid var(--line);cursor:pointer;padding:6px 10px}
+button[aria-pressed=true]{background:color-mix(in srgb,var(--p) 11%,transparent);font-weight:650;border-color:var(--p)}button:hover,select:hover{background:var(--track)}
+select{padding:5px 8px}option{background:var(--background,Canvas);color:var(--ink)}
+#meta,.note{font-size:12px;color:var(--sub);line-height:1.65}#meta{margin:10px 0 5px}
+.row{display:grid;grid-template-columns:1.15fr 2.22fr 2.22fr .75fr .95fr;align-items:center;gap:12px;border-bottom:1px solid var(--line);min-height:51px;text-align:right}
+.row>:first-child{text-align:left}.hdr{font-size:12px;color:var(--sub);min-height:32px}.hdr>div:nth-child(2),.hdr>div:nth-child(3){text-align:left}.dot{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:5px}.val{display:grid;grid-template-columns:1fr 49px;align-items:center;gap:6px}.track{position:relative;height:10px;border-radius:2px;background:var(--track)}.track b{display:block;border-radius:2px;height:10px}.track:after{content:"";position:absolute;top:-3px;bottom:-3px;left:95%;border-right:1px dashed var(--ink)}.row strong{font-weight:650}.old{color:var(--sub)}
+.note{margin-top:10px}small{font-size:11px;color:var(--sub)}.last{font-size:13px}.main{display:block;font-size:11px;color:var(--sub);line-height:1.25}
+@media(max-width:575px){.row{grid-template-columns:1fr 1.15fr 1.15fr .86fr 1.05fr;gap:6px;font-size:12px;min-height:53px}.hdr{min-height:36px;font-size:11px}.hdr>div:nth-child(2),.hdr>div:nth-child(3){text-align:right}.val{display:flex;gap:4px;flex-direction:column-reverse;align-items:stretch}.last{font-size:11px}.track,.track b{height:6px}.track:after{top:-2px;bottom:-2px}button,select{font-size:12px;padding:5px 7px}nav>div{gap:3px}.dot{width:6px;height:6px;margin-right:3px}.note,#meta{font-size:11px}.row small{display:none}}
+</style></head><body><main>
+<nav><div aria-label="数据集"><button data-part="test" aria-pressed="true">犬声测试集</button><button data-part="fresh" aria-pressed="false">家庭录音</button><button data-part="valid" aria-pressed="false">犬声验证集</button></div>
+<select aria-label="V4 阈值策略" id="op"><option value="">V4 均衡阈值</option><option value="_precision95">V4 精确率优先</option><option value="_recall95">V4 召回率优先</option></select></nav>
+<div id="meta"></div>
+<div class="row hdr"><div>教师模型</div><div><i class="dot" style="background:var(--p)"></i>精确率 %</div><div><i class="dot" style="background:var(--r)"></i>召回率 %</div><div>F1 %</div><div>误报 / 漏检</div></div>
+<div id="rows" aria-live="polite"></div>
+<div class="note">虚线表示 95% 目标，条形从 0% 起算。V4 阈值均由验证集确定，旧版沿用原阈值。<br>每 0.5 秒判断一个 1 秒窗口，V4 最多参考同一录音内 10 秒的声音。测试集与家庭录音均为历史复测。</div>
+</main><script>
+const data={"valid":[200,41,1903,908,{"v2_context":["93.60","90.20","91.87",56,89],"v3_context":["91.20","90.20","90.70",79,89],"v3_single":["89.11","90.09","89.59",100,90],"standard":["93.07","93.17","93.12",63,62],"standard_precision95":["95.06","89.10","91.98",42,99],"standard_recall95":["90.19","95.15","92.60",94,44],"fusion":["93.75","94.16","93.96",57,53],"fusion_precision95":["95.18","91.30","93.20",42,79],"fusion_recall95":["92.40","95.04","93.70",71,45]}],"test":[345,84,3494,1805,{"v2_context":["91.57","90.86","91.21",151,165],"v3_context":["89.13","89.97","89.55",198,181],"v3_single":["86.14","89.86","87.96",261,183],"standard":["92.25","91.69","91.97",139,150],"standard_precision95":["95.10","88.25","91.55",82,212],"standard_recall95":["88.83","94.29","91.48",214,103],"fusion":["89.95","93.68","91.78",189,114],"fusion_precision95":["92.61","90.91","91.75",131,164],"fusion_recall95":["89.06","94.24","91.57",209,104]}],"fresh":[997,997,18724,1851,{"v2_context":["76.70","54.94","64.02",309,834],"v3_context":["86.67","59.00","70.20",168,759],"v3_single":["75.88","71.91","73.84",423,520],"standard":["87.50","76.39","81.57",202,437],"standard_precision95":["91.57","65.69","76.50",112,635],"standard_recall95":["81.03","83.09","82.05",360,313],"fusion":["88.03","75.47","81.27",190,454],"fusion_precision95":["89.94","69.58","78.46",144,563],"fusion_recall95":["86.80","78.17","82.26",220,404]}]};
+const list=[["v2_context","V2 · 2 秒"],["v3_context","V3 · 2 秒"],["v3_single","V3 · 1 秒"],["standard","V4 独立"],["fusion","V4 融合"]];
+const op=document.getElementById("op");
+let part="test";
+function bar(x,c){return '<div class="val"><div class="track"><b style="width:'+x+'%;background:var(--'+c+')"></b></div><span>'+x+'</span></div>'}
+function draw(){
+const [files,groups,n,pos,all]=data[part], home=part==="fresh";
+document.getElementById("meta").textContent=(home?"DCASE 2022":"Barkopedia")+"　"+files+" 段录音 · "+groups+(home?" 个视频":" 个频道")+" · "+n.toLocaleString('en-US')+" 个窗口，含犬声 "+pos.toLocaleString('en-US')+" 个";
+document.getElementById("rows").innerHTML=list.map(([k,name],i)=>{
+const [p,r,f,fp,fn]=all[k+(i>2?op.value:"")];
+const title=i<3?'<span class="old">'+name+'</span>':'<strong>'+name+'</strong>';
+return '<div class="row"><div>'+title+(i===4&&!op.value?'<span class="main">主模型</span>':'')+'</div>'+bar(p,"p")+bar(r,"r")+'<div>'+f+'</div><div class="last">'+fp+' / '+fn+'</div></div>';
+}).join("");
+}
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>{part=b.dataset.part;document.querySelectorAll("button").forEach(q=>q.setAttribute("aria-pressed",q===b?"true":"false"));draw()});op.onchange=draw;draw();
+</script></body></html>
