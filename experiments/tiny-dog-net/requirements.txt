@@ -1,0 +1,13 @@
+flatbuffers==26.12.11
+keras==3.16.0
+ml-dtypes==0.5.4
+mlx==0.30.6
+numpy==1.26.4
+protobuf==5.29.6
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.17.1
+setuptools==84.2.1
+soundfile==0.14.0
+tensorflow==2.18.1
+tflite==2.18.0

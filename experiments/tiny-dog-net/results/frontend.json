@@ -1,0 +1,15 @@
+{
+  "samples": 129,
+  "max_diff": 1,
+  "different": 2,
+  "values": 202272,
+  "expected": [
+    -128,
+    59,
+    -97,
+    -128,
+    -38,
+    -41
+  ],
+  "sha256": "c8678b95c1ac7b69612ac40a19d5cb4fa3625f0035c21a35b8e16bb74d172cef"
+}
