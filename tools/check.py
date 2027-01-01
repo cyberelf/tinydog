@@ -211,6 +211,16 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v102/check102.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v103/check103.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
     for version in range(16, 95):
         if version in (38, 42, 68, 69, 72, 78, 79, 80, 81, 84, 86, 87, 88, 89, 90, 91, 92, 93, 94):
             continue

@@ -132,3 +132,7 @@ V70、V71 和 V73 至 V77 都可从相应目录执行 `python3 ../dog-teacher-v1
 ## V90 至 V94 增加录音，检查错误是否减少
 
 进入各版本目录，分别运行 `python3 check90.py`、`python3 verify91.py`、`python3 check92.py`、`python3 check93.py` 和 `python3 check94.py`。这些脚本使用公开计数和摘要，不访问音频。重做训练需要各版本说明中的原始数据及模型。
+
+## V102 至 V103 每一阵犬声能否及时报警
+
+在各实验目录运行 `python3 check102.py` 与 `python3 check103.py`。前者核对 6,720 组构造样例、参考分阵、旧模型覆盖和各分母。后者核对实时回放的通知计数与时间敏感性。运行原始实验的依赖见各目录说明。

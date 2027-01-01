@@ -1,0 +1,298 @@
+{
+  "dog": {
+    "episodes": 127,
+    "alarms": 143,
+    "matched": 81,
+    "fast": 69,
+    "empty_alarms": 27,
+    "empty_seconds": 5818.1486875,
+    "unmatched_in_positive": 35,
+    "metrics": {
+      "tp": 81,
+      "fp": 62,
+      "fn": 46,
+      "precision": 0.5664335664335665,
+      "recall": 0.6377952755905512,
+      "f1": 0.6,
+      "passed": false
+    },
+    "within_500ms": 0.5433070866141733,
+    "median_matched_ms": 183.00000000000006,
+    "empty_alerts_per_hour": 16.706345131541468,
+    "goals": false,
+    "cuts": [
+      -0.5,
+      -0.25,
+      -0.5,
+      -0.5,
+      0.25
+    ],
+    "full_cut": -0.5,
+    "no_flush": {
+      "episodes": 127,
+      "alarms": 143,
+      "matched": 81,
+      "fast": 69,
+      "empty_alarms": 27,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 35,
+      "metrics": {
+        "tp": 81,
+        "fp": 62,
+        "fn": 46,
+        "precision": 0.5664335664335665,
+        "recall": 0.6377952755905512,
+        "f1": 0.6,
+        "passed": false
+      },
+      "within_500ms": 0.5433070866141733,
+      "median_matched_ms": 183.00000000000006,
+      "empty_alerts_per_hour": 16.706345131541468,
+      "goals": false
+    },
+    "plus_50ms": {
+      "episodes": 127,
+      "alarms": 143,
+      "matched": 79,
+      "fast": 68,
+      "empty_alarms": 27,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 37,
+      "metrics": {
+        "tp": 79,
+        "fp": 64,
+        "fn": 48,
+        "precision": 0.5524475524475524,
+        "recall": 0.6220472440944882,
+        "f1": 0.5851851851851851,
+        "passed": false
+      },
+      "within_500ms": 0.5354330708661418,
+      "median_matched_ms": 228.99999999999966,
+      "empty_alerts_per_hour": 16.706345131541468,
+      "goals": false
+    }
+  },
+  "voice": {
+    "episodes": 127,
+    "alarms": 143,
+    "matched": 81,
+    "fast": 69,
+    "empty_alarms": 28,
+    "empty_seconds": 5818.1486875,
+    "unmatched_in_positive": 34,
+    "metrics": {
+      "tp": 81,
+      "fp": 62,
+      "fn": 46,
+      "precision": 0.5664335664335665,
+      "recall": 0.6377952755905512,
+      "f1": 0.6,
+      "passed": false
+    },
+    "within_500ms": 0.5433070866141733,
+    "median_matched_ms": 183.00000000000006,
+    "empty_alerts_per_hour": 17.325098654931892,
+    "goals": false,
+    "cuts": [
+      -0.5,
+      -0.25,
+      -0.5,
+      -0.5,
+      0.0
+    ],
+    "full_cut": -0.5,
+    "no_flush": {
+      "episodes": 127,
+      "alarms": 143,
+      "matched": 81,
+      "fast": 69,
+      "empty_alarms": 28,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 34,
+      "metrics": {
+        "tp": 81,
+        "fp": 62,
+        "fn": 46,
+        "precision": 0.5664335664335665,
+        "recall": 0.6377952755905512,
+        "f1": 0.6,
+        "passed": false
+      },
+      "within_500ms": 0.5433070866141733,
+      "median_matched_ms": 183.00000000000006,
+      "empty_alerts_per_hour": 17.325098654931892,
+      "goals": false
+    },
+    "plus_50ms": {
+      "episodes": 127,
+      "alarms": 143,
+      "matched": 79,
+      "fast": 68,
+      "empty_alarms": 28,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 36,
+      "metrics": {
+        "tp": 79,
+        "fp": 64,
+        "fn": 48,
+        "precision": 0.5524475524475524,
+        "recall": 0.6220472440944882,
+        "f1": 0.5851851851851851,
+        "passed": false
+      },
+      "within_500ms": 0.5354330708661418,
+      "median_matched_ms": 228.99999999999966,
+      "empty_alerts_per_hour": 17.325098654931892,
+      "goals": false
+    }
+  },
+  "confirmed": {
+    "episodes": 127,
+    "alarms": 131,
+    "matched": 74,
+    "fast": 62,
+    "empty_alarms": 12,
+    "empty_seconds": 5818.1486875,
+    "unmatched_in_positive": 45,
+    "metrics": {
+      "tp": 74,
+      "fp": 57,
+      "fn": 53,
+      "precision": 0.5648854961832062,
+      "recall": 0.5826771653543307,
+      "f1": 0.5736434108527132,
+      "passed": false
+    },
+    "within_500ms": 0.4881889763779528,
+    "median_matched_ms": 253.50000000000028,
+    "empty_alerts_per_hour": 7.425042280685096,
+    "goals": false,
+    "cuts": [
+      -0.75,
+      -1.5,
+      -0.75,
+      -0.5,
+      -0.75
+    ],
+    "full_cut": -0.75,
+    "no_flush": {
+      "episodes": 127,
+      "alarms": 131,
+      "matched": 74,
+      "fast": 62,
+      "empty_alarms": 12,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 45,
+      "metrics": {
+        "tp": 74,
+        "fp": 57,
+        "fn": 53,
+        "precision": 0.5648854961832062,
+        "recall": 0.5826771653543307,
+        "f1": 0.5736434108527132,
+        "passed": false
+      },
+      "within_500ms": 0.4881889763779528,
+      "median_matched_ms": 253.50000000000028,
+      "empty_alerts_per_hour": 7.425042280685096,
+      "goals": false
+    },
+    "plus_50ms": {
+      "episodes": 127,
+      "alarms": 131,
+      "matched": 73,
+      "fast": 58,
+      "empty_alarms": 12,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 46,
+      "metrics": {
+        "tp": 73,
+        "fp": 58,
+        "fn": 54,
+        "precision": 0.5572519083969466,
+        "recall": 0.5748031496062992,
+        "f1": 0.5658914728682171,
+        "passed": false
+      },
+      "within_500ms": 0.4566929133858268,
+      "median_matched_ms": 301.9999999999996,
+      "empty_alerts_per_hour": 7.425042280685096,
+      "goals": false
+    }
+  },
+  "contrast": {
+    "episodes": 127,
+    "alarms": 124,
+    "matched": 79,
+    "fast": 64,
+    "empty_alarms": 13,
+    "empty_seconds": 5818.1486875,
+    "unmatched_in_positive": 32,
+    "metrics": {
+      "tp": 79,
+      "fp": 45,
+      "fn": 48,
+      "precision": 0.6370967741935484,
+      "recall": 0.6220472440944882,
+      "f1": 0.6294820717131474,
+      "passed": false
+    },
+    "within_500ms": 0.5039370078740157,
+    "median_matched_ms": 160.00000000000014,
+    "empty_alerts_per_hour": 8.04379580407552,
+    "goals": false,
+    "cuts": [
+      2.0,
+      1.5,
+      2.25,
+      1.5,
+      2.0
+    ],
+    "full_cut": 1.5,
+    "no_flush": {
+      "episodes": 127,
+      "alarms": 124,
+      "matched": 79,
+      "fast": 64,
+      "empty_alarms": 13,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 32,
+      "metrics": {
+        "tp": 79,
+        "fp": 45,
+        "fn": 48,
+        "precision": 0.6370967741935484,
+        "recall": 0.6220472440944882,
+        "f1": 0.6294820717131474,
+        "passed": false
+      },
+      "within_500ms": 0.5039370078740157,
+      "median_matched_ms": 160.00000000000014,
+      "empty_alerts_per_hour": 8.04379580407552,
+      "goals": false
+    },
+    "plus_50ms": {
+      "episodes": 127,
+      "alarms": 124,
+      "matched": 76,
+      "fast": 61,
+      "empty_alarms": 13,
+      "empty_seconds": 5818.1486875,
+      "unmatched_in_positive": 35,
+      "metrics": {
+        "tp": 76,
+        "fp": 48,
+        "fn": 51,
+        "precision": 0.6129032258064516,
+        "recall": 0.5984251968503937,
+        "f1": 0.6055776892430279,
+        "passed": false
+      },
+      "within_500ms": 0.48031496062992124,
+      "median_matched_ms": 209.99999999999997,
+      "empty_alerts_per_hour": 8.04379580407552,
+      "goals": false
+    }
+  }
+}
