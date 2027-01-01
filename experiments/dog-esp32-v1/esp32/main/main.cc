@@ -71,7 +71,7 @@ static bool setup() {
         return a && a->type == kTfLiteInt8 && int(a->bytes) == n &&
                a->params.zero_point == zero && a->params.scale == scale;
     };
-    if (!ok(engine->input(0), 3072, kInputZero, kInputScale) ||
+    if (!ok(engine->input(0), kInputBytes, kInputZero, kInputScale) ||
         !ok(engine->input(1), state_bytes, kStateZero, kStateScale) ||
         !ok(engine->output(0), 6 * kChannels, kOutputZero, kOutputScale) ||
         !ok(engine->output(1), state_bytes, kStateZero, kStateScale))
@@ -86,10 +86,7 @@ static bool setup() {
 }
 // 0 means warm-up, 1 means a new decision, -1 is an error.
 static int invoke(float &score) {
-    auto *t = engine->input(0)->data.int8;
-    for (int i = 0; i < 48; ++i)
-        for (int j = 0; j < 64; ++j)
-            *t++ = kMel[int(front.latest_half(i)[j]) + 128];
+    fill_input(front, engine->input(0)->data.int8);
     if (engine->Invoke() != kTfLiteOk)
         return -1;
     memcpy(engine->input(1)->data.int8, engine->output(1)->data.int8, state_bytes);

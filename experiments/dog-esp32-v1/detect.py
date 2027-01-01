@@ -13,19 +13,33 @@ def main():
     parser.add_argument("wav", type=Path)
     parser.add_argument(
         "--profile",
-        choices=("accuracy", "compact", "voice", "home"),
-        default="accuracy",
+        help="Model profile (default: primary profile in the bundled frozen.json)",
     )
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
     args = parser.parse_args()
     root = args.root.resolve()
+    native = json.loads((root / "native.json").read_text())
+    if args.profile is None:
+        lock = root / "results/frozen.json"
+        args.profile = (
+            json.loads(lock.read_text())["primary"] if lock.exists() else "accuracy"
+        )
+    if args.profile not in native or not args.profile.isalnum():
+        parser.error("Choose a profile from " + ", ".join(native))
     folder = root / "profiles" / args.profile
     exe = folder / "tinydog-macos-arm64"
     model = folder / "dog.tflite"
-    hashes = json.loads((root / "native.json").read_text())[args.profile]
+    hashes = native[args.profile]
     for path in (exe, model):
         if hashlib.sha256(path.read_bytes()).hexdigest() != hashes[path.name]:
             parser.error(f"Unexpected binary or model in {folder}")
+    sizes = {"PERSISTENT": 60, "WORK": 104}
+    header = folder / "params.hpp"
+    if header.exists():
+        for line in header.read_text().splitlines():
+            for label in sizes:
+                if line.startswith(f"#define TINYDOG_{label}_KIB "):
+                    sizes[label] = int(line.split()[2])
     with wave.open(str(args.wav), "rb") as audio:
         fmt = audio.getnchannels(), audio.getsampwidth(), audio.getframerate()
         if fmt != (1, 2, 16000) or audio.getcomptype() != "NONE":
@@ -34,7 +48,8 @@ def main():
         if not n:
             parser.error("Empty audio")
         with subprocess.Popen(
-            [exe, model, "61440", "106496"], stdin=subprocess.PIPE
+            [exe, model, *(str(n * 1024) for n in sizes.values())],
+            stdin=subprocess.PIPE,
         ) as app:
             for start in range(0, n, 16000):
                 count = min(16000, n - start)

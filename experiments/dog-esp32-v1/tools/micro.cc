@@ -25,10 +25,7 @@ static int pcm(tflite::MicroInterpreter &it) {
             if (front.push(block[i]) != (i == 7999))
                 return 5;
         }
-        auto *dst = it.input(0)->data.int8;
-        for (int i = 0; i < 48; ++i)
-            for (int j = 0; j < 64; ++j)
-                *dst++ = kMel[int(front.latest_half(i)[j]) + 128];
+        fill_input(front, it.input(0)->data.int8);
         if (it.Invoke() != kTfLiteOk)
             return 3;
         memcpy(it.input(1)->data.int8, it.output(1)->data.int8, it.input(1)->bytes);
@@ -63,10 +60,19 @@ int main(int argc, char **argv) {
     if (it.inputs_size() != 2 || it.outputs_size() != 2)
         return 2;
     const auto state_bytes = it.input(1)->bytes;
-    if (it.input(0)->bytes != 3072 || it.output(0)->bytes != 384 ||
-        (state_bytes != 12288 && state_bytes != 6144 && state_bytes != 3072 && state_bytes != 192) ||
-        it.output(1)->bytes != state_bytes)
+    const auto in_bytes = it.input(0)->bytes;
+    const auto out_bytes = it.output(0)->bytes;
+    const bool classic = in_bytes == 3072 && out_bytes == 384 &&
+                         (state_bytes == 12288 || state_bytes == 6144 || state_bytes == 3072 ||
+                          state_bytes == 192);
+    const bool contrast = in_bytes == 6144 && state_bytes * 2 == out_bytes &&
+                          out_bytes > 0 && out_bytes % 6 == 0;
+    if ((!classic && !contrast) || it.output(1)->bytes != state_bytes)
         return 2;
+#ifdef TINYDOG_PCM
+    if (in_bytes != kInputBytes || out_bytes != 6 * kChannels)
+        return 2;
+#endif
     std::fprintf(stderr, "arena %zu bytes, inputs %zu %zu, outputs %zu %zu\n",
                  it.arena_used_bytes(), it.input(0)->bytes, state_bytes, it.output(0)->bytes,
                  it.output(1)->bytes);
@@ -74,11 +80,11 @@ int main(int argc, char **argv) {
 #ifdef TINYDOG_PCM
     return pcm(it);
 #else
-    while (fread(it.input(0)->data.int8, 1, 3072, stdin) == 3072) {
+    while (fread(it.input(0)->data.int8, 1, in_bytes, stdin) == in_bytes) {
         if (it.Invoke() != kTfLiteOk)
             return 3;
         memcpy(it.input(1)->data.int8, it.output(1)->data.int8, it.input(1)->bytes);
-        if (fwrite(it.output(0)->data.int8, 1, 384, stdout) != 384)
+        if (fwrite(it.output(0)->data.int8, 1, out_bytes, stdout) != out_bytes)
             return 4;
     }
 #endif

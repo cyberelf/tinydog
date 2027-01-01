@@ -7,7 +7,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 
-def assemble(root):
+def assemble(root, version="V2"):
     resources = json.loads((root / "results/resources.json").read_text())
     for key, info in resources.items():
         field = key if key in ("voice", "home") else "dog"
@@ -17,7 +17,7 @@ def assemble(root):
             hashlib.sha256(data).hexdigest() == info["sha256"][name]
             for name, data in files.items()
         )
-        files["README.md"] = f"""# TinyDog ESP32 V2 · {key}
+        files["README.md"] = f"""# TinyDog ESP32 {version} · {key}
 
 本包已经过 Xtensa QEMU 启动自检，尚未做实机录音、时延或功耗测试。适用经典 ESP32，Flash 布局 2 MB，DIO 40 MHz，无 OTA。使用 I²S 飞利浦格式单声道左槽，取 32 位样本的高 16 位。BCLK 接 GPIO26，WS 接 GPIO25，DIN 接 GPIO33。
 

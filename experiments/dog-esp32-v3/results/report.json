@@ -1,0 +1,1370 @@
+{
+  "k32": {
+    "valid": {
+      "samples": 200,
+      "windows": 1903,
+      "positive": 908,
+      "groups": 41,
+      "error": 9.5367431640625e-07,
+      "ceiling": {
+        "needed_tp": 818,
+        "unavoidable_fp": 294,
+        "max_fp_all_tp": 100
+      },
+      "common": {
+        "windows": {
+          "tp": 678,
+          "fp": 76,
+          "fn": 230,
+          "tn": 919,
+          "precision": 0.8992042440318302,
+          "recall": 0.7466960352422908,
+          "f1": 0.8158844765342961
+        },
+        "files": {
+          "tp": 90,
+          "fp": 15,
+          "fn": 25,
+          "tn": 70,
+          "precision": 0.8571428571428571,
+          "recall": 0.782608695652174,
+          "f1": 0.8181818181818182
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 122,
+          "matched": 89,
+          "fast": 50,
+          "empty_alarms": 15,
+          "empty_seconds": 376.08512499999983
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 760,
+          "fp": 146,
+          "fn": 148,
+          "tn": 849,
+          "precision": 0.8388520971302428,
+          "recall": 0.8370044052863436,
+          "f1": 0.8379272326350606
+        },
+        "files": {
+          "tp": 100,
+          "fp": 31,
+          "fn": 15,
+          "tn": 54,
+          "precision": 0.7633587786259542,
+          "recall": 0.8695652173913043,
+          "f1": 0.8130081300813008
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 147,
+          "matched": 89,
+          "fast": 55,
+          "empty_alarms": 31,
+          "empty_seconds": 376.08512499999983
+        }
+      }
+    },
+    "cal": {
+      "samples": 587,
+      "windows": 11093,
+      "positive": 851,
+      "groups": 585,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 766,
+        "unavoidable_fp": 4977,
+        "max_fp_all_tp": 94
+      },
+      "common": {
+        "windows": {
+          "tp": 377,
+          "fp": 469,
+          "fn": 474,
+          "tn": 9773,
+          "precision": 0.44562647754137114,
+          "recall": 0.44300822561692127,
+          "f1": 0.44431349440188567
+        },
+        "files": {
+          "tp": 50,
+          "fp": 107,
+          "fn": 27,
+          "tn": 403,
+          "precision": 0.3184713375796178,
+          "recall": 0.6493506493506493,
+          "f1": 0.42735042735042733
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 204,
+          "matched": 34,
+          "fast": 12,
+          "empty_alarms": 135,
+          "empty_seconds": 5086.558312499999
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 377,
+          "fp": 469,
+          "fn": 474,
+          "tn": 9773,
+          "precision": 0.44562647754137114,
+          "recall": 0.44300822561692127,
+          "f1": 0.44431349440188567
+        },
+        "files": {
+          "tp": 50,
+          "fp": 107,
+          "fn": 27,
+          "tn": 403,
+          "precision": 0.3184713375796178,
+          "recall": 0.6493506493506493,
+          "f1": 0.42735042735042733
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 204,
+          "matched": 34,
+          "fast": 12,
+          "empty_alarms": 135,
+          "empty_seconds": 5086.558312499999
+        }
+      }
+    },
+    "fresh": {
+      "samples": 997,
+      "windows": 18724,
+      "positive": 1851,
+      "groups": 997,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 1666,
+        "unavoidable_fp": 6436,
+        "max_fp_all_tp": 205
+      },
+      "common": {
+        "windows": {
+          "tp": 1089,
+          "fp": 961,
+          "fn": 762,
+          "tn": 15912,
+          "precision": 0.531219512195122,
+          "recall": 0.5883306320907618,
+          "f1": 0.558318379902589
+        },
+        "files": {
+          "tp": 110,
+          "fp": 185,
+          "fn": 26,
+          "tn": 676,
+          "precision": 0.3728813559322034,
+          "recall": 0.8088235294117647,
+          "f1": 0.5104408352668214
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 371,
+          "matched": 81,
+          "fast": 28,
+          "empty_alarms": 228,
+          "empty_seconds": 8544.709937499998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1089,
+          "fp": 961,
+          "fn": 762,
+          "tn": 15912,
+          "precision": 0.531219512195122,
+          "recall": 0.5883306320907618,
+          "f1": 0.558318379902589
+        },
+        "files": {
+          "tp": 110,
+          "fp": 185,
+          "fn": 26,
+          "tn": 676,
+          "precision": 0.3728813559322034,
+          "recall": 0.8088235294117647,
+          "f1": 0.5104408352668214
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 371,
+          "matched": 81,
+          "fast": 28,
+          "empty_alarms": 228,
+          "empty_seconds": 8544.709937499998
+        }
+      }
+    },
+    "test": {
+      "samples": 345,
+      "windows": 3494,
+      "positive": 1805,
+      "groups": 84,
+      "error": 1.430511474609375e-06,
+      "ceiling": {
+        "needed_tp": 1625,
+        "unavoidable_fp": 677,
+        "max_fp_all_tp": 200
+      },
+      "common": {
+        "windows": {
+          "tp": 1282,
+          "fp": 184,
+          "fn": 523,
+          "tn": 1505,
+          "precision": 0.8744884038199181,
+          "recall": 0.7102493074792243,
+          "f1": 0.7838581473555487
+        },
+        "files": {
+          "tp": 184,
+          "fp": 37,
+          "fn": 43,
+          "tn": 81,
+          "precision": 0.832579185520362,
+          "recall": 0.8105726872246696,
+          "f1": 0.8214285714285714
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 255,
+          "matched": 146,
+          "fast": 100,
+          "empty_alarms": 38,
+          "empty_seconds": 538.5999999999998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1448,
+          "fp": 356,
+          "fn": 357,
+          "tn": 1333,
+          "precision": 0.802660753880266,
+          "recall": 0.8022160664819945,
+          "f1": 0.8024383485730119
+        },
+        "files": {
+          "tp": 200,
+          "fp": 59,
+          "fn": 27,
+          "tn": 59,
+          "precision": 0.7722007722007722,
+          "recall": 0.8810572687224669,
+          "f1": 0.823045267489712
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 294,
+          "matched": 158,
+          "fast": 105,
+          "empty_alarms": 61,
+          "empty_seconds": 538.5999999999998
+        }
+      }
+    },
+    "anonymous72": {
+      "samples": 666,
+      "windows": 12556,
+      "positive": 1069,
+      "groups": 642,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 963,
+        "unavoidable_fp": 2314,
+        "max_fp_all_tp": 118
+      },
+      "common": {
+        "windows": {
+          "tp": 778,
+          "fp": 497,
+          "fn": 291,
+          "tn": 10990,
+          "precision": 0.6101960784313726,
+          "recall": 0.7277829747427502,
+          "f1": 0.6638225255972696
+        },
+        "files": {
+          "tp": 74,
+          "fp": 119,
+          "fn": 6,
+          "tn": 467,
+          "precision": 0.38341968911917096,
+          "recall": 0.925,
+          "f1": 0.5421245421245421
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 247,
+          "matched": 73,
+          "fast": 33,
+          "empty_alarms": 148,
+          "empty_seconds": 5818.1486875
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 778,
+          "fp": 497,
+          "fn": 291,
+          "tn": 10990,
+          "precision": 0.6101960784313726,
+          "recall": 0.7277829747427502,
+          "f1": 0.6638225255972696
+        },
+        "files": {
+          "tp": 74,
+          "fp": 119,
+          "fn": 6,
+          "tn": 467,
+          "precision": 0.38341968911917096,
+          "recall": 0.925,
+          "f1": 0.5421245421245421
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 247,
+          "matched": 73,
+          "fast": 33,
+          "empty_alarms": 148,
+          "empty_seconds": 5818.1486875
+        }
+      }
+    }
+  },
+  "k64": {
+    "valid": {
+      "samples": 200,
+      "windows": 1903,
+      "positive": 908,
+      "groups": 41,
+      "error": 1.430511474609375e-06,
+      "ceiling": {
+        "needed_tp": 818,
+        "unavoidable_fp": 215,
+        "max_fp_all_tp": 100
+      },
+      "common": {
+        "windows": {
+          "tp": 669,
+          "fp": 69,
+          "fn": 239,
+          "tn": 926,
+          "precision": 0.9065040650406504,
+          "recall": 0.736784140969163,
+          "f1": 0.8128797083839611
+        },
+        "files": {
+          "tp": 92,
+          "fp": 16,
+          "fn": 23,
+          "tn": 69,
+          "precision": 0.8518518518518519,
+          "recall": 0.8,
+          "f1": 0.8251121076233184
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 129,
+          "matched": 84,
+          "fast": 53,
+          "empty_alarms": 16,
+          "empty_seconds": 376.08512499999983
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 777,
+          "fp": 141,
+          "fn": 131,
+          "tn": 854,
+          "precision": 0.8464052287581699,
+          "recall": 0.8557268722466961,
+          "f1": 0.8510405257393209
+        },
+        "files": {
+          "tp": 100,
+          "fp": 32,
+          "fn": 15,
+          "tn": 53,
+          "precision": 0.7575757575757576,
+          "recall": 0.8695652173913043,
+          "f1": 0.8097165991902834
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 151,
+          "matched": 96,
+          "fast": 59,
+          "empty_alarms": 33,
+          "empty_seconds": 376.08512499999983
+        }
+      }
+    },
+    "cal": {
+      "samples": 587,
+      "windows": 11093,
+      "positive": 851,
+      "groups": 585,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 766,
+        "unavoidable_fp": 4862,
+        "max_fp_all_tp": 94
+      },
+      "common": {
+        "windows": {
+          "tp": 386,
+          "fp": 466,
+          "fn": 465,
+          "tn": 9776,
+          "precision": 0.45305164319248825,
+          "recall": 0.4535840188014101,
+          "f1": 0.4533176746917205
+        },
+        "files": {
+          "tp": 52,
+          "fp": 98,
+          "fn": 25,
+          "tn": 412,
+          "precision": 0.3466666666666667,
+          "recall": 0.6753246753246753,
+          "f1": 0.4581497797356828
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 190,
+          "matched": 36,
+          "fast": 14,
+          "empty_alarms": 119,
+          "empty_seconds": 5086.558312499999
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 386,
+          "fp": 466,
+          "fn": 465,
+          "tn": 9776,
+          "precision": 0.45305164319248825,
+          "recall": 0.4535840188014101,
+          "f1": 0.4533176746917205
+        },
+        "files": {
+          "tp": 52,
+          "fp": 98,
+          "fn": 25,
+          "tn": 412,
+          "precision": 0.3466666666666667,
+          "recall": 0.6753246753246753,
+          "f1": 0.4581497797356828
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 190,
+          "matched": 36,
+          "fast": 14,
+          "empty_alarms": 119,
+          "empty_seconds": 5086.558312499999
+        }
+      }
+    },
+    "fresh": {
+      "samples": 997,
+      "windows": 18724,
+      "positive": 1851,
+      "groups": 997,
+      "error": 2.86102294921875e-06,
+      "ceiling": {
+        "needed_tp": 1666,
+        "unavoidable_fp": 5868,
+        "max_fp_all_tp": 205
+      },
+      "common": {
+        "windows": {
+          "tp": 1103,
+          "fp": 805,
+          "fn": 748,
+          "tn": 16068,
+          "precision": 0.5780922431865828,
+          "recall": 0.595894111291194,
+          "f1": 0.5868582069699388
+        },
+        "files": {
+          "tp": 112,
+          "fp": 165,
+          "fn": 24,
+          "tn": 696,
+          "precision": 0.4043321299638989,
+          "recall": 0.8235294117647058,
+          "f1": 0.5423728813559322
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 347,
+          "matched": 90,
+          "fast": 30,
+          "empty_alarms": 202,
+          "empty_seconds": 8544.709937499998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1103,
+          "fp": 805,
+          "fn": 748,
+          "tn": 16068,
+          "precision": 0.5780922431865828,
+          "recall": 0.595894111291194,
+          "f1": 0.5868582069699388
+        },
+        "files": {
+          "tp": 112,
+          "fp": 165,
+          "fn": 24,
+          "tn": 696,
+          "precision": 0.4043321299638989,
+          "recall": 0.8235294117647058,
+          "f1": 0.5423728813559322
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 347,
+          "matched": 90,
+          "fast": 30,
+          "empty_alarms": 202,
+          "empty_seconds": 8544.709937499998
+        }
+      }
+    },
+    "test": {
+      "samples": 345,
+      "windows": 3494,
+      "positive": 1805,
+      "groups": 84,
+      "error": 1.430511474609375e-06,
+      "ceiling": {
+        "needed_tp": 1625,
+        "unavoidable_fp": 645,
+        "max_fp_all_tp": 200
+      },
+      "common": {
+        "windows": {
+          "tp": 1343,
+          "fp": 193,
+          "fn": 462,
+          "tn": 1496,
+          "precision": 0.8743489583333334,
+          "recall": 0.7440443213296399,
+          "f1": 0.8039509129003293
+        },
+        "files": {
+          "tp": 188,
+          "fp": 37,
+          "fn": 39,
+          "tn": 81,
+          "precision": 0.8355555555555556,
+          "recall": 0.8281938325991189,
+          "f1": 0.831858407079646
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 260,
+          "matched": 158,
+          "fast": 103,
+          "empty_alarms": 39,
+          "empty_seconds": 538.5999999999998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1532,
+          "fp": 426,
+          "fn": 273,
+          "tn": 1263,
+          "precision": 0.7824310520939735,
+          "recall": 0.8487534626038781,
+          "f1": 0.8142439542917884
+        },
+        "files": {
+          "tp": 206,
+          "fp": 61,
+          "fn": 21,
+          "tn": 57,
+          "precision": 0.7715355805243446,
+          "recall": 0.9074889867841409,
+          "f1": 0.8340080971659919
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 306,
+          "matched": 160,
+          "fast": 108,
+          "empty_alarms": 66,
+          "empty_seconds": 538.5999999999998
+        }
+      }
+    },
+    "anonymous72": {
+      "samples": 666,
+      "windows": 12556,
+      "positive": 1069,
+      "groups": 642,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 963,
+        "unavoidable_fp": 2113,
+        "max_fp_all_tp": 118
+      },
+      "common": {
+        "windows": {
+          "tp": 785,
+          "fp": 373,
+          "fn": 284,
+          "tn": 11114,
+          "precision": 0.6778929188255614,
+          "recall": 0.7343311506080449,
+          "f1": 0.7049842837898518
+        },
+        "files": {
+          "tp": 73,
+          "fp": 85,
+          "fn": 7,
+          "tn": 501,
+          "precision": 0.4620253164556962,
+          "recall": 0.9125,
+          "f1": 0.6134453781512605
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 212,
+          "matched": 79,
+          "fast": 37,
+          "empty_alarms": 111,
+          "empty_seconds": 5818.1486875
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 785,
+          "fp": 373,
+          "fn": 284,
+          "tn": 11114,
+          "precision": 0.6778929188255614,
+          "recall": 0.7343311506080449,
+          "f1": 0.7049842837898518
+        },
+        "files": {
+          "tp": 73,
+          "fp": 85,
+          "fn": 7,
+          "tn": 501,
+          "precision": 0.4620253164556962,
+          "recall": 0.9125,
+          "f1": 0.6134453781512605
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 212,
+          "matched": 79,
+          "fast": 37,
+          "empty_alarms": 111,
+          "empty_seconds": 5818.1486875
+        }
+      }
+    }
+  },
+  "k128": {
+    "valid": {
+      "samples": 200,
+      "windows": 1903,
+      "positive": 908,
+      "groups": 41,
+      "error": 1.430511474609375e-06,
+      "ceiling": {
+        "needed_tp": 818,
+        "unavoidable_fp": 233,
+        "max_fp_all_tp": 100
+      },
+      "common": {
+        "windows": {
+          "tp": 659,
+          "fp": 63,
+          "fn": 249,
+          "tn": 932,
+          "precision": 0.9127423822714681,
+          "recall": 0.7257709251101322,
+          "f1": 0.8085889570552147
+        },
+        "files": {
+          "tp": 90,
+          "fp": 14,
+          "fn": 25,
+          "tn": 71,
+          "precision": 0.8653846153846154,
+          "recall": 0.782608695652174,
+          "f1": 0.821917808219178
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 124,
+          "matched": 86,
+          "fast": 55,
+          "empty_alarms": 14,
+          "empty_seconds": 376.08512499999983
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 770,
+          "fp": 136,
+          "fn": 138,
+          "tn": 859,
+          "precision": 0.8498896247240618,
+          "recall": 0.8480176211453745,
+          "f1": 0.8489525909592062
+        },
+        "files": {
+          "tp": 100,
+          "fp": 34,
+          "fn": 15,
+          "tn": 51,
+          "precision": 0.746268656716418,
+          "recall": 0.8695652173913043,
+          "f1": 0.8032128514056225
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 156,
+          "matched": 95,
+          "fast": 56,
+          "empty_alarms": 36,
+          "empty_seconds": 376.08512499999983
+        }
+      }
+    },
+    "cal": {
+      "samples": 587,
+      "windows": 11093,
+      "positive": 851,
+      "groups": 585,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 766,
+        "unavoidable_fp": 5196,
+        "max_fp_all_tp": 94
+      },
+      "common": {
+        "windows": {
+          "tp": 372,
+          "fp": 479,
+          "fn": 479,
+          "tn": 9763,
+          "precision": 0.4371327849588719,
+          "recall": 0.4371327849588719,
+          "f1": 0.4371327849588719
+        },
+        "files": {
+          "tp": 52,
+          "fp": 99,
+          "fn": 25,
+          "tn": 411,
+          "precision": 0.3443708609271523,
+          "recall": 0.6753246753246753,
+          "f1": 0.45614035087719296
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 190,
+          "matched": 38,
+          "fast": 13,
+          "empty_alarms": 123,
+          "empty_seconds": 5086.558312499999
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 372,
+          "fp": 479,
+          "fn": 479,
+          "tn": 9763,
+          "precision": 0.4371327849588719,
+          "recall": 0.4371327849588719,
+          "f1": 0.4371327849588719
+        },
+        "files": {
+          "tp": 52,
+          "fp": 99,
+          "fn": 25,
+          "tn": 411,
+          "precision": 0.3443708609271523,
+          "recall": 0.6753246753246753,
+          "f1": 0.45614035087719296
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 190,
+          "matched": 38,
+          "fast": 13,
+          "empty_alarms": 123,
+          "empty_seconds": 5086.558312499999
+        }
+      }
+    },
+    "fresh": {
+      "samples": 997,
+      "windows": 18724,
+      "positive": 1851,
+      "groups": 997,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 1666,
+        "unavoidable_fp": 5969,
+        "max_fp_all_tp": 205
+      },
+      "common": {
+        "windows": {
+          "tp": 1097,
+          "fp": 778,
+          "fn": 754,
+          "tn": 16095,
+          "precision": 0.5850666666666666,
+          "recall": 0.5926526202052944,
+          "f1": 0.5888352120236178
+        },
+        "files": {
+          "tp": 114,
+          "fp": 158,
+          "fn": 22,
+          "tn": 703,
+          "precision": 0.41911764705882354,
+          "recall": 0.8382352941176471,
+          "f1": 0.5588235294117647
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 342,
+          "matched": 84,
+          "fast": 31,
+          "empty_alarms": 192,
+          "empty_seconds": 8544.709937499998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1097,
+          "fp": 778,
+          "fn": 754,
+          "tn": 16095,
+          "precision": 0.5850666666666666,
+          "recall": 0.5926526202052944,
+          "f1": 0.5888352120236178
+        },
+        "files": {
+          "tp": 114,
+          "fp": 158,
+          "fn": 22,
+          "tn": 703,
+          "precision": 0.41911764705882354,
+          "recall": 0.8382352941176471,
+          "f1": 0.5588235294117647
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 342,
+          "matched": 84,
+          "fast": 31,
+          "empty_alarms": 192,
+          "empty_seconds": 8544.709937499998
+        }
+      }
+    },
+    "test": {
+      "samples": 345,
+      "windows": 3494,
+      "positive": 1805,
+      "groups": 84,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 1625,
+        "unavoidable_fp": 592,
+        "max_fp_all_tp": 200
+      },
+      "common": {
+        "windows": {
+          "tp": 1318,
+          "fp": 175,
+          "fn": 487,
+          "tn": 1514,
+          "precision": 0.882786336235767,
+          "recall": 0.7301939058171745,
+          "f1": 0.7992722862340813
+        },
+        "files": {
+          "tp": 183,
+          "fp": 31,
+          "fn": 44,
+          "tn": 87,
+          "precision": 0.8551401869158879,
+          "recall": 0.8061674008810573,
+          "f1": 0.8299319727891157
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 258,
+          "matched": 159,
+          "fast": 104,
+          "empty_alarms": 36,
+          "empty_seconds": 538.5999999999998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1520,
+          "fp": 397,
+          "fn": 285,
+          "tn": 1292,
+          "precision": 0.792905581637976,
+          "recall": 0.8421052631578947,
+          "f1": 0.8167651800107469
+        },
+        "files": {
+          "tp": 206,
+          "fp": 59,
+          "fn": 21,
+          "tn": 59,
+          "precision": 0.7773584905660378,
+          "recall": 0.9074889867841409,
+          "f1": 0.8373983739837398
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 302,
+          "matched": 175,
+          "fast": 113,
+          "empty_alarms": 64,
+          "empty_seconds": 538.5999999999998
+        }
+      }
+    },
+    "anonymous72": {
+      "samples": 666,
+      "windows": 12556,
+      "positive": 1069,
+      "groups": 642,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 963,
+        "unavoidable_fp": 2558,
+        "max_fp_all_tp": 118
+      },
+      "common": {
+        "windows": {
+          "tp": 766,
+          "fp": 383,
+          "fn": 303,
+          "tn": 11104,
+          "precision": 0.6666666666666666,
+          "recall": 0.7165575304022451,
+          "f1": 0.690712353471596
+        },
+        "files": {
+          "tp": 74,
+          "fp": 82,
+          "fn": 6,
+          "tn": 504,
+          "precision": 0.47435897435897434,
+          "recall": 0.925,
+          "f1": 0.6271186440677966
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 208,
+          "matched": 77,
+          "fast": 37,
+          "empty_alarms": 105,
+          "empty_seconds": 5818.1486875
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 766,
+          "fp": 383,
+          "fn": 303,
+          "tn": 11104,
+          "precision": 0.6666666666666666,
+          "recall": 0.7165575304022451,
+          "f1": 0.690712353471596
+        },
+        "files": {
+          "tp": 74,
+          "fp": 82,
+          "fn": 6,
+          "tn": 504,
+          "precision": 0.47435897435897434,
+          "recall": 0.925,
+          "f1": 0.6271186440677966
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 208,
+          "matched": 77,
+          "fast": 37,
+          "empty_alarms": 105,
+          "empty_seconds": 5818.1486875
+        }
+      }
+    }
+  },
+  "k256": {
+    "valid": {
+      "samples": 200,
+      "windows": 1903,
+      "positive": 908,
+      "groups": 41,
+      "error": 9.5367431640625e-07,
+      "ceiling": {
+        "needed_tp": 818,
+        "unavoidable_fp": 183,
+        "max_fp_all_tp": 100
+      },
+      "common": {
+        "windows": {
+          "tp": 699,
+          "fp": 71,
+          "fn": 209,
+          "tn": 924,
+          "precision": 0.9077922077922078,
+          "recall": 0.7698237885462555,
+          "f1": 0.833134684147795
+        },
+        "files": {
+          "tp": 95,
+          "fp": 15,
+          "fn": 20,
+          "tn": 70,
+          "precision": 0.8636363636363636,
+          "recall": 0.8260869565217391,
+          "f1": 0.8444444444444444
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 133,
+          "matched": 92,
+          "fast": 57,
+          "empty_alarms": 15,
+          "empty_seconds": 376.08512499999983
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 775,
+          "fp": 133,
+          "fn": 133,
+          "tn": 862,
+          "precision": 0.8535242290748899,
+          "recall": 0.8535242290748899,
+          "f1": 0.8535242290748899
+        },
+        "files": {
+          "tp": 104,
+          "fp": 26,
+          "fn": 11,
+          "tn": 59,
+          "precision": 0.8,
+          "recall": 0.9043478260869565,
+          "f1": 0.8489795918367347
+        },
+        "alarm": {
+          "episodes": 149,
+          "alarms": 150,
+          "matched": 101,
+          "fast": 61,
+          "empty_alarms": 26,
+          "empty_seconds": 376.08512499999983
+        }
+      }
+    },
+    "cal": {
+      "samples": 587,
+      "windows": 11093,
+      "positive": 851,
+      "groups": 585,
+      "error": 2.86102294921875e-06,
+      "ceiling": {
+        "needed_tp": 766,
+        "unavoidable_fp": 4686,
+        "max_fp_all_tp": 94
+      },
+      "common": {
+        "windows": {
+          "tp": 419,
+          "fp": 432,
+          "fn": 432,
+          "tn": 9810,
+          "precision": 0.49236192714453586,
+          "recall": 0.49236192714453586,
+          "f1": 0.49236192714453586
+        },
+        "files": {
+          "tp": 58,
+          "fp": 104,
+          "fn": 19,
+          "tn": 406,
+          "precision": 0.35802469135802467,
+          "recall": 0.7532467532467533,
+          "f1": 0.48535564853556484
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 209,
+          "matched": 41,
+          "fast": 14,
+          "empty_alarms": 127,
+          "empty_seconds": 5086.558312499999
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 419,
+          "fp": 432,
+          "fn": 432,
+          "tn": 9810,
+          "precision": 0.49236192714453586,
+          "recall": 0.49236192714453586,
+          "f1": 0.49236192714453586
+        },
+        "files": {
+          "tp": 58,
+          "fp": 104,
+          "fn": 19,
+          "tn": 406,
+          "precision": 0.35802469135802467,
+          "recall": 0.7532467532467533,
+          "f1": 0.48535564853556484
+        },
+        "alarm": {
+          "episodes": 112,
+          "alarms": 209,
+          "matched": 41,
+          "fast": 14,
+          "empty_alarms": 127,
+          "empty_seconds": 5086.558312499999
+        }
+      }
+    },
+    "fresh": {
+      "samples": 997,
+      "windows": 18724,
+      "positive": 1851,
+      "groups": 997,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 1666,
+        "unavoidable_fp": 5047,
+        "max_fp_all_tp": 205
+      },
+      "common": {
+        "windows": {
+          "tp": 1129,
+          "fp": 785,
+          "fn": 722,
+          "tn": 16088,
+          "precision": 0.589864158829676,
+          "recall": 0.6099405726634252,
+          "f1": 0.599734395750332
+        },
+        "files": {
+          "tp": 114,
+          "fp": 155,
+          "fn": 22,
+          "tn": 706,
+          "precision": 0.42379182156133827,
+          "recall": 0.8382352941176471,
+          "f1": 0.562962962962963
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 344,
+          "matched": 90,
+          "fast": 30,
+          "empty_alarms": 193,
+          "empty_seconds": 8544.709937499998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1129,
+          "fp": 785,
+          "fn": 722,
+          "tn": 16088,
+          "precision": 0.589864158829676,
+          "recall": 0.6099405726634252,
+          "f1": 0.599734395750332
+        },
+        "files": {
+          "tp": 114,
+          "fp": 155,
+          "fn": 22,
+          "tn": 706,
+          "precision": 0.42379182156133827,
+          "recall": 0.8382352941176471,
+          "f1": 0.562962962962963
+        },
+        "alarm": {
+          "episodes": 190,
+          "alarms": 344,
+          "matched": 90,
+          "fast": 30,
+          "empty_alarms": 193,
+          "empty_seconds": 8544.709937499998
+        }
+      }
+    },
+    "test": {
+      "samples": 345,
+      "windows": 3494,
+      "positive": 1805,
+      "groups": 84,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 1625,
+        "unavoidable_fp": 546,
+        "max_fp_all_tp": 200
+      },
+      "common": {
+        "windows": {
+          "tp": 1358,
+          "fp": 197,
+          "fn": 447,
+          "tn": 1492,
+          "precision": 0.8733118971061093,
+          "recall": 0.7523545706371191,
+          "f1": 0.8083333333333333
+        },
+        "files": {
+          "tp": 189,
+          "fp": 41,
+          "fn": 38,
+          "tn": 77,
+          "precision": 0.8217391304347826,
+          "recall": 0.8325991189427313,
+          "f1": 0.8271334792122538
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 265,
+          "matched": 167,
+          "fast": 106,
+          "empty_alarms": 42,
+          "empty_seconds": 538.5999999999998
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 1550,
+          "fp": 427,
+          "fn": 255,
+          "tn": 1262,
+          "precision": 0.7840161861406171,
+          "recall": 0.8587257617728532,
+          "f1": 0.819672131147541
+        },
+        "files": {
+          "tp": 211,
+          "fp": 65,
+          "fn": 16,
+          "tn": 53,
+          "precision": 0.7644927536231884,
+          "recall": 0.9295154185022027,
+          "f1": 0.8389662027833003
+        },
+        "alarm": {
+          "episodes": 300,
+          "alarms": 318,
+          "matched": 180,
+          "fast": 116,
+          "empty_alarms": 71,
+          "empty_seconds": 538.5999999999998
+        }
+      }
+    },
+    "anonymous72": {
+      "samples": 666,
+      "windows": 12556,
+      "positive": 1069,
+      "groups": 642,
+      "error": 1.9073486328125e-06,
+      "ceiling": {
+        "needed_tp": 963,
+        "unavoidable_fp": 1908,
+        "max_fp_all_tp": 118
+      },
+      "common": {
+        "windows": {
+          "tp": 788,
+          "fp": 380,
+          "fn": 281,
+          "tn": 11107,
+          "precision": 0.6746575342465754,
+          "recall": 0.7371375116931712,
+          "f1": 0.7045149754135003
+        },
+        "files": {
+          "tp": 74,
+          "fp": 80,
+          "fn": 6,
+          "tn": 506,
+          "precision": 0.4805194805194805,
+          "recall": 0.925,
+          "f1": 0.6324786324786325
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 205,
+          "matched": 74,
+          "fast": 33,
+          "empty_alarms": 100,
+          "empty_seconds": 5818.1486875
+        }
+      },
+      "preset": {
+        "windows": {
+          "tp": 788,
+          "fp": 380,
+          "fn": 281,
+          "tn": 11107,
+          "precision": 0.6746575342465754,
+          "recall": 0.7371375116931712,
+          "f1": 0.7045149754135003
+        },
+        "files": {
+          "tp": 74,
+          "fp": 80,
+          "fn": 6,
+          "tn": 506,
+          "precision": 0.4805194805194805,
+          "recall": 0.925,
+          "f1": 0.6324786324786325
+        },
+        "alarm": {
+          "episodes": 127,
+          "alarms": 205,
+          "matched": 74,
+          "fast": 33,
+          "empty_alarms": 100,
+          "empty_seconds": 5818.1486875
+        }
+      }
+    }
+  }
+}

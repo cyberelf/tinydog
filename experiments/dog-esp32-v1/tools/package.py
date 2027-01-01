@@ -7,6 +7,7 @@ import subprocess
 import sys
 
 import numpy as np
+from contrast import normalize
 from score90 import T, final, input_features, load, params
 
 
@@ -37,11 +38,18 @@ def package(name):
     xx = np.empty((3, 96, 64), "i1")
     assert front.extract(raw.ctypes.data, len(raw), xx.ctypes.data) == 3
     data = np.concatenate([xx[0, :48][None], xx[:, 48:]])
+    if cfg.get("planes") == 2:
+        data = normalize(data)
     inp = np.asarray(io["table"], dtype="i1")[data.astype("i") + 128]
     path = T / (name + ".tflite")
     assert io["sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
     rc = subprocess.run(
-        [str(T / "micro"), str(path), "61440", "106496"],
+        [
+            str(T / "micro"),
+            str(path),
+            str(cfg.get("persistent_kib", 60) * 1024),
+            str(cfg.get("work_kib", 104) * 1024),
+        ],
         input=inp.tobytes(),
         stdout=subprocess.PIPE,
         check=True,
@@ -64,7 +72,14 @@ def package(name):
                 print(",".join(text[j : j + 32]) + ",", file=f)
             print("};", file=f)
 
-        if "cache_bytes" in cfg:
+        if cfg.get("planes") == 2:
+            assert cfg["cache_bytes"] == 3 * cfg["hidden"]
+            print("#define TINYDOG_CONTRAST 1", file=f)
+            print(f"#define TINYDOG_READ_UNITS {cfg['widths'][-1]}", file=f)
+            print(f"#define TINYDOG_WORK_KIB {cfg['work_kib']}", file=f)
+            print(f"#define TINYDOG_PERSISTENT_KIB {cfg['persistent_kib']}", file=f)
+            print(f"#define TINYDOG_CACHE_BYTES {cfg['cache_bytes']}", file=f)
+        elif "cache_bytes" in cfg:
             assert cfg["cache_bytes"] in (192, 3072, 6144)
             # Dual arena sizes for the released ESP32 graphs, in KiB.
             work, persistent = {70: (80, 28), 7: (84, 32), 9: (84, 44)}.get(

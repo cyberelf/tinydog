@@ -8,6 +8,7 @@ import time
 import numpy as np
 import tensorflow as tf
 from backbone import T
+from contrast import normalize
 
 
 def sha(p):
@@ -28,9 +29,16 @@ class Network:
         x, old = it.get_input_details()
         y, new = it.get_output_details()
         state_size = int(np.prod(old["shape"]))
-        assert state_size in (192, 3072, 6144, 12288)
         assert np.array_equal(old["shape"], new["shape"])
-        assert np.prod(x["shape"]) == 3072 and np.prod(y["shape"]) == 384
+        self.channels = int(y["shape"][-1])
+        self.planes = int(x["shape"][-1])
+        assert tuple(x["shape"]) == (1, 48, 64, self.planes)
+        assert tuple(y["shape"]) == (1, 6, 1, self.channels)
+        if self.planes == 2:
+            assert tuple(old["shape"]) == (1, 3, 1, self.channels)
+        else:
+            assert self.planes == 1 and self.channels == 64
+            assert state_size in (192, 3072, 6144, 12288)
         assert old["quantization"] == new["quantization"]
         assert all(t["dtype"] == np.int8 for t in (x, old, y, new))
         self.it = it
@@ -62,12 +70,19 @@ class Network:
         assert len(x) == len(ids)
         newfile = np.r_[True, ids[:-1] != ids[1:]]
         assert not np.any(np.any(x[1:, :48] != x[:-1, 48:], axis=(1, 2)) & ~newfile[1:])
-        out = np.empty((len(x), 6, 64), dtype="i1")
+        out = np.empty((len(x), 6, self.channels), dtype="i1")
         xidx, prev, yidx, cache = self.index
         model = self.it
         start = time.time()
-        xall = self.lookup[x.astype("i2") + 128].reshape(-1, 2, 1, 48, 64, 1)
-        for j, row in enumerate(xall):
+        for j in range(len(x)):
+            if j % 512 == 0:
+                chunk = x[j : j + 512].reshape(-1, 48, 64)
+                if self.planes == 2:
+                    chunk = normalize(chunk)
+                block = self.lookup[chunk.astype("i2") + 128].reshape(
+                    -1, 2, 1, 48, 64, self.planes
+                )
+            row = block[j % 512]
             if newfile[j]:
                 self.prev.fill(self.config["state"][1])
                 model.set_tensor(prev, self.prev)
@@ -78,7 +93,7 @@ class Network:
             model.set_tensor(xidx, row[1])
             model.invoke()
             self.prev = model.get_tensor(cache)
-            out[j] = model.get_tensor(yidx).reshape(6, 64)
+            out[j] = model.get_tensor(yidx).reshape(6, self.channels)
             if j and j % 4000 == 0:
                 print(self.name, p, j, round(time.time() - start, 2), flush=True)
         np.savez(dest, emb=out, sha=self.sha)

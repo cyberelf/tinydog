@@ -13,6 +13,12 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## ESP32 V3 · 设备端去掉 YAMNet
+
+[四档模型实测](experiments/dog-esp32-v3/)中，56.4 KiB 的自研网络比 V2 精简版省 81% 的模型空间和 88% 的卷积乘加，Barkopedia 和 DCASE 的逐窗 F1 分别为 80.40% 和 58.69%。增至 250.4 KiB 后，分别为 80.83% 和 59.97%，仍低于 V2 精简版的 85.80% 和 66.52%。本轮保留训练阶段的教师监督。四款固件通过模拟器自检，实机效果待测。
+
+[选择过程](experiments/dog-esp32-v3/results/development.json) · [同一门槛复测](experiments/dog-esp32-v3/results/report.json) · [复算和部署](experiments/dog-esp32-v3/REPRODUCE.md)
+
 ## ESP32 V2 · 更小的流式模型
 
 [本轮实验](experiments/dog-esp32-v2/)将精简版模型从 445.4 KiB 压到 295.9 KiB，张量区预留从 164 KiB 降到 108 KiB。四个固件均通过经典 ESP32 模拟器自检，仍需实机验证。**逐窗双 90% 尚未达到。**

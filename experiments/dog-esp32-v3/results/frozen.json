@@ -1,0 +1,243 @@
+{
+  "primary": "k256",
+  "threshold": "common",
+  "goal": 0.9,
+  "models": {
+    "k32": {
+      "name": "deep32",
+      "sha256": {
+        "deep32.npz": "31da4fd14280e75213d23b340bff0e5c3f26451cfe9525e8af9a830c814a47ca",
+        "deep32.json": "aab3cc591cad9d522fe451c27572441407731cfff7fea13e32d8cea49e753c38",
+        "deep32_io.json": "2d6b8ecc507c4d6807620a15b14f5ff7d69a494bcf25aa662352715670082712",
+        "deep32_choice.json": "9d6e86a58c8e874c457b8148b639d9048ac92155f46cc84fcc6591cd5bc04d7a",
+        "deep32.tflite": "2f218767fc7684be48e4c986011756956b99d2d6318ea273a0cd1968e3e9c6d1",
+        "deep32/dog.tflite": "2f218767fc7684be48e4c986011756956b99d2d6318ea273a0cd1968e3e9c6d1",
+        "deep32/params.hpp": "3509b70f8a51912643ab60506b213bf98285734643473de830e81437c45b41d1"
+      },
+      "common": 0.1599999964237213,
+      "cuts": {
+        "valid": -0.5400000214576721,
+        "cal": 0.1599999964237213
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 678,
+            "fp": 76,
+            "fn": 230,
+            "tn": 919,
+            "precision": 0.8992042440318302,
+            "recall": 0.7466960352422908,
+            "f1": 0.8158844765342961
+          },
+          "preset": {
+            "tp": 760,
+            "fp": 146,
+            "fn": 148,
+            "tn": 849,
+            "precision": 0.8388520971302428,
+            "recall": 0.8370044052863436,
+            "f1": 0.8379272326350606
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 377,
+            "fp": 469,
+            "fn": 474,
+            "tn": 9773,
+            "precision": 0.44562647754137114,
+            "recall": 0.44300822561692127,
+            "f1": 0.44431349440188567
+          },
+          "preset": {
+            "tp": 377,
+            "fp": 469,
+            "fn": 474,
+            "tn": 9773,
+            "precision": 0.44562647754137114,
+            "recall": 0.44300822561692127,
+            "f1": 0.44431349440188567
+          }
+        }
+      }
+    },
+    "k64": {
+      "name": "deep64",
+      "sha256": {
+        "deep64.npz": "83af65fc5173b5f1a019b410614828ae93ebbd40b4286ffb4c0b720cbbc86fc4",
+        "deep64.json": "58a49cb69feec98e0d0f047110c66dd11ab85027be0ce49566f0cab9a9fd94b0",
+        "deep64_io.json": "8d347480bc9a7eaa66c66f0a0ba1c042c98db209791b9f697a28caa2af6c59f6",
+        "deep64_choice.json": "041c1a7dc750ce5c19c017c42eb2cbd58cf6247d6f28fead836c6850bb4b0ddb",
+        "deep64.tflite": "77f3a6da28a7b6fe573aa45956a6764205bff8face53209a4d5f77bbfd1b9a5d",
+        "deep64/dog.tflite": "77f3a6da28a7b6fe573aa45956a6764205bff8face53209a4d5f77bbfd1b9a5d",
+        "deep64/params.hpp": "5192e81b1fd1f0a4dcc71fbef0fcab2bd5931393232088415adcb5d4a25265dc"
+      },
+      "common": 1.0800000429153442,
+      "cuts": {
+        "valid": 0.17000000178813934,
+        "cal": 1.0800000429153442
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 669,
+            "fp": 69,
+            "fn": 239,
+            "tn": 926,
+            "precision": 0.9065040650406504,
+            "recall": 0.736784140969163,
+            "f1": 0.8128797083839611
+          },
+          "preset": {
+            "tp": 777,
+            "fp": 141,
+            "fn": 131,
+            "tn": 854,
+            "precision": 0.8464052287581699,
+            "recall": 0.8557268722466961,
+            "f1": 0.8510405257393209
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 386,
+            "fp": 466,
+            "fn": 465,
+            "tn": 9776,
+            "precision": 0.45305164319248825,
+            "recall": 0.4535840188014101,
+            "f1": 0.4533176746917205
+          },
+          "preset": {
+            "tp": 386,
+            "fp": 466,
+            "fn": 465,
+            "tn": 9776,
+            "precision": 0.45305164319248825,
+            "recall": 0.4535840188014101,
+            "f1": 0.4533176746917205
+          }
+        }
+      }
+    },
+    "k128": {
+      "name": "deep128",
+      "sha256": {
+        "deep128.npz": "5fee3ddf50d4d9ced6cd9941f505518386bb22478e619bd0063ab7d9edd0e6e3",
+        "deep128.json": "69e0017d2b0ae2f239307984c5c630e5a974bcb9bec80696ccdec7ac32cea84a",
+        "deep128_io.json": "c38947da8a952430ca16a7f68ff1016aae90f93022a00f9eb49b931af2cfe282",
+        "deep128_choice.json": "ab2d3e9f84d39f1ed9027ef6672270d5e28cd96f3a84f3a04a0b35d7b03dafa7",
+        "deep128.tflite": "8dac17e405eaeed30462cb97af309f8c6fe68b7ee6b65ba4e2557ac514e5e70d",
+        "deep128/dog.tflite": "8dac17e405eaeed30462cb97af309f8c6fe68b7ee6b65ba4e2557ac514e5e70d",
+        "deep128/params.hpp": "a9c50917e2cf4cf2fdbe8dc4d8da316b2606351229e64f0b2d53cbccf97d01a4"
+      },
+      "common": 1.2999999523162842,
+      "cuts": {
+        "valid": 0.25999999046325684,
+        "cal": 1.2999999523162842
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 659,
+            "fp": 63,
+            "fn": 249,
+            "tn": 932,
+            "precision": 0.9127423822714681,
+            "recall": 0.7257709251101322,
+            "f1": 0.8085889570552147
+          },
+          "preset": {
+            "tp": 770,
+            "fp": 136,
+            "fn": 138,
+            "tn": 859,
+            "precision": 0.8498896247240618,
+            "recall": 0.8480176211453745,
+            "f1": 0.8489525909592062
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 372,
+            "fp": 479,
+            "fn": 479,
+            "tn": 9763,
+            "precision": 0.4371327849588719,
+            "recall": 0.4371327849588719,
+            "f1": 0.4371327849588719
+          },
+          "preset": {
+            "tp": 372,
+            "fp": 479,
+            "fn": 479,
+            "tn": 9763,
+            "precision": 0.4371327849588719,
+            "recall": 0.4371327849588719,
+            "f1": 0.4371327849588719
+          }
+        }
+      }
+    },
+    "k256": {
+      "name": "deep256",
+      "sha256": {
+        "deep256.npz": "d4ddaabbbbd030411ed1bdc933fd2301f1365cdb88764e2bb292705ca11d9477",
+        "deep256.json": "a100eace823ca55ec5096ca1091d9786698ac8bffe2ee15c7ac8645dde77da0a",
+        "deep256_io.json": "cc6f6e8fa7d3ebbd2683330f4fbb9cec7f4d2eb39bf7eec0c4bca27bed44d14d",
+        "deep256_choice.json": "3a3fe670c9b4819645ef9a7bdd961a1197991920978fc642c04eb56fb4dae4b1",
+        "deep256.tflite": "b57bd3fc11498a67ff61d0b706fe22e936efd7153cc455adc59a33db0978aefc",
+        "deep256/dog.tflite": "b57bd3fc11498a67ff61d0b706fe22e936efd7153cc455adc59a33db0978aefc",
+        "deep256/params.hpp": "2b5fb9b3b594ac758b819fd3e103005c303450ee6a0d04f9d546159d92a9dcec"
+      },
+      "common": 1.4500000476837158,
+      "cuts": {
+        "valid": 0.4300000071525574,
+        "cal": 1.4500000476837158
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 699,
+            "fp": 71,
+            "fn": 209,
+            "tn": 924,
+            "precision": 0.9077922077922078,
+            "recall": 0.7698237885462555,
+            "f1": 0.833134684147795
+          },
+          "preset": {
+            "tp": 775,
+            "fp": 133,
+            "fn": 133,
+            "tn": 862,
+            "precision": 0.8535242290748899,
+            "recall": 0.8535242290748899,
+            "f1": 0.8535242290748899
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 419,
+            "fp": 432,
+            "fn": 432,
+            "tn": 9810,
+            "precision": 0.49236192714453586,
+            "recall": 0.49236192714453586,
+            "f1": 0.49236192714453586
+          },
+          "preset": {
+            "tp": 419,
+            "fp": 432,
+            "fn": 432,
+            "tn": 9810,
+            "precision": 0.49236192714453586,
+            "recall": 0.49236192714453586,
+            "f1": 0.49236192714453586
+          }
+        }
+      }
+    }
+  }
+}

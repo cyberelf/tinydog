@@ -23,7 +23,8 @@ def check(name, row):
         assert sha(T / file) == digest, (name, file)
 
 
-def lock(names=NAMES):
+def lock(names=NAMES, primary="accuracy"):
+    assert primary in names
     dest = T / "frozen.json"
     if dest.exists():
         raise FileExistsError(dest)
@@ -50,7 +51,7 @@ def lock(names=NAMES):
         )
     with dest.open("x") as f:
         json.dump(
-            {"primary": "accuracy", "threshold": "common", "goal": 0.90, "models": out},
+            {"primary": primary, "threshold": "common", "goal": 0.90, "models": out},
             f,
             indent=2,
         )

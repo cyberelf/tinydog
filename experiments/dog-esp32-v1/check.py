@@ -61,21 +61,25 @@ def check_private(folder, lock, resources):
             assert hashlib.sha256(src.read_bytes()).hexdigest() == digest, src
 
 
-def main(root=D, *, reserved_kib=None):
+def main(
+    root=D, *, reserved_kib=None, expected=EXPECTED, primary="accuracy", channels=None
+):
     if not __debug__:
         raise SystemExit("Run without -O to enable the checks")
     lock, report = read("frozen", root), read("report", root)
-    resources, parity, errors = (read(k, root) for k in ("resources", "parity", "errors"))
+    resources, parity, errors = (
+        read(k, root) for k in ("resources", "parity", "errors")
+    )
     assert (
         set(lock["models"])
         == set(report)
-        == set(EXPECTED)
+        == set(expected)
         == set(resources)
         == set(parity)
         == set(errors)
     )
     assert (lock["primary"], lock["threshold"], lock["goal"]) == (
-        "accuracy",
+        primary,
         "common",
         0.90,
     )
@@ -88,7 +92,8 @@ def main(root=D, *, reserved_kib=None):
             assert min(row) >= 0 and sum(row) > 0
             totals[key].append(row)
     for model, parts in report.items():
-        assert set(parts) == EXPECTED[model]
+        assert set(parts) == expected[model]
+        width = channels[model] if channels is not None else 64
         resource = resources[model]
         assert resource["app"] <= 0x1F0000
         assert (
@@ -102,7 +107,7 @@ def main(root=D, *, reserved_kib=None):
         for d in parity[model].values():
             assert (
                 d["mismatches"] == d["max_lsb"] == 0
-                and d["vcodes"] == d["windows"] * 384
+                and d["vcodes"] == d["windows"] * 6 * width
             )
             assert 0 < d["positives"] < d["windows"]
         for p, d in parts.items():
@@ -154,9 +159,7 @@ def main(root=D, *, reserved_kib=None):
     assert not totals
     if len(sys.argv) > 1:
         check_private(Path(sys.argv[1]), lock, resources)
-    print(
-        f"{root.name} grouped counts, scores, error breakdown and boot records OK"
-    )
+    print(f"{root.name} grouped counts, scores, error breakdown and boot records OK")
 
 
 if __name__ == "__main__":

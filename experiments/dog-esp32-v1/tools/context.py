@@ -92,10 +92,14 @@ def predict(net, x, ids):
 
 
 def weak_data(tap):
+    x, y, ids = data("weak", tap)
+    return x, weak_targets(y, ids), ids
+
+
+def weak_targets(y, ids):
     import os
 
     cache = Path(os.environ["C"]) / "weak"
-    x, y, ids = data("weak", tap)
     sup = json.loads((cache / "supervision.json").read_text())
     lengths = np.array(
         [
@@ -115,7 +119,7 @@ def weak_data(tap):
     clip = np.array(["Dog" in rec["weak"] for rec in sup])[ids]
     y[:, :] = -1
     y[:, 0] = clip / (1 + np.exp(-1.7 * (teacher - 0.15)))
-    return x, y, ids
+    return y
 
 
 def train(

@@ -12,9 +12,10 @@ REPS = 10000
 SEED = 71802
 
 
-def groups(version):
+def groups(version, directory=None):
     data = defaultdict(list)
-    with (ROOT / f"dog-esp32-v{version}" / "results/groups.csv").open() as f:
+    directory = directory or ROOT / f"dog-esp32-v{version}" / "results"
+    with (directory / "groups.csv").open() as f:
         for row in csv.DictReader(f):
             if row["split"] not in ("test", "fresh", "anonymous72"):
                 continue
@@ -33,7 +34,10 @@ def f1(x):
 
 
 def paired():
-    a, b = groups(1), groups(2)
+    return compare(groups(1), groups(2))
+
+
+def compare(a, b):
     assert a.keys() == b.keys()
     rng = np.random.default_rng(SEED)
     out = {"seed": SEED, "replicates": REPS, "delta_f1_pp": {}}

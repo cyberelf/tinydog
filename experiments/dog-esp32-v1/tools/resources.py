@@ -26,8 +26,10 @@ def measure(folder, rec):
     assert sha(folder / "params.hpp") == rec["sha256"][name + "/params.hpp"]
     header = (folder / "params.hpp").read_text()
     past = int(re.search(r"kHistory = (\d+);", header)[1])
-    # 96 rows of quantized readout, 7 logits and their float32 scales/biases.
-    head = 96 * (6 + past) * 64 + 7 * 96 + 2 * 4 * (96 + 7)
+    width = int(re.search(r"kChannels = (\d+),", header)[1])
+    m = re.search(r"#define TINYDOG_READ_UNITS (\d+)", header)
+    units = int(m[1]) if m else 96
+    head = units * (6 + past) * width + 7 * units + 2 * 4 * (units + 7)
     fw = folder / "firmware"
     app = (fw / "tinydog90.bin").read_bytes()
     assert app.count(model.read_bytes()) == 1
