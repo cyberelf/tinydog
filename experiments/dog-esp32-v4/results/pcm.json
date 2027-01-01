@@ -1,0 +1,114 @@
+{
+  "control": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.974670453350427e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.999389568993706e-09,
+      "decision_errors": 0
+    }
+  },
+  "mined": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.884643578506598e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 3.9270020124604343e-08,
+      "decision_errors": 0
+    }
+  },
+  "roomonly": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.9969481885625555e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.999999969612645e-09,
+      "decision_errors": 0
+    }
+  },
+  "transfer": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.97436536406326e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.8291015630752554e-08,
+      "decision_errors": 0
+    }
+  },
+  "both": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.970092781775293e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.968261801963081e-09,
+      "decision_errors": 0
+    }
+  },
+  "soft": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.997558811226099e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.190673763559971e-08,
+      "decision_errors": 0
+    }
+  },
+  "joint": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.97741714511335e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 3.868408171570081e-08,
+      "decision_errors": 0
+    }
+  },
+  "overlay": {
+    "valid": {
+      "files": 10,
+      "windows": 124,
+      "max_difference": 4.965820199487325e-09,
+      "decision_errors": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 188,
+      "max_difference": 4.899902261712441e-09,
+      "decision_errors": 0
+    }
+  }
+}

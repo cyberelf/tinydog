@@ -13,6 +13,12 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## ESP32 V4 · 同样大小的模型，家庭录音少报错 45 窗
+
+[V4 的八组对照](experiments/dog-esp32-v4/)沿用 56.4 KiB 的 V3 k64 学生模型。训练时向 V2 精简版学习声学特征和分类分数，同时提高困难负样本权重。DCASE 家庭录音的逐窗精确率和召回率从 57.81% 和 59.59% 提到 60.06% 和 61.75%，少误报 45 窗，少漏检 40 窗。按犬吠发生后 1 秒内报警计，两版均命中 90/190 阵。V4 未达到双 90%。八套固件通过模拟器自检，实机表现待测。
+
+[逐窗与事件复测](experiments/dog-esp32-v4/results/report.json) · [配对比较](experiments/dog-esp32-v4/results/paired.json) · [复算和部署](experiments/dog-esp32-v4/REPRODUCE.md)
+
 ## ESP32 V3 · 设备端去掉 YAMNet
 
 [四档模型实测](experiments/dog-esp32-v3/)中，56.4 KiB 的自研网络比 V2 精简版省 81% 的模型空间和 88% 的卷积乘加，Barkopedia 和 DCASE 的逐窗 F1 分别为 80.40% 和 58.69%。增至 250.4 KiB 后，分别为 80.83% 和 59.97%，仍低于 V2 精简版的 85.80% 和 66.52%。本轮保留训练阶段的教师监督。四款固件通过模拟器自检，实机效果待测。

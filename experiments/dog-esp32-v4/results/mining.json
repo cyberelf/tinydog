@@ -1,0 +1,32 @@
+{
+  "strong": {
+    "windows": 13179,
+    "eligible": 0,
+    "hard": 0,
+    "files": 0
+  },
+  "room": {
+    "windows": 16109,
+    "eligible": 8272,
+    "hard": 1034,
+    "files": 214
+  },
+  "strong4000": {
+    "windows": 12602,
+    "eligible": 0,
+    "hard": 0,
+    "files": 0
+  },
+  "room4000": {
+    "windows": 15299,
+    "eligible": 7858,
+    "hard": 982,
+    "files": 206
+  },
+  "weak": {
+    "windows": 22405,
+    "eligible": 18754,
+    "hard": 2344,
+    "files": 462
+  }
+}

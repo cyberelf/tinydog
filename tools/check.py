@@ -229,6 +229,10 @@ def main():
         check=True,
     )
     subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-esp32-v4/check.py"],
+        check=True,
+    )
+    subprocess.run(
         [sys.executable, ROOT / "experiments/dog-teacher-v103/check103.py"],
         check=True,
         stdout=subprocess.DEVNULL,

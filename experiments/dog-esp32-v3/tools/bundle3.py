@@ -32,7 +32,7 @@ def dump(path, contents):
     path.write_text(json.dumps(contents, indent=2) + "\n")
 
 
-def bundle(dest):
+def bundle(dest, *, version="V3", comparison=paired, extra_results=()):
     models = load("frozen")["models"]
     for key, record in models.items():
         check(record["name"], record)
@@ -61,11 +61,11 @@ def bundle(dest):
         costs[key] = measure(profile, record)
     dump(dest / "native.json", native)
     dump(T / "resources.json", costs)
-    dump(T / "paired.json", paired(T))
+    dump(T / "paired.json", comparison(T))
     dump(T / "pcm.json", verify(dest))
-    for name in RESULTS:
+    for name in (*RESULTS, *extra_results):
         shutil.copy2(T / name, dest / "results")
-    assemble(dest, "V3")
+    assemble(dest, version)
 
 
 if __name__ == "__main__":
