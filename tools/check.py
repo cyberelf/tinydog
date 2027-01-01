@@ -187,7 +187,7 @@ def main():
         stdout=subprocess.DEVNULL,
     )
     for version in range(16, 90):
-        if version in (38, 42, 68, 69, 72, 78, 79, 80, 81, 84, 85, 86, 87, 88, 89):
+        if version in (38, 42, 68, 69, 72, 78, 79, 80, 81, 84, 86, 87, 88, 89):
             continue
         subprocess.run(
             [

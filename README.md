@@ -24,6 +24,10 @@ python3 tools/detect.py mono16.wav --size micro
 
 [整条复核](experiments/dog-teacher-v86/)在开发阶段减少了连续误报，在原目标上取消了 7 个误报和 23 个命中。[单条运行方式](experiments/dog-teacher-v87/) · [错误分析](experiments/dog-teacher-v89/)
 
+## V85 短录音复核
+
+[两种编码器](experiments/dog-teacher-v85/)在犬声开发集上用整条和局部意见一致的结果复核短录音。错窗从 96 个降到 94 个，精确率 94.63%，召回率 95.04%。
+
 ## V78 至 V84 为什么要分开看两批家庭录音
 
 [666 条历史开发录音上的校准](experiments/dog-teacher-v78/)按声音来源分组留出，V67 校准后精确率 96.27%、召回率 96.45%。这批录音较容易，[旧版 V12 用同样方法](experiments/dog-teacher-v84/)也能达到 95.98% 和 96.07%。原目标的 997 条家庭录音后续在 [V88](experiments/dog-teacher-v88/) 另行复测。 犬声开发集加入新分类器后，错误总数仍未低于 96。
