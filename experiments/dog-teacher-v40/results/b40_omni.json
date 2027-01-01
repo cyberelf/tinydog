@@ -1,0 +1,9 @@
+{
+  "part": "strong",
+  "view": "omni",
+  "dimension": 1280,
+  "positive_segments": 5993,
+  "negative_segments": 8454,
+  "positive_sources": 766,
+  "negative_sources": 1220
+}

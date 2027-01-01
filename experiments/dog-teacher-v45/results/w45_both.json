@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_both",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "both"
+  },
+  "models": [
+    "w45_both_1901.txt",
+    "w45_both_1907.txt",
+    "w45_both_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7455718505722662,
+    "cut": 0.1,
+    "dev": {
+      "tp": 639,
+      "fp": 206,
+      "fn": 212,
+      "precision": 0.7562130177514793,
+      "recall": 0.7508813160987075,
+      "f1": 0.7535377358490566,
+      "achieved": false
+    },
+    "ap": 0.816197815032326
+  }
+}

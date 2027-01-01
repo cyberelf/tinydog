@@ -1,0 +1,30 @@
+{
+  "primary": {
+    "tp": 740,
+    "fp": 114,
+    "fn": 111,
+    "precision": 0.8665105386416861,
+    "recall": 0.8695652173913043,
+    "f1": 0.8680351906158358,
+    "achieved": false
+  },
+  "remove_gate": {
+    "tp": 761,
+    "fp": 166,
+    "fn": 90,
+    "precision": 0.8209277238403452,
+    "recall": 0.8942420681551116,
+    "f1": 0.8560179977502812,
+    "achieved": false
+  },
+  "omissions": {
+    "gate": 21,
+    "timing": 69,
+    "both": 21
+  },
+  "missed_files": 9,
+  "blocked_positive_files": 8,
+  "recoverable_files": 5,
+  "restored_on_missed": 21,
+  "blocked_spurious": 52
+}

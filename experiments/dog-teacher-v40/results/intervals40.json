@@ -1,0 +1,312 @@
+[
+  {
+    "part": "valid",
+    "left": "b40_anchor_oof",
+    "right": "b40_file_oof",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": -0.0020607327022890143,
+        "percentile95": [
+          -0.006151548963193296,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0010348994791992139,
+        "percentile95": [
+          -0.003072571042458544,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b40_anchor_oof",
+    "right": "b40_local_oof",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 9,
+    "differences": {
+      "precision": {
+        "point": -0.006513952279161073,
+        "percentile95": [
+          -0.01475278384383938,
+          -0.0019147568606171692
+        ]
+      },
+      "recall": {
+        "point": -0.005506607929515406,
+        "percentile95": [
+          -0.01360565265710246,
+          -0.0009496450910113383
+        ]
+      },
+      "f1": {
+        "point": -0.006012239547148801,
+        "percentile95": [
+          -0.012400966580329461,
+          -0.002636259934808316
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b40_anchor_oof",
+    "right": "b40_all_oof",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 7,
+    "differences": {
+      "precision": {
+        "point": -0.006513952279161073,
+        "percentile95": [
+          -0.01553411842351605,
+          -0.0013535949570760689
+        ]
+      },
+      "recall": {
+        "point": -0.005506607929515406,
+        "percentile95": [
+          -0.01526749957879187,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.006012239547148801,
+        "percentile95": [
+          -0.01336898458674746,
+          -0.002056550416894425
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b40_anchor_oof",
+    "right": "b40_contrast_oof",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 7,
+    "differences": {
+      "precision": {
+        "point": -0.003224478594950564,
+        "percentile95": [
+          -0.011030082554925557,
+          0.0014970155136401811
+        ]
+      },
+      "recall": {
+        "point": -0.0022026431718060735,
+        "percentile95": [
+          -0.009584773950719957,
+          0.0024590415986126745
+        ]
+      },
+      "f1": {
+        "point": -0.002715536250445516,
+        "percentile95": [
+          -0.008529627433716786,
+          0.0008014823369118064
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "b40_anchor_oof",
+    "right": "b40_everything_oof",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 7,
+    "differences": {
+      "precision": {
+        "point": -0.0043209698230207705,
+        "percentile95": [
+          -0.01267065260221166,
+          -0.00021334054490019564
+        ]
+      },
+      "recall": {
+        "point": -0.0033039647577092213,
+        "percentile95": [
+          -0.01105655957551693,
+          0.0017331774744848611
+        ]
+      },
+      "f1": {
+        "point": -0.003814437349346611,
+        "percentile95": [
+          -0.010045053618207669,
+          -0.0004548389499672682
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w40_anchor_oof",
+    "right": "w40_file_oof",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 1,
+    "differences": {
+      "precision": {
+        "point": 0.0006223284911809346,
+        "percentile95": [
+          0.0,
+          0.0022994463755411356
+        ]
+      },
+      "recall": {
+        "point": 0.004700352526439522,
+        "percentile95": [
+          0.0,
+          0.016304347826086918
+        ]
+      },
+      "f1": {
+        "point": 0.002649420267721858,
+        "percentile95": [
+          0.0,
+          0.009297738583834255
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w40_anchor_oof",
+    "right": "w40_local_oof",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 1,
+    "differences": {
+      "precision": {
+        "point": -0.0001564940930343095,
+        "percentile95": [
+          -0.0005350111152242932,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": -0.001175088131609825,
+        "percentile95": [
+          -0.0038561651993528428,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0006642985970564119,
+        "percentile95": [
+          -0.0021974527198713595,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w40_anchor_oof",
+    "right": "w40_all_oof",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": 0.0004672909965869332,
+        "percentile95": [
+          -0.00041870049208314055,
+          0.0021642337830895925
+        ]
+      },
+      "recall": {
+        "point": 0.003525264394829586,
+        "percentile95": [
+          -0.0031201653893419418,
+          0.01538501026694047
+        ]
+      },
+      "f1": {
+        "point": 0.001988228587911256,
+        "percentile95": [
+          -0.0017647170868832468,
+          0.008779054851411377
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w40_anchor_oof",
+    "right": "w40_contrast_oof",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": -0.00031335554309464,
+        "percentile95": [
+          -0.0009290257473957952,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": -0.002350176263219761,
+        "percentile95": [
+          -0.006053268765133235,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0013293773451370505,
+        "percentile95": [
+          -0.003421787806695176,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "w40_anchor_oof",
+    "right": "w40_everything_oof",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": -0.00031335554309464,
+        "percentile95": [
+          -0.0009290257473957952,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": -0.002350176263219761,
+        "percentile95": [
+          -0.006053268765133235,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0013293773451370505,
+        "percentile95": [
+          -0.003421787806695176,
+          0.0
+        ]
+      }
+    }
+  }
+]

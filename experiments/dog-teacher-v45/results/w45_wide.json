@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_wide",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "wide"
+  },
+  "models": [
+    "w45_wide_1901.txt",
+    "w45_wide_1907.txt",
+    "w45_wide_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7406497176430886,
+    "cut": 0.1,
+    "dev": {
+      "tp": 633,
+      "fp": 211,
+      "fn": 218,
+      "precision": 0.75,
+      "recall": 0.7438307873090482,
+      "f1": 0.7469026548672566,
+      "achieved": false
+    },
+    "ap": 0.8155582582846355
+  }
+}

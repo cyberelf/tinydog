@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w45more_wide",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "wide"
+  },
+  "models": [
+    "w45more_wide_1901.txt",
+    "w45more_wide_1907.txt",
+    "w45more_wide_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.75377775812576,
+    "cut": -0.225,
+    "dev": {
+      "tp": 648,
+      "fp": 197,
+      "fn": 203,
+      "precision": 0.7668639053254438,
+      "recall": 0.7614571092831962,
+      "f1": 0.7641509433962265,
+      "achieved": false
+    },
+    "ap": 0.8375602801815965
+  }
+}

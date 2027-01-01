@@ -122,7 +122,14 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    for version in range(16, 38):
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v42/diagnose42.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    for version in range(16, 48):
+        if version in (38, 42):
+            continue
         subprocess.run(
             [
                 sys.executable,

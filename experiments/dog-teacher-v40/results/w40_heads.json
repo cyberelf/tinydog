@@ -1,0 +1,99 @@
+{
+  "profiles": {
+    "views": [
+      "tags",
+      "shape",
+      "speech"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 216,
+    "file_dimension": 216
+  },
+  "audio": {
+    "views": [
+      "yam",
+      "encoder",
+      "wav",
+      "perch"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 288,
+    "file_dimension": 288
+  },
+  "bio": {
+    "views": [
+      "perch",
+      "dog",
+      "wav"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 216,
+    "file_dimension": 216
+  },
+  "dialogue": {
+    "views": [
+      "omni",
+      "speech",
+      "wav"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 216,
+    "file_dimension": 216
+  },
+  "clean": {
+    "views": [
+      "tags",
+      "shape",
+      "speech",
+      "yam",
+      "encoder",
+      "wav",
+      "perch",
+      "omni"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 576,
+    "file_dimension": 576
+  },
+  "everything": {
+    "views": [
+      "tags",
+      "shape",
+      "speech",
+      "yam",
+      "encoder",
+      "wav",
+      "perch",
+      "omni",
+      "dog",
+      "stem"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 720,
+    "file_dimension": 720
+  },
+  "contrast": {
+    "views": [
+      "tags",
+      "shape",
+      "speech",
+      "yam",
+      "encoder",
+      "wav",
+      "perch",
+      "omni",
+      "dog",
+      "stem"
+    ],
+    "windows": 16299,
+    "files": 866,
+    "dimension": 120,
+    "file_dimension": 120
+  }
+}

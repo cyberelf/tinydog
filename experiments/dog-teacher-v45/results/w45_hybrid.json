@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_hybrid",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "hybrid"
+  },
+  "models": [
+    "w45_hybrid_1901.txt",
+    "w45_hybrid_1907.txt",
+    "w45_hybrid_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8478303624965395,
+    "cut": 0.2,
+    "dev": {
+      "tp": 728,
+      "fp": 132,
+      "fn": 123,
+      "precision": 0.8465116279069768,
+      "recall": 0.8554641598119859,
+      "f1": 0.8509643483343075,
+      "achieved": false
+    },
+    "ap": 0.8985568160332261
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_native",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "native"
+  },
+  "models": [
+    "w45_native_1901.txt",
+    "w45_native_1907.txt",
+    "w45_native_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.830762713509673,
+    "cut": -0.125,
+    "dev": {
+      "tp": 720,
+      "fp": 150,
+      "fn": 131,
+      "precision": 0.8275862068965517,
+      "recall": 0.8460634547591069,
+      "f1": 0.8367228355607205,
+      "achieved": false
+    },
+    "ap": 0.9118074884362176
+  }
+}

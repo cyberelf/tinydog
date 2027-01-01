@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_mask",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "mask"
+  },
+  "models": [
+    "w46_mask_1901.txt",
+    "w46_mask_1907.txt",
+    "w46_mask_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8312925566735192,
+    "cut": 0.275,
+    "dev": {
+      "tp": 708,
+      "fp": 139,
+      "fn": 143,
+      "precision": 0.8358913813459268,
+      "recall": 0.8319623971797885,
+      "f1": 0.833922261484099,
+      "achieved": false
+    },
+    "ap": 0.8958670156517198
+  }
+}

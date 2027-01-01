@@ -96,3 +96,7 @@ python3 experiments/dog-teacher-v23/replay23.py
 ## V32 至 V37 发声边界、录音阈值和标注核查
 
 V32 至 V37 在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`。在 [V35](../experiments/dog-teacher-v35/) 另运行 `python3 frontier35.py` 复算按录音调阈值的理想界限。V32 使用冻结编码器的中间表示，V33 复用 V31 的训练特征。V34 和 V36 还提供了更换分折的重复结果。V37 的音频复听文字在 [audit37.csv](../experiments/dog-teacher-v37/audit37.csv)。
+
+## V39 至 V47 补漏和前后文实验
+
+V39 至 V47 在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`，其中 [V42](../experiments/dog-teacher-v42/) 只做错误分析，改用 `python3 diagnose42.py`。V39 依赖 V27 的声轨，V45 和 V46 分别重新裁切和遮挡音频。仓库只保留汇总结果与匿名复听结论。

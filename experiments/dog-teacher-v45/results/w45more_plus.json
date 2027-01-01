@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w45more_plus",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "delta"
+  },
+  "models": [
+    "w45more_plus_1901.txt",
+    "w45more_plus_1907.txt",
+    "w45more_plus_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8609791654839768,
+    "cut": 0.225,
+    "dev": {
+      "tp": 734,
+      "fp": 117,
+      "fn": 117,
+      "precision": 0.8625146886016452,
+      "recall": 0.8625146886016452,
+      "f1": 0.8625146886016452,
+      "achieved": false
+    },
+    "ap": 0.928321718735717
+  }
+}

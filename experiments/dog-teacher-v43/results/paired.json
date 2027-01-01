@@ -1,0 +1,680 @@
+{
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "rescue43",
+          "anchor",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "open": {
+        "source": [
+          "rescue43",
+          "open",
+          "cal"
+        ],
+        "flip": [
+          2,
+          3,
+          1332,
+          1333,
+          1334,
+          1335,
+          2519,
+          2521,
+          2522,
+          2523,
+          4307,
+          4308,
+          4314,
+          4315,
+          4316,
+          4654,
+          4655,
+          4661,
+          4662,
+          4885,
+          4886,
+          4887,
+          5283,
+          5284,
+          5747,
+          5748,
+          5959,
+          5960,
+          5961,
+          5962,
+          6189,
+          6703,
+          7412,
+          7413,
+          7673,
+          7674,
+          7948,
+          8110,
+          8111,
+          8112,
+          8113,
+          8149,
+          8150,
+          8160,
+          8161,
+          8162,
+          8569,
+          8570,
+          8571,
+          8572,
+          8573,
+          8645,
+          8646,
+          8943,
+          8944,
+          8947,
+          8949,
+          8950,
+          9249,
+          9310,
+          9311,
+          10734,
+          10735,
+          10737,
+          10738,
+          10739,
+          10740,
+          10981,
+          11002,
+          11003,
+          11004,
+          11013,
+          11014
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 21,
+          "incorrect_fp": 52,
+          "incorrect_fn": 0
+        }
+      },
+      "local": {
+        "source": [
+          "rescue43",
+          "local",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_careful": {
+        "source": [
+          "rescue43",
+          "local_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_near": {
+        "source": [
+          "rescue43",
+          "local_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak": {
+        "source": [
+          "rescue43",
+          "peak",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_careful": {
+        "source": [
+          "rescue43",
+          "peak_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_near": {
+        "source": [
+          "rescue43",
+          "peak_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair": {
+        "source": [
+          "rescue43",
+          "pair",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_careful": {
+        "source": [
+          "rescue43",
+          "pair_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_near": {
+        "source": [
+          "rescue43",
+          "pair_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote": {
+        "source": [
+          "rescue43",
+          "vote",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_careful": {
+        "source": [
+          "rescue43",
+          "vote_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_near": {
+        "source": [
+          "rescue43",
+          "vote_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower": {
+        "source": [
+          "rescue43",
+          "lower",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_careful": {
+        "source": [
+          "rescue43",
+          "lower_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_near": {
+        "source": [
+          "rescue43",
+          "lower_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned": {
+        "source": [
+          "rescue43",
+          "learned",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_careful": {
+        "source": [
+          "rescue43",
+          "learned_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_near": {
+        "source": [
+          "rescue43",
+          "learned_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "rescue43",
+          "anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "open": {
+        "source": [
+          "rescue43",
+          "open",
+          "weak"
+        ],
+        "flip": [
+          87,
+          103,
+          104,
+          135,
+          138,
+          151,
+          201,
+          202,
+          204,
+          224,
+          226,
+          296,
+          338,
+          351,
+          377,
+          511,
+          597,
+          628,
+          681,
+          917,
+          930,
+          948,
+          1009,
+          1025,
+          1030,
+          1105,
+          1157
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 2,
+          "incorrect_fp": 25,
+          "incorrect_fn": 0
+        }
+      },
+      "local": {
+        "source": [
+          "rescue43",
+          "local",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_careful": {
+        "source": [
+          "rescue43",
+          "local_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_near": {
+        "source": [
+          "rescue43",
+          "local_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak": {
+        "source": [
+          "rescue43",
+          "peak",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_careful": {
+        "source": [
+          "rescue43",
+          "peak_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_near": {
+        "source": [
+          "rescue43",
+          "peak_near",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "pair": {
+        "source": [
+          "rescue43",
+          "pair",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_careful": {
+        "source": [
+          "rescue43",
+          "pair_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_near": {
+        "source": [
+          "rescue43",
+          "pair_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote": {
+        "source": [
+          "rescue43",
+          "vote",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_careful": {
+        "source": [
+          "rescue43",
+          "vote_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_near": {
+        "source": [
+          "rescue43",
+          "vote_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower": {
+        "source": [
+          "rescue43",
+          "lower",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_careful": {
+        "source": [
+          "rescue43",
+          "lower_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_near": {
+        "source": [
+          "rescue43",
+          "lower_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned": {
+        "source": [
+          "rescue43",
+          "learned",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_careful": {
+        "source": [
+          "rescue43",
+          "learned_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_near": {
+        "source": [
+          "rescue43",
+          "learned_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

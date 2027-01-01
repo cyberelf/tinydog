@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b46_solo",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "solo"
+  },
+  "models": [
+    "b46_solo_1901.txt",
+    "b46_solo_1907.txt",
+    "b46_solo_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8875800611038022,
+    "cut": -0.4,
+    "dev": {
+      "tp": 813,
+      "fp": 102,
+      "fn": 95,
+      "precision": 0.8885245901639345,
+      "recall": 0.8953744493392071,
+      "f1": 0.8919363686231486,
+      "achieved": false
+    },
+    "ap": 0.963382745377228
+  }
+}

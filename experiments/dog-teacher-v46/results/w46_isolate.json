@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_isolate",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "isolate"
+  },
+  "models": [
+    "w46_isolate_1901.txt",
+    "w46_isolate_1907.txt",
+    "w46_isolate_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8371316116937144,
+    "cut": 0.175,
+    "dev": {
+      "tp": 716,
+      "fp": 137,
+      "fn": 135,
+      "precision": 0.839390386869871,
+      "recall": 0.8413631022326674,
+      "f1": 0.8403755868544601,
+      "achieved": false
+    },
+    "ap": 0.8929766562196545
+  }
+}

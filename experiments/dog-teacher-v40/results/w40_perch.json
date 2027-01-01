@@ -1,0 +1,9 @@
+{
+  "part": "room",
+  "view": "perch",
+  "dimension": 1536,
+  "positive_segments": 4399,
+  "negative_segments": 12766,
+  "positive_sources": 416,
+  "negative_sources": 839
+}

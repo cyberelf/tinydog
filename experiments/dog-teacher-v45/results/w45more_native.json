@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w45more_native",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "native"
+  },
+  "models": [
+    "w45more_native_1901.txt",
+    "w45more_native_1907.txt",
+    "w45more_native_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8316258295157164,
+    "cut": -0.325,
+    "dev": {
+      "tp": 715,
+      "fp": 143,
+      "fn": 136,
+      "precision": 0.8333333333333334,
+      "recall": 0.8401880141010576,
+      "f1": 0.8367466354593329,
+      "achieved": false
+    },
+    "ap": 0.9269071309754707
+  }
+}

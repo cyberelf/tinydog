@@ -1,0 +1,1834 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "guard_anchor": {
+        "source": [
+          "valid_adjust41",
+          "guard_anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_positive": {
+        "source": [
+          "valid_adjust41",
+          "guard_positive",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_signed": {
+        "source": [
+          "valid_adjust41",
+          "guard_signed",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_fresh": {
+        "source": [
+          "valid_adjust41",
+          "guard_fresh",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 3
+        }
+      },
+      "guard_mild": {
+        "source": [
+          "valid_adjust41",
+          "guard_mild",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 1
+        }
+      },
+      "guard_same_cut": {
+        "source": [
+          "valid_adjust41",
+          "guard_same_cut",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 2
+        }
+      },
+      "guard_robust": {
+        "source": [
+          "valid_adjust41",
+          "guard_robust",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "tracks_anchor": {
+        "source": [
+          "valid_adjust41",
+          "tracks_anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_positive": {
+        "source": [
+          "valid_adjust41",
+          "tracks_positive",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_signed": {
+        "source": [
+          "valid_adjust41",
+          "tracks_signed",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 3
+        }
+      },
+      "tracks_fresh": {
+        "source": [
+          "valid_adjust41",
+          "tracks_fresh",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1157,
+          1214,
+          1260,
+          1276,
+          1509,
+          1551,
+          1552,
+          1603,
+          1626,
+          1827,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 6,
+          "incorrect_fp": 7,
+          "incorrect_fn": 6
+        }
+      },
+      "tracks_mild": {
+        "source": [
+          "valid_adjust41",
+          "tracks_mild",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1509,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 4,
+          "incorrect_fn": 3
+        }
+      },
+      "tracks_same_cut": {
+        "source": [
+          "valid_adjust41",
+          "tracks_same_cut",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1157,
+          1509,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 4,
+          "incorrect_fn": 3
+        }
+      },
+      "tracks_robust": {
+        "source": [
+          "valid_adjust41",
+          "tracks_robust",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1260,
+          1509,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 4,
+          "incorrect_fn": 4
+        }
+      },
+      "context_anchor": {
+        "source": [
+          "valid_adjust41",
+          "context_anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "context_positive": {
+        "source": [
+          "valid_adjust41",
+          "context_positive",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_signed": {
+        "source": [
+          "valid_adjust41",
+          "context_signed",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          1012,
+          1051,
+          1144,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "context_fresh": {
+        "source": [
+          "valid_adjust41",
+          "context_fresh",
+          "total"
+        ],
+        "flip": [
+          27,
+          176,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1252,
+          1309,
+          1336,
+          1419,
+          1509,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 6,
+          "incorrect_fp": 1,
+          "incorrect_fn": 7
+        }
+      },
+      "context_mild": {
+        "source": [
+          "valid_adjust41",
+          "context_mild",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          993,
+          1012,
+          1051,
+          1144,
+          1509,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "context_same_cut": {
+        "source": [
+          "valid_adjust41",
+          "context_same_cut",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          993,
+          1012,
+          1051,
+          1144,
+          1509,
+          1549,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "context_robust": {
+        "source": [
+          "valid_adjust41",
+          "context_robust",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          848,
+          912,
+          993,
+          1012,
+          1051,
+          1144,
+          1509,
+          1549
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "all_anchor": {
+        "source": [
+          "valid_adjust41",
+          "all_anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "all_positive": {
+        "source": [
+          "valid_adjust41",
+          "all_positive",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_signed": {
+        "source": [
+          "valid_adjust41",
+          "all_signed",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          1012,
+          1051,
+          1144,
+          1509,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 2
+        }
+      },
+      "all_fresh": {
+        "source": [
+          "valid_adjust41",
+          "all_fresh",
+          "total"
+        ],
+        "flip": [
+          27,
+          176,
+          261,
+          380,
+          448,
+          490,
+          530,
+          678,
+          848,
+          885,
+          892,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1157,
+          1214,
+          1252,
+          1260,
+          1276,
+          1309,
+          1336,
+          1509,
+          1532,
+          1551,
+          1552,
+          1626,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 5,
+          "incorrect_fn": 13
+        }
+      },
+      "all_mild": {
+        "source": [
+          "valid_adjust41",
+          "all_mild",
+          "total"
+        ],
+        "flip": [
+          176,
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1157,
+          1509,
+          1626,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 4,
+          "incorrect_fn": 4
+        }
+      },
+      "all_same_cut": {
+        "source": [
+          "valid_adjust41",
+          "all_same_cut",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1051,
+          1144,
+          1157,
+          1509,
+          1626,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 5,
+          "incorrect_fp": 4,
+          "incorrect_fn": 3
+        }
+      },
+      "all_robust": {
+        "source": [
+          "valid_adjust41",
+          "all_robust",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1157,
+          1260,
+          1509,
+          1626,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 4,
+          "incorrect_fn": 4
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "guard_anchor": {
+        "source": [
+          "cal_adjust41",
+          "guard_anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_positive": {
+        "source": [
+          "cal_adjust41",
+          "guard_positive",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_signed": {
+        "source": [
+          "cal_adjust41",
+          "guard_signed",
+          "total"
+        ],
+        "flip": [
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "guard_fresh": {
+        "source": [
+          "cal_adjust41",
+          "guard_fresh",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          2413,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "guard_mild": {
+        "source": [
+          "cal_adjust41",
+          "guard_mild",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "guard_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "guard_same_cut",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "guard_robust": {
+        "source": [
+          "cal_adjust41",
+          "guard_robust",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "tracks_anchor": {
+        "source": [
+          "cal_adjust41",
+          "tracks_anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_positive": {
+        "source": [
+          "cal_adjust41",
+          "tracks_positive",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_signed": {
+        "source": [
+          "cal_adjust41",
+          "tracks_signed",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1236,
+          2067,
+          3315,
+          3469,
+          5074,
+          6449,
+          6708,
+          7582,
+          8007,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 6
+        }
+      },
+      "tracks_fresh": {
+        "source": [
+          "cal_adjust41",
+          "tracks_fresh",
+          "total"
+        ],
+        "flip": [
+          717,
+          1236,
+          2067,
+          2413,
+          4139,
+          4775,
+          5074,
+          6449,
+          6708,
+          6750,
+          6752,
+          7582,
+          8007,
+          9190,
+          9256,
+          9257,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 2,
+          "incorrect_fp": 3,
+          "incorrect_fn": 9
+        }
+      },
+      "tracks_mild": {
+        "source": [
+          "cal_adjust41",
+          "tracks_mild",
+          "total"
+        ],
+        "flip": [
+          1236,
+          2413,
+          5074,
+          7582,
+          8007,
+          9257
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 3
+        }
+      },
+      "tracks_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "tracks_same_cut",
+          "total"
+        ],
+        "flip": [
+          2413,
+          4140,
+          5074,
+          6708,
+          9256,
+          9257,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_robust": {
+        "source": [
+          "cal_adjust41",
+          "tracks_robust",
+          "total"
+        ],
+        "flip": [
+          1236,
+          2413,
+          5074,
+          8007,
+          9257
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "context_anchor": {
+        "source": [
+          "cal_adjust41",
+          "context_anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_positive": {
+        "source": [
+          "cal_adjust41",
+          "context_positive",
+          "total"
+        ],
+        "flip": [
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "context_signed": {
+        "source": [
+          "cal_adjust41",
+          "context_signed",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1235,
+          1236,
+          2062,
+          2067,
+          2129,
+          2413,
+          3315,
+          3891,
+          4140,
+          5074,
+          6449,
+          6502,
+          6708,
+          6750,
+          6751,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 6,
+          "incorrect_fp": 1,
+          "incorrect_fn": 7
+        }
+      },
+      "context_fresh": {
+        "source": [
+          "cal_adjust41",
+          "context_fresh",
+          "total"
+        ],
+        "flip": [
+          716,
+          1130,
+          1131,
+          1221,
+          1235,
+          1236,
+          1542,
+          1545,
+          2062,
+          2063,
+          2065,
+          2067,
+          2129,
+          2413,
+          2917,
+          3315,
+          4139,
+          4149,
+          4775,
+          5074,
+          5616,
+          5821,
+          6502,
+          6708,
+          6750,
+          6751,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 7,
+          "incorrect_fp": 1,
+          "incorrect_fn": 13
+        }
+      },
+      "context_mild": {
+        "source": [
+          "cal_adjust41",
+          "context_mild",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1236,
+          2062,
+          3315,
+          4139,
+          5074,
+          6502,
+          6708,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 5
+        }
+      },
+      "context_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "context_same_cut",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          2413,
+          4139,
+          5074,
+          6502,
+          6708,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      },
+      "context_robust": {
+        "source": [
+          "cal_adjust41",
+          "context_robust",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1236,
+          2062,
+          2067,
+          2413,
+          3315,
+          4139,
+          5074,
+          6502,
+          6708,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 6
+        }
+      },
+      "all_anchor": {
+        "source": [
+          "cal_adjust41",
+          "all_anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_positive": {
+        "source": [
+          "cal_adjust41",
+          "all_positive",
+          "total"
+        ],
+        "flip": [
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "all_signed": {
+        "source": [
+          "cal_adjust41",
+          "all_signed",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1235,
+          1236,
+          2067,
+          2129,
+          2413,
+          4140,
+          4773,
+          5074,
+          5610,
+          6502,
+          6708,
+          6750,
+          7694,
+          9257,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 8,
+          "incorrect_fp": 2,
+          "incorrect_fn": 5
+        }
+      },
+      "all_fresh": {
+        "source": [
+          "cal_adjust41",
+          "all_fresh",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1221,
+          1235,
+          1236,
+          2062,
+          2063,
+          2065,
+          2066,
+          2067,
+          2129,
+          2413,
+          2418,
+          2917,
+          3312,
+          3391,
+          4139,
+          4149,
+          4775,
+          5074,
+          5616,
+          6502,
+          6708,
+          6750,
+          6751,
+          6752,
+          8007,
+          9190,
+          9256,
+          9257,
+          9299,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 4,
+          "incorrect_fp": 6,
+          "incorrect_fn": 32
+        }
+      },
+      "all_mild": {
+        "source": [
+          "cal_adjust41",
+          "all_mild",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1235,
+          1236,
+          2062,
+          2067,
+          2413,
+          3315,
+          4139,
+          5074,
+          6502,
+          6708,
+          6750,
+          8007,
+          9190,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 4,
+          "incorrect_fp": 1,
+          "incorrect_fn": 8
+        }
+      },
+      "all_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "all_same_cut",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1221,
+          1236,
+          2413,
+          3312,
+          4140,
+          5074,
+          5616,
+          6502,
+          6708,
+          9190,
+          9257,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 6,
+          "incorrect_fp": 4,
+          "incorrect_fn": 2
+        }
+      },
+      "all_robust": {
+        "source": [
+          "cal_adjust41",
+          "all_robust",
+          "total"
+        ],
+        "flip": [
+          1130,
+          1131,
+          1235,
+          1236,
+          2062,
+          2067,
+          2413,
+          3315,
+          4139,
+          4775,
+          5074,
+          6708,
+          6750,
+          8007,
+          9190,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 4,
+          "incorrect_fp": 1,
+          "incorrect_fn": 8
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "guard_anchor": {
+        "source": [
+          "cal_adjust41",
+          "guard_anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_positive": {
+        "source": [
+          "cal_adjust41",
+          "guard_positive",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_signed": {
+        "source": [
+          "cal_adjust41",
+          "guard_signed",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_fresh": {
+        "source": [
+          "cal_adjust41",
+          "guard_fresh",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_mild": {
+        "source": [
+          "cal_adjust41",
+          "guard_mild",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "guard_same_cut",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "guard_robust": {
+        "source": [
+          "cal_adjust41",
+          "guard_robust",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_anchor": {
+        "source": [
+          "cal_adjust41",
+          "tracks_anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_positive": {
+        "source": [
+          "cal_adjust41",
+          "tracks_positive",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_signed": {
+        "source": [
+          "cal_adjust41",
+          "tracks_signed",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_fresh": {
+        "source": [
+          "cal_adjust41",
+          "tracks_fresh",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_mild": {
+        "source": [
+          "cal_adjust41",
+          "tracks_mild",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "tracks_same_cut",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "tracks_robust": {
+        "source": [
+          "cal_adjust41",
+          "tracks_robust",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_anchor": {
+        "source": [
+          "cal_adjust41",
+          "context_anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_positive": {
+        "source": [
+          "cal_adjust41",
+          "context_positive",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_signed": {
+        "source": [
+          "cal_adjust41",
+          "context_signed",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_fresh": {
+        "source": [
+          "cal_adjust41",
+          "context_fresh",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_mild": {
+        "source": [
+          "cal_adjust41",
+          "context_mild",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "context_same_cut",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "context_robust": {
+        "source": [
+          "cal_adjust41",
+          "context_robust",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_anchor": {
+        "source": [
+          "cal_adjust41",
+          "all_anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_positive": {
+        "source": [
+          "cal_adjust41",
+          "all_positive",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_signed": {
+        "source": [
+          "cal_adjust41",
+          "all_signed",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_fresh": {
+        "source": [
+          "cal_adjust41",
+          "all_fresh",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_mild": {
+        "source": [
+          "cal_adjust41",
+          "all_mild",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_same_cut": {
+        "source": [
+          "cal_adjust41",
+          "all_same_cut",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "all_robust": {
+        "source": [
+          "cal_adjust41",
+          "all_robust",
+          "weak"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

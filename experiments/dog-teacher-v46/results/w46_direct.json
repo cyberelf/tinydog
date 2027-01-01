@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_direct",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "reference"
+  },
+  "models": [
+    "w46_direct_1901.txt",
+    "w46_direct_1907.txt",
+    "w46_direct_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8503396568705726,
+    "cut": 0.175,
+    "dev": {
+      "tp": 730,
+      "fp": 129,
+      "fn": 121,
+      "precision": 0.8498253783469151,
+      "recall": 0.8578143360752056,
+      "f1": 0.8538011695906432,
+      "achieved": false
+    },
+    "ap": 0.8977776153570103
+  }
+}

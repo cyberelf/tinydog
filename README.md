@@ -13,6 +13,10 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## V39 至 V47 补漏和前后文实验
+
+[错误分析](experiments/dog-teacher-v42/)显示，家庭开发集漏报 111 窗，其中 45 窗来自整条漏掉的 9 条录音。另有 66 窗落在已检出部分犬声的录音里。[用相似录音补漏](experiments/dog-teacher-v40/)找回 4 窗，全部来自同一组。[遮住当前一秒](experiments/dog-teacher-v46/)后仍能凭前后文猜出不少犬声，这也有助于解释两声之间的误报。
+
 ## V32 至 V37 发声边界、录音阈值和标注核查
 
 [微调时序网络](experiments/dog-teacher-v32/)和[估计距发声边界的时间](experiments/dog-teacher-v33/)能改善部分单模型，合并后未稳定获益。家庭开发集的 225 个错误窗中，30 个离标注判定边界不超过 100 毫秒。[按录音校正分数](experiments/dog-teacher-v36/)在主分折中少误报 6 窗，漏报不变。另附[复听和时间偏移检查](experiments/dog-teacher-v37/)。

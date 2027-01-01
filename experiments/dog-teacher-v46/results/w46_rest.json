@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_rest",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "rest"
+  },
+  "models": [
+    "w46_rest_1901.txt",
+    "w46_rest_1907.txt",
+    "w46_rest_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8388288201209055,
+    "cut": 0.35,
+    "dev": {
+      "tp": 713,
+      "fp": 131,
+      "fn": 138,
+      "precision": 0.8447867298578199,
+      "recall": 0.8378378378378378,
+      "f1": 0.8412979351032448,
+      "achieved": false
+    },
+    "ap": 0.8948575009882364
+  }
+}

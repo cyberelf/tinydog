@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b46_isolate",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "isolate"
+  },
+  "models": [
+    "b46_isolate_1901.txt",
+    "b46_isolate_1907.txt",
+    "b46_isolate_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9123496376462398,
+    "cut": -0.475,
+    "dev": {
+      "tp": 829,
+      "fp": 78,
+      "fn": 79,
+      "precision": 0.9140022050716649,
+      "recall": 0.9129955947136564,
+      "f1": 0.9134986225895316,
+      "achieved": false
+    },
+    "ap": 0.9747082490601185
+  }
+}

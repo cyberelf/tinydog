@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_reference",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "reference"
+  },
+  "models": [
+    "w46_reference_1901.txt",
+    "w46_reference_1907.txt",
+    "w46_reference_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8383530599393964,
+    "cut": 0.275,
+    "dev": {
+      "tp": 715,
+      "fp": 134,
+      "fn": 136,
+      "precision": 0.8421672555948174,
+      "recall": 0.8401880141010576,
+      "f1": 0.8411764705882353,
+      "achieved": false
+    },
+    "ap": 0.8862981970147397
+  }
+}

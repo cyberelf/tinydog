@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b45_hybrid",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "hybrid"
+  },
+  "models": [
+    "b45_hybrid_1901.txt",
+    "b45_hybrid_1907.txt",
+    "b45_hybrid_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.927054370826504,
+    "cut": -0.325,
+    "dev": {
+      "tp": 843,
+      "fp": 65,
+      "fn": 65,
+      "precision": 0.9284140969162996,
+      "recall": 0.9284140969162996,
+      "f1": 0.9284140969162996,
+      "achieved": false
+    },
+    "ap": 0.9805859268868962
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b45_one",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "one"
+  },
+  "models": [
+    "b45_one_1901.txt",
+    "b45_one_1907.txt",
+    "b45_one_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8772333987223749,
+    "cut": -0.175,
+    "dev": {
+      "tp": 797,
+      "fp": 107,
+      "fn": 111,
+      "precision": 0.8816371681415929,
+      "recall": 0.8777533039647577,
+      "f1": 0.8796909492273731,
+      "achieved": false
+    },
+    "ap": 0.9552444449117881
+  }
+}

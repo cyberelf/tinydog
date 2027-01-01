@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w45more_hybrid",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "hybrid"
+  },
+  "models": [
+    "w45more_hybrid_1901.txt",
+    "w45more_hybrid_1907.txt",
+    "w45more_hybrid_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8605343788431721,
+    "cut": 0.05,
+    "dev": {
+      "tp": 741,
+      "fp": 121,
+      "fn": 110,
+      "precision": 0.8596287703016241,
+      "recall": 0.8707403055229143,
+      "f1": 0.8651488616462347,
+      "achieved": false
+    },
+    "ap": 0.9250135827779811
+  }
+}

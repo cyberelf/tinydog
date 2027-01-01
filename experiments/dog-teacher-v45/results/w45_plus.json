@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_plus",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "delta"
+  },
+  "models": [
+    "w45_plus_1901.txt",
+    "w45_plus_1907.txt",
+    "w45_plus_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8528168924198501,
+    "cut": 0.275,
+    "dev": {
+      "tp": 728,
+      "fp": 126,
+      "fn": 123,
+      "precision": 0.8524590163934426,
+      "recall": 0.8554641598119859,
+      "f1": 0.853958944281525,
+      "achieved": false
+    },
+    "ap": 0.9036119773164053
+  }
+}

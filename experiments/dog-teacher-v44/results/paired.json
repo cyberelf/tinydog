@@ -1,0 +1,1149 @@
+{
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "nested44",
+          "cases",
+          "anchor",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "open": {
+        "source": [
+          "nested44",
+          "cases",
+          "open",
+          "cal"
+        ],
+        "flip": [
+          2,
+          3,
+          1332,
+          1333,
+          1334,
+          1335,
+          2519,
+          2521,
+          2522,
+          2523,
+          4307,
+          4308,
+          4314,
+          4315,
+          4316,
+          4654,
+          4655,
+          4661,
+          4662,
+          4885,
+          4886,
+          4887,
+          5283,
+          5284,
+          5747,
+          5748,
+          5959,
+          5960,
+          5961,
+          5962,
+          6189,
+          6703,
+          7412,
+          7413,
+          7673,
+          7674,
+          7948,
+          8110,
+          8111,
+          8112,
+          8113,
+          8149,
+          8150,
+          8160,
+          8161,
+          8162,
+          8569,
+          8570,
+          8571,
+          8572,
+          8573,
+          8645,
+          8646,
+          8943,
+          8944,
+          8947,
+          8949,
+          8950,
+          9249,
+          9310,
+          9311,
+          10734,
+          10735,
+          10737,
+          10738,
+          10739,
+          10740,
+          10981,
+          11002,
+          11003,
+          11004,
+          11013,
+          11014
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 21,
+          "incorrect_fp": 52,
+          "incorrect_fn": 0
+        }
+      },
+      "local": {
+        "source": [
+          "nested44",
+          "cases",
+          "local",
+          "cal"
+        ],
+        "flip": [
+          4654,
+          4655,
+          4661,
+          4662,
+          4886,
+          4887,
+          8149,
+          8150,
+          8160,
+          8161,
+          8162
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 5,
+          "incorrect_fp": 6,
+          "incorrect_fn": 0
+        }
+      },
+      "local_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "local_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "local_near",
+          "cal"
+        ],
+        "flip": [
+          4654,
+          4655,
+          4661,
+          4662,
+          8149,
+          8150,
+          8160,
+          8161,
+          8162
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 5,
+          "incorrect_fp": 4,
+          "incorrect_fn": 0
+        }
+      },
+      "peak": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote",
+          "cal"
+        ],
+        "flip": [
+          8569,
+          8570,
+          8571
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned_careful",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned_near",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "compact_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "compact_fixed",
+          "cal"
+        ],
+        "flip": [
+          1332,
+          1333,
+          1334,
+          1335,
+          4654,
+          4662
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "compact_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "compact_adapt",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "narrow_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "narrow_fixed",
+          "cal"
+        ],
+        "flip": [
+          1332,
+          1333,
+          1334,
+          4654,
+          4655,
+          4661,
+          4662
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 3,
+          "incorrect_fp": 4,
+          "incorrect_fn": 0
+        }
+      },
+      "narrow_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "narrow_adapt",
+          "cal"
+        ],
+        "flip": [
+          8569,
+          8570,
+          8571
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "full_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "full_fixed",
+          "cal"
+        ],
+        "flip": [
+          1332,
+          1333,
+          1334
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "full_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "full_adapt",
+          "cal"
+        ],
+        "flip": [
+          8569,
+          8570
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "precise_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "precise_fixed",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "precise_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "precise_adapt",
+          "cal"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "relaxed_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "relaxed_fixed",
+          "cal"
+        ],
+        "flip": [
+          1332,
+          1333,
+          1334,
+          1335,
+          4654,
+          4655,
+          4661,
+          4662,
+          10739,
+          10740
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 6,
+          "incorrect_fp": 4,
+          "incorrect_fn": 0
+        }
+      },
+      "relaxed_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "relaxed_adapt",
+          "cal"
+        ],
+        "flip": [
+          4654
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "nested44",
+          "cases",
+          "anchor",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "open": {
+        "source": [
+          "nested44",
+          "cases",
+          "open",
+          "weak"
+        ],
+        "flip": [
+          87,
+          103,
+          104,
+          135,
+          138,
+          151,
+          201,
+          202,
+          204,
+          224,
+          226,
+          296,
+          338,
+          351,
+          377,
+          511,
+          597,
+          628,
+          681,
+          917,
+          930,
+          948,
+          1009,
+          1025,
+          1030,
+          1105,
+          1157
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 2,
+          "incorrect_fp": 25,
+          "incorrect_fn": 0
+        }
+      },
+      "local": {
+        "source": [
+          "nested44",
+          "cases",
+          "local",
+          "weak"
+        ],
+        "flip": [
+          201,
+          628,
+          917
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 2,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "local_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "local_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "local_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "local_near",
+          "weak"
+        ],
+        "flip": [
+          201,
+          377,
+          628,
+          917,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 2,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "peak": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "peak_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "peak_near",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "pair": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair",
+          "weak"
+        ],
+        "flip": [
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair_careful",
+          "weak"
+        ],
+        "flip": [
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "pair_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "pair_near",
+          "weak"
+        ],
+        "flip": [
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "vote": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          948,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 4,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "vote_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "vote_near",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "lower": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower",
+          "weak"
+        ],
+        "flip": [
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower_careful",
+          "weak"
+        ],
+        "flip": [
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "lower_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "lower_near",
+          "weak"
+        ],
+        "flip": [
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "learned": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_careful": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned_careful",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "learned_near": {
+        "source": [
+          "nested44",
+          "cases",
+          "learned_near",
+          "weak"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "compact_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "compact_fixed",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "compact_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "compact_adapt",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "narrow_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "narrow_fixed",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "narrow_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "narrow_adapt",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "full_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "full_fixed",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "full_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "full_adapt",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "precise_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "precise_fixed",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "precise_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "precise_adapt",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 2,
+          "incorrect_fn": 0
+        }
+      },
+      "relaxed_fixed": {
+        "source": [
+          "nested44",
+          "cases",
+          "relaxed_fixed",
+          "weak"
+        ],
+        "flip": [
+          377,
+          628,
+          1025
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "relaxed_adapt": {
+        "source": [
+          "nested44",
+          "cases",
+          "relaxed_adapt",
+          "weak"
+        ],
+        "flip": [
+          628
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

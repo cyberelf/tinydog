@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w45_delta",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "delta"
+  },
+  "models": [
+    "w45_delta_1901.txt",
+    "w45_delta_1907.txt",
+    "w45_delta_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8299792002616748,
+    "cut": -0.075,
+    "dev": {
+      "tp": 713,
+      "fp": 145,
+      "fn": 138,
+      "precision": 0.831002331002331,
+      "recall": 0.8378378378378378,
+      "f1": 0.8344060854300761,
+      "achieved": false
+    },
+    "ap": 0.8996176662384419
+  }
+}

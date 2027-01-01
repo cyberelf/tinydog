@@ -142,3 +142,11 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 [V32](../experiments/dog-teacher-v32/) 比较固定、微调和重新训练双向循环层。[V33](../experiments/dog-teacher-v33/) 同时学习犬声与时间距离。两版都用原始一秒窗计分。
 
 [V34](../experiments/dog-teacher-v34/) 按可能受影响的窗口数加权。[V35](../experiments/dog-teacher-v35/) 分开计算已知答案时的理论界限和实际计数器的表现，避免把按答案选择的报警线当成检测结果。[V36](../experiments/dog-teacher-v36/) 对每条录音作同幅度调整。家庭主分折的误报从 114 降到 108，漏报仍为 111。[V37](../experiments/dog-teacher-v37/) 检查统一时间偏移和窗口宽度，复听后保留原标签。
+
+## V39 至 V47 补漏和前后文实验
+
+[V39](../experiments/dog-teacher-v39/) 让时序网络判断分离出的声轨是否可信。[V40](../experiments/dog-teacher-v40/) 将当前半秒与带时间标注的训练库比较。[V41](../experiments/dog-teacher-v41/) 只估计定位分数需要改多少。
+
+[V42](../experiments/dog-teacher-v42/) 把整条漏报和局部漏报分开，附匿名复听记录。[V43](../experiments/dog-teacher-v43/) 和 [V44](../experiments/dog-teacher-v44/) 只复查整段没过线的候选。后者在家庭开发主分折补回 3 窗，另一批家庭录音多误报 3 条。
+
+[V45](../experiments/dog-teacher-v45/) 比较单窗和不同长度的前后文。[V46](../experiments/dog-teacher-v46/) 在保留时间位置的情况下将当前一秒静音，家庭开发集的平均精度仍为 81.09%。[V47](../experiments/dog-teacher-v47/) 让家庭和犬声共用判断规则时，犬声开发集误报增至 204 窗。

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w46_solo",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "solo"
+  },
+  "models": [
+    "w46_solo_1901.txt",
+    "w46_solo_1907.txt",
+    "w46_solo_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7289430463257531,
+    "cut": 0.125,
+    "dev": {
+      "tp": 630,
+      "fp": 224,
+      "fn": 221,
+      "precision": 0.7377049180327869,
+      "recall": 0.7403055229142186,
+      "f1": 0.7390029325513197,
+      "achieved": false
+    },
+    "ap": 0.8014927360742032
+  }
+}
