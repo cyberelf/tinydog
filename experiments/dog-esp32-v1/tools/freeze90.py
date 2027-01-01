@@ -23,12 +23,12 @@ def check(name, row):
         assert sha(T / file) == digest, (name, file)
 
 
-if __name__ == "__main__":
+def lock(names=NAMES):
     dest = T / "frozen.json"
     if dest.exists():
         raise FileExistsError(dest)
     out = {}
-    for k, name in NAMES.items():
+    for k, name in names.items():
         package(name)
         for p in ["fresh", "test", "anonymous72"]:
             if (T / f"{name}_{p}_emb.npz").exists():
@@ -54,3 +54,7 @@ if __name__ == "__main__":
             f,
             indent=2,
         )
+
+
+if __name__ == "__main__":
+    lock()

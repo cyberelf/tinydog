@@ -10,7 +10,11 @@
 #include "head.hpp"
 using namespace tinydog;
 static int pcm(tflite::MicroInterpreter &it) {
+#ifdef TINYDOG_CACHE_BYTES
+    MelStream<48> front;
+#else
     HalfStream front;
+#endif
     front.init();
     TimeHead context;
     int16_t block[8000];
@@ -24,10 +28,10 @@ static int pcm(tflite::MicroInterpreter &it) {
         auto *dst = it.input(0)->data.int8;
         for (int i = 0; i < 48; ++i)
             for (int j = 0; j < 64; ++j)
-                *dst++ = kMel[int(front.ring[(front.start + 48 + i) % 96][j]) + 128];
+                *dst++ = kMel[int(front.latest_half(i)[j]) + 128];
         if (it.Invoke() != kTfLiteOk)
             return 3;
-        memcpy(it.input(1)->data.int8, it.output(1)->data.int8, 12288);
+        memcpy(it.input(1)->data.int8, it.output(1)->data.int8, it.input(1)->bytes);
         if (++half == 1)
             continue;
         const float z = context.score(it.output(0)->data.int8);
@@ -56,20 +60,24 @@ int main(int argc, char **argv) {
     tflite::MicroInterpreter it(tflite::GetModel(bytes.data()), resolver, alloc);
     if (it.AllocateTensors() != kTfLiteOk)
         return 1;
-    std::fprintf(stderr, "arena %zu bytes, inputs %zu %zu, outputs %zu %zu\n",
-                 it.arena_used_bytes(), it.input(0)->bytes, it.input(1)->bytes, it.output(0)->bytes,
-                 it.output(1)->bytes);
-    if (it.inputs_size() != 2 || it.outputs_size() != 2 || it.input(0)->bytes != 3072 ||
-        it.input(1)->bytes != 12288 || it.output(0)->bytes != 384 || it.output(1)->bytes != 12288)
+    if (it.inputs_size() != 2 || it.outputs_size() != 2)
         return 2;
-    memset(it.input(1)->data.int8, it.input(1)->params.zero_point, 12288);
+    const auto state_bytes = it.input(1)->bytes;
+    if (it.input(0)->bytes != 3072 || it.output(0)->bytes != 384 ||
+        (state_bytes != 12288 && state_bytes != 6144 && state_bytes != 3072 && state_bytes != 192) ||
+        it.output(1)->bytes != state_bytes)
+        return 2;
+    std::fprintf(stderr, "arena %zu bytes, inputs %zu %zu, outputs %zu %zu\n",
+                 it.arena_used_bytes(), it.input(0)->bytes, state_bytes, it.output(0)->bytes,
+                 it.output(1)->bytes);
+    memset(it.input(1)->data.int8, it.input(1)->params.zero_point, it.input(1)->bytes);
 #ifdef TINYDOG_PCM
     return pcm(it);
 #else
     while (fread(it.input(0)->data.int8, 1, 3072, stdin) == 3072) {
         if (it.Invoke() != kTfLiteOk)
             return 3;
-        memcpy(it.input(1)->data.int8, it.output(1)->data.int8, 12288);
+        memcpy(it.input(1)->data.int8, it.output(1)->data.int8, it.input(1)->bytes);
         if (fwrite(it.output(0)->data.int8, 1, 384, stdout) != 384)
             return 4;
     }

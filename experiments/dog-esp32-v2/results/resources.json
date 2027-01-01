@@ -1,0 +1,110 @@
+{
+  "accuracy": {
+    "tflite": 961144,
+    "head": 99800,
+    "model": 1060944,
+    "app": 1313312,
+    "bootloader": 25984,
+    "static_dram": 27348,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 118200,
+      "reserved": 131072,
+      "front": 13684,
+      "history": 1668,
+      "checks": [
+        -8.2594,
+        -9.0464,
+        -7.2168
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "08b0c16fe1407bce4ec19bff1b71038979fbdaa67d24256d47c9192676fb5de9",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "87c29559db9fa340ccd739c87c1a2219b0582e330d225c14000aca165982813a",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "compact": {
+    "tflite": 227808,
+    "head": 75224,
+    "model": 303032,
+    "app": 555392,
+    "bootloader": 25984,
+    "static_dram": 26836,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 95704,
+      "reserved": 110592,
+      "front": 13684,
+      "history": 1156,
+      "checks": [
+        -7.9912,
+        -7.0186,
+        -5.0676
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "08b0c16fe1407bce4ec19bff1b71038979fbdaa67d24256d47c9192676fb5de9",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "127a83e486825a36be430bd692e6698863c2f62adf5040c87968bc84cb5896da",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "voice": {
+    "tflite": 398216,
+    "head": 75224,
+    "model": 473440,
+    "app": 725808,
+    "bootloader": 25984,
+    "static_dram": 26836,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 103032,
+      "reserved": 118784,
+      "front": 13684,
+      "history": 1156,
+      "checks": [
+        -1.951,
+        -1.8718,
+        -1.0896
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "08b0c16fe1407bce4ec19bff1b71038979fbdaa67d24256d47c9192676fb5de9",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "182aba4f7d77060749b5a7afdacd00b24cd94443d12cbb896b8686bb7f02d29d",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "home": {
+    "tflite": 961144,
+    "head": 99800,
+    "model": 1060944,
+    "app": 1313312,
+    "bootloader": 25984,
+    "static_dram": 27348,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 118200,
+      "reserved": 131072,
+      "front": 13684,
+      "history": 1668,
+      "checks": [
+        -8.5272,
+        -9.9017,
+        -7.3806
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "08b0c16fe1407bce4ec19bff1b71038979fbdaa67d24256d47c9192676fb5de9",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "264b0934ff51dafc6eb16c526db0f3c272e62e88ddfa519a499fe542bacbc78f",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  }
+}

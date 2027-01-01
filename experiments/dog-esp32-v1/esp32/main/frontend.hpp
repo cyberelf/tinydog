@@ -7,7 +7,8 @@
 namespace tinydog {
 // 16 kHz PCM. Each half-second contributes 48 frames, the last ending at the cut.
 // The first 5 ms are skipped independently in each half.
-struct HalfStream {
+template <int Frames> struct MelStream {
+    static_assert(Frames == 48 || Frames == 96);
     float re[512], im[512], w[400], cos512[256], sin512[256];
     struct Weight {
         int lo;
@@ -15,7 +16,7 @@ struct HalfStream {
     };
     Weight tri[257];
     int16_t pcm[400];
-    int8_t ring[96][64];
+    int8_t ring[Frames][64];
     int fill, start, remaining;
 
     void reset() {
@@ -73,7 +74,7 @@ struct HalfStream {
         }
         for (int j = 0; j < 64; ++j)
             ring[start][j] = int8_t(lrintf(logf(mel[j] + .001f) * 16));
-        start = (start + 1) % 96;
+        start = (start + 1) % Frames;
     }
     bool push(int16_t sample) {
         if (fill < 0) {
@@ -92,9 +93,13 @@ struct HalfStream {
         fill = -80;
         return true;
     }
+    const int8_t *latest_half(int i) const { return ring[(start + Frames - 48 + i) % Frames]; }
     void read(int8_t *out) const {
-        for (int i = 0; i < 96; ++i)
-            memcpy(out + i * 64, ring[(start + i) % 96], 64);
+        for (int i = 0; i < Frames; ++i)
+            memcpy(out + i * 64, ring[(start + i) % Frames], 64);
     }
 };
+// The offline extractor reads full windows. On the device the older half
+// has already been encoded and does not need storage in the Mel ring.
+using HalfStream = MelStream<96>;
 } // namespace tinydog

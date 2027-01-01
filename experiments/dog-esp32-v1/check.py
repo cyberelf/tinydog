@@ -25,8 +25,8 @@ EXPECTED = {
 }
 
 
-def read(stem):
-    return json.loads((D / "results" / (stem + ".json")).read_bytes())
+def read(stem, root=D):
+    return json.loads((root / "results" / (stem + ".json")).read_bytes())
 
 
 def check_counts(row, n):
@@ -61,11 +61,11 @@ def check_private(folder, lock, resources):
             assert hashlib.sha256(src.read_bytes()).hexdigest() == digest, src
 
 
-def main():
+def main(root=D, *, reserved_kib=None):
     if not __debug__:
         raise SystemExit("Run without -O to enable the checks")
-    lock, report = read("frozen"), read("report")
-    resources, parity, errors = read("resources"), read("parity"), read("errors")
+    lock, report = read("frozen", root), read("report", root)
+    resources, parity, errors = (read(k, root) for k in ("resources", "parity", "errors"))
     assert (
         set(lock["models"])
         == set(report)
@@ -80,7 +80,7 @@ def main():
         0.90,
     )
     totals = defaultdict(list)
-    with (D / "results" / "groups.csv").open() as f:
+    with (root / "results" / "groups.csv").open() as f:
         for r in csv.DictReader(f):
             key = (r["model"], r["split"], r["mode"])
             assert int(r["group"]) == len(totals[key])
@@ -95,7 +95,8 @@ def main():
             resource["head"] + resource["tflite"] == resource["model"] < resource["app"]
         )
         sim = resource["qemu"]
-        assert sim["arena"] <= sim["reserved"] == 164 * 1024
+        kib = 164 if reserved_kib is None else reserved_kib[model]
+        assert sim["arena"] <= sim["reserved"] == kib * 1024
         assert len(sim["checks"]) == 3 and sim["i2s_ready"]
         assert set(parity[model]) == {"valid", "cal"}
         for d in parity[model].values():
@@ -154,7 +155,7 @@ def main():
     if len(sys.argv) > 1:
         check_private(Path(sys.argv[1]), lock, resources)
     print(
-        "ESP32 v1: four profiles, grouped counts, scores, error breakdown and boot records OK"
+        f"{root.name} grouped counts, scores, error breakdown and boot records OK"
     )
 
 

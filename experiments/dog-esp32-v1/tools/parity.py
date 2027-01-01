@@ -4,11 +4,11 @@ import json
 import subprocess
 
 import numpy as np
-from freeze90 import NAMES
 from score90 import T, load
 
 out = {}
-for key, name in NAMES.items():
+for key, frozen in load("frozen")["models"].items():
+    name = frozen["name"]
     cfg = load(name + "_io")
     lookup = np.array(cfg["table"], "i1")
     rows = {}

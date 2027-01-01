@@ -27,12 +27,10 @@ class Network:
         it.allocate_tensors()
         x, old = it.get_input_details()
         y, new = it.get_output_details()
-        assert [np.prod(t["shape"]) for t in (x, old, y, new)] == [
-            3072,
-            12288,
-            384,
-            12288,
-        ]
+        state_size = int(np.prod(old["shape"]))
+        assert state_size in (192, 3072, 6144, 12288)
+        assert np.array_equal(old["shape"], new["shape"])
+        assert np.prod(x["shape"]) == 3072 and np.prod(y["shape"]) == 384
         assert old["quantization"] == new["quantization"]
         assert all(t["dtype"] == np.int8 for t in (x, old, y, new))
         self.it = it

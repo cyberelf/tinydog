@@ -15,7 +15,13 @@
 extern const unsigned char dog_model[] asm("_binary_dog_tflite_start");
 using namespace tinydog;
 static const char *TAG = "dog90";
+#ifdef TINYDOG_CACHE_BYTES
+static constexpr size_t state_bytes = TINYDOG_CACHE_BYTES;
+static MelStream<48> front;
+#else
+static constexpr size_t state_bytes = 12288;
 static HalfStream front;
+#endif
 static TimeHead context;
 static tflite::MicroMutableOpResolver<4> resolver;
 static tflite::MicroInterpreter *engine;
@@ -31,7 +37,7 @@ static void reset() {
     front.reset();
     context.reset();
     primed = false;
-    memset(engine->input(1)->data.int8, kStateZero, 12288);
+    memset(engine->input(1)->data.int8, kStateZero, state_bytes);
 }
 static bool setup() {
     if (resolver.AddConv2D() != kTfLiteOk || resolver.AddDepthwiseConv2D() != kTfLiteOk ||
@@ -40,8 +46,13 @@ static bool setup() {
     auto *model = tflite::GetModel(dog_model);
     if (model->version() != TFLITE_SCHEMA_VERSION)
         return false;
+#ifdef TINYDOG_CACHE_BYTES
+    constexpr size_t work_bytes = TINYDOG_WORK_KIB * 1024;
+    constexpr size_t persistent_bytes = TINYDOG_PERSISTENT_KIB * 1024;
+#else
     constexpr size_t work_bytes = 104 * 1024;
     constexpr size_t persistent_bytes = 60 * 1024;
+#endif
     constexpr auto caps = MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT;
     ESP_LOGI(TAG, "largest block %u", unsigned(heap_caps_get_largest_free_block(caps)));
     auto *work = static_cast<uint8_t *>(heap_caps_aligned_alloc(16, work_bytes, caps));
@@ -61,9 +72,9 @@ static bool setup() {
                a->params.zero_point == zero && a->params.scale == scale;
     };
     if (!ok(engine->input(0), 3072, kInputZero, kInputScale) ||
-        !ok(engine->input(1), 12288, kStateZero, kStateScale) ||
+        !ok(engine->input(1), state_bytes, kStateZero, kStateScale) ||
         !ok(engine->output(0), 6 * kChannels, kOutputZero, kOutputScale) ||
-        !ok(engine->output(1), 12288, kStateZero, kStateScale))
+        !ok(engine->output(1), state_bytes, kStateZero, kStateScale))
         return false;
     front.init();
     reset();
@@ -78,10 +89,10 @@ static int invoke(float &score) {
     auto *t = engine->input(0)->data.int8;
     for (int i = 0; i < 48; ++i)
         for (int j = 0; j < 64; ++j)
-            *t++ = kMel[int(front.ring[(front.start + 48 + i) % 96][j]) + 128];
+            *t++ = kMel[int(front.latest_half(i)[j]) + 128];
     if (engine->Invoke() != kTfLiteOk)
         return -1;
-    memcpy(engine->input(1)->data.int8, engine->output(1)->data.int8, 12288);
+    memcpy(engine->input(1)->data.int8, engine->output(1)->data.int8, state_bytes);
     if (!primed) {
         primed = true;
         return 0;

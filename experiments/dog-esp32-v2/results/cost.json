@@ -1,0 +1,38 @@
+{
+  "v1": {
+    "accuracy": {
+      "conv_macs": 37810176,
+      "cache_bytes": 12288
+    },
+    "compact": {
+      "conv_macs": 18604032,
+      "cache_bytes": 12288
+    },
+    "voice": {
+      "conv_macs": 37810176,
+      "cache_bytes": 12288
+    },
+    "home": {
+      "conv_macs": 37810176,
+      "cache_bytes": 12288
+    }
+  },
+  "v2": {
+    "accuracy": {
+      "conv_macs": 27141120,
+      "cache_bytes": 6144
+    },
+    "compact": {
+      "conv_macs": 12735744,
+      "cache_bytes": 3072
+    },
+    "voice": {
+      "conv_macs": 14898432,
+      "cache_bytes": 6144
+    },
+    "home": {
+      "conv_macs": 27141120,
+      "cache_bytes": 6144
+    }
+  }
+}

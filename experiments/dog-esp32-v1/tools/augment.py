@@ -7,7 +7,7 @@ from prepare import CACHE, EXP, TRAIN, WORK, clips, load
 from splitfeat import encode
 
 
-def augment(p, offset):
+def augment(p, offset, encoder=encode):
     assert p in TRAIN and 0 < offset < 8000
     name = p + str(offset)
     lib = ctypes.CDLL(str(WORK / "mel.so"))
@@ -33,7 +33,7 @@ def augment(p, offset):
         ids.append(np.full(length, i, "i"))
     np.save(WORK / f"{name}.npy", np.vstack(xs))
     np.savez(WORK / f"{name}_labels.npz", ids=np.concatenate(ids), y=np.vstack(targets))
-    encode(name)
+    encoder(name)
 
 
 if __name__ == "__main__":

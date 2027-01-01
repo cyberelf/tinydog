@@ -1,0 +1,243 @@
+{
+  "primary": "accuracy",
+  "threshold": "common",
+  "goal": 0.9,
+  "models": {
+    "accuracy": {
+      "name": "jointmap9",
+      "sha256": {
+        "jointmap9.npz": "4484d9f3b2a8704d29d2ece48488c84334ae50a2b88e76219a1c2fe63a316f14",
+        "jointmap9.json": "cc8a96481480a52fb47c32d0fa789b4a00f4f08783bac483724c5a0f6c23a7dd",
+        "jointmap9_io.json": "a544e4231fad646a8a13a84c2f74e30862263fa2853049802037982e73463e77",
+        "jointmap9_choice.json": "83976adce52de22e9c9a1c07fc3b4e4a85fc2e5a02215dee28e1f9810ecaf66c",
+        "jointmap9.tflite": "f7a11664131de99cf3d1bfcbc23db912d907eca204aea331697d1687fca6f151",
+        "jointmap9/dog.tflite": "f7a11664131de99cf3d1bfcbc23db912d907eca204aea331697d1687fca6f151",
+        "jointmap9/params.hpp": "e1f49cf4364e9b94b2e9b0f863282d22727456aad02dd7770c33768e9d792e16"
+      },
+      "common": -0.3799999952316284,
+      "cuts": {
+        "valid": -0.5299999713897705,
+        "cal": -0.3799999952316284
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 776,
+            "fp": 97,
+            "fn": 132,
+            "tn": 898,
+            "precision": 0.8888888888888888,
+            "recall": 0.8546255506607929,
+            "f1": 0.8714205502526671
+          },
+          "preset": {
+            "tp": 792,
+            "fp": 117,
+            "fn": 116,
+            "tn": 878,
+            "precision": 0.8712871287128713,
+            "recall": 0.8722466960352423,
+            "f1": 0.8717666483214089
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 522,
+            "fp": 333,
+            "fn": 329,
+            "tn": 9909,
+            "precision": 0.6105263157894737,
+            "recall": 0.6133960047003525,
+            "f1": 0.611957796014068
+          },
+          "preset": {
+            "tp": 522,
+            "fp": 333,
+            "fn": 329,
+            "tn": 9909,
+            "precision": 0.6105263157894737,
+            "recall": 0.6133960047003525,
+            "f1": 0.611957796014068
+          }
+        }
+      }
+    },
+    "compact": {
+      "name": "narrowLocal",
+      "sha256": {
+        "narrowLocal.npz": "8b3efa567be2637c76d6971ec429c1dbe60d98dbc1fad600f252f7b85bc116d5",
+        "narrowLocal.json": "aea3db2cd91d273b286d05d49039496f5ca9e546a52a4e8caba536581083cd1f",
+        "narrowLocal_io.json": "d8e39d4eda2aa30cd9e11c8e96e6501c6ccecfb35cd30d3fc5dc82177ae26763",
+        "narrowLocal_choice.json": "82e8c1e4481807b789ed9cde6883cc4ab77add8e654b15c673b279ce32777214",
+        "narrowLocal.tflite": "7bab4810263bbd85b4609e56a603cfbb09b57f1e1fe1352b8ef89b8e98f565ac",
+        "narrowLocal/dog.tflite": "7bab4810263bbd85b4609e56a603cfbb09b57f1e1fe1352b8ef89b8e98f565ac",
+        "narrowLocal/params.hpp": "4ba3e90b43d7a141f4f6dc798a457d02b169f43d89bb6b38c2094e87afb1262c"
+      },
+      "common": 0.5600000023841858,
+      "cuts": {
+        "valid": 0.05999999865889549,
+        "cal": 0.5600000023841858
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 762,
+            "fp": 82,
+            "fn": 146,
+            "tn": 913,
+            "precision": 0.9028436018957346,
+            "recall": 0.8392070484581498,
+            "f1": 0.8698630136986302
+          },
+          "preset": {
+            "tp": 796,
+            "fp": 113,
+            "fn": 112,
+            "tn": 882,
+            "precision": 0.8756875687568757,
+            "recall": 0.8766519823788547,
+            "f1": 0.876169510181618
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 483,
+            "fp": 361,
+            "fn": 368,
+            "tn": 9881,
+            "precision": 0.5722748815165877,
+            "recall": 0.5675675675675675,
+            "f1": 0.5699115044247788
+          },
+          "preset": {
+            "tp": 483,
+            "fp": 361,
+            "fn": 368,
+            "tn": 9881,
+            "precision": 0.5722748815165877,
+            "recall": 0.5675675675675675,
+            "f1": 0.5699115044247788
+          }
+        }
+      }
+    },
+    "voice": {
+      "name": "localVoice",
+      "sha256": {
+        "localVoice.npz": "37c0dcb422a1fc04d8a69e802e7bdfdb381b69748a9aa716e918ec1780d3c588",
+        "localVoice.json": "62fe7851654137a0840b2ad8f715ffda5b626209e7364a9bd72fc2c79f421c50",
+        "localVoice_io.json": "9c1062bda9125f3d2d040ad419f4a6f7201ff4fa1b9f00fa463c4df45ba77e55",
+        "localVoice_choice.json": "2cd22d8712d84b056095f6398881489fc1f9e44ae851476e6dc6d3c2aae3563d",
+        "localVoice.tflite": "aea72c23b202567cb18cac90361c8250651e55a731d6ee391f64ba0019a87258",
+        "localVoice/dog.tflite": "aea72c23b202567cb18cac90361c8250651e55a731d6ee391f64ba0019a87258",
+        "localVoice/params.hpp": "1e4740ab56966c604fe4fca1b5a4c7de8d11bd2d788eda0d848e5fa4a361c663"
+      },
+      "common": 2.8399999141693115,
+      "cuts": {
+        "valid": 0.009999999776482582,
+        "cal": 2.8399999141693115
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 575,
+            "fp": 24,
+            "fn": 333,
+            "tn": 971,
+            "precision": 0.9599332220367279,
+            "recall": 0.6332599118942731,
+            "f1": 0.7631055076310551
+          },
+          "preset": {
+            "tp": 806,
+            "fp": 104,
+            "fn": 102,
+            "tn": 891,
+            "precision": 0.8857142857142857,
+            "recall": 0.8876651982378855,
+            "f1": 0.8866886688668867
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 344,
+            "fp": 515,
+            "fn": 507,
+            "tn": 9727,
+            "precision": 0.40046565774155995,
+            "recall": 0.40423031727379555,
+            "f1": 0.4023391812865497
+          },
+          "preset": {
+            "tp": 344,
+            "fp": 515,
+            "fn": 507,
+            "tn": 9727,
+            "precision": 0.40046565774155995,
+            "recall": 0.40423031727379555,
+            "f1": 0.4023391812865497
+          }
+        }
+      }
+    },
+    "home": {
+      "name": "homeMap9",
+      "sha256": {
+        "homeMap9.npz": "6be6c186905e4150b0e560d78e821500683d14d57ed6bb0ea467e93d28fceb74",
+        "homeMap9.json": "87e2790aa186ed3ffc8d523ca39e5369a73c8f7dc78e56a83b6fc2f98f8d8a14",
+        "homeMap9_io.json": "bd06fff94c8b7028319afba464aba9afd45c4f58b74958bfd11d93289ec426a9",
+        "homeMap9_choice.json": "c253d38b03e9b03ade43cbead9b947061c5200d38bd506f0fde93d49cad5ec20",
+        "homeMap9.tflite": "943dc91fcb1ac88ec6f988d01fa63aab1d9c1d4548acb2825fc551abb9287f09",
+        "homeMap9/dog.tflite": "943dc91fcb1ac88ec6f988d01fa63aab1d9c1d4548acb2825fc551abb9287f09",
+        "homeMap9/params.hpp": "bd6c0b3947b56615aea270c91f633c493f12bc7f1c8b29ffb6da12dd78a96803"
+      },
+      "common": 0.38999998569488525,
+      "cuts": {
+        "valid": 1.159999966621399,
+        "cal": 0.23000000417232513
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 799,
+            "fp": 532,
+            "fn": 109,
+            "tn": 463,
+            "precision": 0.6003005259203607,
+            "recall": 0.8799559471365639,
+            "f1": 0.713711478338544
+          },
+          "preset": {
+            "tp": 648,
+            "fp": 264,
+            "fn": 260,
+            "tn": 731,
+            "precision": 0.7105263157894737,
+            "recall": 0.7136563876651982,
+            "f1": 0.7120879120879121
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 512,
+            "fp": 255,
+            "fn": 339,
+            "tn": 9987,
+            "precision": 0.6675358539765319,
+            "recall": 0.6016451233842538,
+            "f1": 0.6328800988875154
+          },
+          "preset": {
+            "tp": 544,
+            "fp": 314,
+            "fn": 307,
+            "tn": 9928,
+            "precision": 0.634032634032634,
+            "recall": 0.6392479435957696,
+            "f1": 0.63662960795787
+          }
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。当前优先优化经典 ESP32，目标是精确率和召回率同时达到 90%，包括家庭录音。
 
-**[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V1 接入](experiments/dog-esp32-v1/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
+**[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V2 接入](experiments/dog-esp32-v2/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
 
 ```sh
 git clone https://github.com/cyberelf/tinydog.git
@@ -13,9 +13,17 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## ESP32 V2 · 更小的流式模型
+
+[本轮实验](experiments/dog-esp32-v2/)将精简版模型从 445.4 KiB 压到 295.9 KiB，张量区预留从 164 KiB 降到 108 KiB。四个固件均通过经典 ESP32 模拟器自检，仍需实机验证。**逐窗双 90% 尚未达到。**
+
+犬声专用版在 Barkopedia 的精确率和召回率为 86.76% 和 87.15%。家庭专用版在 DCASE 为 74.85% 和 72.02%，比 V1 少误报 70 窗、多漏报 45 窗。两者是不同固件。V2 通用版在 DESED 去重子集上有进步，Barkopedia 和 DCASE 上仍是 V1 通用版更好。
+
+[同一门槛逐窗结果](experiments/dog-esp32-v2/results/report.json) · [与 V1 配对比较](experiments/dog-esp32-v2/results/paired.json) · [复算和部署](experiments/dog-esp32-v2/REPRODUCE.md)
+
 ## ESP32 V1 · 通用模型和精简模型
 
-[新一轮端侧实验](experiments/dog-esp32-v1/)用过去的声音辅助判断当前一秒，每半秒更新。使用固定门槛，通用版在 345 条 Barkopedia 录音上的精确率和召回率为 87.36% 和 85.37%，在 997 条 DCASE 家庭录音上为 71.29% 和 69.91%。**仍未达到双 90%。** 精简版的模型从 1,357,200 B 缩到 456,072 B。四个固件通过 ESP32 模拟器自检，实机速度和丢帧情况待测。
+[首轮端侧实验](experiments/dog-esp32-v1/)用过去的声音辅助判断当前一秒，每半秒更新。使用固定门槛，通用版在 345 条 Barkopedia 录音上的精确率和召回率为 87.36% 和 85.37%，在 997 条 DCASE 家庭录音上为 71.29% 和 69.91%。**仍未达到双 90%。** 精简版的模型从 1,357,200 B 缩到 456,072 B。四个固件通过 ESP32 模拟器自检，实机速度和丢帧情况待测。
 
 [固件和构建步骤](experiments/dog-esp32-v1/REPRODUCE.md) · [逐窗复测与报警计分](experiments/dog-esp32-v1/results/report.json) · [误报与漏报分析](experiments/dog-esp32-v1/results/errors.json)
 

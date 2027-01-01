@@ -64,6 +64,15 @@ def package(name):
                 print(",".join(text[j : j + 32]) + ",", file=f)
             print("};", file=f)
 
+        if "cache_bytes" in cfg:
+            assert cfg["cache_bytes"] in (192, 3072, 6144)
+            # Dual arena sizes for the released ESP32 graphs, in KiB.
+            work, persistent = {70: (80, 28), 7: (84, 32), 9: (84, 44)}.get(
+                cfg["tap"], (104, 60)
+            )
+            print(f"#define TINYDOG_WORK_KIB {work}", file=f)
+            print(f"#define TINYDOG_PERSISTENT_KIB {persistent}", file=f)
+            print(f"#define TINYDOG_CACHE_BYTES {cfg['cache_bytes']}", file=f)
         print("#pragma once\n#include <cstdint>\nnamespace tinydog {", file=f)
         print(
             f"constexpr int kChannels = {cfg['hidden']}, kHistory = {cfg['past']};",

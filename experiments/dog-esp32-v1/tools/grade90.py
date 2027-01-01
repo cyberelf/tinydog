@@ -118,11 +118,12 @@ def parts(key):
     )
 
 
-def make():
+def make(names=NAMES):
     frozen = load("frozen")
     rows = []
     out = {}
-    for key, name in NAMES.items():
+    assert set(frozen["models"]) == set(names)
+    for key, name in names.items():
         r = frozen["models"][key]
         check(name, r)
         assert r["name"] == name
