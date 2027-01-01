@@ -1,0 +1,20 @@
+[
+  {
+    "part": "valid",
+    "frames": 233,
+    "max_error": 4.76837158203125e-07,
+    "differ": 0
+  },
+  {
+    "part": "event",
+    "frames": 8501,
+    "max_error": 1.9767321646213531e-07,
+    "differ": 0
+  },
+  {
+    "part": "play",
+    "frames": 1601,
+    "max_error": 4.410743713378906e-06,
+    "differ": 0
+  }
+]

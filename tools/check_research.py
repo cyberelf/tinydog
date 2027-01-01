@@ -137,7 +137,7 @@ def live():
 
 def main():
     print("Verified", prior(), "offline comparisons and", live(), "streaming scores")
-    for n in (96, 99, 104, 106, 107, 109, 110, 113):
+    for n in (96, 99, 104, 106, 107, 109, 110, 113, 114):
         filename = "review113.py" if n == 113 else f"check{n}.py"
         subprocess.run([sys.executable, version(n) / filename], check=True)
 

@@ -1,0 +1,17 @@
+sample,first_center,context,center_only,case,included
+0,no,很响的低频轰鸣，背景有较远的尖声，中间没有听清犬吠。,no,extra,yes
+1,no,前两秒很轻，末尾响起一次撞击声，犬声不明确。,no,short_miss,no
+2,yes,像车辆的持续声之上有两下短吠，第一下在中间。,yes,hit,yes
+3,no,开头一声较厚的短响，接着有鸟声，中间一秒未听到清楚的犬吠。,no,long_miss,yes
+4,yes,快速连续的汪汪声，带有鸟鸣。,yes,hit,yes
+5,yes,低沉的背景声中有一下明显的犬吠，靠近中间窗的尾部。,yes,short_miss,yes
+6,no,中间是钟声，明显犬吠出现在第三秒。,no,short_miss,yes
+7,yes,三声间隔相近的犬吠，第二声清楚。,yes,hit,yes
+8,yes,两声短吠，第一声靠近中间窗的左侧。,uncertain,hit,yes
+9,no,车声或风声，夹杂几下轻微高音，听不清犬声。,no,extra,yes
+10,no,连续的发动机声，中间听不到明确犬吠。,no,long_miss,yes
+11,uncertain,持续的尖长音像警报或嚎叫，结尾有两声较像狗的尖叫。,uncertain,extra,yes
+12,yes,反复的高音短吠，夹杂鸟鸣。,yes,long_miss,yes
+13,no,有两声很轻的远处短叫，末尾一声闷响，中间犬声不清楚。,no,long_miss,no
+14,no,尖锐且有节奏的虫鸣样摩擦声，中间无清楚犬吠。,no,short_miss,yes
+15,uncertain,多层持续鸣响，类似警报或钟声，也可能混有嚎叫。,uncertain,extra,yes

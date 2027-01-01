@@ -1,0 +1,739 @@
+{
+  "weight": "24c7e51d7f5628dbe59cac40f28975d824be9ec31c719684d0db5e164e331528",
+  "cuts": {
+    "published": 0.7140706502745321,
+    "development": -0.6
+  },
+  "bootstrap": {
+    "seed": 11401,
+    "draws": 10000
+  },
+  "screening": {
+    "pairs": {
+      "animals/animals": 15,
+      "animals/background": 3,
+      "animals/event": 0,
+      "animals/play": 0,
+      "animals/valid": 0,
+      "animals/strong": 0,
+      "background/background": 223,
+      "background/event": 4,
+      "background/play": 0,
+      "background/valid": 0,
+      "background/strong": 0,
+      "event/event": 1,
+      "event/play": 0,
+      "event/valid": 0,
+      "event/strong": 0,
+      "play/play": 0,
+      "play/valid": 0,
+      "play/strong": 0
+    },
+    "removed": {
+      "animals": 27,
+      "background": 134,
+      "event": 5,
+      "play": 0
+    }
+  },
+  "corpora": {
+    "valid": {
+      "files": 200,
+      "samples": 17653556,
+      "batch": 6,
+      "device": "mps",
+      "prediction": "eb0bedd572a6ddb0bac0855a08d6a6308a68b8b96d663893b927c4fedb7643e2",
+      "pcm": "7750ea25712195d2654975c23fc0c5b074ffd0ab12dbdcb1667bd8aab474b0ed"
+    },
+    "event": {
+      "files": 46,
+      "samples": 86880578,
+      "batch": 6,
+      "device": "mps",
+      "prediction": "83a7c1e91348245f276f7fd6da98558b8157e86d85dabc3dd856cb51f34af909",
+      "pcm": "f171adfc65ab8a6250134800e0ed4eb13cd37e7c08fbef1f2bd3b2b3055c5e59"
+    },
+    "play": {
+      "files": 30,
+      "samples": 119710824,
+      "batch": 6,
+      "device": "mps",
+      "prediction": "c51952da68f38cdcfc6247b1cfc91c3791b824a87bf0951fa6be3c9995994237",
+      "pcm": "8124071c6f9e69ca060c9a0853a789abd0b9a54fdfee9710f45fc83a63c9c57e"
+    },
+    "animals": {
+      "files": 874,
+      "samples": 188483009,
+      "batch": 6,
+      "device": "mps",
+      "prediction": "eb092e27aa6667912e433ead5661b7a2e9a520153dce12f071d5f910b6609d4f",
+      "pcm": "0f36f890b434534d12c1551880a1366add624486081fc910ce1664f364ec6aa6"
+    },
+    "background": {
+      "files": 474,
+      "samples": 598905505,
+      "batch": 6,
+      "device": "mps",
+      "prediction": "78dba3f10cfecec0100a04f60eeea86c854873953132f88979a2df99987c9194",
+      "pcm": "b6768fd2e8e1f0de9d5f89a74515e58190aa2d920b0de4464c196eddc2d46d84"
+    }
+  },
+  "metrics": {
+    "barkopedia_dev": {
+      "units": 1903,
+      "positives": 908,
+      "ranking": {
+        "needed_tp": 863,
+        "unavoidable_fp": 18,
+        "max_fp_even_at_full_recall": 47,
+        "precision_upper_bound": 0.98056156,
+        "impossible": false
+      },
+      "groups": 41,
+      "published": {
+        "tp": 836,
+        "fp": 14,
+        "fn": 72,
+        "tn": 981,
+        "precision": 0.98352941,
+        "precision_95": [
+          0.97622005,
+          0.99416931
+        ],
+        "recall": 0.92070485,
+        "recall_95": [
+          0.88692427,
+          0.95882378
+        ],
+        "f1": 0.95108077,
+        "f1_95": [
+          0.93015683,
+          0.97496744
+        ]
+      },
+      "development": {
+        "tp": 886,
+        "fp": 26,
+        "fn": 22,
+        "tn": 969,
+        "precision": 0.97149123,
+        "precision_95": [
+          0.96376782,
+          0.98239019
+        ],
+        "recall": 0.97577093,
+        "recall_95": [
+          0.96300098,
+          0.98976109
+        ],
+        "f1": 0.97362637,
+        "f1_95": [
+          0.96540126,
+          0.98394885
+        ]
+      }
+    },
+    "field_positive_files": {
+      "units": 10794,
+      "positives": 2723,
+      "ranking": {
+        "needed_tp": 2587,
+        "unavoidable_fp": 3771,
+        "max_fp_even_at_full_recall": 143,
+        "precision_upper_bound": 0.41931013,
+        "impossible": true
+      },
+      "groups": 46,
+      "published": {
+        "tp": 2384,
+        "fp": 2273,
+        "fn": 339,
+        "tn": 5798,
+        "precision": 0.51191754,
+        "precision_95": [
+          0.33350682,
+          0.69312673
+        ],
+        "recall": 0.87550496,
+        "recall_95": [
+          0.79254619,
+          0.93112999
+        ],
+        "f1": 0.64607046,
+        "f1_95": [
+          0.47896104,
+          0.77887162
+        ]
+      },
+      "development": {
+        "tp": 2540,
+        "fp": 3211,
+        "fn": 183,
+        "tn": 4860,
+        "precision": 0.44166232,
+        "precision_95": [
+          0.29798926,
+          0.5953681
+        ],
+        "recall": 0.93279471,
+        "recall_95": [
+          0.88530499,
+          0.9647593
+        ],
+        "f1": 0.59948076,
+        "f1_95": [
+          0.44946331,
+          0.73052774
+        ]
+      }
+    },
+    "field_all": {
+      "units": 84956,
+      "positives": 2723,
+      "ranking": {
+        "needed_tp": 2587,
+        "unavoidable_fp": 44135,
+        "max_fp_even_at_full_recall": 143,
+        "precision_upper_bound": 0.05811174,
+        "impossible": true
+      },
+      "groups": 520,
+      "published": {
+        "tp": 2384,
+        "fp": 25535,
+        "fn": 339,
+        "tn": 56698,
+        "precision": 0.08538988,
+        "precision_95": [
+          0.05041859,
+          0.12687217
+        ],
+        "recall": 0.87550496,
+        "recall_95": [
+          0.79201928,
+          0.93092478
+        ],
+        "f1": 0.15560342,
+        "f1_95": [
+          0.09498215,
+          0.22244488
+        ]
+      },
+      "development": {
+        "tp": 2540,
+        "fp": 37501,
+        "fn": 183,
+        "tn": 44732,
+        "precision": 0.06343498,
+        "precision_95": [
+          0.03868653,
+          0.09315316
+        ],
+        "recall": 0.93279471,
+        "recall_95": [
+          0.88528105,
+          0.96494643
+        ],
+        "f1": 0.11879151,
+        "f1_95": [
+          0.07423676,
+          0.16975093
+        ]
+      }
+    },
+    "field_mono": {
+      "units": 84956,
+      "positives": 2546,
+      "ranking": {
+        "needed_tp": 2419,
+        "unavoidable_fp": 37859,
+        "max_fp_even_at_full_recall": 134,
+        "precision_upper_bound": 0.063012,
+        "impossible": true
+      },
+      "groups": 520,
+      "published": {
+        "tp": 2284,
+        "fp": 25635,
+        "fn": 262,
+        "tn": 56775,
+        "precision": 0.08180809,
+        "precision_95": [
+          0.0483003,
+          0.12238798
+        ],
+        "recall": 0.89709348,
+        "recall_95": [
+          0.82314805,
+          0.94526588
+        ],
+        "f1": 0.14994256,
+        "f1_95": [
+          0.09132487,
+          0.21586526
+        ]
+      },
+      "development": {
+        "tp": 2418,
+        "fp": 37623,
+        "fn": 128,
+        "tn": 44787,
+        "precision": 0.0603881,
+        "precision_95": [
+          0.03641511,
+          0.08934103
+        ],
+        "recall": 0.94972506,
+        "recall_95": [
+          0.91381071,
+          0.97393733
+        ],
+        "f1": 0.11355578,
+        "f1_95": [
+          0.07003989,
+          0.16339918
+        ]
+      }
+    },
+    "field_recording": {
+      "units": 520,
+      "positives": 46,
+      "ranking": {
+        "needed_tp": 44,
+        "unavoidable_fp": 302,
+        "max_fp_even_at_full_recall": 2,
+        "precision_upper_bound": 0.13218391,
+        "impossible": true
+      },
+      "groups": 520,
+      "published": {
+        "tp": 45,
+        "fp": 310,
+        "fn": 1,
+        "tn": 164,
+        "precision": 0.12676056,
+        "precision_95": [
+          0.09366391,
+          0.16285714
+        ],
+        "recall": 0.97826087,
+        "recall_95": [
+          0.92857143,
+          1.0
+        ],
+        "f1": 0.2244389,
+        "f1_95": [
+          0.17085427,
+          0.27952064
+        ]
+      },
+      "development": {
+        "tp": 45,
+        "fp": 394,
+        "fn": 1,
+        "tn": 80,
+        "precision": 0.10250569,
+        "precision_95": [
+          0.07568807,
+          0.13225149
+        ],
+        "recall": 0.97826087,
+        "recall_95": [
+          0.92857143,
+          1.0
+        ],
+        "f1": 0.18556701,
+        "f1_95": [
+          0.14042553,
+          0.23333501
+        ]
+      }
+    },
+    "play_broad": {
+      "units": 14933,
+      "positives": 9645,
+      "ranking": {
+        "needed_tp": 9163,
+        "unavoidable_fp": 5087,
+        "max_fp_even_at_full_recall": 507,
+        "precision_upper_bound": 0.65469726,
+        "impossible": true
+      },
+      "groups": 17,
+      "published": {
+        "tp": 848,
+        "fp": 92,
+        "fn": 8797,
+        "tn": 5196,
+        "precision": 0.90212766,
+        "precision_95": [
+          0.70588235,
+          0.96580039
+        ],
+        "recall": 0.0879212,
+        "recall_95": [
+          0.0243355,
+          0.16880883
+        ],
+        "f1": 0.16022674,
+        "f1_95": [
+          0.04708146,
+          0.28643193
+        ]
+      },
+      "development": {
+        "tp": 970,
+        "fp": 161,
+        "fn": 8675,
+        "tn": 5127,
+        "precision": 0.8576481,
+        "precision_95": [
+          0.65365636,
+          0.942797
+        ],
+        "recall": 0.10057024,
+        "recall_95": [
+          0.03285273,
+          0.1851597
+        ],
+        "f1": 0.1800297,
+        "f1_95": [
+          0.06271937,
+          0.30782877
+        ]
+      }
+    },
+    "play_without_pant": {
+      "units": 14933,
+      "positives": 1188,
+      "ranking": {
+        "needed_tp": 1129,
+        "unavoidable_fp": 8833,
+        "max_fp_even_at_full_recall": 62,
+        "precision_upper_bound": 0.11855104,
+        "impossible": true
+      },
+      "groups": 17,
+      "published": {
+        "tp": 731,
+        "fp": 209,
+        "fn": 457,
+        "tn": 13536,
+        "precision": 0.77765957,
+        "precision_95": [
+          0.49438202,
+          0.87299602
+        ],
+        "recall": 0.61531987,
+        "recall_95": [
+          0.35469697,
+          0.7680661
+        ],
+        "f1": 0.68703008,
+        "f1_95": [
+          0.42091489,
+          0.79802854
+        ]
+      },
+      "development": {
+        "tp": 787,
+        "fp": 344,
+        "fn": 401,
+        "tn": 13401,
+        "precision": 0.69584439,
+        "precision_95": [
+          0.39274437,
+          0.82642497
+        ],
+        "recall": 0.66245791,
+        "recall_95": [
+          0.41714344,
+          0.80276951
+        ],
+        "f1": 0.67874084,
+        "f1_95": [
+          0.40560944,
+          0.79226868
+        ]
+      }
+    },
+    "play_bark": {
+      "units": 14933,
+      "positives": 143,
+      "ranking": {
+        "needed_tp": 136,
+        "unavoidable_fp": 544,
+        "max_fp_even_at_full_recall": 7,
+        "precision_upper_bound": 0.20815138,
+        "impossible": true
+      },
+      "groups": 17,
+      "published": {
+        "tp": 142,
+        "fp": 798,
+        "fn": 1,
+        "tn": 13992,
+        "precision": 0.15106383,
+        "precision_95": [
+          0.00995025,
+          0.41573854
+        ],
+        "recall": 0.99300699,
+        "recall_95": [
+          0.98611111,
+          1.0
+        ],
+        "f1": 0.26223453,
+        "f1_95": [
+          0.01970443,
+          0.5849947
+        ]
+      },
+      "development": {
+        "tp": 143,
+        "fp": 988,
+        "fn": 0,
+        "tn": 13802,
+        "precision": 0.12643678,
+        "precision_95": [
+          0.00796505,
+          0.32863905
+        ],
+        "recall": 1.0,
+        "recall_95": [
+          1.0,
+          1.0
+        ],
+        "f1": 0.2244898,
+        "f1_95": [
+          0.01580422,
+          0.49470027
+        ]
+      }
+    },
+    "animals_recording": {
+      "units": 874,
+      "positives": 155,
+      "ranking": {
+        "needed_tp": 148,
+        "unavoidable_fp": 597,
+        "max_fp_even_at_full_recall": 8,
+        "precision_upper_bound": 0.20611702,
+        "impossible": true
+      },
+      "groups": 472,
+      "published": {
+        "tp": 123,
+        "fp": 279,
+        "fn": 32,
+        "tn": 440,
+        "precision": 0.30597015,
+        "precision_95": [
+          0.25536367,
+          0.35869719
+        ],
+        "recall": 0.79354839,
+        "recall_95": [
+          0.72955384,
+          0.85344965
+        ],
+        "f1": 0.44165171,
+        "f1_95": [
+          0.38305709,
+          0.49811356
+        ]
+      },
+      "development": {
+        "tp": 136,
+        "fp": 401,
+        "fn": 19,
+        "tn": 318,
+        "precision": 0.25325885,
+        "precision_95": [
+          0.2119332,
+          0.29636372
+        ],
+        "recall": 0.87741935,
+        "recall_95": [
+          0.83018868,
+          0.92465753
+        ],
+        "f1": 0.39306358,
+        "f1_95": [
+          0.34029696,
+          0.44444444
+        ]
+      }
+    }
+  },
+  "field_lengths": {
+    "up_to_5": {
+      "windows": 933,
+      "published": 754,
+      "development": 833
+    },
+    "5_to_10": {
+      "windows": 548,
+      "published": 433,
+      "development": 493
+    },
+    "over_10": {
+      "windows": 1242,
+      "published": 1197,
+      "development": 1214
+    },
+    "poly_only": {
+      "windows": 177,
+      "published": 100,
+      "development": 122
+    }
+  },
+  "field_interval_coverage": {
+    "intervals": 232,
+    "windows": 2723,
+    "published_intervals": 204,
+    "published_windows": 2384,
+    "development_intervals": 220,
+    "development_windows": 2540,
+    "groups": 46,
+    "recordings": 46
+  },
+  "background": {
+    "files": 474,
+    "hours": 10.397665,
+    "windows": 74162,
+    "published": {
+      "files_hit": 310,
+      "bursts": 1129,
+      "bursts_per_hour": 108.5821,
+      "windows": 23262
+    },
+    "development": {
+      "files_hit": 394,
+      "bursts": 1714,
+      "bursts_per_hour": 164.8447,
+      "windows": 34290
+    }
+  },
+  "bark_false_positive_windows": {
+    "published": {
+      "other_vocal": 589,
+      "pant_only": 117,
+      "outside_broad": 92
+    },
+    "development": {
+      "other_vocal": 644,
+      "pant_only": 183,
+      "outside_broad": 161
+    }
+  },
+  "play_coverage": {
+    "Growl": {
+      "intervals": 198,
+      "windows": 625,
+      "published_intervals": 142,
+      "published_windows": 466,
+      "development_intervals": 152,
+      "development_windows": 492,
+      "groups": 10,
+      "recordings": 13
+    },
+    "Whine": {
+      "intervals": 13,
+      "windows": 36,
+      "published_intervals": 6,
+      "published_windows": 16,
+      "development_intervals": 9,
+      "development_windows": 24,
+      "groups": 6,
+      "recordings": 7
+    },
+    "Bark/yelp": {
+      "intervals": 48,
+      "windows": 143,
+      "published_intervals": 48,
+      "published_windows": 142,
+      "development_intervals": 48,
+      "development_windows": 143,
+      "groups": 5,
+      "recordings": 5
+    },
+    "Moan": {
+      "intervals": 33,
+      "windows": 103,
+      "published_intervals": 29,
+      "published_windows": 90,
+      "development_intervals": 30,
+      "development_windows": 94,
+      "groups": 5,
+      "recordings": 5
+    },
+    "Pant": {
+      "intervals": 1294,
+      "windows": 9210,
+      "published_intervals": 139,
+      "published_windows": 520,
+      "development_intervals": 165,
+      "development_windows": 623,
+      "groups": 17,
+      "recordings": 30
+    },
+    "Cough/woof": {
+      "intervals": 10,
+      "windows": 23,
+      "published_intervals": 6,
+      "published_windows": 14,
+      "development_intervals": 7,
+      "development_windows": 17,
+      "groups": 7,
+      "recordings": 8
+    },
+    "Howl": {
+      "intervals": 0,
+      "windows": 0,
+      "published_intervals": 0,
+      "published_windows": 0,
+      "development_intervals": 0,
+      "development_windows": 0,
+      "groups": 0,
+      "recordings": 0
+    },
+    "Grunt": {
+      "intervals": 163,
+      "windows": 434,
+      "published_intervals": 45,
+      "published_windows": 155,
+      "development_intervals": 55,
+      "development_windows": 173,
+      "groups": 13,
+      "recordings": 20
+    }
+  },
+  "animals_negative_tags": {
+    "Bird": {
+      "total": 383,
+      "published": 136,
+      "development": 209
+    },
+    "Cat": {
+      "total": 113,
+      "published": 65,
+      "development": 84
+    },
+    "Insect": {
+      "total": 171,
+      "published": 35,
+      "development": 62
+    },
+    "Livestock_and_farm_animals_and_working_animals": {
+      "total": 101,
+      "published": 65,
+      "development": 81
+    }
+  },
+  "bark_clips": {
+    "total": 108,
+    "published": 90,
+    "development": 100
+  }
+}
