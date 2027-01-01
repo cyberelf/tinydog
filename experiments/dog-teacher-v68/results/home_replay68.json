@@ -1,0 +1,21 @@
+{
+  "windows": 11168,
+  "flips": 0,
+  "maximum": 0.0,
+  "heads": {
+    "s14_cat": 0.0,
+    "s14_ced": 0.0,
+    "s14_eco": 0.0,
+    "s14_tag": 0.0,
+    "s14_wild": 0.0,
+    "s14_zoo": 0.0,
+    "tag13_aves": 0.0,
+    "tag13_eat": 0.0,
+    "w14_all": 0.0,
+    "w14_aux": 0.0,
+    "w14_event": 0.0,
+    "w14_near": 0.0,
+    "w14_rm": 0.0,
+    "w39more_tracks": 0.0
+  }
+}

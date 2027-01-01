@@ -1,0 +1,51 @@
+{
+  "maximum": 0.0,
+  "flips": 0,
+  "rows": 11168,
+  "heads": {
+    "s14_ced": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "s14_eco": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "s14_tag": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "s14_wild": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "s14_zoo": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "tag13_aves": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "tag13_eat": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "w14_all": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "w14_aux": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "w14_event": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "w14_near": {
+      "maximum": 0.0,
+      "mean": 0.0
+    }
+  }
+}

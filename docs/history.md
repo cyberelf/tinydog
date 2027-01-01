@@ -158,3 +158,9 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 [V53](../experiments/dog-teacher-v53/) 增加环境声音辅助任务。[V54](../experiments/dog-teacher-v54/) 和 [V58](../experiments/dog-teacher-v58/) 在短时间段比较声音和文字的相似度。[V55](../experiments/dog-teacher-v55/) 训练第二层分类器。[V56](../experiments/dog-teacher-v56/) 把试听估计的犬声时间用于训练。[V57](../experiments/dog-teacher-v57/) 检查共享半秒的预测。
 
 [V59](../experiments/dog-teacher-v59/) 找同一条录音里的相似片段。[V60](../experiments/dog-teacher-v60/) 根据声音与位置决定各模型的权重。[V61](../experiments/dog-teacher-v61/) 把文字查询用于整段判断。[V62](../experiments/dog-teacher-v62/) 引入犬猫声音训练。[V63](../experiments/dog-teacher-v63/) 训练模型将同一条录音中的正窗排在负窗之前，犬声单模型有改进，合入原系统后误报和漏报均增加。
+
+## V65 至 V68 单条录音推理与复核
+
+[V65](../experiments/dog-teacher-v65/) 从每条录音的分数分布推测报警位置。[V66](../experiments/dog-teacher-v66/) 进一步估计移动报警线会改对或改错多少窗。两种方法都没能稳定减少总错误。
+
+[V67](../experiments/dog-teacher-v67/) 和 [V68](../experiments/dog-teacher-v68/) 提供单文件推理，按用途选家庭或犬类发声。前者复现 V14 和 V20，后者包含 V51 的人声和时间校正以及 V52 的声轨和分歧校正。两版都比较了离线得分和重算得分，并且用真实音频验证从文件开始的推理。可以选择补查末尾不足半秒的余量，这个功能不计入标准评测。

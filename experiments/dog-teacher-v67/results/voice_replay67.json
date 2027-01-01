@@ -1,0 +1,71 @@
+{
+  "maximum": 2.601843087646216e-07,
+  "flips": 0,
+  "rows": 1903,
+  "heads": {
+    "a13_atst": {
+      "maximum": 2.86102294921875e-06,
+      "mean": 6.529006668642978e-07
+    },
+    "b12_edge": {
+      "maximum": 2.381803509976521e-07,
+      "mean": 8.071424434547944e-08
+    },
+    "b14_shape": {
+      "maximum": 9.5367431640625e-07,
+      "mean": 3.5549800880829707e-09
+    },
+    "b18_chain": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "dense_strong_embed": {
+      "maximum": 1.430511474609375e-06,
+      "mean": 1.4616657884047868e-09
+    },
+    "enhanced_strong": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "t12_cp": {
+      "maximum": 3.814697265625e-06,
+      "mean": 3.682673650473589e-07
+    },
+    "t12_de": {
+      "maximum": 2.86102294921875e-06,
+      "mean": 4.5785688485011633e-07
+    },
+    "tag_strong": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v13_bio": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v13_dur": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v13_voice": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v20_question": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v20_shape": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v20_wav": {
+      "maximum": 0.0,
+      "mean": 0.0
+    },
+    "v20_yam": {
+      "maximum": 0.0,
+      "mean": 0.0
+    }
+  }
+}

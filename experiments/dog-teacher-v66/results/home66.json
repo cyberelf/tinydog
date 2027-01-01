@@ -1,0 +1,256 @@
+{
+  "results": {
+    "anchor": {
+      "total": {
+        "tp": 744,
+        "fp": 111,
+        "fn": 107,
+        "precision": 0.8701754385964913,
+        "recall": 0.8742655699177438,
+        "f1": 0.8722157092614302,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "score": {
+      "total": {
+        "tp": 744,
+        "fp": 112,
+        "fn": 107,
+        "precision": 0.8691588785046729,
+        "recall": 0.8742655699177438,
+        "f1": 0.8717047451669596,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9692307692307692,
+        "recall": 0.9895287958115183,
+        "f1": 0.9792746113989638,
+        "achieved": true
+      },
+      "negative_windows": 43
+    },
+    "rank": {
+      "total": {
+        "tp": 744,
+        "fp": 115,
+        "fn": 107,
+        "precision": 0.8661233993015134,
+        "recall": 0.8742655699177438,
+        "f1": 0.8701754385964913,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "source": {
+      "total": {
+        "tp": 740,
+        "fp": 115,
+        "fn": 111,
+        "precision": 0.8654970760233918,
+        "recall": 0.8695652173913043,
+        "f1": 0.8675263774912075,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "joint": {
+      "total": {
+        "tp": 744,
+        "fp": 115,
+        "fn": 107,
+        "precision": 0.8661233993015134,
+        "recall": 0.8742655699177438,
+        "f1": 0.8701754385964913,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9692307692307692,
+        "recall": 0.9895287958115183,
+        "f1": 0.9792746113989638,
+        "achieved": true
+      },
+      "negative_windows": 38
+    },
+    "careful": {
+      "total": {
+        "tp": 744,
+        "fp": 112,
+        "fn": 107,
+        "precision": 0.8691588785046729,
+        "recall": 0.8742655699177438,
+        "f1": 0.8717047451669596,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "soft": {
+      "total": {
+        "tp": 743,
+        "fp": 115,
+        "fn": 108,
+        "precision": 0.865967365967366,
+        "recall": 0.8730904817861339,
+        "f1": 0.8695143358689292,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "rescue": {
+      "total": {
+        "tp": 744,
+        "fp": 115,
+        "fn": 107,
+        "precision": 0.8661233993015134,
+        "recall": 0.8742655699177438,
+        "f1": 0.8701754385964913,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.9692307692307692,
+        "recall": 0.9895287958115183,
+        "f1": 0.9792746113989638,
+        "achieved": true
+      },
+      "negative_windows": 38
+    },
+    "remove": {
+      "total": {
+        "tp": 744,
+        "fp": 111,
+        "fn": 107,
+        "precision": 0.8701754385964913,
+        "recall": 0.8742655699177438,
+        "f1": 0.8722157092614302,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "stronger": {
+      "total": {
+        "tp": 744,
+        "fp": 115,
+        "fn": 107,
+        "precision": 0.8661233993015134,
+        "recall": 0.8742655699177438,
+        "f1": 0.8701754385964913,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "looser": {
+      "total": {
+        "tp": 743,
+        "fp": 118,
+        "fn": 108,
+        "precision": 0.8629500580720093,
+        "recall": 0.8730904817861339,
+        "f1": 0.8679906542056075,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 8,
+        "fn": 2,
+        "precision": 0.9593908629441624,
+        "recall": 0.9895287958115183,
+        "f1": 0.9742268041237113,
+        "achieved": true
+      },
+      "negative_windows": 55
+    },
+    "weak_negs": {
+      "total": {
+        "tp": 744,
+        "fp": 113,
+        "fn": 107,
+        "precision": 0.868144690781797,
+        "recall": 0.8742655699177438,
+        "f1": 0.8711943793911007,
+        "achieved": false
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    }
+  }
+}
