@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "context"
+  },
+  "models": [
+    "w64_combined_1901.txt",
+    "w64_combined_1907.txt",
+    "w64_combined_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8522412339668499,
+    "cut": 0.05,
+    "dev": {
+      "tp": 731,
+      "fp": 126,
+      "fn": 120,
+      "precision": 0.852975495915986,
+      "recall": 0.8589894242068156,
+      "f1": 0.8559718969555035,
+      "achieved": false
+    },
+    "ap": 0.9029838146055333
+  }
+}

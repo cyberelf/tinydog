@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_single",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "single"
+  },
+  "models": [
+    "w64_single_1901.txt",
+    "w64_single_1907.txt",
+    "w64_single_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7217513205036663,
+    "cut": 0.375,
+    "dev": {
+      "tp": 637,
+      "fp": 249,
+      "fn": 214,
+      "precision": 0.718961625282167,
+      "recall": 0.7485311398354877,
+      "f1": 0.7334484743811168,
+      "achieved": false
+    },
+    "ap": 0.7503262121453449
+  }
+}

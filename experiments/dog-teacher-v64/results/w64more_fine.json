@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w64more_fine",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "fine"
+  },
+  "models": [
+    "w64more_fine_1901.txt",
+    "w64more_fine_1907.txt",
+    "w64more_fine_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7744456304034282,
+    "cut": 0.025,
+    "dev": {
+      "tp": 667,
+      "fp": 189,
+      "fn": 184,
+      "precision": 0.7792056074766355,
+      "recall": 0.7837837837837838,
+      "f1": 0.7814879906268307,
+      "achieved": false
+    },
+    "ap": 0.8589224705142777
+  }
+}

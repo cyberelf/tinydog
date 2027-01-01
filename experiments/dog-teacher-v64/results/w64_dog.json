@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_dog",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "dog"
+  },
+  "models": [
+    "w64_dog_1901.txt",
+    "w64_dog_1907.txt",
+    "w64_dog_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7808928823069796,
+    "cut": 0.3,
+    "dev": {
+      "tp": 671,
+      "fp": 182,
+      "fn": 180,
+      "precision": 0.7866354044548651,
+      "recall": 0.7884841363102233,
+      "f1": 0.7875586854460094,
+      "achieved": false
+    },
+    "ap": 0.8282480117511899
+  }
+}

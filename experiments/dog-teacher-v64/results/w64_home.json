@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_home",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "home"
+  },
+  "models": [
+    "w64_home_1901.txt",
+    "w64_home_1907.txt",
+    "w64_home_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7951424643929718,
+    "cut": 0.3,
+    "dev": {
+      "tp": 683,
+      "fp": 171,
+      "fn": 168,
+      "precision": 0.7997658079625293,
+      "recall": 0.8025851938895417,
+      "f1": 0.8011730205278592,
+      "achieved": false
+    },
+    "ap": 0.8595654806757074
+  }
+}

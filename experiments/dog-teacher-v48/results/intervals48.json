@@ -1,0 +1,374 @@
+[
+  {
+    "part": "valid",
+    "left": "voice48_fixed_single",
+    "right": "voice48_tune_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 20,
+    "differences": {
+      "precision": {
+        "point": -0.00019804395368194783,
+        "percentile95": [
+          -0.011360335107645095,
+          0.012784868361478711
+        ]
+      },
+      "recall": {
+        "point": -0.0022026431718061845,
+        "percentile95": [
+          -0.01913081897931739,
+          0.009656781945221862
+        ]
+      },
+      "f1": {
+        "point": -0.00119813997845164,
+        "percentile95": [
+          -0.011550847863889177,
+          0.007669586074546003
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice48_fixed_single",
+    "right": "voice48_edges_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 21,
+    "differences": {
+      "precision": {
+        "point": -0.0004967493209073748,
+        "percentile95": [
+          -0.012363137269806281,
+          0.011595264282781428
+        ]
+      },
+      "recall": {
+        "point": -0.005506607929515517,
+        "percentile95": [
+          -0.021739130434782594,
+          0.005714285714285672
+        ]
+      },
+      "f1": {
+        "point": -0.0030003036670983585,
+        "percentile95": [
+          -0.013372442770788927,
+          0.005523903802302656
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice48_fixed_single",
+    "right": "voice48_rank_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 18,
+    "differences": {
+      "precision": {
+        "point": 0.007411858005677008,
+        "percentile95": [
+          -0.007614213061326152,
+          0.024531706914635736
+        ]
+      },
+      "recall": {
+        "point": 0.004405286343612258,
+        "percentile95": [
+          -0.014414473451170664,
+          0.029188048834710368
+        ]
+      },
+      "f1": {
+        "point": 0.005911051480578244,
+        "percentile95": [
+          -0.007833219316010625,
+          0.021966701973492656
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice48_baseline",
+    "right": "voice48_all",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 7,
+    "differences": {
+      "precision": {
+        "point": -0.004251313206122487,
+        "percentile95": [
+          -0.013452593569495606,
+          0.0006923112381708057
+        ]
+      },
+      "recall": {
+        "point": -0.0022026431718060735,
+        "percentile95": [
+          -0.009575988909330063,
+          0.002547770700636942
+        ]
+      },
+      "f1": {
+        "point": -0.003231494756519293,
+        "percentile95": [
+          -0.00956025949471514,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home48_fixed_single",
+    "right": "home48_tune_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 31,
+    "differences": {
+      "precision": {
+        "point": -0.007473073736536828,
+        "percentile95": [
+          -0.03668673304128865,
+          0.018544881183039964
+        ]
+      },
+      "recall": {
+        "point": -0.009400705052879044,
+        "percentile95": [
+          -0.03993866563237509,
+          0.014796793238753088
+        ]
+      },
+      "f1": {
+        "point": -0.008436887147659,
+        "percentile95": [
+          -0.030530037908983954,
+          0.010692886158331876
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home48_fixed_single",
+    "right": "home48_edges_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 49,
+    "differences": {
+      "precision": {
+        "point": -0.02161808057648218,
+        "percentile95": [
+          -0.054486721822634865,
+          0.006288682058773584
+        ]
+      },
+      "recall": {
+        "point": -0.014101057579318454,
+        "percentile95": [
+          -0.0368421052631579,
+          0.0049206573647936624
+        ]
+      },
+      "f1": {
+        "point": -0.01788160131345895,
+        "percentile95": [
+          -0.03834702890726596,
+          -0.00024126171656082057
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home48_fixed_single",
+    "right": "home48_rank_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 38,
+    "differences": {
+      "precision": {
+        "point": -0.01741685544502447,
+        "percentile95": [
+          -0.051151991837902915,
+          0.010579298004598333
+        ]
+      },
+      "recall": {
+        "point": -0.011750881316098805,
+        "percentile95": [
+          -0.03088429299637426,
+          0.005736274895477918
+        ]
+      },
+      "f1": {
+        "point": -0.014597170793151704,
+        "percentile95": [
+          -0.03376183885606627,
+          0.0019994113718393453
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home48_baseline",
+    "right": "home48_all",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": -0.00031335554309464,
+        "percentile95": [
+          -0.0009290257473957952,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": -0.002350176263219761,
+        "percentile95": [
+          -0.006053268765133235,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0013293773451370505,
+        "percentile95": [
+          -0.003421787806695176,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "more48_fixed_single",
+    "right": "more48_tune_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 47,
+    "differences": {
+      "precision": {
+        "point": -0.005349316834235562,
+        "percentile95": [
+          -0.029630531731149472,
+          0.018694096509192598
+        ]
+      },
+      "recall": {
+        "point": -0.003525264394829586,
+        "percentile95": [
+          -0.02339901477832507,
+          0.017176077386001003
+        ]
+      },
+      "f1": {
+        "point": -0.0044502764828723285,
+        "percentile95": [
+          -0.020381831071860826,
+          0.011395639529024587
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "more48_fixed_single",
+    "right": "more48_edges_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 49,
+    "differences": {
+      "precision": {
+        "point": -0.0034369610712380316,
+        "percentile95": [
+          -0.02368778955274189,
+          0.017953065493028008
+        ]
+      },
+      "recall": {
+        "point": -0.008225616921269108,
+        "percentile95": [
+          -0.031019378628866,
+          0.01721864997611901
+        ]
+      },
+      "f1": {
+        "point": -0.005807634414335294,
+        "percentile95": [
+          -0.02157103474590601,
+          0.01120216089443461
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "more48_fixed_single",
+    "right": "more48_rank_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 50,
+    "differences": {
+      "precision": {
+        "point": -0.008784731047034922,
+        "percentile95": [
+          -0.03673442863957052,
+          0.018141350252073283
+        ]
+      },
+      "recall": {
+        "point": -0.021151586368977626,
+        "percentile95": [
+          -0.045393942659148714,
+          0.0028867391112288917
+        ]
+      },
+      "f1": {
+        "point": -0.014935613474811982,
+        "percentile95": [
+          -0.03444813633035864,
+          0.004082840828277931
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "more48_baseline",
+    "right": "more48_all",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 1,
+    "differences": {
+      "precision": {
+        "point": -0.0001564940930343095,
+        "percentile95": [
+          -0.0005350111152242932,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": -0.001175088131609825,
+        "percentile95": [
+          -0.0038561651993528428,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0006642985970564119,
+        "percentile95": [
+          -0.0021974527198713595,
+          0.0
+        ]
+      }
+    }
+  }
+]

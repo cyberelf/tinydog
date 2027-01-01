@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w64more_dog",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "dog"
+  },
+  "models": [
+    "w64more_dog_1901.txt",
+    "w64more_dog_1907.txt",
+    "w64more_dog_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7837474695263802,
+    "cut": -0.3,
+    "dev": {
+      "tp": 673,
+      "fp": 181,
+      "fn": 178,
+      "precision": 0.788056206088993,
+      "recall": 0.790834312573443,
+      "f1": 0.7894428152492668,
+      "achieved": false
+    },
+    "ap": 0.8629698170400883
+  }
+}

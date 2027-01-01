@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w64more_home",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "home"
+  },
+  "models": [
+    "w64more_home_1901.txt",
+    "w64more_home_1907.txt",
+    "w64more_home_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7944804079511809,
+    "cut": -0.225,
+    "dev": {
+      "tp": 681,
+      "fp": 175,
+      "fn": 170,
+      "precision": 0.7955607476635514,
+      "recall": 0.800235017626322,
+      "f1": 0.7978910369068541,
+      "achieved": false
+    },
+    "ap": 0.8675966547824252
+  }
+}

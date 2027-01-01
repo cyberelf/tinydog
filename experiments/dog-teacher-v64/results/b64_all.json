@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b64_all",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "all"
+  },
+  "models": [
+    "b64_all_1901.txt",
+    "b64_all_1907.txt",
+    "b64_all_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8921033773375204,
+    "cut": -0.425,
+    "dev": {
+      "tp": 810,
+      "fp": 96,
+      "fn": 98,
+      "precision": 0.8940397350993378,
+      "recall": 0.8920704845814978,
+      "f1": 0.8930540242557883,
+      "achieved": false
+    },
+    "ap": 0.9582406340321716
+  }
+}

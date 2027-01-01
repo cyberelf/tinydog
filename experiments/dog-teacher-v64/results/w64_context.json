@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_context",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "context"
+  },
+  "models": [
+    "w64_context_1901.txt",
+    "w64_context_1907.txt",
+    "w64_context_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7958137063101707,
+    "cut": 0.325,
+    "dev": {
+      "tp": 680,
+      "fp": 177,
+      "fn": 171,
+      "precision": 0.793465577596266,
+      "recall": 0.799059929494712,
+      "f1": 0.7962529274004684,
+      "achieved": false
+    },
+    "ap": 0.8589931741477551
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w64more_context",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "context"
+  },
+  "models": [
+    "w64more_context_1901.txt",
+    "w64more_context_1907.txt",
+    "w64more_context_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7958033429866399,
+    "cut": -0.05,
+    "dev": {
+      "tp": 678,
+      "fp": 168,
+      "fn": 173,
+      "precision": 0.8014184397163121,
+      "recall": 0.7967097532314924,
+      "f1": 0.7990571596935769,
+      "achieved": false
+    },
+    "ap": 0.8788094486009502
+  }
+}

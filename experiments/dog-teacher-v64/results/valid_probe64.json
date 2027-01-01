@@ -1,0 +1,137 @@
+{
+  "single": {
+    "average": {
+      "ap": 0.4561048111730664,
+      "positive_file_ap": 0.8586713579118141,
+      "recording_ap": 0.5180937716548242
+    },
+    "peak": {
+      "ap": 0.5105011573008555,
+      "positive_file_ap": 0.8879226915787289,
+      "recording_ap": 0.5694836459084847
+    },
+    "median_average": {
+      "ap": 0.45775011537657007,
+      "positive_file_ap": 0.8592506898450809,
+      "recording_ap": 0.5190523940002444
+    },
+    "median_peak": {
+      "ap": 0.49616104915902964,
+      "positive_file_ap": 0.8816417665663729,
+      "recording_ap": 0.554083749502326
+    },
+    "whole": {
+      "ap": 0.6459960387117591,
+      "positive_file_ap": 0.7219896420578993,
+      "recording_ap": 0.8206568409723509
+    }
+  },
+  "house": {
+    "average": {
+      "ap": 0.44778541189812704,
+      "positive_file_ap": 0.8696363968762475,
+      "recording_ap": 0.5141572061635171
+    },
+    "peak": {
+      "ap": 0.5094081882208369,
+      "positive_file_ap": 0.921065388980365,
+      "recording_ap": 0.5769225972157841
+    },
+    "median_average": {
+      "ap": 0.44886984709688865,
+      "positive_file_ap": 0.8703538712501288,
+      "recording_ap": 0.5158161707991906
+    },
+    "median_peak": {
+      "ap": 0.49720796640220416,
+      "positive_file_ap": 0.9161153069116021,
+      "recording_ap": 0.5601680894730083
+    },
+    "whole": {
+      "ap": 0.5673962857508301,
+      "positive_file_ap": 0.7301452282776861,
+      "recording_ap": 0.6966206514650668
+    }
+  },
+  "detail": {
+    "average": {
+      "ap": 0.42126337717493434,
+      "positive_file_ap": 0.821087643316144,
+      "recording_ap": 0.4742761948133054
+    },
+    "peak": {
+      "ap": 0.47444270270102123,
+      "positive_file_ap": 0.8632183717126427,
+      "recording_ap": 0.5166407651250813
+    },
+    "median_average": {
+      "ap": 0.4217635586460508,
+      "positive_file_ap": 0.8207395992638187,
+      "recording_ap": 0.47547017880526343
+    },
+    "median_peak": {
+      "ap": 0.4668452992450888,
+      "positive_file_ap": 0.8607883736508033,
+      "recording_ap": 0.5122637388877572
+    },
+    "whole": {
+      "ap": 0.5884269040462388,
+      "positive_file_ap": 0.7050051161056118,
+      "recording_ap": 0.7416436091616057
+    }
+  },
+  "bark": {
+    "average": {
+      "ap": 0.6736121651780598,
+      "positive_file_ap": 0.901634587663392,
+      "recording_ap": 0.7807746799139703
+    },
+    "peak": {
+      "ap": 0.7990663503306926,
+      "positive_file_ap": 0.9237667042395104,
+      "recording_ap": 0.8355358733529156
+    },
+    "median_average": {
+      "ap": 0.6753638586620854,
+      "positive_file_ap": 0.9009532388953778,
+      "recording_ap": 0.7820096746971968
+    },
+    "median_peak": {
+      "ap": 0.7935902479710797,
+      "positive_file_ap": 0.9206636086480964,
+      "recording_ap": 0.8341852455399592
+    },
+    "whole": {
+      "ap": 0.6868364604408563,
+      "positive_file_ap": 0.7446684114844362,
+      "recording_ap": 0.8534009904879496
+    }
+  },
+  "types": {
+    "average": {
+      "ap": 0.4556733487043072,
+      "positive_file_ap": 0.818933477647821,
+      "recording_ap": 0.5905671968774105
+    },
+    "peak": {
+      "ap": 0.518735013317535,
+      "positive_file_ap": 0.864367149711581,
+      "recording_ap": 0.6513849006391502
+    },
+    "median_average": {
+      "ap": 0.4579771124795329,
+      "positive_file_ap": 0.8214362694767376,
+      "recording_ap": 0.5920607402784703
+    },
+    "median_peak": {
+      "ap": 0.5140581231696687,
+      "positive_file_ap": 0.8637847333989377,
+      "recording_ap": 0.6445501743890443
+    },
+    "whole": {
+      "ap": 0.5941170734132328,
+      "positive_file_ap": 0.7416705636321959,
+      "recording_ap": 0.7634659025849903
+    }
+  }
+}

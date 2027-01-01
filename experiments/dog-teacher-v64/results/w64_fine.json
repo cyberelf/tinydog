@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_fine",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "fine"
+  },
+  "models": [
+    "w64_fine_1901.txt",
+    "w64_fine_1907.txt",
+    "w64_fine_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7818044010133713,
+    "cut": 0.5,
+    "dev": {
+      "tp": 674,
+      "fp": 190,
+      "fn": 177,
+      "precision": 0.7800925925925926,
+      "recall": 0.7920094007050529,
+      "f1": 0.7860058309037901,
+      "achieved": false
+    },
+    "ap": 0.8502344219048267
+  }
+}

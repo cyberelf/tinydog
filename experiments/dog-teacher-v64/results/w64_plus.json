@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w64_plus",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "all"
+  },
+  "models": [
+    "w64_plus_1901.txt",
+    "w64_plus_1907.txt",
+    "w64_plus_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8545626252375781,
+    "cut": 0.175,
+    "dev": {
+      "tp": 735,
+      "fp": 125,
+      "fn": 116,
+      "precision": 0.8546511627906976,
+      "recall": 0.863689776733255,
+      "f1": 0.859146697837522,
+      "achieved": false
+    },
+    "ap": 0.901179278250074
+  }
+}
