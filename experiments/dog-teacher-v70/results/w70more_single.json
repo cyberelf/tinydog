@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w70more_single",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "single"
+  },
+  "models": [
+    "w70more_single_1901.txt",
+    "w70more_single_1907.txt",
+    "w70more_single_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8281226292176568,
+    "cut": -0.525,
+    "dev": {
+      "tp": 713,
+      "fp": 146,
+      "fn": 138,
+      "precision": 0.830034924330617,
+      "recall": 0.8378378378378378,
+      "f1": 0.8339181286549707,
+      "achieved": false
+    },
+    "ap": 0.853664168486974
+  }
+}

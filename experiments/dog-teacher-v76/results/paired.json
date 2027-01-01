@@ -1,0 +1,1671 @@
+{
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "anchor": {
+        "source": [
+          "valid76",
+          "anchor",
+          "metrics"
+        ],
+        "flip": [
+          22,
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1509,
+          1532,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 8,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "sequence": {
+        "source": [
+          "valid76",
+          "sequence",
+          "metrics"
+        ],
+        "flip": [
+          22,
+          27,
+          448,
+          490,
+          690,
+          912,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1309,
+          1336,
+          1509,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 9,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "region": {
+        "source": [
+          "valid76",
+          "region",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          380,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "either": {
+        "source": [
+          "valid76",
+          "either",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          380,
+          448,
+          490,
+          690,
+          912,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1309,
+          1336,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 9,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "agree": {
+        "source": [
+          "valid76",
+          "agree",
+          "metrics"
+        ],
+        "flip": [
+          22,
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1509,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "strong": {
+        "source": [
+          "valid76",
+          "strong",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1336,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 8,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "limited": {
+        "source": [
+          "valid76",
+          "limited",
+          "metrics"
+        ],
+        "flip": [
+          22,
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1509,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "sum": {
+        "source": [
+          "valid76",
+          "sum",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          914,
+          993,
+          994,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1336,
+          1419,
+          1509,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 7,
+          "incorrect_fp": 4,
+          "incorrect_fn": 4
+        }
+      },
+      "mean": {
+        "source": [
+          "valid76",
+          "mean",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1509,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "median": {
+        "source": [
+          "valid76",
+          "median",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "two_regions": {
+        "source": [
+          "valid76",
+          "two_regions",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          914,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1336,
+          1419,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 6,
+          "incorrect_fp": 2,
+          "incorrect_fn": 3
+        }
+      },
+      "sequence_first": {
+        "source": [
+          "valid76",
+          "sequence_first",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          914,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1336,
+          1419,
+          1509,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 7,
+          "incorrect_fp": 3,
+          "incorrect_fn": 2
+        }
+      },
+      "region_first": {
+        "source": [
+          "valid76",
+          "region_first",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1157,
+          1419,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "cancel_only": {
+        "source": [
+          "valid76",
+          "cancel_only",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          914,
+          993,
+          994,
+          1012,
+          1032,
+          1034,
+          1051,
+          1144,
+          1336,
+          1419,
+          1509,
+          1532,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 6,
+          "incorrect_fp": 1,
+          "incorrect_fn": 5
+        }
+      },
+      "recover_only": {
+        "source": [
+          "valid76",
+          "recover_only",
+          "metrics"
+        ],
+        "flip": [
+          22,
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          993,
+          1012,
+          1032,
+          1034,
+          1051,
+          1157,
+          1214,
+          1509,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 9,
+          "incorrect_fp": 4,
+          "incorrect_fn": 1
+        }
+      },
+      "feasible_sum": {
+        "source": [
+          "valid76",
+          "feasible_sum",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          993,
+          994,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1214,
+          1336,
+          1419,
+          1509,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 4,
+          "incorrect_fn": 3
+        }
+      },
+      "feasible_mean": {
+        "source": [
+          "valid76",
+          "feasible_mean",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          1012,
+          1034,
+          1051,
+          1144,
+          1336,
+          1509,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 7,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_either": {
+        "source": [
+          "valid76",
+          "feasible_either",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          380,
+          448,
+          490,
+          690,
+          912,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1309,
+          1336,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 9,
+          "incorrect_fp": 1,
+          "incorrect_fn": 1
+        }
+      },
+      "feasible_two_regions": {
+        "source": [
+          "valid76",
+          "feasible_two_regions",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          656,
+          690,
+          912,
+          1012,
+          1032,
+          1051,
+          1144,
+          1157,
+          1336,
+          1419,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 6,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "feasible_sequence": {
+        "source": [
+          "valid76",
+          "feasible_sequence",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          448,
+          490,
+          690,
+          912,
+          1012,
+          1034,
+          1051,
+          1144,
+          1157,
+          1309,
+          1336,
+          1509,
+          1549,
+          1559,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 8,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "feasible_region": {
+        "source": [
+          "valid76",
+          "feasible_region",
+          "metrics"
+        ],
+        "flip": [
+          27,
+          380,
+          448,
+          490,
+          690,
+          912,
+          993,
+          994,
+          1012,
+          1034,
+          1051,
+          1144,
+          1335,
+          1549,
+          1856
+        ],
+        "change": {
+          "fixed_fp": 4,
+          "fixed_fn": 8,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      }
+    }
+  },
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal76",
+          "anchor",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          6753,
+          9296,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 3
+        }
+      },
+      "sequence": {
+        "source": [
+          "cal76",
+          "sequence",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          5073,
+          6449,
+          9296,
+          10146,
+          10447,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 8
+        }
+      },
+      "region": {
+        "source": [
+          "cal76",
+          "region",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4069,
+          4140,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      },
+      "either": {
+        "source": [
+          "cal76",
+          "either",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4069,
+          4140,
+          4770,
+          5073,
+          6449,
+          9296,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 2,
+          "incorrect_fp": 1,
+          "incorrect_fn": 8
+        }
+      },
+      "agree": {
+        "source": [
+          "cal76",
+          "agree",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          9296,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 3
+        }
+      },
+      "strong": {
+        "source": [
+          "cal76",
+          "strong",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          5073,
+          6449,
+          9296,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 4,
+          "incorrect_fp": 1,
+          "incorrect_fn": 8
+        }
+      },
+      "limited": {
+        "source": [
+          "cal76",
+          "limited",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          9296,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 3
+        }
+      },
+      "sum": {
+        "source": [
+          "cal76",
+          "sum",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          5073,
+          6449,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 8
+        }
+      },
+      "mean": {
+        "source": [
+          "cal76",
+          "mean",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          5073,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 4
+        }
+      },
+      "median": {
+        "source": [
+          "cal76",
+          "median",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      },
+      "two_regions": {
+        "source": [
+          "cal76",
+          "two_regions",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          5073,
+          6449,
+          8007,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 9
+        }
+      },
+      "sequence_first": {
+        "source": [
+          "cal76",
+          "sequence_first",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          5073,
+          6449,
+          9296,
+          10146,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 8
+        }
+      },
+      "region_first": {
+        "source": [
+          "cal76",
+          "region_first",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          5073,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 4
+        }
+      },
+      "cancel_only": {
+        "source": [
+          "cal76",
+          "cancel_only",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          6449,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 8
+        }
+      },
+      "recover_only": {
+        "source": [
+          "cal76",
+          "recover_only",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          5073,
+          6753,
+          9296,
+          10447
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 3,
+          "incorrect_fn": 3
+        }
+      },
+      "feasible_sum": {
+        "source": [
+          "cal76",
+          "feasible_sum",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          4771,
+          5073,
+          6449,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 9
+        }
+      },
+      "feasible_mean": {
+        "source": [
+          "cal76",
+          "feasible_mean",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          2056,
+          2057,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          5073,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 7,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 4
+        }
+      },
+      "feasible_either": {
+        "source": [
+          "cal76",
+          "feasible_either",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4770,
+          4771,
+          5073,
+          6449,
+          9296,
+          10146,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 6,
+          "fixed_fn": 2,
+          "incorrect_fp": 1,
+          "incorrect_fn": 9
+        }
+      },
+      "feasible_two_regions": {
+        "source": [
+          "cal76",
+          "feasible_two_regions",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          4771,
+          5073,
+          6449,
+          8007,
+          9296,
+          10146
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 10
+        }
+      },
+      "feasible_sequence": {
+        "source": [
+          "cal76",
+          "feasible_sequence",
+          "metrics"
+        ],
+        "flip": [
+          717,
+          1129,
+          1236,
+          1545,
+          2056,
+          2057,
+          2413,
+          2418,
+          3308,
+          3315,
+          3469,
+          3470,
+          4140,
+          4682,
+          4683,
+          4770,
+          4771,
+          5073,
+          6449,
+          9296,
+          10146,
+          10447,
+          10714
+        ],
+        "change": {
+          "fixed_fp": 8,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 9
+        }
+      },
+      "feasible_region": {
+        "source": [
+          "cal76",
+          "feasible_region",
+          "metrics"
+        ],
+        "flip": [
+          1129,
+          1236,
+          2413,
+          2418,
+          3315,
+          3469,
+          3470,
+          4140,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 5,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 3
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "weak76",
+          "anchor",
+          "metrics"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "sequence": {
+        "source": [
+          "weak76",
+          "sequence",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "region": {
+        "source": [
+          "weak76",
+          "region",
+          "metrics"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "either": {
+        "source": [
+          "weak76",
+          "either",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "agree": {
+        "source": [
+          "weak76",
+          "agree",
+          "metrics"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "strong": {
+        "source": [
+          "weak76",
+          "strong",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "limited": {
+        "source": [
+          "weak76",
+          "limited",
+          "metrics"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "sum": {
+        "source": [
+          "weak76",
+          "sum",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "mean": {
+        "source": [
+          "weak76",
+          "mean",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "median": {
+        "source": [
+          "weak76",
+          "median",
+          "metrics"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "two_regions": {
+        "source": [
+          "weak76",
+          "two_regions",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "sequence_first": {
+        "source": [
+          "weak76",
+          "sequence_first",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "region_first": {
+        "source": [
+          "weak76",
+          "region_first",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "cancel_only": {
+        "source": [
+          "weak76",
+          "cancel_only",
+          "metrics"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "recover_only": {
+        "source": [
+          "weak76",
+          "recover_only",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_sum": {
+        "source": [
+          "weak76",
+          "feasible_sum",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_mean": {
+        "source": [
+          "weak76",
+          "feasible_mean",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_either": {
+        "source": [
+          "weak76",
+          "feasible_either",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_two_regions": {
+        "source": [
+          "weak76",
+          "feasible_two_regions",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_sequence": {
+        "source": [
+          "weak76",
+          "feasible_sequence",
+          "metrics"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible_region": {
+        "source": [
+          "weak76",
+          "feasible_region",
+          "metrics"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  }
+}

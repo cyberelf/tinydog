@@ -1,0 +1,12 @@
+{
+  "key": "joint73",
+  "tag": "dense",
+  "models": [
+    "joint73_dense_7301.txt",
+    "joint73_dense_7307.txt",
+    "joint73_dense_7309.txt"
+  ],
+  "rows": 49501,
+  "positive": 32768,
+  "features": 658
+}

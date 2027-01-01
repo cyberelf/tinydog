@@ -168,3 +168,11 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 ## V48 和 V64 调整环境声编码器
 
 [V48](../experiments/dog-teacher-v48/) 微调 ATST 最后三层。犬声单模型里低秩适配能减少错误，但四种分类器一起加入原系统后仍多错 6 窗。[V64](../experiments/dog-teacher-v64/) 固定模型，只换查询的文字。家庭开发集的 Dog 排序随着一起查询的声音而改变，犬声开发集的 Bark 排序优于 Dog。加入现有系统后均未稳定改善。
+
+## V70 至 V77 家庭历史复测和犬声时间修正
+
+[V70](../experiments/dog-teacher-v70/) 比较专用家庭检测器。[V71](../experiments/dog-teacher-v71/) 加入 49 条真实环境声，保留了长标注内的复听记录。两者都未给原系统带来稳定收益。
+
+[V72](../experiments/dog-teacher-v72/) 用固定的 V67 和 V68 复测 V2 已有历史记录的 692 条 DESED public evaluation 录音，保留原标注。先记录参数及程序摘要，再把匿名推理结果封存，最后对照原始标注表。全部录音中 V68 距 95% 精确率还差 1 个误报。排除可能重叠的来源后，666 条中的 56 个误报有 48 个出现在有犬声的录音中。
+
+[V73](../experiments/dog-teacher-v73/) 专门判断发声是否越过窗边。[V74](../experiments/dog-teacher-v74/) 用序列模型学习连续发声。[V75](../experiments/dog-teacher-v75/) 尝试整段修正报警。[V76](../experiments/dog-teacher-v76/) 把两个修正结果合用，在 1,903 个犬声开发窗口里比 V68 多检出 2 个，少报错 2 个。[V77](../experiments/dog-teacher-v77/) 在训练中加入低分犬声和高分干扰声之间的分差，完整组合没能同时达到两项目标。

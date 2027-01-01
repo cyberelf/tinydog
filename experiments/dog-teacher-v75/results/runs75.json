@@ -1,0 +1,60 @@
+{
+  "valid": {
+    "fp": {
+      "count": 52,
+      "recordings": 28,
+      "whole": 18,
+      "disjoint": 0,
+      "lengths": {
+        "1": 23,
+        "2": 5,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      }
+    },
+    "fn": {
+      "count": 48,
+      "recordings": 29,
+      "whole": 23,
+      "disjoint": 0,
+      "lengths": {
+        "1": 21,
+        "2": 6,
+        "3": 5
+      }
+    }
+  },
+  "cal": {
+    "fp": {
+      "count": 109,
+      "recordings": 31,
+      "whole": 9,
+      "disjoint": 1,
+      "lengths": {
+        "1": 15,
+        "2": 10,
+        "3": 6,
+        "4": 4,
+        "5": 1,
+        "9": 2,
+        "17": 1
+      }
+    },
+    "fn": {
+      "count": 111,
+      "recordings": 34,
+      "whole": 42,
+      "disjoint": 3,
+      "lengths": {
+        "1": 17,
+        "2": 9,
+        "3": 10,
+        "4": 2,
+        "5": 3,
+        "6": 2,
+        "11": 1
+      }
+    }
+  }
+}

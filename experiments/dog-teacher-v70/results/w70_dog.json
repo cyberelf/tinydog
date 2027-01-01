@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w70_dog",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "dog"
+  },
+  "models": [
+    "w70_dog_1901.txt",
+    "w70_dog_1907.txt",
+    "w70_dog_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8342794443958511,
+    "cut": -0.225,
+    "dev": {
+      "tp": 714,
+      "fp": 139,
+      "fn": 137,
+      "precision": 0.8370457209847597,
+      "recall": 0.8390129259694477,
+      "f1": 0.8380281690140845,
+      "achieved": false
+    },
+    "ap": 0.8770024865357242
+  }
+}

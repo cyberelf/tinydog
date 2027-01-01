@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w70_context",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "context"
+  },
+  "models": [
+    "w70_context_1901.txt",
+    "w70_context_1907.txt",
+    "w70_context_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8265719452975094,
+    "cut": -0.425,
+    "dev": {
+      "tp": 714,
+      "fp": 151,
+      "fn": 137,
+      "precision": 0.8254335260115607,
+      "recall": 0.8390129259694477,
+      "f1": 0.8321678321678322,
+      "achieved": false
+    },
+    "ap": 0.8846602051449852
+  }
+}

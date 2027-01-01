@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "key": "b71_short",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "short",
+    "weight": 0.12
+  },
+  "models": [
+    "b71_short_1901.txt",
+    "b71_short_1907.txt",
+    "b71_short_1913.txt"
+  ],
+  "rows": 22861,
+  "positive": 7758,
+  "additional": {
+    "rows": 9682,
+    "positive": 970
+  },
+  "metrics": {
+    "score": 0.9261545500153756,
+    "cut": -0.275,
+    "dev": {
+      "tp": 845,
+      "fp": 67,
+      "fn": 63,
+      "precision": 0.9265350877192983,
+      "recall": 0.9306167400881057,
+      "f1": 0.9285714285714286,
+      "achieved": false
+    },
+    "ap": 0.9791910982584094
+  }
+}

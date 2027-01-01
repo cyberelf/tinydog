@@ -1,0 +1,365 @@
+{
+  "anchor": {
+    "metrics": {
+      "tp": 860,
+      "fp": 52,
+      "fn": 48,
+      "precision": 0.9429824561403509,
+      "recall": 0.947136563876652,
+      "f1": 0.945054945054945,
+      "achieved": false
+    }
+  },
+  "average": {
+    "metrics": {
+      "tp": 845,
+      "fp": 69,
+      "fn": 63,
+      "precision": 0.9245076586433261,
+      "recall": 0.9306167400881057,
+      "f1": 0.9275521405049396,
+      "achieved": false
+    }
+  },
+  "main_prob": {
+    "metrics": {
+      "tp": 840,
+      "fp": 69,
+      "fn": 68,
+      "precision": 0.9240924092409241,
+      "recall": 0.9251101321585903,
+      "f1": 0.9246009906439185,
+      "achieved": false
+    }
+  },
+  "main_prior": {
+    "metrics": {
+      "tp": 842,
+      "fp": 68,
+      "fn": 66,
+      "precision": 0.9252747252747253,
+      "recall": 0.9273127753303965,
+      "f1": 0.9262926292629263,
+      "achieved": false
+    }
+  },
+  "diverse_prob": {
+    "metrics": {
+      "tp": 844,
+      "fp": 72,
+      "fn": 64,
+      "precision": 0.9213973799126638,
+      "recall": 0.9295154185022027,
+      "f1": 0.9254385964912281,
+      "achieved": false
+    }
+  },
+  "diverse_prior": {
+    "metrics": {
+      "tp": 839,
+      "fp": 71,
+      "fn": 69,
+      "precision": 0.921978021978022,
+      "recall": 0.9240088105726872,
+      "f1": 0.922992299229923,
+      "achieved": false
+    }
+  },
+  "scores": {
+    "metrics": {
+      "tp": 843,
+      "fp": 75,
+      "fn": 65,
+      "precision": 0.9183006535947712,
+      "recall": 0.9284140969162996,
+      "f1": 0.9233296823658269,
+      "achieved": false
+    }
+  },
+  "main": {
+    "metrics": {
+      "tp": 833,
+      "fp": 84,
+      "fn": 75,
+      "precision": 0.9083969465648855,
+      "recall": 0.9174008810572687,
+      "f1": 0.9128767123287671,
+      "achieved": false
+    }
+  },
+  "diverse": {
+    "metrics": {
+      "tp": 839,
+      "fp": 77,
+      "fn": 69,
+      "precision": 0.915938864628821,
+      "recall": 0.9240088105726872,
+      "f1": 0.9199561403508771,
+      "achieved": false
+    }
+  },
+  "mixture": {
+    "metrics": {
+      "tp": 840,
+      "fp": 71,
+      "fn": 68,
+      "precision": 0.9220636663007684,
+      "recall": 0.9251101321585903,
+      "f1": 0.9235843870258383,
+      "achieved": false
+    }
+  },
+  "add_average": {
+    "metrics": {
+      "tp": 856,
+      "fp": 53,
+      "fn": 52,
+      "precision": 0.9416941694169417,
+      "recall": 0.9427312775330396,
+      "f1": 0.9422124380847551,
+      "achieved": false
+    }
+  },
+  "add_main_prob": {
+    "metrics": {
+      "tp": 858,
+      "fp": 53,
+      "fn": 50,
+      "precision": 0.9418221734357849,
+      "recall": 0.9449339207048458,
+      "f1": 0.9433754810335349,
+      "achieved": false
+    }
+  },
+  "delta_main_prob": {
+    "metrics": {
+      "tp": 861,
+      "fp": 54,
+      "fn": 47,
+      "precision": 0.940983606557377,
+      "recall": 0.948237885462555,
+      "f1": 0.9445968184311574,
+      "achieved": false
+    }
+  },
+  "run_main_prob": {
+    "metrics": {
+      "tp": 856,
+      "fp": 56,
+      "fn": 52,
+      "precision": 0.9385964912280702,
+      "recall": 0.9427312775330396,
+      "f1": 0.9406593406593406,
+      "achieved": false
+    }
+  },
+  "add_main_prior": {
+    "metrics": {
+      "tp": 855,
+      "fp": 53,
+      "fn": 53,
+      "precision": 0.9416299559471366,
+      "recall": 0.9416299559471366,
+      "f1": 0.9416299559471366,
+      "achieved": false
+    }
+  },
+  "delta_main_prior": {
+    "metrics": {
+      "tp": 861,
+      "fp": 50,
+      "fn": 47,
+      "precision": 0.9451152579582875,
+      "recall": 0.948237885462555,
+      "f1": 0.9466739967014843,
+      "achieved": false
+    }
+  },
+  "run_main_prior": {
+    "metrics": {
+      "tp": 859,
+      "fp": 57,
+      "fn": 49,
+      "precision": 0.9377729257641921,
+      "recall": 0.9460352422907489,
+      "f1": 0.9418859649122807,
+      "achieved": false
+    }
+  },
+  "add_diverse_prob": {
+    "metrics": {
+      "tp": 860,
+      "fp": 54,
+      "fn": 48,
+      "precision": 0.9409190371991247,
+      "recall": 0.947136563876652,
+      "f1": 0.9440175631174533,
+      "achieved": false
+    }
+  },
+  "delta_diverse_prob": {
+    "metrics": {
+      "tp": 858,
+      "fp": 53,
+      "fn": 50,
+      "precision": 0.9418221734357849,
+      "recall": 0.9449339207048458,
+      "f1": 0.9433754810335349,
+      "achieved": false
+    }
+  },
+  "run_diverse_prob": {
+    "metrics": {
+      "tp": 857,
+      "fp": 57,
+      "fn": 51,
+      "precision": 0.937636761487965,
+      "recall": 0.9438325991189427,
+      "f1": 0.9407244785949506,
+      "achieved": false
+    }
+  },
+  "add_diverse_prior": {
+    "metrics": {
+      "tp": 855,
+      "fp": 55,
+      "fn": 53,
+      "precision": 0.9395604395604396,
+      "recall": 0.9416299559471366,
+      "f1": 0.9405940594059405,
+      "achieved": false
+    }
+  },
+  "delta_diverse_prior": {
+    "metrics": {
+      "tp": 859,
+      "fp": 50,
+      "fn": 49,
+      "precision": 0.944994499449945,
+      "recall": 0.9460352422907489,
+      "f1": 0.945514584479912,
+      "achieved": false
+    }
+  },
+  "run_diverse_prior": {
+    "metrics": {
+      "tp": 860,
+      "fp": 58,
+      "fn": 48,
+      "precision": 0.9368191721132898,
+      "recall": 0.947136563876652,
+      "f1": 0.9419496166484118,
+      "achieved": false
+    }
+  },
+  "add_scores": {
+    "metrics": {
+      "tp": 858,
+      "fp": 53,
+      "fn": 50,
+      "precision": 0.9418221734357849,
+      "recall": 0.9449339207048458,
+      "f1": 0.9433754810335349,
+      "achieved": false
+    }
+  },
+  "add_main": {
+    "metrics": {
+      "tp": 856,
+      "fp": 55,
+      "fn": 52,
+      "precision": 0.9396267837541163,
+      "recall": 0.9427312775330396,
+      "f1": 0.9411764705882353,
+      "achieved": false
+    }
+  },
+  "delta_main": {
+    "metrics": {
+      "tp": 857,
+      "fp": 52,
+      "fn": 51,
+      "precision": 0.9427942794279428,
+      "recall": 0.9438325991189427,
+      "f1": 0.9433131535498074,
+      "achieved": false
+    }
+  },
+  "run_main": {
+    "metrics": {
+      "tp": 854,
+      "fp": 57,
+      "fn": 54,
+      "precision": 0.9374313940724479,
+      "recall": 0.9405286343612335,
+      "f1": 0.9389774601429357,
+      "achieved": false
+    }
+  },
+  "add_diverse": {
+    "metrics": {
+      "tp": 857,
+      "fp": 54,
+      "fn": 51,
+      "precision": 0.9407244785949506,
+      "recall": 0.9438325991189427,
+      "f1": 0.9422759758108851,
+      "achieved": false
+    }
+  },
+  "delta_diverse": {
+    "metrics": {
+      "tp": 856,
+      "fp": 51,
+      "fn": 52,
+      "precision": 0.9437706725468578,
+      "recall": 0.9427312775330396,
+      "f1": 0.9432506887052342,
+      "achieved": false
+    }
+  },
+  "run_diverse": {
+    "metrics": {
+      "tp": 855,
+      "fp": 56,
+      "fn": 53,
+      "precision": 0.9385290889132821,
+      "recall": 0.9416299559471366,
+      "f1": 0.9400769653655855,
+      "achieved": false
+    }
+  },
+  "add_mixture": {
+    "metrics": {
+      "tp": 857,
+      "fp": 55,
+      "fn": 51,
+      "precision": 0.9396929824561403,
+      "recall": 0.9438325991189427,
+      "f1": 0.9417582417582417,
+      "achieved": false
+    }
+  },
+  "delta_mixture": {
+    "metrics": {
+      "tp": 857,
+      "fp": 50,
+      "fn": 51,
+      "precision": 0.9448732083792724,
+      "recall": 0.9438325991189427,
+      "f1": 0.9443526170798898,
+      "achieved": false
+    }
+  },
+  "run_mixture": {
+    "metrics": {
+      "tp": 856,
+      "fp": 57,
+      "fn": 52,
+      "precision": 0.9375684556407448,
+      "recall": 0.9427312775330396,
+      "f1": 0.9401427786930258,
+      "achieved": false
+    }
+  }
+}

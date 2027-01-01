@@ -1,0 +1,12 @@
+{
+  "key": "b73",
+  "tag": "dense",
+  "models": [
+    "b73_dense_7301.txt",
+    "b73_dense_7307.txt",
+    "b73_dense_7309.txt"
+  ],
+  "rows": 15082,
+  "positive": 9968,
+  "features": 658
+}

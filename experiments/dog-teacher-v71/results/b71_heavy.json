@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "key": "b71_heavy",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "heavy",
+    "weight": 0.5
+  },
+  "models": [
+    "b71_heavy_1901.txt",
+    "b71_heavy_1907.txt",
+    "b71_heavy_1913.txt"
+  ],
+  "rows": 24738,
+  "positive": 9635,
+  "additional": {
+    "rows": 11559,
+    "positive": 2847
+  },
+  "metrics": {
+    "score": 0.9248662388936433,
+    "cut": -0.3,
+    "dev": {
+      "tp": 841,
+      "fp": 67,
+      "fn": 67,
+      "precision": 0.9262114537444934,
+      "recall": 0.9262114537444934,
+      "f1": 0.9262114537444934,
+      "achieved": false
+    },
+    "ap": 0.9785685664513565
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "windows": {
+    "poly_negative": {
+      "count": 8712,
+      "tree": 138,
+      "peak": 153,
+      "either": 199,
+      "both": 92
+    },
+    "up_to_5": {
+      "count": 970,
+      "tree": 621,
+      "peak": 585,
+      "either": 675,
+      "both": 531
+    },
+    "5_to_10": {
+      "count": 564,
+      "tree": 438,
+      "peak": 412,
+      "either": 463,
+      "both": 387
+    },
+    "over_10": {
+      "count": 1313,
+      "tree": 1142,
+      "peak": 1063,
+      "either": 1150,
+      "both": 1055
+    },
+    "poly_only": {
+      "count": 232,
+      "tree": 91,
+      "peak": 112,
+      "either": 124,
+      "both": 79
+    },
+    "both": {
+      "count": 2615,
+      "tree": 2110,
+      "peak": 1948,
+      "either": 2164,
+      "both": 1894
+    }
+  },
+  "all_intervals": {
+    "total": 247,
+    "over_10": 29,
+    "maximum": 103.0,
+    "median": 2.240000000000002
+  }
+}

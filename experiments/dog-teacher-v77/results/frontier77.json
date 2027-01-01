@@ -1,0 +1,426 @@
+{
+  "valid": {
+    "anchor": {
+      "min_fp_at_95_recall": 53,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "simple_control": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9295154185022027
+    },
+    "simple_light": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9295154185022027
+    },
+    "simple_focus": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "simple_high": {
+      "min_fp_at_95_recall": 78,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "simple_wide": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9285714285714286
+    },
+    "simple_tight": {
+      "min_fp_at_95_recall": 78,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "simple_rare": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "simple_tolerant": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9286498353457738
+    },
+    "shape_control": {
+      "min_fp_at_95_recall": 86,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9274725274725275
+    },
+    "shape_light": {
+      "min_fp_at_95_recall": 86,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9284140969162996
+    },
+    "shape_focus": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9284140969162996
+    },
+    "shape_high": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9317180616740088
+    },
+    "shape_wide": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9284140969162996
+    },
+    "shape_tight": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "shape_rare": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9306167400881057
+    },
+    "shape_tolerant": {
+      "min_fp_at_95_recall": 86,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9306167400881057
+    },
+    "simple_bag": {
+      "min_fp_at_95_recall": 77,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9296703296703297
+    },
+    "shape_bag": {
+      "min_fp_at_95_recall": 85,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9284140969162996
+    },
+    "adjust_simple_light": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_simple_focus": {
+      "min_fp_at_95_recall": 55,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451152579582875
+    },
+    "adjust_simple_high": {
+      "min_fp_at_95_recall": 55,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9438943894389439
+    },
+    "adjust_simple_wide": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_simple_tight": {
+      "min_fp_at_95_recall": 55,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451152579582875
+    },
+    "adjust_simple_rare": {
+      "min_fp_at_95_recall": 56,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451152579582875
+    },
+    "adjust_simple_tolerant": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_light": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_focus": {
+      "min_fp_at_95_recall": 55,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_high": {
+      "min_fp_at_95_recall": 52,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9461538461538461
+    },
+    "adjust_shape_wide": {
+      "min_fp_at_95_recall": 51,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_tight": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9461538461538461
+    },
+    "adjust_shape_rare": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_tolerant": {
+      "min_fp_at_95_recall": 53,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451152579582875
+    },
+    "adjust_simple_bag": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    },
+    "adjust_shape_bag": {
+      "min_fp_at_95_recall": 54,
+      "tp_at_first": 863,
+      "passes_some_threshold": false,
+      "best_min": 0.9451754385964912
+    }
+  },
+  "cal": {
+    "anchor": {
+      "min_fp_at_95_recall": 323,
+      "tp_at_first": 812,
+      "passes_some_threshold": false,
+      "best_min": 0.8707403055229143
+    },
+    "simple_control": {
+      "min_fp_at_95_recall": 270,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.863689776733255
+    },
+    "simple_light": {
+      "min_fp_at_95_recall": 272,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.863849765258216
+    },
+    "simple_focus": {
+      "min_fp_at_95_recall": 265,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "simple_high": {
+      "min_fp_at_95_recall": 275,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "simple_wide": {
+      "min_fp_at_95_recall": 271,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8648648648648649
+    },
+    "simple_tight": {
+      "min_fp_at_95_recall": 274,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "simple_rare": {
+      "min_fp_at_95_recall": 268,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "simple_tolerant": {
+      "min_fp_at_95_recall": 264,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "shape_control": {
+      "min_fp_at_95_recall": 280,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.863689776733255
+    },
+    "shape_light": {
+      "min_fp_at_95_recall": 266,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8672150411280846
+    },
+    "shape_focus": {
+      "min_fp_at_95_recall": 262,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8648648648648649
+    },
+    "shape_high": {
+      "min_fp_at_95_recall": 249,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8648648648648649
+    },
+    "shape_wide": {
+      "min_fp_at_95_recall": 267,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8648648648648649
+    },
+    "shape_tight": {
+      "min_fp_at_95_recall": 255,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8640093786635404
+    },
+    "shape_rare": {
+      "min_fp_at_95_recall": 258,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8651817116060961
+    },
+    "shape_tolerant": {
+      "min_fp_at_95_recall": 272,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8641686182669789
+    },
+    "simple_bag": {
+      "min_fp_at_95_recall": 265,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "shape_bag": {
+      "min_fp_at_95_recall": 268,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.863689776733255
+    },
+    "adjust_simple_light": {
+      "min_fp_at_95_recall": 346,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8698710433763188
+    },
+    "adjust_simple_focus": {
+      "min_fp_at_95_recall": 356,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8653395784543325
+    },
+    "adjust_simple_high": {
+      "min_fp_at_95_recall": 357,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.857981220657277
+    },
+    "adjust_simple_wide": {
+      "min_fp_at_95_recall": 354,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8695652173913043
+    },
+    "adjust_simple_tight": {
+      "min_fp_at_95_recall": 357,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.860981308411215
+    },
+    "adjust_simple_rare": {
+      "min_fp_at_95_recall": 356,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.863849765258216
+    },
+    "adjust_simple_tolerant": {
+      "min_fp_at_95_recall": 355,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8660399529964747
+    },
+    "adjust_shape_light": {
+      "min_fp_at_95_recall": 352,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8695652173913043
+    },
+    "adjust_shape_focus": {
+      "min_fp_at_95_recall": 365,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8621495327102804
+    },
+    "adjust_shape_high": {
+      "min_fp_at_95_recall": 355,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8578143360752056
+    },
+    "adjust_shape_wide": {
+      "min_fp_at_95_recall": 369,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8683901292596945
+    },
+    "adjust_shape_tight": {
+      "min_fp_at_95_recall": 361,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.857981220657277
+    },
+    "adjust_shape_rare": {
+      "min_fp_at_95_recall": 360,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8615023474178404
+    },
+    "adjust_shape_tolerant": {
+      "min_fp_at_95_recall": 367,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8623103850641773
+    },
+    "adjust_simple_bag": {
+      "min_fp_at_95_recall": 356,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8654970760233918
+    },
+    "adjust_shape_bag": {
+      "min_fp_at_95_recall": 365,
+      "tp_at_first": 809,
+      "passes_some_threshold": false,
+      "best_min": 0.8631090487238979
+    }
+  }
+}

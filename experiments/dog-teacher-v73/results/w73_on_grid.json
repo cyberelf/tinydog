@@ -1,0 +1,12 @@
+{
+  "key": "w73",
+  "tag": "on_grid",
+  "models": [
+    "w73_on_grid_7301.txt",
+    "w73_on_grid_7307.txt",
+    "w73_on_grid_7309.txt"
+  ],
+  "rows": 7091,
+  "positive": 4652,
+  "features": 658
+}

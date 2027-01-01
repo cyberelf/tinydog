@@ -1,0 +1,46 @@
+{
+  "cfg": {
+    "key": "w71_mono",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "mono",
+    "weight": 0.12
+  },
+  "models": [
+    "w71_mono_1901.txt",
+    "w71_mono_1907.txt",
+    "w71_mono_1913.txt"
+  ],
+  "rows": 93276,
+  "positive": 21156,
+  "additional": {
+    "rows": 11559,
+    "positive": 2615
+  },
+  "metrics": {
+    "score": 0.8640649076174649,
+    "cut": 0.25,
+    "dev": {
+      "tp": 736,
+      "fp": 112,
+      "fn": 115,
+      "precision": 0.8679245283018868,
+      "recall": 0.8648648648648649,
+      "f1": 0.8663919952913478,
+      "achieved": false
+    },
+    "ap": 0.9301340422999026
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b70_combined",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "context"
+  },
+  "models": [
+    "b70_combined_1901.txt",
+    "b70_combined_1907.txt",
+    "b70_combined_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9265953418454895,
+    "cut": -0.425,
+    "dev": {
+      "tp": 845,
+      "fp": 68,
+      "fn": 63,
+      "precision": 0.9255202628696605,
+      "recall": 0.9306167400881057,
+      "f1": 0.9280615046677649,
+      "achieved": false
+    },
+    "ap": 0.9798432132425766
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "cfg": {
+    "key": "w71_supported",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "supported",
+    "weight": 0.12
+  },
+  "models": [
+    "w71_supported_1901.txt",
+    "w71_supported_1907.txt",
+    "w71_supported_1913.txt"
+  ],
+  "rows": 93012,
+  "positive": 21124,
+  "additional": {
+    "rows": 11295,
+    "positive": 2583
+  },
+  "metrics": {
+    "score": 0.8589566430921916,
+    "cut": 0.225,
+    "dev": {
+      "tp": 733,
+      "fp": 119,
+      "fn": 118,
+      "precision": 0.8603286384976526,
+      "recall": 0.8613396004700352,
+      "f1": 0.8608338226658837,
+      "achieved": false
+    },
+    "ap": 0.9276403528271301
+  }
+}

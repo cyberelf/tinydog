@@ -1,0 +1,12 @@
+{
+  "key": "w73",
+  "tag": "dense",
+  "models": [
+    "w73_dense_7301.txt",
+    "w73_dense_7307.txt",
+    "w73_dense_7309.txt"
+  ],
+  "rows": 34419,
+  "positive": 22800,
+  "features": 658
+}

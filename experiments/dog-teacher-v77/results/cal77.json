@@ -1,0 +1,387 @@
+{
+  "anchor": {
+    "metrics": {
+      "tp": 740,
+      "fp": 109,
+      "fn": 111,
+      "precision": 0.8716136631330977,
+      "recall": 0.8695652173913043,
+      "f1": 0.8705882352941177,
+      "achieved": false
+    }
+  },
+  "simple_control": {
+    "metrics": {
+      "tp": 736,
+      "fp": 119,
+      "fn": 115,
+      "precision": 0.8608187134502924,
+      "recall": 0.8648648648648649,
+      "f1": 0.8628370457209847,
+      "achieved": false
+    }
+  },
+  "simple_light": {
+    "metrics": {
+      "tp": 737,
+      "fp": 118,
+      "fn": 114,
+      "precision": 0.8619883040935673,
+      "recall": 0.8660399529964747,
+      "f1": 0.8640093786635404,
+      "achieved": false
+    }
+  },
+  "simple_focus": {
+    "metrics": {
+      "tp": 737,
+      "fp": 116,
+      "fn": 114,
+      "precision": 0.8640093786635404,
+      "recall": 0.8660399529964747,
+      "f1": 0.8650234741784038,
+      "achieved": false
+    }
+  },
+  "simple_high": {
+    "metrics": {
+      "tp": 737,
+      "fp": 116,
+      "fn": 114,
+      "precision": 0.8640093786635404,
+      "recall": 0.8660399529964747,
+      "f1": 0.8650234741784038,
+      "achieved": false
+    }
+  },
+  "simple_wide": {
+    "metrics": {
+      "tp": 737,
+      "fp": 117,
+      "fn": 114,
+      "precision": 0.8629976580796253,
+      "recall": 0.8660399529964747,
+      "f1": 0.864516129032258,
+      "achieved": false
+    }
+  },
+  "simple_tight": {
+    "metrics": {
+      "tp": 737,
+      "fp": 115,
+      "fn": 114,
+      "precision": 0.8650234741784038,
+      "recall": 0.8660399529964747,
+      "f1": 0.8655314151497357,
+      "achieved": false
+    }
+  },
+  "simple_rare": {
+    "metrics": {
+      "tp": 737,
+      "fp": 114,
+      "fn": 114,
+      "precision": 0.8660399529964747,
+      "recall": 0.8660399529964747,
+      "f1": 0.8660399529964747,
+      "achieved": false
+    }
+  },
+  "simple_tolerant": {
+    "metrics": {
+      "tp": 737,
+      "fp": 115,
+      "fn": 114,
+      "precision": 0.8650234741784038,
+      "recall": 0.8660399529964747,
+      "f1": 0.8655314151497357,
+      "achieved": false
+    }
+  },
+  "shape_control": {
+    "metrics": {
+      "tp": 739,
+      "fp": 120,
+      "fn": 112,
+      "precision": 0.860302677532014,
+      "recall": 0.8683901292596945,
+      "f1": 0.8643274853801169,
+      "achieved": false
+    }
+  },
+  "shape_light": {
+    "metrics": {
+      "tp": 738,
+      "fp": 120,
+      "fn": 113,
+      "precision": 0.8601398601398601,
+      "recall": 0.8672150411280846,
+      "f1": 0.863662960795787,
+      "achieved": false
+    }
+  },
+  "shape_focus": {
+    "metrics": {
+      "tp": 741,
+      "fp": 121,
+      "fn": 110,
+      "precision": 0.8596287703016241,
+      "recall": 0.8707403055229143,
+      "f1": 0.8651488616462347,
+      "achieved": false
+    }
+  },
+  "shape_high": {
+    "metrics": {
+      "tp": 737,
+      "fp": 122,
+      "fn": 114,
+      "precision": 0.8579743888242142,
+      "recall": 0.8660399529964747,
+      "f1": 0.8619883040935673,
+      "achieved": false
+    }
+  },
+  "shape_wide": {
+    "metrics": {
+      "tp": 738,
+      "fp": 120,
+      "fn": 113,
+      "precision": 0.8601398601398601,
+      "recall": 0.8672150411280846,
+      "f1": 0.863662960795787,
+      "achieved": false
+    }
+  },
+  "shape_tight": {
+    "metrics": {
+      "tp": 739,
+      "fp": 121,
+      "fn": 112,
+      "precision": 0.8593023255813953,
+      "recall": 0.8683901292596945,
+      "f1": 0.863822326125073,
+      "achieved": false
+    }
+  },
+  "shape_rare": {
+    "metrics": {
+      "tp": 740,
+      "fp": 119,
+      "fn": 111,
+      "precision": 0.8614668218859138,
+      "recall": 0.8695652173913043,
+      "f1": 0.8654970760233918,
+      "achieved": false
+    }
+  },
+  "shape_tolerant": {
+    "metrics": {
+      "tp": 741,
+      "fp": 119,
+      "fn": 110,
+      "precision": 0.8616279069767442,
+      "recall": 0.8707403055229143,
+      "f1": 0.8661601402688486,
+      "achieved": false
+    }
+  },
+  "simple_bag": {
+    "metrics": {
+      "tp": 737,
+      "fp": 115,
+      "fn": 114,
+      "precision": 0.8650234741784038,
+      "recall": 0.8660399529964747,
+      "f1": 0.8655314151497357,
+      "achieved": false
+    }
+  },
+  "shape_bag": {
+    "metrics": {
+      "tp": 740,
+      "fp": 118,
+      "fn": 111,
+      "precision": 0.8624708624708625,
+      "recall": 0.8695652173913043,
+      "f1": 0.8660035108250439,
+      "achieved": false
+    }
+  },
+  "adjust_simple_light": {
+    "metrics": {
+      "tp": 739,
+      "fp": 110,
+      "fn": 112,
+      "precision": 0.8704358068315665,
+      "recall": 0.8683901292596945,
+      "f1": 0.8694117647058823,
+      "achieved": false
+    }
+  },
+  "adjust_simple_focus": {
+    "metrics": {
+      "tp": 731,
+      "fp": 113,
+      "fn": 120,
+      "precision": 0.8661137440758294,
+      "recall": 0.8589894242068156,
+      "f1": 0.8625368731563422,
+      "achieved": false
+    }
+  },
+  "adjust_simple_high": {
+    "metrics": {
+      "tp": 728,
+      "fp": 117,
+      "fn": 123,
+      "precision": 0.8615384615384616,
+      "recall": 0.8554641598119859,
+      "f1": 0.8584905660377359,
+      "achieved": false
+    }
+  },
+  "adjust_simple_wide": {
+    "metrics": {
+      "tp": 738,
+      "fp": 110,
+      "fn": 113,
+      "precision": 0.8702830188679245,
+      "recall": 0.8672150411280846,
+      "f1": 0.8687463213655091,
+      "achieved": false
+    }
+  },
+  "adjust_simple_tight": {
+    "metrics": {
+      "tp": 729,
+      "fp": 115,
+      "fn": 122,
+      "precision": 0.8637440758293838,
+      "recall": 0.8566392479435958,
+      "f1": 0.8601769911504424,
+      "achieved": false
+    }
+  },
+  "adjust_simple_rare": {
+    "metrics": {
+      "tp": 730,
+      "fp": 113,
+      "fn": 121,
+      "precision": 0.8659549228944247,
+      "recall": 0.8578143360752056,
+      "f1": 0.8618654073199528,
+      "achieved": false
+    }
+  },
+  "adjust_simple_tolerant": {
+    "metrics": {
+      "tp": 733,
+      "fp": 113,
+      "fn": 118,
+      "precision": 0.8664302600472813,
+      "recall": 0.8613396004700352,
+      "f1": 0.863877430760165,
+      "achieved": false
+    }
+  },
+  "adjust_shape_light": {
+    "metrics": {
+      "tp": 740,
+      "fp": 112,
+      "fn": 111,
+      "precision": 0.8685446009389671,
+      "recall": 0.8695652173913043,
+      "f1": 0.8690546095126248,
+      "achieved": false
+    }
+  },
+  "adjust_shape_focus": {
+    "metrics": {
+      "tp": 737,
+      "fp": 118,
+      "fn": 114,
+      "precision": 0.8619883040935673,
+      "recall": 0.8660399529964747,
+      "f1": 0.8640093786635404,
+      "achieved": false
+    }
+  },
+  "adjust_shape_high": {
+    "metrics": {
+      "tp": 730,
+      "fp": 119,
+      "fn": 121,
+      "precision": 0.8598351001177856,
+      "recall": 0.8578143360752056,
+      "f1": 0.8588235294117647,
+      "achieved": false
+    }
+  },
+  "adjust_shape_wide": {
+    "metrics": {
+      "tp": 740,
+      "fp": 113,
+      "fn": 111,
+      "precision": 0.8675263774912075,
+      "recall": 0.8695652173913043,
+      "f1": 0.8685446009389671,
+      "achieved": false
+    }
+  },
+  "adjust_shape_tight": {
+    "metrics": {
+      "tp": 730,
+      "fp": 121,
+      "fn": 121,
+      "precision": 0.8578143360752056,
+      "recall": 0.8578143360752056,
+      "f1": 0.8578143360752056,
+      "achieved": false
+    }
+  },
+  "adjust_shape_rare": {
+    "metrics": {
+      "tp": 732,
+      "fp": 118,
+      "fn": 119,
+      "precision": 0.8611764705882353,
+      "recall": 0.8601645123384254,
+      "f1": 0.8606701940035273,
+      "achieved": false
+    }
+  },
+  "adjust_shape_tolerant": {
+    "metrics": {
+      "tp": 732,
+      "fp": 118,
+      "fn": 119,
+      "precision": 0.8611764705882353,
+      "recall": 0.8601645123384254,
+      "f1": 0.8606701940035273,
+      "achieved": false
+    }
+  },
+  "adjust_simple_bag": {
+    "metrics": {
+      "tp": 732,
+      "fp": 113,
+      "fn": 119,
+      "precision": 0.8662721893491124,
+      "recall": 0.8601645123384254,
+      "f1": 0.8632075471698113,
+      "achieved": false
+    }
+  },
+  "adjust_shape_bag": {
+    "metrics": {
+      "tp": 736,
+      "fp": 118,
+      "fn": 115,
+      "precision": 0.8618266978922716,
+      "recall": 0.8648648648648649,
+      "f1": 0.8633431085043989,
+      "achieved": false
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "w73",
+  "tag": "views",
+  "models": [
+    "w73_views_7301.txt",
+    "w73_views_7307.txt",
+    "w73_views_7309.txt"
+  ],
+  "rows": 34419,
+  "positive": 22800,
+  "features": 212
+}

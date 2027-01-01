@@ -1,0 +1,10 @@
+{
+  "main": {
+    "segments": 79,
+    "columns": 390
+  },
+  "diverse": {
+    "segments": 95,
+    "columns": 390
+  }
+}

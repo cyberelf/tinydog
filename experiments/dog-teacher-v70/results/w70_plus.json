@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w70_plus",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "all"
+  },
+  "models": [
+    "w70_plus_1901.txt",
+    "w70_plus_1907.txt",
+    "w70_plus_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.848041509585565,
+    "cut": 0.125,
+    "dev": {
+      "tp": 729,
+      "fp": 132,
+      "fn": 122,
+      "precision": 0.8466898954703833,
+      "recall": 0.8566392479435958,
+      "f1": 0.8516355140186916,
+      "achieved": false
+    },
+    "ap": 0.9097153091700133
+  }
+}

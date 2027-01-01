@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b70_context",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "context"
+  },
+  "models": [
+    "b70_context_1901.txt",
+    "b70_context_1907.txt",
+    "b70_context_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8455817557561631,
+    "cut": -0.325,
+    "dev": {
+      "tp": 772,
+      "fp": 142,
+      "fn": 136,
+      "precision": 0.8446389496717724,
+      "recall": 0.8502202643171806,
+      "f1": 0.8474204171240395,
+      "achieved": false
+    },
+    "ap": 0.9289055520179338
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "simple_control": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.0,
+    "initial": 0.6931471805602677,
+    "loss": 0.20054688587814312,
+    "gap": -5.013490581746902,
+    "steps": 21,
+    "converged": true,
+    "gradient": 3.2028721070056446e-06
+  },
+  "simple_light": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.006,
+    "initial": 0.2366424846773791,
+    "loss": 0.23593327965244282,
+    "gap": -4.788536522432112,
+    "steps": 21,
+    "converged": true,
+    "gradient": 7.506010548683027e-07
+  },
+  "simple_focus": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.3328974148086751,
+    "loss": 0.3253820289833129,
+    "gap": -4.426865480381563,
+    "steps": 22,
+    "converged": true,
+    "gradient": 3.137939741870103e-07
+  },
+  "simple_high": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.065,
+    "initial": 0.591582539536533,
+    "loss": 0.5494281074585625,
+    "gap": -4.059446045602069,
+    "steps": 20,
+    "converged": true,
+    "gradient": 1.3457138642991974e-06
+  },
+  "simple_wide": {
+    "tail": 0.005,
+    "temperature": 1.0,
+    "strength": 0.022,
+    "initial": 0.3680448193631799,
+    "loss": 0.36549155452862325,
+    "gap": -6.417815290618698,
+    "steps": 22,
+    "converged": true,
+    "gradient": 6.205191272081302e-07
+  },
+  "simple_tight": {
+    "tail": 0.005,
+    "temperature": 0.35,
+    "strength": 0.022,
+    "initial": 0.3184185802310892,
+    "loss": 0.30745859492983374,
+    "gap": -3.470833233113614,
+    "steps": 21,
+    "converged": true,
+    "gradient": 1.8734338451767982e-06
+  },
+  "simple_rare": {
+    "tail": 0.0025,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.34427342892570884,
+    "loss": 0.3359366770681633,
+    "gap": -4.88623928209523,
+    "steps": 23,
+    "converged": true,
+    "gradient": 3.0954628107728293e-06
+  },
+  "simple_tolerant": {
+    "tail": 0.01,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.31989086840877096,
+    "loss": 0.3135748850307817,
+    "gap": -3.922282792565306,
+    "steps": 22,
+    "converged": true,
+    "gradient": 1.5487155301551793e-06
+  },
+  "shape_control": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.0,
+    "initial": 0.6931471805602677,
+    "loss": 0.19788352614765797,
+    "gap": -4.972152011108383,
+    "steps": 82,
+    "converged": true,
+    "gradient": 8.035139479634169e-07
+  },
+  "shape_light": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.006,
+    "initial": 0.233731711262411,
+    "loss": 0.23288334385409054,
+    "gap": -4.705730467988596,
+    "steps": 62,
+    "converged": true,
+    "gradient": 5.4379946351927665e-06
+  },
+  "shape_focus": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.329326871568419,
+    "loss": 0.3206825071495216,
+    "gap": -4.313204237944126,
+    "steps": 83,
+    "converged": true,
+    "gradient": 3.780825583032318e-06
+  },
+  "shape_high": {
+    "tail": 0.005,
+    "temperature": 0.6,
+    "strength": 0.065,
+    "initial": 0.5862388648908157,
+    "loss": 0.5400596317608979,
+    "gap": -3.9595229891591477,
+    "steps": 115,
+    "converged": true,
+    "gradient": 2.0319549661645714e-06
+  },
+  "shape_wide": {
+    "tail": 0.005,
+    "temperature": 1.0,
+    "strength": 0.022,
+    "initial": 0.36469774749746753,
+    "loss": 0.3617735778708937,
+    "gap": -6.361296216439017,
+    "steps": 75,
+    "converged": true,
+    "gradient": 1.9380274516414856e-06
+  },
+  "shape_tight": {
+    "tail": 0.005,
+    "temperature": 0.35,
+    "strength": 0.022,
+    "initial": 0.31482724982902627,
+    "loss": 0.3015054017378873,
+    "gap": -3.2668500253578476,
+    "steps": 90,
+    "converged": true,
+    "gradient": 1.441087974033232e-06
+  },
+  "shape_rare": {
+    "tail": 0.0025,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.34060236317140324,
+    "loss": 0.3310835591639104,
+    "gap": -4.7671074716369946,
+    "steps": 85,
+    "converged": true,
+    "gradient": 4.704796458097094e-06
+  },
+  "shape_tolerant": {
+    "tail": 0.01,
+    "temperature": 0.6,
+    "strength": 0.022,
+    "initial": 0.31634387272965475,
+    "loss": 0.3090381566568285,
+    "gap": -3.8170683282985465,
+    "steps": 86,
+    "converged": true,
+    "gradient": 2.956420611377274e-06
+  }
+}

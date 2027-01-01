@@ -1,0 +1,82 @@
+{
+  "independent": {
+    "start": 9703.541461815827,
+    "final": 8717.197608498158,
+    "steps": 21,
+    "converged": true,
+    "gradient": 1.1025488704796693e-05,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 12
+  },
+  "duration": {
+    "start": 7569.543696012788,
+    "final": 5552.544820811886,
+    "steps": 27,
+    "converged": true,
+    "gradient": 0.00013461966765071498,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 12
+  },
+  "transition": {
+    "start": 7569.543696012788,
+    "final": 4339.947854014795,
+    "steps": 47,
+    "converged": true,
+    "gradient": 9.749392020562409e-05,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 30
+  },
+  "scene": {
+    "start": 7569.543696012788,
+    "final": 4292.190853601548,
+    "steps": 59,
+    "converged": true,
+    "gradient": 0.00011268562771253599,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 43
+  },
+  "complete": {
+    "start": 7569.543696012788,
+    "final": 4275.886041207949,
+    "steps": 73,
+    "converged": true,
+    "gradient": 4.526381877223429e-05,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 61
+  },
+  "sparse": {
+    "start": 7582.343696012787,
+    "final": 4432.023982163366,
+    "steps": 83,
+    "converged": true,
+    "gradient": 0.00011017696947490663,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 61
+  },
+  "precision": {
+    "start": 9525.651477881303,
+    "final": 5840.520160310708,
+    "steps": 76,
+    "converged": true,
+    "gradient": 0.00017074986596177233,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 61
+  },
+  "recall": {
+    "start": 9307.214844740995,
+    "final": 5840.094809141693,
+    "steps": 72,
+    "converged": true,
+    "gradient": 0.0001472800309151312,
+    "rows": 81717,
+    "files": 4333,
+    "parameters": 61
+  }
+}

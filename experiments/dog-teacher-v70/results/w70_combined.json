@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w70_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "context"
+  },
+  "models": [
+    "w70_combined_1901.txt",
+    "w70_combined_1907.txt",
+    "w70_combined_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.851893632313059,
+    "cut": 0.125,
+    "dev": {
+      "tp": 730,
+      "fp": 127,
+      "fn": 121,
+      "precision": 0.851808634772462,
+      "recall": 0.8578143360752056,
+      "f1": 0.8548009367681498,
+      "achieved": false
+    },
+    "ap": 0.9112920072415334
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "anchor": {
+    "metrics": {
+      "tp": 860,
+      "fp": 52,
+      "fn": 48,
+      "precision": 0.9429824561403509,
+      "recall": 0.947136563876652,
+      "f1": 0.945054945054945,
+      "achieved": false
+    }
+  },
+  "average": {
+    "metrics": {
+      "tp": 845,
+      "fp": 69,
+      "fn": 63,
+      "precision": 0.9245076586433261,
+      "recall": 0.9306167400881057,
+      "f1": 0.9275521405049396,
+      "achieved": false
+    }
+  },
+  "independent": {
+    "metrics": {
+      "tp": 842,
+      "fp": 68,
+      "fn": 66,
+      "precision": 0.9252747252747253,
+      "recall": 0.9273127753303965,
+      "f1": 0.9262926292629263,
+      "achieved": false
+    }
+  },
+  "duration": {
+    "metrics": {
+      "tp": 838,
+      "fp": 75,
+      "fn": 70,
+      "precision": 0.9178532311062432,
+      "recall": 0.9229074889867841,
+      "f1": 0.9203734211971444,
+      "achieved": false
+    }
+  },
+  "transition": {
+    "metrics": {
+      "tp": 836,
+      "fp": 76,
+      "fn": 72,
+      "precision": 0.9166666666666666,
+      "recall": 0.920704845814978,
+      "f1": 0.9186813186813186,
+      "achieved": false
+    }
+  },
+  "scene": {
+    "metrics": {
+      "tp": 835,
+      "fp": 70,
+      "fn": 73,
+      "precision": 0.9226519337016574,
+      "recall": 0.9196035242290749,
+      "f1": 0.9211252068394925,
+      "achieved": false
+    }
+  },
+  "complete": {
+    "metrics": {
+      "tp": 829,
+      "fp": 79,
+      "fn": 79,
+      "precision": 0.9129955947136564,
+      "recall": 0.9129955947136564,
+      "f1": 0.9129955947136564,
+      "achieved": false
+    }
+  },
+  "sparse": {
+    "metrics": {
+      "tp": 837,
+      "fp": 74,
+      "fn": 71,
+      "precision": 0.9187705817782656,
+      "recall": 0.9218061674008811,
+      "f1": 0.920285871357889,
+      "achieved": false
+    }
+  },
+  "precision": {
+    "metrics": {
+      "tp": 830,
+      "fp": 79,
+      "fn": 78,
+      "precision": 0.9130913091309131,
+      "recall": 0.9140969162995595,
+      "f1": 0.9135938359933957,
+      "achieved": false
+    }
+  },
+  "recall": {
+    "metrics": {
+      "tp": 836,
+      "fp": 76,
+      "fn": 72,
+      "precision": 0.9166666666666666,
+      "recall": 0.920704845814978,
+      "f1": 0.9186813186813186,
+      "achieved": false
+    }
+  },
+  "add_average": {
+    "metrics": {
+      "tp": 856,
+      "fp": 53,
+      "fn": 52,
+      "precision": 0.9416941694169417,
+      "recall": 0.9427312775330396,
+      "f1": 0.9422124380847551,
+      "achieved": false
+    }
+  },
+  "add_independent": {
+    "metrics": {
+      "tp": 858,
+      "fp": 55,
+      "fn": 50,
+      "precision": 0.9397590361445783,
+      "recall": 0.9449339207048458,
+      "f1": 0.942339373970346,
+      "achieved": false
+    }
+  },
+  "add_duration": {
+    "metrics": {
+      "tp": 857,
+      "fp": 54,
+      "fn": 51,
+      "precision": 0.9407244785949506,
+      "recall": 0.9438325991189427,
+      "f1": 0.9422759758108851,
+      "achieved": false
+    }
+  },
+  "delta_duration": {
+    "metrics": {
+      "tp": 859,
+      "fp": 54,
+      "fn": 49,
+      "precision": 0.940854326396495,
+      "recall": 0.9460352422907489,
+      "f1": 0.943437671609006,
+      "achieved": false
+    }
+  },
+  "uncertain_duration": {
+    "metrics": {
+      "tp": 859,
+      "fp": 54,
+      "fn": 49,
+      "precision": 0.940854326396495,
+      "recall": 0.9460352422907489,
+      "f1": 0.943437671609006,
+      "achieved": false
+    }
+  },
+  "add_transition": {
+    "metrics": {
+      "tp": 858,
+      "fp": 54,
+      "fn": 50,
+      "precision": 0.9407894736842105,
+      "recall": 0.9449339207048458,
+      "f1": 0.9428571428571428,
+      "achieved": false
+    }
+  },
+  "delta_transition": {
+    "metrics": {
+      "tp": 862,
+      "fp": 52,
+      "fn": 46,
+      "precision": 0.9431072210065645,
+      "recall": 0.9493392070484582,
+      "f1": 0.9462129527991219,
+      "achieved": false
+    }
+  },
+  "uncertain_transition": {
+    "metrics": {
+      "tp": 862,
+      "fp": 52,
+      "fn": 46,
+      "precision": 0.9431072210065645,
+      "recall": 0.9493392070484582,
+      "f1": 0.9462129527991219,
+      "achieved": false
+    }
+  },
+  "add_scene": {
+    "metrics": {
+      "tp": 858,
+      "fp": 55,
+      "fn": 50,
+      "precision": 0.9397590361445783,
+      "recall": 0.9449339207048458,
+      "f1": 0.942339373970346,
+      "achieved": false
+    }
+  },
+  "delta_scene": {
+    "metrics": {
+      "tp": 862,
+      "fp": 51,
+      "fn": 46,
+      "precision": 0.9441401971522454,
+      "recall": 0.9493392070484582,
+      "f1": 0.9467325645249862,
+      "achieved": false
+    }
+  },
+  "uncertain_scene": {
+    "metrics": {
+      "tp": 862,
+      "fp": 51,
+      "fn": 46,
+      "precision": 0.9441401971522454,
+      "recall": 0.9493392070484582,
+      "f1": 0.9467325645249862,
+      "achieved": false
+    }
+  },
+  "add_complete": {
+    "metrics": {
+      "tp": 858,
+      "fp": 52,
+      "fn": 50,
+      "precision": 0.9428571428571428,
+      "recall": 0.9449339207048458,
+      "f1": 0.9438943894389439,
+      "achieved": false
+    }
+  },
+  "delta_complete": {
+    "metrics": {
+      "tp": 861,
+      "fp": 52,
+      "fn": 47,
+      "precision": 0.9430449069003286,
+      "recall": 0.948237885462555,
+      "f1": 0.9456342668863262,
+      "achieved": false
+    }
+  },
+  "uncertain_complete": {
+    "metrics": {
+      "tp": 861,
+      "fp": 52,
+      "fn": 47,
+      "precision": 0.9430449069003286,
+      "recall": 0.948237885462555,
+      "f1": 0.9456342668863262,
+      "achieved": false
+    }
+  },
+  "add_sparse": {
+    "metrics": {
+      "tp": 858,
+      "fp": 54,
+      "fn": 50,
+      "precision": 0.9407894736842105,
+      "recall": 0.9449339207048458,
+      "f1": 0.9428571428571428,
+      "achieved": false
+    }
+  },
+  "delta_sparse": {
+    "metrics": {
+      "tp": 862,
+      "fp": 54,
+      "fn": 46,
+      "precision": 0.9410480349344978,
+      "recall": 0.9493392070484582,
+      "f1": 0.9451754385964912,
+      "achieved": false
+    }
+  },
+  "uncertain_sparse": {
+    "metrics": {
+      "tp": 862,
+      "fp": 54,
+      "fn": 46,
+      "precision": 0.9410480349344978,
+      "recall": 0.9493392070484582,
+      "f1": 0.9451754385964912,
+      "achieved": false
+    }
+  },
+  "add_precision": {
+    "metrics": {
+      "tp": 857,
+      "fp": 55,
+      "fn": 51,
+      "precision": 0.9396929824561403,
+      "recall": 0.9438325991189427,
+      "f1": 0.9417582417582417,
+      "achieved": false
+    }
+  },
+  "delta_precision": {
+    "metrics": {
+      "tp": 859,
+      "fp": 55,
+      "fn": 49,
+      "precision": 0.9398249452954048,
+      "recall": 0.9460352422907489,
+      "f1": 0.9429198682766191,
+      "achieved": false
+    }
+  },
+  "uncertain_precision": {
+    "metrics": {
+      "tp": 859,
+      "fp": 55,
+      "fn": 49,
+      "precision": 0.9398249452954048,
+      "recall": 0.9460352422907489,
+      "f1": 0.9429198682766191,
+      "achieved": false
+    }
+  },
+  "add_recall": {
+    "metrics": {
+      "tp": 858,
+      "fp": 55,
+      "fn": 50,
+      "precision": 0.9397590361445783,
+      "recall": 0.9449339207048458,
+      "f1": 0.942339373970346,
+      "achieved": false
+    }
+  },
+  "delta_recall": {
+    "metrics": {
+      "tp": 860,
+      "fp": 52,
+      "fn": 48,
+      "precision": 0.9429824561403509,
+      "recall": 0.947136563876652,
+      "f1": 0.945054945054945,
+      "achieved": false
+    }
+  },
+  "uncertain_recall": {
+    "metrics": {
+      "tp": 860,
+      "fp": 52,
+      "fn": 48,
+      "precision": 0.9429824561403509,
+      "recall": 0.947136563876652,
+      "f1": 0.945054945054945,
+      "achieved": false
+    }
+  }
+}

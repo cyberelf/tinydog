@@ -1,0 +1,44 @@
+{
+  "cfg": {
+    "key": "b71_poly",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "poly",
+    "weight": 0.12
+  },
+  "models": [
+    "b71_poly_1901.txt",
+    "b71_poly_1907.txt",
+    "b71_poly_1913.txt"
+  ],
+  "rows": 24738,
+  "positive": 9635,
+  "additional": {
+    "rows": 11559,
+    "positive": 2847
+  },
+  "metrics": {
+    "score": 0.9228880547740396,
+    "cut": -0.3,
+    "dev": {
+      "tp": 837,
+      "fp": 65,
+      "fn": 71,
+      "precision": 0.9279379157427938,
+      "recall": 0.9218061674008811,
+      "f1": 0.9248618784530387,
+      "achieved": false
+    },
+    "ap": 0.9793124491288726
+  }
+}

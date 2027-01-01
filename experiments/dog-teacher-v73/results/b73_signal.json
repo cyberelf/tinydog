@@ -1,0 +1,12 @@
+{
+  "key": "b73",
+  "tag": "signal",
+  "models": [
+    "b73_signal_7301.txt",
+    "b73_signal_7307.txt",
+    "b73_signal_7309.txt"
+  ],
+  "rows": 15082,
+  "positive": 9968,
+  "features": 212
+}

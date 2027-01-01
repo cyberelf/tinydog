@@ -128,7 +128,7 @@ def main():
         stdout=subprocess.DEVNULL,
     )
     subprocess.run(
-        [sys.executable, ROOT / "experiments/dog-teacher-v60/interval_check60.py", "--end", "68"],
+        [sys.executable, ROOT / "experiments/dog-teacher-v60/interval_check60.py", "--end", "77"],
         check=True,
     )
     subprocess.run(
@@ -141,8 +141,18 @@ def main():
         check=True,
         stdout=subprocess.DEVNULL,
     )
-    for version in range(16, 69):
-        if version in (38, 42, 68):
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v72/count72.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    subprocess.run(
+        [sys.executable, ROOT / "experiments/dog-teacher-v75/runs75.py"],
+        check=True,
+        stdout=subprocess.DEVNULL,
+    )
+    for version in range(16, 78):
+        if version in (38, 42, 68, 69, 72):
             continue
         subprocess.run(
             [

@@ -1,0 +1,46 @@
+{
+  "cfg": {
+    "key": "w71_short",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "rule": "short",
+    "weight": 0.12
+  },
+  "models": [
+    "w71_short_1901.txt",
+    "w71_short_1907.txt",
+    "w71_short_1913.txt"
+  ],
+  "rows": 91399,
+  "positive": 19511,
+  "additional": {
+    "rows": 9682,
+    "positive": 970
+  },
+  "metrics": {
+    "score": 0.8589125450049429,
+    "cut": 0.3,
+    "dev": {
+      "tp": 733,
+      "fp": 115,
+      "fn": 118,
+      "precision": 0.8643867924528302,
+      "recall": 0.8613396004700352,
+      "f1": 0.8628605061801059,
+      "achieved": false
+    },
+    "ap": 0.9318642660938335
+  }
+}

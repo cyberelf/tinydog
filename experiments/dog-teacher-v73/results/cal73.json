@@ -1,0 +1,523 @@
+{
+  "eligibility": {
+    "internal": {
+      "eligible": 256,
+      "confusion": {
+        "tp": 101,
+        "fp": 34,
+        "fn": 27,
+        "precision": 0.7481481481481481,
+        "recall": 0.7890625,
+        "f1": 0.7680608365019012,
+        "achieved": false
+      }
+    },
+    "outer": {
+      "eligible": 80,
+      "confusion": {
+        "tp": 66,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.9041095890410958,
+        "recall": 0.9850746268656716,
+        "f1": 0.9428571428571428,
+        "achieved": false
+      }
+    },
+    "all": {
+      "eligible": 336,
+      "confusion": {
+        "tp": 167,
+        "fp": 41,
+        "fn": 28,
+        "precision": 0.8028846153846154,
+        "recall": 0.8564102564102564,
+        "f1": 0.8287841191066998,
+        "achieved": false
+      }
+    }
+  },
+  "results": {
+    "anchor": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "on_grid_blend": {
+      "metrics": {
+        "tp": 738,
+        "fp": 112,
+        "fn": 113,
+        "precision": 0.8682352941176471,
+        "recall": 0.8672150411280846,
+        "f1": 0.8677248677248677,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 15
+    },
+    "on_grid_internal": {
+      "metrics": {
+        "tp": 738,
+        "fp": 112,
+        "fn": 113,
+        "precision": 0.8682352941176471,
+        "recall": 0.8672150411280846,
+        "f1": 0.8677248677248677,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 15
+    },
+    "on_grid_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "on_grid_cautious": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 2,
+      "damaged": 2
+    },
+    "on_grid_equal": {
+      "metrics": {
+        "tp": 740,
+        "fp": 113,
+        "fn": 111,
+        "precision": 0.8675263774912075,
+        "recall": 0.8695652173913043,
+        "f1": 0.8685446009389671,
+        "achieved": false
+      },
+      "repaired": 12,
+      "damaged": 16
+    },
+    "on_grid_replace": {
+      "metrics": {
+        "tp": 742,
+        "fp": 116,
+        "fn": 109,
+        "precision": 0.8648018648018648,
+        "recall": 0.8719153936545241,
+        "f1": 0.8683440608543007,
+        "achieved": false
+      },
+      "repaired": 16,
+      "damaged": 21
+    },
+    "dense_blend": {
+      "metrics": {
+        "tp": 741,
+        "fp": 112,
+        "fn": 110,
+        "precision": 0.8686987104337632,
+        "recall": 0.8707403055229143,
+        "f1": 0.8697183098591549,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 12
+    },
+    "dense_internal": {
+      "metrics": {
+        "tp": 741,
+        "fp": 112,
+        "fn": 110,
+        "precision": 0.8686987104337632,
+        "recall": 0.8707403055229143,
+        "f1": 0.8697183098591549,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 12
+    },
+    "dense_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "dense_cautious": {
+      "metrics": {
+        "tp": 739,
+        "fp": 109,
+        "fn": 112,
+        "precision": 0.8714622641509434,
+        "recall": 0.8683901292596945,
+        "f1": 0.8699234844025897,
+        "achieved": false
+      },
+      "repaired": 2,
+      "damaged": 3
+    },
+    "dense_equal": {
+      "metrics": {
+        "tp": 744,
+        "fp": 110,
+        "fn": 107,
+        "precision": 0.8711943793911007,
+        "recall": 0.8742655699177438,
+        "f1": 0.8727272727272727,
+        "achieved": false
+      },
+      "repaired": 15,
+      "damaged": 12
+    },
+    "dense_replace": {
+      "metrics": {
+        "tp": 743,
+        "fp": 114,
+        "fn": 108,
+        "precision": 0.8669778296382731,
+        "recall": 0.8730904817861339,
+        "f1": 0.870023419203747,
+        "achieved": false
+      },
+      "repaired": 17,
+      "damaged": 19
+    },
+    "views_blend": {
+      "metrics": {
+        "tp": 741,
+        "fp": 111,
+        "fn": 110,
+        "precision": 0.8697183098591549,
+        "recall": 0.8707403055229143,
+        "f1": 0.8702290076335878,
+        "achieved": false
+      },
+      "repaired": 11,
+      "damaged": 12
+    },
+    "views_internal": {
+      "metrics": {
+        "tp": 741,
+        "fp": 111,
+        "fn": 110,
+        "precision": 0.8697183098591549,
+        "recall": 0.8707403055229143,
+        "f1": 0.8702290076335878,
+        "achieved": false
+      },
+      "repaired": 11,
+      "damaged": 12
+    },
+    "views_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "views_cautious": {
+      "metrics": {
+        "tp": 739,
+        "fp": 108,
+        "fn": 112,
+        "precision": 0.872491145218418,
+        "recall": 0.8683901292596945,
+        "f1": 0.8704358068315665,
+        "achieved": false
+      },
+      "repaired": 3,
+      "damaged": 3
+    },
+    "views_equal": {
+      "metrics": {
+        "tp": 741,
+        "fp": 110,
+        "fn": 110,
+        "precision": 0.8707403055229143,
+        "recall": 0.8707403055229143,
+        "f1": 0.8707403055229143,
+        "achieved": false
+      },
+      "repaired": 12,
+      "damaged": 12
+    },
+    "views_replace": {
+      "metrics": {
+        "tp": 746,
+        "fp": 113,
+        "fn": 105,
+        "precision": 0.8684516880093132,
+        "recall": 0.8766157461809636,
+        "f1": 0.8725146198830409,
+        "achieved": false
+      },
+      "repaired": 19,
+      "damaged": 17
+    },
+    "signal_blend": {
+      "metrics": {
+        "tp": 738,
+        "fp": 119,
+        "fn": 113,
+        "precision": 0.8611435239206534,
+        "recall": 0.8672150411280846,
+        "f1": 0.8641686182669789,
+        "achieved": false
+      },
+      "repaired": 5,
+      "damaged": 17
+    },
+    "signal_internal": {
+      "metrics": {
+        "tp": 738,
+        "fp": 117,
+        "fn": 113,
+        "precision": 0.8631578947368421,
+        "recall": 0.8672150411280846,
+        "f1": 0.8651817116060961,
+        "achieved": false
+      },
+      "repaired": 5,
+      "damaged": 15
+    },
+    "signal_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 111,
+        "fn": 111,
+        "precision": 0.8695652173913043,
+        "recall": 0.8695652173913043,
+        "f1": 0.8695652173913043,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 2
+    },
+    "signal_cautious": {
+      "metrics": {
+        "tp": 740,
+        "fp": 112,
+        "fn": 111,
+        "precision": 0.8685446009389671,
+        "recall": 0.8695652173913043,
+        "f1": 0.8690546095126248,
+        "achieved": false
+      },
+      "repaired": 1,
+      "damaged": 4
+    },
+    "signal_equal": {
+      "metrics": {
+        "tp": 737,
+        "fp": 121,
+        "fn": 114,
+        "precision": 0.8589743589743589,
+        "recall": 0.8660399529964747,
+        "f1": 0.8624926857811586,
+        "achieved": false
+      },
+      "repaired": 12,
+      "damaged": 27
+    },
+    "signal_replace": {
+      "metrics": {
+        "tp": 739,
+        "fp": 148,
+        "fn": 112,
+        "precision": 0.8331454340473506,
+        "recall": 0.8683901292596945,
+        "f1": 0.8504027617951668,
+        "achieved": false
+      },
+      "repaired": 26,
+      "damaged": 66
+    },
+    "joint_blend": {
+      "metrics": {
+        "tp": 737,
+        "fp": 110,
+        "fn": 114,
+        "precision": 0.8701298701298701,
+        "recall": 0.8660399529964747,
+        "f1": 0.8680800942285041,
+        "achieved": false
+      },
+      "repaired": 11,
+      "damaged": 15
+    },
+    "joint_internal": {
+      "metrics": {
+        "tp": 737,
+        "fp": 110,
+        "fn": 114,
+        "precision": 0.8701298701298701,
+        "recall": 0.8660399529964747,
+        "f1": 0.8680800942285041,
+        "achieved": false
+      },
+      "repaired": 11,
+      "damaged": 15
+    },
+    "joint_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "joint_cautious": {
+      "metrics": {
+        "tp": 737,
+        "fp": 109,
+        "fn": 114,
+        "precision": 0.8711583924349882,
+        "recall": 0.8660399529964747,
+        "f1": 0.8685916322922805,
+        "achieved": false
+      },
+      "repaired": 2,
+      "damaged": 5
+    },
+    "joint_equal": {
+      "metrics": {
+        "tp": 739,
+        "fp": 111,
+        "fn": 112,
+        "precision": 0.8694117647058823,
+        "recall": 0.8683901292596945,
+        "f1": 0.8689006466784245,
+        "achieved": false
+      },
+      "repaired": 14,
+      "damaged": 17
+    },
+    "joint_replace": {
+      "metrics": {
+        "tp": 740,
+        "fp": 111,
+        "fn": 111,
+        "precision": 0.8695652173913043,
+        "recall": 0.8695652173913043,
+        "f1": 0.8695652173913043,
+        "achieved": false
+      },
+      "repaired": 18,
+      "damaged": 20
+    },
+    "average_blend": {
+      "metrics": {
+        "tp": 740,
+        "fp": 112,
+        "fn": 111,
+        "precision": 0.8685446009389671,
+        "recall": 0.8695652173913043,
+        "f1": 0.8690546095126248,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 13
+    },
+    "average_internal": {
+      "metrics": {
+        "tp": 740,
+        "fp": 112,
+        "fn": 111,
+        "precision": 0.8685446009389671,
+        "recall": 0.8695652173913043,
+        "f1": 0.8690546095126248,
+        "achieved": false
+      },
+      "repaired": 10,
+      "damaged": 13
+    },
+    "average_outer": {
+      "metrics": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "repaired": 0,
+      "damaged": 0
+    },
+    "average_cautious": {
+      "metrics": {
+        "tp": 739,
+        "fp": 109,
+        "fn": 112,
+        "precision": 0.8714622641509434,
+        "recall": 0.8683901292596945,
+        "f1": 0.8699234844025897,
+        "achieved": false
+      },
+      "repaired": 2,
+      "damaged": 3
+    },
+    "average_equal": {
+      "metrics": {
+        "tp": 739,
+        "fp": 110,
+        "fn": 112,
+        "precision": 0.8704358068315665,
+        "recall": 0.8683901292596945,
+        "f1": 0.8694117647058823,
+        "achieved": false
+      },
+      "repaired": 14,
+      "damaged": 16
+    },
+    "average_replace": {
+      "metrics": {
+        "tp": 742,
+        "fp": 115,
+        "fn": 109,
+        "precision": 0.8658109684947491,
+        "recall": 0.8719153936545241,
+        "f1": 0.8688524590163934,
+        "achieved": false
+      },
+      "repaired": 17,
+      "damaged": 21
+    }
+  }
+}

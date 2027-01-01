@@ -1,0 +1,49 @@
+{
+  "protocol": {
+    "code": "16ccc5bb84781f272e2226342ce91dd6f26a3df9e4f50e46eb3348188862173e",
+    "control": "home67",
+    "cut": 0,
+    "grid": "1s / 0.5s, positive duration overlap",
+    "known_pretrain": "also report without known prior exposure",
+    "manifest": "95569fac30c7328f083ccbe08f1ee4a228f15108a4c43e30857ad886cc959370",
+    "parts": {
+      "home67": [
+        "s14_ced",
+        "s14_eco",
+        "s14_tag",
+        "s14_wild",
+        "s14_zoo",
+        "tag13_aves",
+        "tag13_eat",
+        "w14_all",
+        "w14_aux",
+        "w14_event",
+        "w14_near"
+      ],
+      "home68": [
+        "s14_cat",
+        "s14_ced",
+        "s14_eco",
+        "s14_tag",
+        "s14_wild",
+        "s14_zoo",
+        "tag13_aves",
+        "tag13_eat",
+        "w14_all",
+        "w14_aux",
+        "w14_event",
+        "w14_near",
+        "w14_rm",
+        "w39more_tracks"
+      ]
+    },
+    "primary": "home68",
+    "repeat": "V2 DESED public evaluation",
+    "rules": {
+      "home67": "e4a2134b341b273f9565224530872aff519220297bc5919cec76709c8e4a0392",
+      "home68": "2749a4bf26e1e0ddc69e04990afda0809d88616241fb624ca3b52f4c04f0bf8d"
+    },
+    "selection": "No tuning or fitting on these recordings for the historical comparison"
+  },
+  "time": "2027-01-01T00:35:21.822950+00:00"
+}

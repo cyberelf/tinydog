@@ -1,0 +1,21 @@
+{
+  "by_source": {
+    "background": 1,
+    "domestic": 1,
+    "extra": 2,
+    "fresh": 1,
+    "room": 1,
+    "species62": 2,
+    "weak": 2
+  },
+  "files": 692,
+  "groups": 668,
+  "groups_digest": "06cb59fdd2e2c0baca53cf280dd76b6f4605b8178dcedfafae4e0b07a3338cc0",
+  "known_pretrain": 18,
+  "strict_digest": "73a354ffae06f7dc636084d4c868b6549e5c701f9928de9ee0572d6ee466542e",
+  "strict_files": 666,
+  "strict_groups": 642,
+  "videos": 677,
+  "waveform": 8,
+  "whole_local": 1
+}

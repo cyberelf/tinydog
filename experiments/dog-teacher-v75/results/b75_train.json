@@ -1,0 +1,14 @@
+{
+  "main": {
+    "regions": 13589,
+    "none": 7242,
+    "mixed": 1848,
+    "full": 4499
+  },
+  "diverse": {
+    "regions": 14064,
+    "none": 7854,
+    "mixed": 1566,
+    "full": 4644
+  }
+}

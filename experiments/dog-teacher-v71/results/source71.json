@@ -1,0 +1,24 @@
+{
+  "usable": 49,
+  "windows": 11559,
+  "seconds": 5815.3341875,
+  "poly": 2847,
+  "mono": 2615,
+  "poly_only": 232,
+  "mono_only": 0,
+  "timing": {
+    "poly": {
+      "intervals": 240,
+      "ends_past_file": 0
+    },
+    "mono": {
+      "intervals": 220,
+      "ends_past_file": 0
+    }
+  },
+  "selected": 51,
+  "removed": 2,
+  "links_by_source": {
+    "field71": 1
+  }
+}

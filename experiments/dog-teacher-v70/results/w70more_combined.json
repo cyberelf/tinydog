@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w70more_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "context"
+  },
+  "models": [
+    "w70more_combined_1901.txt",
+    "w70more_combined_1907.txt",
+    "w70more_combined_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8596921713450453,
+    "cut": 0.175,
+    "dev": {
+      "tp": 733,
+      "fp": 117,
+      "fn": 118,
+      "precision": 0.8623529411764705,
+      "recall": 0.8613396004700352,
+      "f1": 0.8618459729570841,
+      "achieved": false
+    },
+    "ap": 0.9270657576811895
+  }
+}

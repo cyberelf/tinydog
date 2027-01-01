@@ -1,0 +1,12 @@
+{
+  "key": "b73",
+  "tag": "views",
+  "models": [
+    "b73_views_7301.txt",
+    "b73_views_7307.txt",
+    "b73_views_7309.txt"
+  ],
+  "rows": 15082,
+  "positive": 9968,
+  "features": 212
+}

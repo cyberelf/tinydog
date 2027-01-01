@@ -112,3 +112,7 @@ V65 至 V67 分别运行 `python3 ../dog-teacher-v16/paired16.py .`。V67 使用
 ## V48 和 V64
 
 分别在 [V48](../experiments/dog-teacher-v48/) 和 [V64](../experiments/dog-teacher-v64/) 中执行 `python3 ../dog-teacher-v16/paired16.py .`。训练与模型复算需要各目录所述的预训练资源。
+
+## V70 至 V77 家庭历史复测和犬声时间修正
+
+V70、V71 和 V73 至 V77 都可从相应目录执行 `python3 ../dog-teacher-v16/paired16.py .`。进入 [V72](../experiments/dog-teacher-v72/) 运行 `python3 count72.py`，可用匿名逐窗判定复核历史复测。进入 [V75](../experiments/dog-teacher-v75/) 运行 `python3 runs75.py`，可重算连续错窗数。

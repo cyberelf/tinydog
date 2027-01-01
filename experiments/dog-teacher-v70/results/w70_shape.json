@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w70_shape",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "shape"
+  },
+  "models": [
+    "w70_shape_1901.txt",
+    "w70_shape_1907.txt",
+    "w70_shape_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8302896410762942,
+    "cut": -0.5,
+    "dev": {
+      "tp": 718,
+      "fp": 149,
+      "fn": 133,
+      "precision": 0.8281430219146482,
+      "recall": 0.8437132784958872,
+      "f1": 0.8358556461001164,
+      "achieved": false
+    },
+    "ap": 0.8845195979554115
+  }
+}

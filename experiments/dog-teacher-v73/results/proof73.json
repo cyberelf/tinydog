@@ -1,0 +1,34 @@
+{
+  "strong": {
+    "count": 3104,
+    "active": 2002,
+    "all": 15082
+  },
+  "room": {
+    "count": 1990,
+    "active": 1300,
+    "all": 9576
+  },
+  "animal": {
+    "count": 4977,
+    "active": 3282,
+    "all": 24231
+  },
+  "extra": {
+    "count": 124,
+    "active": 70,
+    "all": 612
+  },
+  "valid": {
+    "windows": 1903,
+    "comparisons": 1675
+  },
+  "cal": {
+    "windows": 11168,
+    "comparisons": 4925
+  },
+  "weak": {
+    "windows": 22684,
+    "comparisons": 10125
+  }
+}

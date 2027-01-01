@@ -1,0 +1,12 @@
+{
+  "key": "b73",
+  "tag": "on_grid",
+  "models": [
+    "b73_on_grid_7301.txt",
+    "b73_on_grid_7307.txt",
+    "b73_on_grid_7309.txt"
+  ],
+  "rows": 3104,
+  "positive": 2002,
+  "features": 658
+}
