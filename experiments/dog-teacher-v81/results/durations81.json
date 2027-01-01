@@ -1,0 +1,132 @@
+{
+  "anchor": {
+    "10": {
+      "files": 15,
+      "fn": 3,
+      "fp": 6,
+      "tp": 103,
+      "whole_files": 1,
+      "whole_windows": 1,
+      "windows": 227
+    },
+    "3": {
+      "files": 61,
+      "fn": 16,
+      "fp": 11,
+      "tp": 69,
+      "whole_files": 10,
+      "whole_windows": 25,
+      "windows": 227
+    },
+    "4": {
+      "files": 61,
+      "fn": 9,
+      "fp": 11,
+      "tp": 127,
+      "whole_files": 4,
+      "whole_windows": 9,
+      "windows": 343
+    },
+    "5": {
+      "files": 19,
+      "fn": 2,
+      "fp": 1,
+      "tp": 77,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 144
+    },
+    "7": {
+      "files": 24,
+      "fn": 3,
+      "fp": 12,
+      "tp": 105,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 258
+    },
+    "9999": {
+      "files": 20,
+      "fn": 15,
+      "fp": 11,
+      "tp": 379,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 704
+    },
+    "all": {
+      "files": 200,
+      "fn": 48,
+      "fp": 52,
+      "tp": 860,
+      "whole_files": 18,
+      "whole_windows": 41,
+      "windows": 1903
+    }
+  },
+  "either": {
+    "10": {
+      "files": 15,
+      "fn": 2,
+      "fp": 5,
+      "tp": 104,
+      "whole_files": 0,
+      "whole_windows": 0,
+      "windows": 227
+    },
+    "3": {
+      "files": 61,
+      "fn": 17,
+      "fp": 11,
+      "tp": 68,
+      "whole_files": 11,
+      "whole_windows": 27,
+      "windows": 227
+    },
+    "4": {
+      "files": 61,
+      "fn": 7,
+      "fp": 11,
+      "tp": 129,
+      "whole_files": 3,
+      "whole_windows": 8,
+      "windows": 343
+    },
+    "5": {
+      "files": 19,
+      "fn": 2,
+      "fp": 1,
+      "tp": 77,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 144
+    },
+    "7": {
+      "files": 24,
+      "fn": 3,
+      "fp": 12,
+      "tp": 105,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 258
+    },
+    "9999": {
+      "files": 20,
+      "fn": 15,
+      "fp": 10,
+      "tp": 379,
+      "whole_files": 1,
+      "whole_windows": 2,
+      "windows": 704
+    },
+    "all": {
+      "files": 200,
+      "fn": 46,
+      "fp": 50,
+      "tp": 862,
+      "whole_files": 17,
+      "whole_windows": 41,
+      "windows": 1903
+    }
+  }
+}

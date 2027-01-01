@@ -116,3 +116,7 @@ V65 至 V67 分别运行 `python3 ../dog-teacher-v16/paired16.py .`。V67 使用
 ## V70 至 V77 家庭历史复测和犬声时间修正
 
 V70、V71 和 V73 至 V77 都可从相应目录执行 `python3 ../dog-teacher-v16/paired16.py .`。进入 [V72](../experiments/dog-teacher-v72/) 运行 `python3 count72.py`，可用匿名逐窗判定复核历史复测。进入 [V75](../experiments/dog-teacher-v75/) 运行 `python3 runs75.py`，可重算连续错窗数。
+
+## V78 至 V84 为什么要分开看两批家庭录音
+
+从 [V78](../experiments/dog-teacher-v78/) 运行 `python3 check78.py --versions 78 80 84`，复核家庭校准后的逐窗统计。V81 的 `durations81.py` 重算犬声集在不同录音长度下的错误。V82、V83 分别用 `python3 ../dog-teacher-v16/paired16.py .` 检查。V84 的 `check84.py` 同时验证 V12 固定参数重测的匿名决定。V79 只做声学输入准备。

@@ -176,3 +176,11 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 [V72](../experiments/dog-teacher-v72/) 用固定的 V67 和 V68 复测 V2 已有历史记录的 692 条 DESED public evaluation 录音，保留原标注。先记录参数及程序摘要，再把匿名推理结果封存，最后对照原始标注表。全部录音中 V68 距 95% 精确率还差 1 个误报。排除可能重叠的来源后，666 条中的 56 个误报有 48 个出现在有犬声的录音中。
 
 [V73](../experiments/dog-teacher-v73/) 专门判断发声是否越过窗边。[V74](../experiments/dog-teacher-v74/) 用序列模型学习连续发声。[V75](../experiments/dog-teacher-v75/) 尝试整段修正报警。[V76](../experiments/dog-teacher-v76/) 把两个修正结果合用，在 1,903 个犬声开发窗口里比 V68 多检出 2 个，少报错 2 个。[V77](../experiments/dog-teacher-v77/) 在训练中加入低分犬声和高分干扰声之间的分差，完整组合没能同时达到两项目标。
+
+## V78 至 V84 为什么要分开看两批家庭录音
+
+[V78](../experiments/dog-teacher-v78/) 改用 V72 的严格子集开发家庭门槛。[V79](../experiments/dog-teacher-v79/) 准备独立于训练与标注的声音缓存。[V80](../experiments/dog-teacher-v80/) 分开调整逐窗和整段门槛，单独调整整段判断的方案效果较差。
+
+[V81](../experiments/dog-teacher-v81/) 复听短录音。[V82](../experiments/dog-teacher-v82/) 更改语音模型的补齐方式。[V83](../experiments/dog-teacher-v83/) 利用多组声学特征，学习两种发声、三种时间长度和整条录音的判断。沿用原始开发标注，96 个错窗仍未减少。
+
+[V84](../experiments/dog-teacher-v84/) 固定 V12 参数比较来源差异。同一版在 692 条历史录音上逐窗精确率为 94.53%，在 997 条原目标录音上旧成绩为 89.84%。需要分别报告原始验收录音与后续校准开发录音。

@@ -1,0 +1,48 @@
+{
+  "anchor": {
+    "both": {
+      "brief_miss": 0,
+      "brief_silent": 0,
+      "count": 33,
+      "miss": 0,
+      "silent": 0
+    },
+    "dog": {
+      "brief_miss": 20,
+      "brief_silent": 13,
+      "count": 772,
+      "miss": 39,
+      "silent": 19
+    },
+    "dog_noise": {
+      "brief_miss": 5,
+      "brief_silent": 4,
+      "count": 103,
+      "miss": 9,
+      "silent": 4
+    }
+  },
+  "either": {
+    "both": {
+      "brief_miss": 0,
+      "brief_silent": 0,
+      "count": 33,
+      "miss": 0,
+      "silent": 0
+    },
+    "dog": {
+      "brief_miss": 19,
+      "brief_silent": 15,
+      "count": 772,
+      "miss": 37,
+      "silent": 21
+    },
+    "dog_noise": {
+      "brief_miss": 5,
+      "brief_silent": 4,
+      "count": 103,
+      "miss": 9,
+      "silent": 4
+    }
+  }
+}

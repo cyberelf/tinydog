@@ -1,0 +1,54 @@
+{
+  "home67": {
+    "fn_max_overlap": {
+      "le_0.02": 2,
+      "le_0.05": 4,
+      "le_0.1": 1,
+      "le_0.2": 2,
+      "le_0.5": 15,
+      "le_1": 5
+    },
+    "fp_gap": {
+      "empty": 8,
+      "gt_1": 4,
+      "le_0.02": 6,
+      "le_0.05": 6,
+      "le_0.1": 5,
+      "le_0.2": 11,
+      "le_0.5": 9,
+      "le_1": 10
+    },
+    "neighbors": {
+      "fn_next_to_hit": 14,
+      "fn_no_detected_neighbor": 15,
+      "fp_next_to_reference": 37,
+      "fp_no_positive_neighbor": 22
+    }
+  },
+  "home68": {
+    "fn_max_overlap": {
+      "le_0.02": 2,
+      "le_0.05": 5,
+      "le_0.1": 2,
+      "le_0.2": 3,
+      "le_0.5": 14,
+      "le_1": 12
+    },
+    "fp_gap": {
+      "empty": 8,
+      "gt_1": 4,
+      "le_0.02": 7,
+      "le_0.05": 6,
+      "le_0.1": 5,
+      "le_0.2": 10,
+      "le_0.5": 7,
+      "le_1": 9
+    },
+    "neighbors": {
+      "fn_next_to_hit": 18,
+      "fn_no_detected_neighbor": 20,
+      "fp_next_to_reference": 35,
+      "fp_no_positive_neighbor": 21
+    }
+  }
+}

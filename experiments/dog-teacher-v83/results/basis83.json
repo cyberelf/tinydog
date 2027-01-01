@@ -1,0 +1,74 @@
+{
+  "base": {
+    "used": 20000,
+    "input": 775,
+    "output": 128,
+    "variance": 0.927763819694519
+  },
+  "speech0": {
+    "used": 20000,
+    "input": 768,
+    "output": 64,
+    "variance": 0.5570141077041626
+  },
+  "speech1": {
+    "used": 20000,
+    "input": 768,
+    "output": 64,
+    "variance": 0.562747061252594
+  },
+  "speech2": {
+    "used": 20000,
+    "input": 768,
+    "output": 64,
+    "variance": 0.6054949760437012
+  },
+  "speech3": {
+    "used": 20000,
+    "input": 768,
+    "output": 64,
+    "variance": 0.6036763787269592
+  },
+  "wav0": {
+    "used": 20000,
+    "input": 768,
+    "output": 80,
+    "variance": 0.7496704459190369
+  },
+  "wav1": {
+    "used": 20000,
+    "input": 768,
+    "output": 80,
+    "variance": 0.8315681219100952
+  },
+  "omni0": {
+    "used": 14447,
+    "input": 1280,
+    "output": 64,
+    "variance": 0.6804407238960266
+  },
+  "omni1": {
+    "used": 14447,
+    "input": 1280,
+    "output": 64,
+    "variance": 0.7064393758773804
+  },
+  "omni2": {
+    "used": 14447,
+    "input": 1280,
+    "output": 64,
+    "variance": 0.6962553262710571
+  },
+  "environment0": {
+    "used": 14447,
+    "input": 768,
+    "output": 80,
+    "variance": 0.8727626800537109
+  },
+  "environment1": {
+    "used": 14447,
+    "input": 768,
+    "output": 80,
+    "variance": 0.8184424042701721
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "anchor": {
+    "screened": 8,
+    "whole": {
+      "missed": 10,
+      "spurious": 8
+    },
+    "windows": {
+      "fn": {
+        "100_to_250ms": 12,
+        "missed": 23,
+        "over_250ms": 6,
+        "within_100ms": 7
+      },
+      "fp": {
+        "100_to_250ms": 7,
+        "over_250ms": 18,
+        "spurious": 18,
+        "within_100ms": 9
+      }
+    }
+  },
+  "either": {
+    "screened": 7,
+    "whole": {
+      "missed": 11,
+      "spurious": 6
+    },
+    "windows": {
+      "fn": {
+        "100_to_250ms": 9,
+        "missed": 25,
+        "over_250ms": 6,
+        "within_100ms": 6
+      },
+      "fp": {
+        "100_to_250ms": 7,
+        "over_250ms": 17,
+        "spurious": 16,
+        "within_100ms": 10
+      }
+    }
+  }
+}
