@@ -1,0 +1,74 @@
+{
+  "accuracy": {
+    "valid": {
+      "files": 10,
+      "windows": 71,
+      "positives": 10,
+      "vcodes": 27264,
+      "mismatches": 0,
+      "max_lsb": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 100,
+      "positives": 43,
+      "vcodes": 38400,
+      "mismatches": 0,
+      "max_lsb": 0
+    }
+  },
+  "compact": {
+    "valid": {
+      "files": 10,
+      "windows": 71,
+      "positives": 10,
+      "vcodes": 27264,
+      "mismatches": 0,
+      "max_lsb": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 100,
+      "positives": 43,
+      "vcodes": 38400,
+      "mismatches": 0,
+      "max_lsb": 0
+    }
+  },
+  "voice": {
+    "valid": {
+      "files": 10,
+      "windows": 71,
+      "positives": 10,
+      "vcodes": 27264,
+      "mismatches": 0,
+      "max_lsb": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 100,
+      "positives": 43,
+      "vcodes": 38400,
+      "mismatches": 0,
+      "max_lsb": 0
+    }
+  },
+  "home": {
+    "valid": {
+      "files": 10,
+      "windows": 71,
+      "positives": 10,
+      "vcodes": 27264,
+      "mismatches": 0,
+      "max_lsb": 0
+    },
+    "cal": {
+      "files": 10,
+      "windows": 100,
+      "positives": 43,
+      "vcodes": 38400,
+      "mismatches": 0,
+      "max_lsb": 0
+    }
+  }
+}

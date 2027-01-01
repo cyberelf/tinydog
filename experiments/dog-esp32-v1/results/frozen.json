@@ -1,0 +1,243 @@
+{
+  "primary": "accuracy",
+  "threshold": "common",
+  "goal": 0.9,
+  "models": {
+    "accuracy": {
+      "name": "ctx10p10f0wra",
+      "sha256": {
+        "ctx10p10f0wra.npz": "edb04a6f8ddc8e88a99b049c6ef09ba0c246437e6dd9955bdca9be6d224173d2",
+        "ctx10p10f0wra.json": "5888267f208fbd6912ddb20576c59d844a4b3c28b3e1ba6097d858a929bc5958",
+        "ctx10p10f0wra_io.json": "9b0b9d0197d1d5461d8dbaf4bf924b7e5ddd5bdb3d5a538e75a6e8b6130275b0",
+        "ctx10p10f0wra_choice.json": "5a1bace4bebb3a0c0c66ad5c68eeeb808e01408fd2090237978a946dd163d4f3",
+        "ctx10p10f0wra.tflite": "fcce6dfd65b1b32697dbff67b635b429b7e95aeb06624f7062beca16c0234b98",
+        "ctx10p10f0wra/dog.tflite": "fcce6dfd65b1b32697dbff67b635b429b7e95aeb06624f7062beca16c0234b98",
+        "ctx10p10f0wra/params.hpp": "22892dbc0c729f6b7cb7a439036f751f1341a8306a291753808fdba8ae373ee5"
+      },
+      "common": 0.15000000596046448,
+      "cuts": {
+        "valid": -0.3700000047683716,
+        "cal": 0.15000000596046448
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 755,
+            "fp": 72,
+            "fn": 153,
+            "tn": 923,
+            "precision": 0.9129383313180169,
+            "recall": 0.8314977973568282,
+            "f1": 0.8703170028818443
+          },
+          "preset": {
+            "tp": 795,
+            "fp": 114,
+            "fn": 113,
+            "tn": 881,
+            "precision": 0.8745874587458746,
+            "recall": 0.8755506607929515,
+            "f1": 0.8750687947165657
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 523,
+            "fp": 329,
+            "fn": 328,
+            "tn": 9913,
+            "precision": 0.613849765258216,
+            "recall": 0.6145710928319624,
+            "f1": 0.6142102172636523
+          },
+          "preset": {
+            "tp": 523,
+            "fp": 329,
+            "fn": 328,
+            "tn": 9913,
+            "precision": 0.613849765258216,
+            "recall": 0.6145710928319624,
+            "f1": 0.6142102172636523
+          }
+        }
+      }
+    },
+    "compact": {
+      "name": "ctx7p8f0wra",
+      "sha256": {
+        "ctx7p8f0wra.npz": "6d5d9a421577a1d8c0b9adc070a3d0a1564c6c19894026f3664a292c8a4473ef",
+        "ctx7p8f0wra.json": "940e234d72a00695ec2129450157b1a394ec78c5173d972507dc69ab1c3a9648",
+        "ctx7p8f0wra_io.json": "a17f3924efab254435d85824f87f399af7696c9b807739ea36b4ff808031cf54",
+        "ctx7p8f0wra_choice.json": "622798ece3c39ef99727b6931a9145abeb557baa4d6f7835a7439827fd3dc4bd",
+        "ctx7p8f0wra.tflite": "3567fdd12a64af5f54cbc3713a7eb5e174d31f3b7cb2ee3ac63de2d9a28ebccc",
+        "ctx7p8f0wra/dog.tflite": "3567fdd12a64af5f54cbc3713a7eb5e174d31f3b7cb2ee3ac63de2d9a28ebccc",
+        "ctx7p8f0wra/params.hpp": "9e84af6062722274442f0f1ee53a2f992c2e4df6a35c0ef6f9717bc8861d0ea8"
+      },
+      "common": -0.029999999329447746,
+      "cuts": {
+        "valid": -0.5299999713897705,
+        "cal": -0.029999999329447746
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 744,
+            "fp": 79,
+            "fn": 164,
+            "tn": 916,
+            "precision": 0.9040097205346294,
+            "recall": 0.8193832599118943,
+            "f1": 0.8596187175043327
+          },
+          "preset": {
+            "tp": 790,
+            "fp": 119,
+            "fn": 118,
+            "tn": 876,
+            "precision": 0.8690869086908691,
+            "recall": 0.8700440528634361,
+            "f1": 0.8695652173913043
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 496,
+            "fp": 357,
+            "fn": 355,
+            "tn": 9885,
+            "precision": 0.5814771395076201,
+            "recall": 0.5828437132784959,
+            "f1": 0.5821596244131455
+          },
+          "preset": {
+            "tp": 496,
+            "fp": 357,
+            "fn": 355,
+            "tn": 9885,
+            "precision": 0.5814771395076201,
+            "recall": 0.5828437132784959,
+            "f1": 0.5821596244131455
+          }
+        }
+      }
+    },
+    "voice": {
+      "name": "ctx10p10f0dogr",
+      "sha256": {
+        "ctx10p10f0dogr.npz": "3ff7b41487d585277d14cfdb70c9371c3152eb12e38fc3a579acf07b528ab32d",
+        "ctx10p10f0dogr.json": "7ce2d87e8c8c216884db1f6d591db3c869e24fb79a821936858141b8a53fce9b",
+        "ctx10p10f0dogr_io.json": "0f700302e53a771b90253a7b0b2a67d4afb42265a3580995c4bbb2a3423b1ff4",
+        "ctx10p10f0dogr_choice.json": "4f9b2a4c7e50514bc50faef687873a51c3d122f504318e6f15f1b91914101eb5",
+        "ctx10p10f0dogr.tflite": "c11670329601e4ea5e8bf030d5d4361e2a2f2d353f25c102e097f41c0354804c",
+        "ctx10p10f0dogr/dog.tflite": "c11670329601e4ea5e8bf030d5d4361e2a2f2d353f25c102e097f41c0354804c",
+        "ctx10p10f0dogr/params.hpp": "8d2b5ebed256d8e3ffcbee57954efe991d4b78ba903333dd472758c659afd915"
+      },
+      "common": 2.049999952316284,
+      "cuts": {
+        "valid": -0.7400000095367432,
+        "cal": 2.049999952316284
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 557,
+            "fp": 15,
+            "fn": 351,
+            "tn": 980,
+            "precision": 0.9737762237762237,
+            "recall": 0.6134361233480177,
+            "f1": 0.7527027027027027
+          },
+          "preset": {
+            "tp": 800,
+            "fp": 108,
+            "fn": 108,
+            "tn": 887,
+            "precision": 0.8810572687224669,
+            "recall": 0.8810572687224669,
+            "f1": 0.8810572687224669
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 364,
+            "fp": 484,
+            "fn": 487,
+            "tn": 9758,
+            "precision": 0.42924528301886794,
+            "recall": 0.42773207990599293,
+            "f1": 0.4284873454973514
+          },
+          "preset": {
+            "tp": 364,
+            "fp": 484,
+            "fn": 487,
+            "tn": 9758,
+            "precision": 0.42924528301886794,
+            "recall": 0.42773207990599293,
+            "f1": 0.4284873454973514
+          }
+        }
+      }
+    },
+    "home": {
+      "name": "ctx10p10f0whomer",
+      "sha256": {
+        "ctx10p10f0whomer.npz": "3e32b041b220f01138ef34083e12c3a033bd2b8cb3ed757a829c3f1104cc4ee1",
+        "ctx10p10f0whomer.json": "af7df2337bb31799c26c9686659e0003a7e69a5b72f1f787896ecba8c778e7dc",
+        "ctx10p10f0whomer_io.json": "95aa2683d2b703d8b65f1af4d2111b2db441f7be75c59e60ce29cde57e3d8772",
+        "ctx10p10f0whomer_choice.json": "d25e3185a93062a394e1b1f7a1189edef18de5ace0d0092f2de43af7130c7b0b",
+        "ctx10p10f0whomer.tflite": "b049162eb0cec622f3ebf8e02ebf69ebdfedb5894432b0a018e051067a0d9555",
+        "ctx10p10f0whomer/dog.tflite": "b049162eb0cec622f3ebf8e02ebf69ebdfedb5894432b0a018e051067a0d9555",
+        "ctx10p10f0whomer/params.hpp": "5d33666d2c0a44f41558b623a81e31822c943a5faa182e2e050bbe9362997c16"
+      },
+      "common": 0.03999999910593033,
+      "cuts": {
+        "valid": 0.7099999785423279,
+        "cal": -0.07999999821186066
+      },
+      "metrics": {
+        "valid": {
+          "common": {
+            "tp": 753,
+            "fp": 502,
+            "fn": 155,
+            "tn": 493,
+            "precision": 0.6,
+            "recall": 0.829295154185022,
+            "f1": 0.6962552011095701
+          },
+          "preset": {
+            "tp": 650,
+            "fp": 263,
+            "fn": 258,
+            "tn": 732,
+            "precision": 0.7119386637458927,
+            "recall": 0.7158590308370044,
+            "f1": 0.7138934651290499
+          }
+        },
+        "cal": {
+          "common": {
+            "tp": 511,
+            "fp": 271,
+            "fn": 340,
+            "tn": 9971,
+            "precision": 0.6534526854219949,
+            "recall": 0.600470035252644,
+            "f1": 0.6258420085731782
+          },
+          "preset": {
+            "tp": 531,
+            "fp": 320,
+            "fn": 320,
+            "tn": 9922,
+            "precision": 0.6239717978848414,
+            "recall": 0.6239717978848414,
+            "f1": 0.6239717978848414
+          }
+        }
+      }
+    }
+  }
+}

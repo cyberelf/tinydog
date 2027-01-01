@@ -1,8 +1,8 @@
 # TinyDog · 犬声检测实验
 
-从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。目标是精确率和召回率同时达到 95%，包括真实家庭环境。
+从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。当前优先优化经典 ESP32，目标是精确率和召回率同时达到 90%，包括家庭录音。
 
-**[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 接入](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
+**[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V1 接入](experiments/dog-esp32-v1/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
 
 ```sh
 git clone https://github.com/cyberelf/tinydog.git
@@ -13,13 +13,19 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## ESP32 V1 · 通用模型和精简模型
+
+[新一轮端侧实验](experiments/dog-esp32-v1/)用过去的声音辅助判断当前一秒，每半秒更新。使用固定门槛，通用版在 345 条 Barkopedia 录音上的精确率和召回率为 87.36% 和 85.37%，在 997 条 DCASE 家庭录音上为 71.29% 和 69.91%。**仍未达到双 90%。** 精简版的模型从 1,357,200 B 缩到 456,072 B。四个固件通过 ESP32 模拟器自检，实机速度和丢帧情况待测。
+
+[固件和构建步骤](experiments/dog-esp32-v1/REPRODUCE.md) · [逐窗复测与报警计分](experiments/dog-esp32-v1/results/report.json) · [误报与漏报分析](experiments/dog-esp32-v1/results/errors.json)
+
 ## V114 现成犬声检测器换一批录音后表现怎样
 
 [跨来源复测](experiments/dog-teacher-v114/)复现了 BEATs 在原犬声开发集上的逐窗精确率 97.15%、召回率 97.58%。同一门槛用到 520 条室外录音，精确率降至 6.34%，召回率 93.28%。先筛选再分离声音，逐窗结果为 78.86% 和 79.88%。按一阵犬声只需命中一次计，这条流程命中 123/176 阵，多报 85 次。全程使用固定权重和门槛，未计实时延迟，也未使用项目家庭录音集。
 
 ## 阶段总结 · 2027 年 1 月 1 日
 
-实验已暂停。**犬声和家庭录音尚未同时达到精确率、召回率各 95% 的目标。** [查看阶段总结、完整数字与暂停位置](docs/status.md)。
+此前 95% 目标的实验已暂停。**犬声和家庭录音尚未同时达到精确率、召回率各 95% 的目标。** [查看阶段总结、完整数字与暂停位置](docs/status.md)。
 
 新实验按一阵犬声计分。犬声开发集 149 阵中，[V105](experiments/dog-teacher-v105/) 在 1 秒内命中 107 阵，产生 41 次未配对报警。[V111](experiments/dog-teacher-v111/) 在两组家庭开发录音中分别命中 53/112 和 87/127 阵。以上数字未计入推理时间，不能与历史逐窗成绩直接比较。
 
