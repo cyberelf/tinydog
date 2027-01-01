@@ -2,7 +2,7 @@
 
 从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。目标是精确率和召回率同时达到 95%，包括真实家庭环境。
 
-**[版本、思路和结果](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 接入](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
+**[V1–V113 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 接入](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
 
 ```sh
 git clone https://github.com/cyberelf/tinydog.git
