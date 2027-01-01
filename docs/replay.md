@@ -120,3 +120,7 @@ V70、V71 和 V73 至 V77 都可从相应目录执行 `python3 ../dog-teacher-v1
 ## V78 至 V84 为什么要分开看两批家庭录音
 
 从 [V78](../experiments/dog-teacher-v78/) 运行 `python3 check78.py --versions 78 80 84`，复核家庭校准后的逐窗统计。V81 的 `durations81.py` 重算犬声集在不同录音长度下的错误。V82、V83 分别用 `python3 ../dog-teacher-v16/paired16.py .` 检查。V84 的 `check84.py` 同时验证 V12 固定参数重测的匿名决定。V79 只做声学输入准备。
+
+## V86 至 V89 重新检验原来的两批录音
+
+从 V86 到 V89 的四个实验目录分别运行 `python3 check86.py`、`python3 reports87.py`、`python3 check88.py`、`python3 check89.py`。其中 V88 读取 V12 的原有逐窗决定，按新判定变化和预测锁定摘要重新计数。包含 NumPy 的环境还可运行 `python3 paired88.py` 复核分组区间。

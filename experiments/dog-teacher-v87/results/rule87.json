@@ -1,0 +1,12 @@
+{
+  "voice": {
+    "independent": -0.275,
+    "scene": -0.2,
+    "average": 0.175,
+    "main_prior": 0.1
+  },
+  "home": {
+    "cut": 0.481635468037405,
+    "veto": -1.5
+  }
+}

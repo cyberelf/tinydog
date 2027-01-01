@@ -1,0 +1,20 @@
+{
+  "home": {
+    "short": 1,
+    "long": 23,
+    "extra": 1,
+    "begin": 11.37,
+    "end": 12.37,
+    "flips": 0,
+    "maximum": 0.0
+  },
+  "voice": {
+    "short": 1,
+    "long": 23,
+    "extra": 1,
+    "begin": 11.37,
+    "end": 12.37,
+    "flips": 0,
+    "maximum": 4.239561945951209e-08
+  }
+}

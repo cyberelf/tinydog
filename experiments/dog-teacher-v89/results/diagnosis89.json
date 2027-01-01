@@ -1,0 +1,282 @@
+{
+  "fresh": {
+    "shared": {
+      "family": {
+        "columns": 5,
+        "wrong_when_positive": 91,
+        "wrong_when_negative": 119,
+        "unanimous": 18535
+      },
+      "including_old_experiments": {
+        "columns": 41,
+        "wrong_when_positive": 43,
+        "wrong_when_negative": 48,
+        "unanimous": 16846
+      }
+    },
+    "models": {
+      "v12": {
+        "distance": {
+          "fp": {
+            "0-100": 29,
+            "over_500": 41,
+            "250-500": 18,
+            "whole": 91,
+            "100-250": 19
+          },
+          "fn": {
+            "0-100": 17,
+            "100-250": 13,
+            "250-500": 13,
+            "over_500": 40,
+            "whole": 17
+          }
+        }
+      },
+      "v67": {
+        "distance": {
+          "fp": {
+            "0-100": 27,
+            "over_500": 40,
+            "250-500": 16,
+            "whole": 82,
+            "100-250": 20
+          },
+          "fn": {
+            "0-100": 17,
+            "100-250": 14,
+            "250-500": 18,
+            "over_500": 37,
+            "whole": 17
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 198,
+          "max_hit_at_target": 1589,
+          "best_min": 0.9232847109670448,
+          "possible": false
+        }
+      },
+      "v68": {
+        "distance": {
+          "fp": {
+            "0-100": 26,
+            "over_500": 34,
+            "250-500": 15,
+            "whole": 84,
+            "100-250": 16
+          },
+          "fn": {
+            "0-100": 19,
+            "100-250": 17,
+            "250-500": 22,
+            "over_500": 55,
+            "whole": 17
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 207,
+          "max_hit_at_target": 1590,
+          "best_min": 0.9163518618456556,
+          "possible": false
+        }
+      },
+      "v78": {
+        "distance": {
+          "fp": {
+            "over_500": 29,
+            "0-100": 18,
+            "250-500": 11,
+            "whole": 60,
+            "100-250": 9
+          },
+          "fn": {
+            "0-100": 23,
+            "100-250": 23,
+            "250-500": 29,
+            "over_500": 70,
+            "whole": 17
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 198,
+          "max_hit_at_target": 1589,
+          "best_min": 0.9232847109670448,
+          "possible": false
+        }
+      },
+      "v87": {
+        "distance": {
+          "fp": {
+            "over_500": 29,
+            "0-100": 16,
+            "250-500": 11,
+            "whole": 55,
+            "100-250": 9
+          },
+          "fn": {
+            "0-100": 22,
+            "100-250": 23,
+            "250-500": 29,
+            "over_500": 70,
+            "whole": 41
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 207,
+          "max_hit_at_target": 1568,
+          "best_min": 0.9216639654240951,
+          "possible": false
+        }
+      }
+    },
+    "concentration": {
+      "5": 78,
+      "10": 124,
+      "20": 181,
+      "40": 250
+    },
+    "with_errors": 84,
+    "review": [
+      {
+        "index": 309,
+        "positive": 9,
+        "lost": 9,
+        "saved": 2
+      },
+      {
+        "index": 686,
+        "positive": 1,
+        "lost": 1,
+        "saved": 0
+      },
+      {
+        "index": 733,
+        "positive": 14,
+        "lost": 13,
+        "saved": 0
+      },
+      {
+        "index": 936,
+        "positive": 0,
+        "lost": 0,
+        "saved": 5
+      }
+    ]
+  },
+  "test": {
+    "shared": {
+      "family": {
+        "columns": 4,
+        "wrong_when_positive": 102,
+        "wrong_when_negative": 136,
+        "unanimous": 3436
+      },
+      "including_old_experiments": {
+        "columns": 39,
+        "wrong_when_positive": 4,
+        "wrong_when_negative": 47,
+        "unanimous": 1944
+      }
+    },
+    "models": {
+      "v12": {
+        "distance": {
+          "fp": {
+            "over_500": 36,
+            "250-500": 11,
+            "100-250": 15,
+            "0-100": 23,
+            "whole": 60
+          },
+          "fn": {
+            "0-100": 29,
+            "100-250": 12,
+            "whole": 48,
+            "250-500": 21,
+            "over_500": 12
+          }
+        }
+      },
+      "v67": {
+        "distance": {
+          "fp": {
+            "over_500": 38,
+            "250-500": 12,
+            "100-250": 16,
+            "0-100": 26,
+            "whole": 61
+          },
+          "fn": {
+            "0-100": 28,
+            "100-250": 10,
+            "250-500": 18,
+            "over_500": 10,
+            "whole": 47
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 189,
+          "max_hit_at_target": 1612,
+          "best_min": 0.9274640088593576,
+          "possible": false
+        }
+      },
+      "v68": {
+        "distance": {
+          "fp": {
+            "over_500": 36,
+            "250-500": 13,
+            "100-250": 18,
+            "0-100": 26,
+            "whole": 61
+          },
+          "fn": {
+            "0-100": 27,
+            "100-250": 11,
+            "250-500": 19,
+            "over_500": 11,
+            "whole": 47
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 208,
+          "max_hit_at_target": 1615,
+          "best_min": 0.9274238227146815,
+          "possible": false
+        }
+      },
+      "v87": {
+        "distance": {
+          "fp": {
+            "over_500": 38,
+            "250-500": 13,
+            "100-250": 19,
+            "0-100": 24,
+            "whole": 61
+          },
+          "fn": {
+            "0-100": 28,
+            "whole": 48,
+            "250-500": 19,
+            "over_500": 11,
+            "100-250": 10
+          }
+        },
+        "ranking": {
+          "min_false_at_target": 201,
+          "max_hit_at_target": 1618,
+          "best_min": 0.9274640088593576,
+          "possible": false
+        }
+      }
+    },
+    "concentration": {
+      "5": 51,
+      "10": 80,
+      "20": 122,
+      "40": 183
+    },
+    "with_errors": 106
+  }
+}

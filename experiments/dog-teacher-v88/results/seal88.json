@@ -1,0 +1,23 @@
+{
+  "at": "2027-01-01T01:50:59.316482+00:00",
+  "id": "c96b1d7b79bee19b0358059d8fe4d6c76cd20823c9beb082e85585ea6fbe07fc",
+  "predictions": {
+    "fresh": {
+      "bits": {
+        "v67": "3191fd05b68ea281313db5ca3b7f6d744b6d2606e0bca195548e6b3fd369196a",
+        "v68": "88624a574079ae763e73979764c10df7cb0bae16d3d1c22e25a6c739337e778b",
+        "v78": "594d530d050f0f02ff417862598261204716e25500608e2e6ac065a0285db037",
+        "v87": "f514f28584f203537e551ebe022a7180f132b895518820aa7ad86ef845503d0d"
+      },
+      "scores": "774fd6cd548ec933f69854af277348dab7d9e8753a89a23f09300701bab9e9d3"
+    },
+    "test": {
+      "bits": {
+        "v67": "7dc8f8dc9b8917dfc12732e9678de7ddfbfa9b73e9e5298e8a6e8ba9e6e748dc",
+        "v68": "23fe6ebcf2616f10b098bcff7ebf440eb1afd95047c7f84af0bb18317fee32eb",
+        "v87": "db65c924e16bb3a0448b8e6ac5f55ed6c1f803f7ff3fd972e8630b0d79aa147d"
+      },
+      "scores": "050d1808f215967310d9138e004b0d9d2ede77b546a751c045c15bec9621e36c"
+    }
+  }
+}

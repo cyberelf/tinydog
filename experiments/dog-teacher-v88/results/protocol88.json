@@ -1,0 +1,66 @@
+{
+  "at": "2027-01-01T01:50:52.186761+00:00",
+  "id": "c96b1d7b79bee19b0358059d8fe4d6c76cd20823c9beb082e85585ea6fbe07fc",
+  "protocol": {
+    "assets": {
+      "b74_independent.npz": "8b9982e721baa54659ec183e9ce8a2bca705cddda117a6d7712003f0ee8e912b",
+      "b74_scene.npz": "1faa36a89754fbb362ff4885ca5fad4dc98361ae5673c32bcfada03751cc2bd5",
+      "b75_main_regions_7501.txt": "26dbb18ca8648fbef3fe629b8bfb34abe29f504ab3070e7180a82cb251307cdb",
+      "b75_main_regions_7507.txt": "8def6e9531f76479f7d1276e0a168040cb951f1630877caa42c26075cba89989",
+      "b75_main_regions_7517.txt": "5bd7b017ecdd2331d9394db3069377f18074a8bac17d884eaf2b44e774cce221",
+      "verifier.npz": "4a6299eacab5331714d6e5673f20f7fb8bee72db99b9d7e61aebfea90708b1fe"
+    },
+    "code": "6b21fcd3514a33d682761c1c08ef0b44b664a02d2c34b792fa5f2de26910ae00",
+    "comparison": "V12 historical repeat, previously examined. No new external set.",
+    "conditions": "Two separately configured branches, threshold margin >=0. Report both unchanged populations. Also show the V12 fresh subset without known upstream overlap.",
+    "control": "v12",
+    "data": {
+      "fresh": {
+        "acoustic": "3be32cc3b9357464fcfaa0b6eb6964d43936e66e559e1545859aaf8b8fdc71ac",
+        "arrays": 44,
+        "files": 997,
+        "manifest": "34116daffd0a0a5b179bb3e02d97a61959a1364dcfd5e7fe1060413d931088ec",
+        "windows": 18724
+      },
+      "test": {
+        "acoustic": "344ed8552febf21aa371ea9baec4c8bcd44fa4ec0c6797a56939c73d8f166db9",
+        "arrays": 75,
+        "files": 345,
+        "manifest": "90ff609aa1ed3ed8a3b186e23060e868e013e4433c41c562abf5f5eec10e4fdd",
+        "windows": 3494
+      }
+    },
+    "grid": "Full 1 second windows at 0.5 second steps, one padded window for shorter files. Positive duration overlap. No extra end window.",
+    "main": "v87",
+    "other": {
+      "fresh": [
+        "v67",
+        "v68",
+        "v78",
+        "v87"
+      ],
+      "test": [
+        "v67",
+        "v68",
+        "v87"
+      ]
+    },
+    "params": {
+      "home": "e8108fdf3c2be5ecdfe1aef8053f3e3fdae861deaf3e0a3ae655c3dbe7e3aa86",
+      "voice": "c19e4240572309ef34062d50104850c633b21844a488f67c2ddc9917eefb7a38"
+    },
+    "rule": {
+      "home": {
+        "cut": 0.481635468037405,
+        "veto": -1.5
+      },
+      "voice": {
+        "average": 0.175,
+        "independent": -0.275,
+        "main_prior": 0.1,
+        "scene": -0.2
+      }
+    },
+    "target": "At least 0.95 precision and at least 0.95 recall in each complete population. Integer checks before rounding."
+  }
+}
