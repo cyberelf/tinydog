@@ -1,0 +1,137 @@
+{
+  "accuracy": {
+    "tflite": 1257400,
+    "head": 75704,
+    "model": 1333104,
+    "app": 1586048,
+    "bootloader": 25984,
+    "static_dram": 29524,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 132856,
+      "reserved": 167936,
+      "front": 16756,
+      "history": 772,
+      "checks": [
+        -10.2347,
+        -9.7828,
+        -6.8941
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "ac4641109ced1104dca5e37d403355a1688e9b4f0475798cdf9e9a87a76265f7",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "f2f5f0dcdf800ddf501659cee6d1358ba08b884a51213de89e17b676c0009847",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "compact": {
+    "tflite": 227808,
+    "head": 23696,
+    "model": 251504,
+    "app": 503856,
+    "bootloader": 25984,
+    "static_dram": 26452,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 95704,
+      "reserved": 110592,
+      "front": 13684,
+      "history": 772,
+      "checks": [
+        -6.8845,
+        -6.9467,
+        -4.5294
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "ac4641109ced1104dca5e37d403355a1688e9b4f0475798cdf9e9a87a76265f7",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "f90bb5edb598aa4c1fa71112fac8e7a9550985c0a9c58b7499bb769266a5a05d",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "tiny": {
+    "tflite": 41712,
+    "head": 16016,
+    "model": 57728,
+    "app": 310320,
+    "bootloader": 25984,
+    "static_dram": 26260,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 15400,
+      "reserved": 73728,
+      "front": 13684,
+      "history": 580,
+      "checks": [
+        -6.8272,
+        -6.5827,
+        -5.2922
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "ac4641109ced1104dca5e37d403355a1688e9b4f0475798cdf9e9a87a76265f7",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "89bd62abfa96f00478dd90f5076fc429478aa58bdf13183150490a367b47d8e3",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "voice": {
+    "tflite": 1257400,
+    "head": 62936,
+    "model": 1320336,
+    "app": 1572672,
+    "bootloader": 25984,
+    "static_dram": 29652,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 132856,
+      "reserved": 167936,
+      "front": 16756,
+      "history": 900,
+      "checks": [
+        -1.8728,
+        -3.4608,
+        -2.5335
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "ac4641109ced1104dca5e37d403355a1688e9b4f0475798cdf9e9a87a76265f7",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "79d7076029ef28798f0a73e1583a66dbab93baabfa7cd73483ecbb6e97db2612",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  },
+  "home": {
+    "tflite": 1257400,
+    "head": 87512,
+    "model": 1344912,
+    "app": 1597264,
+    "bootloader": 25984,
+    "static_dram": 30164,
+    "static_iram": 50486,
+    "qemu": {
+      "arena": 132856,
+      "reserved": 167936,
+      "front": 16756,
+      "history": 1412,
+      "checks": [
+        -9.7245,
+        -8.148,
+        -6.8972
+      ],
+      "i2s_ready": true
+    },
+    "sha256": {
+      "bootloader/bootloader.bin": "ac4641109ced1104dca5e37d403355a1688e9b4f0475798cdf9e9a87a76265f7",
+      "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+      "tinydog90.bin": "24aeaae90cc5e2195257136175a085d131b17c53d2bc7d944e284ee40a1e9de0",
+      "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8"
+    }
+  }
+}

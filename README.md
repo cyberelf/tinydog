@@ -13,6 +13,12 @@ python3 tools/detect.py mono16.wav --size micro
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
 
+## ESP32 V5 · 家庭版在两组历史录音上的 BA 都超过 90%
+
+[V5 的 59 个候选和 5 套固件](experiments/dog-esp32-v5/)中，家庭专用版用同一门槛在 DCASE 和 DESED 去重组取得 90.55% 和 91.87% 的逐窗 BA。两组的精确率只有 47.21% 和 51.01%，还不宜直接用来推送报警。跨场景通用版在 Barkopedia 与 DCASE 的等权均值为 85.20%。56.4 KiB 小型版均值 80.89%，比相同大小的 V4 提高 0.66 个百分点。
+
+[计数与门槛](experiments/dog-esp32-v5/results/summary.csv) · [配对区间](experiments/dog-esp32-v5/results/paired.json) · [复算和部署](experiments/dog-esp32-v5/REPRODUCE.md)
+
 ## 平衡准确率 · 重算离线模型与 ESP32 V1 至 V4
 
 [历史结果和门槛对照](docs/balanced-accuracy.md)覆盖 20 个端侧候选。按 Barkopedia 和 DCASE 两组各占一半计算，离线 V11 分场景方案为 94.59%，ESP32 V1 通用版为 84.75%。只用开发集按 BA 重选一个门槛后，V1 通用版变为 84.77%，家庭录音多检出 189 个正窗，也多误报 547 窗。各版固件未改动。[全部逐窗计数](docs/balanced-accuracy.csv) · [复算脚本](tools/score_ba.py)

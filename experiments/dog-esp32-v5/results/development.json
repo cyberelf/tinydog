@@ -1,0 +1,3296 @@
+{
+  "runs": {
+    "ba_trunk_control": {
+      "config": {
+        "source": "trunk",
+        "name": "control",
+        "balanced": 0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_control",
+        "best": {
+          "epoch": 4,
+          "cut": -0.7231566309928894,
+          "ba": [
+            0.8888030460673411,
+            0.8221784862726256
+          ],
+          "mean": 0.8554907661699833
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8552232243798792,
+        "cut": -0.6843940019607544,
+        "metrics": {
+          "valid": {
+            "tp": 824,
+            "fp": 130,
+            "fn": 84,
+            "tn": 865,
+            "precision": 0.8637316561844863,
+            "recall": 0.9074889867841409,
+            "f1": 0.8850698174006445
+          },
+          "cal": {
+            "tp": 608,
+            "fp": 721,
+            "fn": 243,
+            "tn": 9521,
+            "precision": 0.4574868322046652,
+            "recall": 0.7144535840188014,
+            "f1": 0.5577981651376147
+          }
+        }
+      }
+    },
+    "ba_trunk_equal": {
+      "config": {
+        "source": "trunk",
+        "name": "equal",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_equal",
+        "best": {
+          "epoch": 7,
+          "cut": -0.42555150389671326,
+          "ba": [
+            0.8747686671241671,
+            0.8293139743242899
+          ],
+          "mean": 0.8520413207242286
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8528311574335367,
+        "cut": -0.44490545988082886,
+        "metrics": {
+          "valid": {
+            "tp": 794,
+            "fp": 123,
+            "fn": 114,
+            "tn": 872,
+            "precision": 0.8658669574700109,
+            "recall": 0.8744493392070485,
+            "f1": 0.8701369863013698
+          },
+          "cal": {
+            "tp": 646,
+            "fp": 1010,
+            "fn": 205,
+            "tn": 9232,
+            "precision": 0.39009661835748793,
+            "recall": 0.7591069330199764,
+            "f1": 0.5153570003988831
+          }
+        }
+      }
+    },
+    "ba_trunk_domain": {
+      "config": {
+        "source": "trunk",
+        "name": "domain",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_domain",
+        "best": {
+          "epoch": 10,
+          "cut": -0.12063804268836975,
+          "ba": [
+            0.8779702477143426,
+            0.834032167722089
+          ],
+          "mean": 0.8560012077182158
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8556149641042727,
+        "cut": -0.13876362144947052,
+        "metrics": {
+          "valid": {
+            "tp": 775,
+            "fp": 100,
+            "fn": 133,
+            "tn": 895,
+            "precision": 0.8857142857142857,
+            "recall": 0.8535242290748899,
+            "f1": 0.8693213684800898
+          },
+          "cal": {
+            "tp": 635,
+            "fp": 786,
+            "fn": 216,
+            "tn": 9456,
+            "precision": 0.4468684025334272,
+            "recall": 0.7461809635722679,
+            "f1": 0.5589788732394366
+          }
+        }
+      }
+    },
+    "ba_trunk_edge": {
+      "config": {
+        "source": "trunk",
+        "name": "edge",
+        "balanced": 1.0,
+        "edge": 1.0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_edge",
+        "best": {
+          "epoch": 10,
+          "cut": -0.3899700939655304,
+          "ba": [
+            0.8779613928674208,
+            0.836932485324019
+          ],
+          "mean": 0.8574469390957198
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8569196236251029,
+        "cut": -0.35245805978775024,
+        "metrics": {
+          "valid": {
+            "tp": 827,
+            "fp": 152,
+            "fn": 81,
+            "tn": 843,
+            "precision": 0.8447395301327886,
+            "recall": 0.9107929515418502,
+            "f1": 0.8765235824059353
+          },
+          "cal": {
+            "tp": 668,
+            "fp": 1181,
+            "fn": 183,
+            "tn": 9061,
+            "precision": 0.36127636560302867,
+            "recall": 0.7849588719153937,
+            "f1": 0.4948148148148148
+          }
+        }
+      }
+    },
+    "ba_trunk_adaptive": {
+      "config": {
+        "source": "trunk",
+        "name": "adaptive",
+        "balanced": 0.65,
+        "edge": 0.35,
+        "domain": 1.0,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_adaptive",
+        "best": {
+          "epoch": 4,
+          "cut": -0.6266726851463318,
+          "ba": [
+            0.8751117924423881,
+            0.8334876482656723
+          ],
+          "mean": 0.8542997203540301
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1390448,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8537473385767032,
+        "cut": -0.6011967658996582,
+        "metrics": {
+          "valid": {
+            "tp": 817,
+            "fp": 151,
+            "fn": 91,
+            "tn": 844,
+            "precision": 0.84400826446281,
+            "recall": 0.8997797356828194,
+            "f1": 0.8710021321961621
+          },
+          "cal": {
+            "tp": 655,
+            "fp": 1052,
+            "fn": 196,
+            "tn": 9190,
+            "precision": 0.38371411833626246,
+            "recall": 0.7696827262044653,
+            "f1": 0.5121188428459734
+          }
+        }
+      }
+    },
+    "ba_trunk_more": {
+      "config": {
+        "source": "trunk",
+        "name": "more",
+        "balanced": 1.0,
+        "edge": 0.3,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 8,
+        "width": 160,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_more",
+        "best": {
+          "epoch": 3,
+          "cut": -0.22017401456832886,
+          "ba": [
+            0.8808530538153322,
+            0.8288309513762253
+          ],
+          "mean": 0.8548420025957788
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1403216,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8553384024521753,
+        "cut": -0.23048800230026245,
+        "metrics": {
+          "valid": {
+            "tp": 815,
+            "fp": 134,
+            "fn": 93,
+            "tn": 861,
+            "precision": 0.8587987355110642,
+            "recall": 0.8975770925110133,
+            "f1": 0.8777598276790523
+          },
+          "cal": {
+            "tp": 648,
+            "fp": 1055,
+            "fn": 203,
+            "tn": 9187,
+            "precision": 0.3805049911920141,
+            "recall": 0.7614571092831962,
+            "f1": 0.5074393108848865
+          }
+        }
+      }
+    },
+    "ba_trunk_room": {
+      "config": {
+        "source": "trunk",
+        "name": "room",
+        "balanced": 1.0,
+        "edge": 0.35,
+        "domain": 0.25,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 2,
+        "run": "trunk_room",
+        "best": {
+          "epoch": 4,
+          "cut": -0.03881896287202835,
+          "ba": [
+            0.8713202576760455,
+            0.8286466339496064
+          ],
+          "mean": 0.8499834458128259
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1390448,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8501841174353169,
+        "cut": 0.01831970363855362,
+        "metrics": {
+          "valid": {
+            "tp": 777,
+            "fp": 112,
+            "fn": 131,
+            "tn": 883,
+            "precision": 0.8740157480314961,
+            "recall": 0.8557268722466961,
+            "f1": 0.8647746243739566
+          },
+          "cal": {
+            "tp": 620,
+            "fp": 727,
+            "fn": 231,
+            "tn": 9515,
+            "precision": 0.4602821083890126,
+            "recall": 0.7285546415981199,
+            "f1": 0.5641492265696088
+          }
+        }
+      }
+    },
+    "ba_trunk_near": {
+      "config": {
+        "source": "trunk",
+        "name": "near",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_near",
+        "best": {
+          "epoch": 7,
+          "cut": -0.614931583404541,
+          "ba": [
+            0.8805160162043699,
+            0.83785315459878
+          ],
+          "mean": 0.8591845854015749
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1333104,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8590320133709893,
+        "cut": -0.5461902022361755,
+        "metrics": {
+          "valid": {
+            "tp": 795,
+            "fp": 112,
+            "fn": 113,
+            "tn": 883,
+            "precision": 0.87651598676957,
+            "recall": 0.8755506607929515,
+            "f1": 0.8760330578512396
+          },
+          "cal": {
+            "tp": 661,
+            "fp": 1061,
+            "fn": 190,
+            "tn": 9181,
+            "precision": 0.38385598141695704,
+            "recall": 0.7767332549941246,
+            "f1": 0.5137971239797902
+          }
+        }
+      }
+    },
+    "ba_trunk_long": {
+      "config": {
+        "source": "trunk",
+        "name": "long",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.35,
+        "weak": true,
+        "shift": false,
+        "past": 16,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_long",
+        "best": {
+          "epoch": 10,
+          "cut": -0.2625592350959778,
+          "ba": [
+            0.8769713102959733,
+            0.8360997583508472
+          ],
+          "mean": 0.8565355343234102
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1439600,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8550475755108207,
+        "cut": -0.25355207920074463,
+        "metrics": {
+          "valid": {
+            "tp": 793,
+            "fp": 122,
+            "fn": 115,
+            "tn": 873,
+            "precision": 0.8666666666666667,
+            "recall": 0.8733480176211453,
+            "f1": 0.8699945145364784
+          },
+          "cal": {
+            "tp": 640,
+            "fp": 846,
+            "fn": 211,
+            "tn": 9396,
+            "precision": 0.4306864064602961,
+            "recall": 0.7520564042303173,
+            "f1": 0.5477107402652974
+          }
+        }
+      }
+    },
+    "ba_trunk_dry": {
+      "config": {
+        "source": "trunk",
+        "name": "dry",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": false,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "trunk_dry",
+        "best": {
+          "epoch": 5,
+          "cut": -0.8814717531204224,
+          "ba": [
+            0.8686964558475195,
+            0.8327196876711662
+          ],
+          "mean": 0.8507080717593429
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8513347320462425,
+        "cut": -0.9182344675064087,
+        "metrics": {
+          "valid": {
+            "tp": 815,
+            "fp": 157,
+            "fn": 93,
+            "tn": 838,
+            "precision": 0.838477366255144,
+            "recall": 0.8975770925110133,
+            "f1": 0.8670212765957447
+          },
+          "cal": {
+            "tp": 697,
+            "fp": 1572,
+            "fn": 154,
+            "tn": 8670,
+            "precision": 0.30718378140149843,
+            "recall": 0.8190364277320799,
+            "f1": 0.4467948717948718
+          }
+        }
+      }
+    },
+    "ba_trunk_inside": {
+      "config": {
+        "source": "trunk",
+        "name": "inside",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 9144,
+        "room": 0,
+        "run": "trunk_inside",
+        "best": {
+          "epoch": 4,
+          "cut": -0.4362582564353943,
+          "ba": [
+            0.8523963904303172
+          ],
+          "mean": 0.8523963904303172
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1333104,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8521505764953461,
+        "cut": -0.4227299392223358,
+        "metrics": {
+          "cal": {
+            "tp": 722,
+            "fp": 1476,
+            "fn": 129,
+            "tn": 8766,
+            "precision": 0.32848043676069155,
+            "recall": 0.8484136310223267,
+            "f1": 0.4735979009511315
+          }
+        }
+      }
+    },
+    "ba_trunk_inside2": {
+      "config": {
+        "source": "trunk",
+        "name": "inside2",
+        "balanced": 0.55,
+        "edge": 0.45,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 8,
+        "width": 96,
+        "epochs": 11,
+        "seed": 8547,
+        "room": 0,
+        "run": "trunk_inside2",
+        "best": {
+          "epoch": 4,
+          "cut": -0.8057722449302673,
+          "ba": [
+            0.8584395696988346
+          ],
+          "mean": 0.8584395696988346
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1344912,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8589817371432715,
+        "cut": -0.8294757604598999,
+        "metrics": {
+          "cal": {
+            "tp": 720,
+            "fp": 1312,
+            "fn": 131,
+            "tn": 8930,
+            "precision": 0.3543307086614173,
+            "recall": 0.8460634547591069,
+            "f1": 0.4994797086368366
+          }
+        }
+      }
+    },
+    "ba_trunk_innermix": {
+      "config": {
+        "source": "trunk",
+        "name": "innermix",
+        "balanced": 1,
+        "edge": 0.5,
+        "domain": 0,
+        "weak": true,
+        "shift": true,
+        "past": 3,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 0,
+        "run": "trunk_innermix",
+        "best": {
+          "epoch": 2,
+          "cut": -0.1912180781364441,
+          "ba": [
+            0.8442127081616652
+          ],
+          "mean": 0.8442127081616652
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1314192,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8438778619683334,
+        "cut": -0.21501535177230835,
+        "metrics": {
+          "cal": {
+            "tp": 709,
+            "fp": 1489,
+            "fn": 142,
+            "tn": 8753,
+            "precision": 0.32256596906278434,
+            "recall": 0.8331374853113983,
+            "f1": 0.46507051492292556
+          }
+        }
+      }
+    },
+    "ba_trunk_innerdry": {
+      "config": {
+        "source": "trunk",
+        "name": "innerdry",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": false,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 3217,
+        "room": 0,
+        "run": "trunk_innerdry",
+        "best": {
+          "epoch": 1,
+          "cut": -0.6016631126403809,
+          "ba": [
+            0.8484799462869304
+          ],
+          "mean": 0.8484799462869304
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1332624,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8478924022211254,
+        "cut": -0.5975440740585327,
+        "metrics": {
+          "cal": {
+            "tp": 744,
+            "fp": 1828,
+            "fn": 107,
+            "tn": 8414,
+            "precision": 0.2892690513219285,
+            "recall": 0.8742655699177438,
+            "f1": 0.43470639789658194
+          }
+        }
+      }
+    },
+    "ba_trunk_near2": {
+      "config": {
+        "source": "trunk",
+        "name": "near2",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 7613,
+        "room": 1,
+        "run": "trunk_near2",
+        "best": {
+          "epoch": 8,
+          "cut": -0.24065394699573517,
+          "ba": [
+            0.8787406193965421,
+            0.8373948564595772
+          ],
+          "mean": 0.8580677379280597
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1333104,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.858912551018326,
+        "cut": -0.26908236742019653,
+        "metrics": {
+          "valid": {
+            "tp": 796,
+            "fp": 116,
+            "fn": 112,
+            "tn": 879,
+            "precision": 0.8728070175438597,
+            "recall": 0.8766519823788547,
+            "f1": 0.8747252747252747
+          },
+          "cal": {
+            "tp": 661,
+            "fp": 1036,
+            "fn": 190,
+            "tn": 9206,
+            "precision": 0.389510901591043,
+            "recall": 0.7767332549941246,
+            "f1": 0.5188383045525903
+          }
+        }
+      }
+    },
+    "ba_trunk_near3": {
+      "config": {
+        "source": "trunk",
+        "name": "near3",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 6219,
+        "room": 1,
+        "run": "trunk_near3",
+        "best": {
+          "epoch": 9,
+          "cut": -0.06214214116334915,
+          "ba": [
+            0.8846955039514754,
+            0.8202728402736044
+          ],
+          "mean": 0.8524841721125399
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1333104,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8525616769224489,
+        "cut": -0.1260596513748169,
+        "metrics": {
+          "valid": {
+            "tp": 782,
+            "fp": 102,
+            "fn": 126,
+            "tn": 893,
+            "precision": 0.8846153846153846,
+            "recall": 0.8612334801762115,
+            "f1": 0.8727678571428571
+          },
+          "cal": {
+            "tp": 622,
+            "fp": 813,
+            "fn": 229,
+            "tn": 9429,
+            "precision": 0.43344947735191636,
+            "recall": 0.7309048178613397,
+            "f1": 0.5441819772528433
+          }
+        }
+      }
+    },
+    "ba_trunk_nearmix": {
+      "config": {
+        "source": "trunk",
+        "name": "nearmix",
+        "balanced": 1,
+        "edge": 0.45,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 7428,
+        "room": 1,
+        "run": "trunk_nearmix",
+        "best": {
+          "epoch": 2,
+          "cut": -0.2687177360057831,
+          "ba": [
+            0.8777206517167334,
+            0.8347005980535438
+          ],
+          "mean": 0.8562106248851387
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1333104,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.856240286394428,
+        "cut": -0.24025101959705353,
+        "metrics": {
+          "valid": {
+            "tp": 819,
+            "fp": 145,
+            "fn": 89,
+            "tn": 850,
+            "precision": 0.8495850622406639,
+            "recall": 0.9019823788546255,
+            "f1": 0.875
+          },
+          "cal": {
+            "tp": 678,
+            "fp": 1311,
+            "fn": 173,
+            "tn": 8931,
+            "precision": 0.34087481146304677,
+            "recall": 0.7967097532314924,
+            "f1": 0.47746478873239434
+          }
+        }
+      }
+    },
+    "ba_trunk_shorter": {
+      "config": {
+        "source": "trunk",
+        "name": "shorter",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 2,
+        "width": 80,
+        "epochs": 11,
+        "seed": 2458,
+        "room": 1,
+        "run": "trunk_shorter",
+        "best": {
+          "epoch": 11,
+          "cut": -0.40986448526382446,
+          "ba": [
+            0.876757687113984,
+            0.8276575842289909
+          ],
+          "mean": 0.8522076356714875
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1299616,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8522620416558273,
+        "cut": -0.3708912432193756,
+        "metrics": {
+          "valid": {
+            "tp": 798,
+            "fp": 124,
+            "fn": 110,
+            "tn": 871,
+            "precision": 0.8655097613882863,
+            "recall": 0.8788546255506607,
+            "f1": 0.8721311475409836
+          },
+          "cal": {
+            "tp": 642,
+            "fp": 1020,
+            "fn": 209,
+            "tn": 9222,
+            "precision": 0.3862815884476534,
+            "recall": 0.754406580493537,
+            "f1": 0.5109430959013131
+          }
+        }
+      }
+    },
+    "ba_trunk_bark": {
+      "config": {
+        "source": "trunk",
+        "name": "bark",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5547,
+        "room": -1,
+        "run": "trunk_bark",
+        "best": {
+          "epoch": 7,
+          "cut": -0.5598530173301697,
+          "ba": [
+            0.8863535740375887
+          ],
+          "mean": 0.8863535740375887
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1314192,
+      "task": "voice",
+      "screen": {
+        "mean_ba": 0.8873585991632169,
+        "cut": -0.561518669128418,
+        "metrics": {
+          "valid": {
+            "tp": 802,
+            "fp": 108,
+            "fn": 106,
+            "tn": 887,
+            "precision": 0.8813186813186813,
+            "recall": 0.8832599118942731,
+            "f1": 0.8822882288228823
+          }
+        }
+      }
+    },
+    "ba_trunk_bark2": {
+      "config": {
+        "source": "trunk",
+        "name": "bark2",
+        "balanced": 0.5,
+        "edge": 0.3,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 8,
+        "width": 96,
+        "epochs": 11,
+        "seed": 1573,
+        "room": -1,
+        "run": "trunk_bark2",
+        "best": {
+          "epoch": 7,
+          "cut": -0.26200827956199646,
+          "ba": [
+            0.8890797600336484
+          ],
+          "mean": 0.8890797600336484
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1344912,
+      "task": "voice",
+      "screen": {
+        "mean_ba": 0.8890316118035109,
+        "cut": -0.2485503852367401,
+        "metrics": {
+          "valid": {
+            "tp": 795,
+            "fp": 97,
+            "fn": 113,
+            "tn": 898,
+            "precision": 0.8912556053811659,
+            "recall": 0.8755506607929515,
+            "f1": 0.8833333333333333
+          }
+        }
+      }
+    },
+    "ba_trunk_barkmix": {
+      "config": {
+        "source": "trunk",
+        "name": "barkmix",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": true,
+        "past": 4,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": -1,
+        "run": "trunk_barkmix",
+        "best": {
+          "epoch": 6,
+          "cut": -0.8346700072288513,
+          "ba": [
+            0.8973396719279215
+          ],
+          "mean": 0.8973396719279215
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1320336,
+      "task": "voice",
+      "screen": {
+        "mean_ba": 0.8973396719279215,
+        "cut": -0.8479642868041992,
+        "metrics": {
+          "valid": {
+            "tp": 811,
+            "fp": 98,
+            "fn": 97,
+            "tn": 897,
+            "precision": 0.8921892189218922,
+            "recall": 0.8931718061674009,
+            "f1": 0.8926802421574023
+          }
+        }
+      }
+    },
+    "ba_trunk_barkwide": {
+      "config": {
+        "source": "trunk",
+        "name": "barkwide",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": true,
+        "past": 8,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5547,
+        "room": -1,
+        "run": "trunk_barkwide",
+        "best": {
+          "epoch": 5,
+          "cut": -0.4592829644680023,
+          "ba": [
+            0.8953025037079672
+          ],
+          "mean": 0.8953025037079672
+        },
+        "tap": 10,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1374064,
+      "task": "voice",
+      "screen": {
+        "mean_ba": 0.894896287605428,
+        "cut": -0.4928519129753113,
+        "metrics": {
+          "valid": {
+            "tp": 802,
+            "fp": 93,
+            "fn": 106,
+            "tn": 902,
+            "precision": 0.8960893854748604,
+            "recall": 0.8832599118942731,
+            "f1": 0.8896283971159179
+          }
+        }
+      }
+    },
+    "ba_layer11_control": {
+      "config": {
+        "source": "layer11",
+        "name": "control",
+        "balanced": 0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_control",
+        "best": {
+          "epoch": 9,
+          "cut": -0.8392942547798157,
+          "ba": [
+            0.8623563854514865,
+            0.8207610261747955
+          ],
+          "mean": 0.8415587058131411
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1628808,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8414618256079165,
+        "cut": -0.7879177927970886,
+        "metrics": {
+          "valid": {
+            "tp": 810,
+            "fp": 163,
+            "fn": 98,
+            "tn": 832,
+            "precision": 0.8324768756423433,
+            "recall": 0.8920704845814978,
+            "f1": 0.861244019138756
+          },
+          "cal": {
+            "tp": 603,
+            "fp": 727,
+            "fn": 248,
+            "tn": 9515,
+            "precision": 0.45338345864661656,
+            "recall": 0.7085781433607521,
+            "f1": 0.5529573590096286
+          }
+        }
+      }
+    },
+    "ba_layer11_equal": {
+      "config": {
+        "source": "layer11",
+        "name": "equal",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_equal",
+        "best": {
+          "epoch": 11,
+          "cut": -0.1062932163476944,
+          "ba": [
+            0.8702670843202798,
+            0.822180207257001
+          ],
+          "mean": 0.8462236457886404
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1628808,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8449932460960816,
+        "cut": -0.08174873888492584,
+        "metrics": {
+          "valid": {
+            "tp": 779,
+            "fp": 118,
+            "fn": 129,
+            "tn": 877,
+            "precision": 0.8684503901895206,
+            "recall": 0.8579295154185022,
+            "f1": 0.8631578947368421
+          },
+          "cal": {
+            "tp": 607,
+            "fp": 744,
+            "fn": 244,
+            "tn": 9498,
+            "precision": 0.44929681717246484,
+            "recall": 0.7132784958871915,
+            "f1": 0.5513169845594914
+          }
+        }
+      }
+    },
+    "ba_layer11_near": {
+      "config": {
+        "source": "layer11",
+        "name": "near",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_near",
+        "best": {
+          "epoch": 11,
+          "cut": -0.180914506316185,
+          "ba": [
+            0.8715128505965952,
+            0.826165490775409
+          ],
+          "mean": 0.8488391706860021
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1629288,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8478722111570749,
+        "cut": -0.20303505659103394,
+        "metrics": {
+          "valid": {
+            "tp": 788,
+            "fp": 126,
+            "fn": 120,
+            "tn": 869,
+            "precision": 0.862144420131291,
+            "recall": 0.8678414096916299,
+            "f1": 0.8649835345773875
+          },
+          "cal": {
+            "tp": 629,
+            "fp": 910,
+            "fn": 222,
+            "tn": 9332,
+            "precision": 0.40870695256660167,
+            "recall": 0.7391304347826086,
+            "f1": 0.5263598326359833
+          }
+        }
+      }
+    },
+    "ba_layer11_domain": {
+      "config": {
+        "source": "layer11",
+        "name": "domain",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_domain",
+        "best": {
+          "epoch": 11,
+          "cut": -0.23347890377044678,
+          "ba": [
+            0.8574424988378013,
+            0.8337633499626317
+          ],
+          "mean": 0.8456029244002166
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1628808,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8457797571242662,
+        "cut": -0.23407593369483948,
+        "metrics": {
+          "valid": {
+            "tp": 787,
+            "fp": 150,
+            "fn": 121,
+            "tn": 845,
+            "precision": 0.83991462113127,
+            "recall": 0.8667400881057269,
+            "f1": 0.8531165311653116
+          },
+          "cal": {
+            "tp": 646,
+            "fp": 942,
+            "fn": 205,
+            "tn": 9300,
+            "precision": 0.4068010075566751,
+            "recall": 0.7591069330199764,
+            "f1": 0.5297252972529726
+          }
+        }
+      }
+    },
+    "ba_layer11_edge": {
+      "config": {
+        "source": "layer11",
+        "name": "edge",
+        "balanced": 1.0,
+        "edge": 1.0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_edge",
+        "best": {
+          "epoch": 11,
+          "cut": -0.008566565811634064,
+          "ba": [
+            0.8635960640205432,
+            0.8294535461571452
+          ],
+          "mean": 0.8465248050888442
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1628808,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.845662704503719,
+        "cut": -0.04595096409320831,
+        "metrics": {
+          "valid": {
+            "tp": 801,
+            "fp": 159,
+            "fn": 107,
+            "tn": 836,
+            "precision": 0.834375,
+            "recall": 0.8821585903083701,
+            "f1": 0.8576017130620985
+          },
+          "cal": {
+            "tp": 644,
+            "fp": 988,
+            "fn": 207,
+            "tn": 9254,
+            "precision": 0.3946078431372549,
+            "recall": 0.7567567567567568,
+            "f1": 0.5187273459524768
+          }
+        }
+      }
+    },
+    "ba_layer11_adaptive": {
+      "config": {
+        "source": "layer11",
+        "name": "adaptive",
+        "balanced": 0.65,
+        "edge": 0.35,
+        "domain": 1.0,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_adaptive",
+        "best": {
+          "epoch": 11,
+          "cut": -0.4262526035308838,
+          "ba": [
+            0.8632651141168397,
+            0.8363558981920716
+          ],
+          "mean": 0.8498105061544556
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1686632,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8485117956109571,
+        "cut": -0.37875819206237793,
+        "metrics": {
+          "valid": {
+            "tp": 810,
+            "fp": 165,
+            "fn": 98,
+            "tn": 830,
+            "precision": 0.8307692307692308,
+            "recall": 0.8920704845814978,
+            "f1": 0.8603292618162507
+          },
+          "cal": {
+            "tp": 643,
+            "fp": 899,
+            "fn": 208,
+            "tn": 9343,
+            "precision": 0.4169909208819715,
+            "recall": 0.7555816686251469,
+            "f1": 0.5374007521938988
+          }
+        }
+      }
+    },
+    "ba_layer11_more": {
+      "config": {
+        "source": "layer11",
+        "name": "more",
+        "balanced": 1.0,
+        "edge": 0.3,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 8,
+        "width": 160,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "layer11_more",
+        "best": {
+          "epoch": 6,
+          "cut": -0.32495319843292236,
+          "ba": [
+            0.8767366568525446,
+            0.8315435095827852
+          ],
+          "mean": 0.8541400832176649
+        },
+        "tap": 11,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1699400,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8538191302809335,
+        "cut": -0.29295843839645386,
+        "metrics": {
+          "valid": {
+            "tp": 809,
+            "fp": 137,
+            "fn": 99,
+            "tn": 858,
+            "precision": 0.8551797040169133,
+            "recall": 0.8909691629955947,
+            "f1": 0.8727076591154261
+          },
+          "cal": {
+            "tp": 657,
+            "fp": 1127,
+            "fn": 194,
+            "tn": 9115,
+            "precision": 0.36827354260089684,
+            "recall": 0.7720329024676851,
+            "f1": 0.4986717267552182
+          }
+        }
+      }
+    },
+    "ba_v2-compact_equal": {
+      "config": {
+        "source": "v2-compact",
+        "name": "equal",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_equal",
+        "best": {
+          "epoch": 9,
+          "cut": -0.2572813928127289,
+          "ba": [
+            0.8679050539038806,
+            0.8150073164782419
+          ],
+          "mean": 0.8414561851910612
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 303032,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8413271655171581,
+        "cut": -0.24487945437431335,
+        "metrics": {
+          "valid": {
+            "tp": 807,
+            "fp": 153,
+            "fn": 101,
+            "tn": 842,
+            "precision": 0.840625,
+            "recall": 0.8887665198237885,
+            "f1": 0.8640256959314775
+          },
+          "cal": {
+            "tp": 614,
+            "fp": 934,
+            "fn": 237,
+            "tn": 9308,
+            "precision": 0.39664082687338503,
+            "recall": 0.7215041128084606,
+            "f1": 0.511879949979158
+          }
+        }
+      }
+    },
+    "ba_v2-compact_domain": {
+      "config": {
+        "source": "v2-compact",
+        "name": "domain",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_domain",
+        "best": {
+          "epoch": 10,
+          "cut": 0.013619683682918549,
+          "ba": [
+            0.8726141721824984,
+            0.8129328419119815
+          ],
+          "mean": 0.84277350704724
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 303032,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8427482372599926,
+        "cut": 0.0567597821354866,
+        "metrics": {
+          "valid": {
+            "tp": 788,
+            "fp": 122,
+            "fn": 120,
+            "tn": 873,
+            "precision": 0.865934065934066,
+            "recall": 0.8678414096916299,
+            "f1": 0.8668866886688669
+          },
+          "cal": {
+            "tp": 598,
+            "fp": 788,
+            "fn": 253,
+            "tn": 9454,
+            "precision": 0.4314574314574315,
+            "recall": 0.7027027027027027,
+            "f1": 0.5346446133214126
+          }
+        }
+      }
+    },
+    "ba_v2-compact_adaptive": {
+      "config": {
+        "source": "v2-compact",
+        "name": "adaptive",
+        "balanced": 0.65,
+        "edge": 0.35,
+        "domain": 1.0,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_adaptive",
+        "best": {
+          "epoch": 6,
+          "cut": -0.17351973056793213,
+          "ba": [
+            0.8712781971531667,
+            0.811953028140848
+          ],
+          "mean": 0.8416156126470073
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 360856,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8420750841461291,
+        "cut": -0.11764305084943771,
+        "metrics": {
+          "valid": {
+            "tp": 801,
+            "fp": 136,
+            "fn": 107,
+            "tn": 859,
+            "precision": 0.8548559231590181,
+            "recall": 0.8821585903083701,
+            "f1": 0.8682926829268293
+          },
+          "cal": {
+            "tp": 595,
+            "fp": 782,
+            "fn": 256,
+            "tn": 9460,
+            "precision": 0.43209876543209874,
+            "recall": 0.699177438307873,
+            "f1": 0.5341113105924596
+          }
+        }
+      }
+    },
+    "ba_v2-compact_more": {
+      "config": {
+        "source": "v2-compact",
+        "name": "more",
+        "balanced": 1.0,
+        "edge": 0.3,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 8,
+        "width": 160,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_more",
+        "best": {
+          "epoch": 5,
+          "cut": 0.09328047186136246,
+          "ba": [
+            0.8762762048126094,
+            0.8086701357122386
+          ],
+          "mean": 0.842473170262424
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 373624,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8434224035993276,
+        "cut": 0.10484854131937027,
+        "metrics": {
+          "valid": {
+            "tp": 793,
+            "fp": 117,
+            "fn": 115,
+            "tn": 878,
+            "precision": 0.8714285714285714,
+            "recall": 0.8733480176211453,
+            "f1": 0.8723872387238724
+          },
+          "cal": {
+            "tp": 591,
+            "fp": 784,
+            "fn": 260,
+            "tn": 9458,
+            "precision": 0.4298181818181818,
+            "recall": 0.6944770857814336,
+            "f1": 0.5309973045822103
+          }
+        }
+      }
+    },
+    "ba_v2-compact_edge": {
+      "config": {
+        "source": "v2-compact",
+        "name": "edge",
+        "balanced": 1.0,
+        "edge": 1.0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_edge",
+        "best": {
+          "epoch": 9,
+          "cut": 0.25540781021118164,
+          "ba": [
+            0.8726412901511965,
+            0.8131246743037069
+          ],
+          "mean": 0.8428829822274517
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 303032,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8431586478039184,
+        "cut": 0.27779620885849,
+        "metrics": {
+          "valid": {
+            "tp": 799,
+            "fp": 133,
+            "fn": 109,
+            "tn": 862,
+            "precision": 0.8572961373390557,
+            "recall": 0.8799559471365639,
+            "f1": 0.8684782608695653
+          },
+          "cal": {
+            "tp": 597,
+            "fp": 770,
+            "fn": 254,
+            "tn": 9472,
+            "precision": 0.4367227505486467,
+            "recall": 0.7015276145710928,
+            "f1": 0.5383228133453561
+          }
+        }
+      }
+    },
+    "ba_v2-compact_near": {
+      "config": {
+        "source": "v2-compact",
+        "name": "near",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_near",
+        "best": {
+          "epoch": 10,
+          "cut": 0.013924062252044678,
+          "ba": [
+            0.8718980364376951,
+            0.8174448040154466
+          ],
+          "mean": 0.8446714202265708
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 303512,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8442004802896278,
+        "cut": 0.015976913273334503,
+        "metrics": {
+          "valid": {
+            "tp": 794,
+            "fp": 131,
+            "fn": 114,
+            "tn": 864,
+            "precision": 0.8583783783783784,
+            "recall": 0.8744493392070485,
+            "f1": 0.8663393344244408
+          },
+          "cal": {
+            "tp": 611,
+            "fp": 860,
+            "fn": 240,
+            "tn": 9382,
+            "precision": 0.41536369816451396,
+            "recall": 0.717978848413631,
+            "f1": 0.5262704565030146
+          }
+        }
+      }
+    },
+    "ba_v2-compact_room": {
+      "config": {
+        "source": "v2-compact",
+        "name": "room",
+        "balanced": 1.0,
+        "edge": 0.35,
+        "domain": 0.25,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 2,
+        "run": "v2-compact_room",
+        "best": {
+          "epoch": 11,
+          "cut": 0.3508352041244507,
+          "ba": [
+            0.8690002877825249,
+            0.8126767020707573
+          ],
+          "mean": 0.8408384949266411
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 360856,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8413770753545422,
+        "cut": 0.3243449032306671,
+        "metrics": {
+          "valid": {
+            "tp": 789,
+            "fp": 130,
+            "fn": 119,
+            "tn": 865,
+            "precision": 0.8585418933623504,
+            "recall": 0.8689427312775331,
+            "f1": 0.8637110016420362
+          },
+          "cal": {
+            "tp": 595,
+            "fp": 737,
+            "fn": 256,
+            "tn": 9505,
+            "precision": 0.4466966966966967,
+            "recall": 0.699177438307873,
+            "f1": 0.5451213925790197
+          }
+        }
+      }
+    },
+    "ba_v2-compact_dry": {
+      "config": {
+        "source": "v2-compact",
+        "name": "dry",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": false,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_dry",
+        "best": {
+          "epoch": 5,
+          "cut": -0.32965219020843506,
+          "ba": [
+            0.8663703982467403,
+            0.8146133257885378
+          ],
+          "mean": 0.8404918620176391
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 303032,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8408278146220461,
+        "cut": -0.31532788276672363,
+        "metrics": {
+          "valid": {
+            "tp": 795,
+            "fp": 143,
+            "fn": 113,
+            "tn": 852,
+            "precision": 0.847547974413646,
+            "recall": 0.8755506607929515,
+            "f1": 0.8613217768147345
+          },
+          "cal": {
+            "tp": 613,
+            "fp": 910,
+            "fn": 238,
+            "tn": 9332,
+            "precision": 0.4024950755088641,
+            "recall": 0.7203290246768508,
+            "f1": 0.5164279696714406
+          }
+        }
+      }
+    },
+    "ba_v2-compact_short": {
+      "config": {
+        "source": "v2-compact",
+        "name": "short",
+        "balanced": 1.0,
+        "edge": 0.4,
+        "domain": 0.45,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_short",
+        "best": {
+          "epoch": 10,
+          "cut": -0.023823462426662445,
+          "ba": [
+            0.8665629911672902,
+            0.8181351482146164
+          ],
+          "mean": 0.8423490696909532
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 251504,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8431019780429867,
+        "cut": 0.009440600872039795,
+        "metrics": {
+          "valid": {
+            "tp": 798,
+            "fp": 142,
+            "fn": 110,
+            "tn": 853,
+            "precision": 0.8489361702127659,
+            "recall": 0.8788546255506607,
+            "f1": 0.8636363636363636
+          },
+          "cal": {
+            "tp": 614,
+            "fp": 873,
+            "fn": 237,
+            "tn": 9369,
+            "precision": 0.4129119031607263,
+            "recall": 0.7215041128084606,
+            "f1": 0.525235243798118
+          }
+        }
+      }
+    },
+    "ba_v2-compact_shortmix": {
+      "config": {
+        "source": "v2-compact",
+        "name": "shortmix",
+        "balanced": 1.0,
+        "edge": 0.4,
+        "domain": 0.45,
+        "weak": true,
+        "shift": true,
+        "past": 3,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_shortmix",
+        "best": {
+          "epoch": 8,
+          "cut": 0.06377014517784119,
+          "ba": [
+            0.8714436721050185,
+            0.8169635020517576
+          ],
+          "mean": 0.844203587078388
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 251504,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.84472983857628,
+        "cut": 0.07685939967632294,
+        "metrics": {
+          "valid": {
+            "tp": 797,
+            "fp": 132,
+            "fn": 111,
+            "tn": 863,
+            "precision": 0.8579117330462863,
+            "recall": 0.8777533039647577,
+            "f1": 0.8677191072400653
+          },
+          "cal": {
+            "tp": 615,
+            "fp": 910,
+            "fn": 236,
+            "tn": 9332,
+            "precision": 0.40327868852459015,
+            "recall": 0.7226792009400705,
+            "f1": 0.5176767676767676
+          }
+        }
+      }
+    },
+    "ba_v2-compact_mini": {
+      "config": {
+        "source": "v2-compact",
+        "name": "mini",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.25,
+        "weak": true,
+        "shift": false,
+        "past": 2,
+        "width": 32,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_mini",
+        "best": {
+          "epoch": 11,
+          "cut": 0.15586526691913605,
+          "ba": [
+            0.8755810993292454,
+            0.8092611217467947
+          ],
+          "mean": 0.8424211105380199
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 244728,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8419249008138296,
+        "cut": 0.1713726818561554,
+        "metrics": {
+          "valid": {
+            "tp": 787,
+            "fp": 116,
+            "fn": 121,
+            "tn": 879,
+            "precision": 0.8715393133997785,
+            "recall": 0.8667400881057269,
+            "f1": 0.8691330756488128
+          },
+          "cal": {
+            "tp": 592,
+            "fp": 800,
+            "fn": 259,
+            "tn": 9442,
+            "precision": 0.42528735632183906,
+            "recall": 0.6956521739130435,
+            "f1": 0.5278644672313866
+          }
+        }
+      }
+    },
+    "ba_v2-compact_tiny": {
+      "config": {
+        "source": "v2-compact",
+        "name": "tiny",
+        "balanced": 1,
+        "edge": 0.6,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 2,
+        "width": 32,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-compact_tiny",
+        "best": {
+          "epoch": 10,
+          "cut": 0.21014779806137085,
+          "ba": [
+            0.8742180063312155,
+            0.8092645637155456
+          ],
+          "mean": 0.8417412850233805
+        },
+        "tap": 70,
+        "cache_bytes": 3072,
+        "persistent_kib": 28,
+        "work_kib": 80,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 244728,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8416610839395966,
+        "cut": 0.2008080780506134,
+        "metrics": {
+          "valid": {
+            "tp": 792,
+            "fp": 124,
+            "fn": 116,
+            "tn": 871,
+            "precision": 0.8646288209606987,
+            "recall": 0.8722466960352423,
+            "f1": 0.868421052631579
+          },
+          "cal": {
+            "tp": 596,
+            "fp": 833,
+            "fn": 255,
+            "tn": 9409,
+            "precision": 0.417074877536739,
+            "recall": 0.700352526439483,
+            "f1": 0.5228070175438596
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_control": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "control",
+        "balanced": 0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_control",
+        "best": {
+          "epoch": 5,
+          "cut": -0.5578860640525818,
+          "ba": [
+            0.8774527925973479,
+            0.8196646443952931
+          ],
+          "mean": 0.8485587184963206
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036368,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8485341190690548,
+        "cut": -0.5297983884811401,
+        "metrics": {
+          "valid": {
+            "tp": 803,
+            "fp": 129,
+            "fn": 105,
+            "tn": 866,
+            "precision": 0.8615879828326181,
+            "recall": 0.8843612334801763,
+            "f1": 0.8728260869565218
+          },
+          "cal": {
+            "tp": 595,
+            "fp": 612,
+            "fn": 256,
+            "tn": 9630,
+            "precision": 0.49295774647887325,
+            "recall": 0.699177438307873,
+            "f1": 0.5782312925170068
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_equal": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "equal",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_equal",
+        "best": {
+          "epoch": 4,
+          "cut": -0.020055651664733887,
+          "ba": [
+            0.8747205188940297,
+            0.8209476956133943
+          ],
+          "mean": 0.847834107253712
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036368,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8477050875798089,
+        "cut": -0.019030332565307617,
+        "metrics": {
+          "valid": {
+            "tp": 792,
+            "fp": 123,
+            "fn": 116,
+            "tn": 872,
+            "precision": 0.8655737704918033,
+            "recall": 0.8722466960352423,
+            "f1": 0.8688974218321448
+          },
+          "cal": {
+            "tp": 605,
+            "fp": 704,
+            "fn": 246,
+            "tn": 9538,
+            "precision": 0.46218487394957986,
+            "recall": 0.7109283196239718,
+            "f1": 0.5601851851851852
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_domain": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "domain",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_domain",
+        "best": {
+          "epoch": 4,
+          "cut": 0.08454256504774094,
+          "ba": [
+            0.8736883757997034,
+            0.8223548298049712
+          ],
+          "mean": 0.8480216028023373
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036368,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8477882628451601,
+        "cut": 0.10832718759775162,
+        "metrics": {
+          "valid": {
+            "tp": 777,
+            "fp": 110,
+            "fn": 131,
+            "tn": 885,
+            "precision": 0.8759864712514093,
+            "recall": 0.8557268722466961,
+            "f1": 0.8657381615598886
+          },
+          "cal": {
+            "tp": 599,
+            "fp": 593,
+            "fn": 252,
+            "tn": 9649,
+            "precision": 0.50251677852349,
+            "recall": 0.7038777908343126,
+            "f1": 0.5863925599608419
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_edge": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "edge",
+        "balanced": 1.0,
+        "edge": 1.0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_edge",
+        "best": {
+          "epoch": 11,
+          "cut": 0.19853636622428894,
+          "ba": [
+            0.8710856042326168,
+            0.82340411397873
+          ],
+          "mean": 0.8472448591056734
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036368,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8471821638312339,
+        "cut": 0.3516934812068939,
+        "metrics": {
+          "valid": {
+            "tp": 791,
+            "fp": 119,
+            "fn": 117,
+            "tn": 876,
+            "precision": 0.8692307692307693,
+            "recall": 0.8711453744493393,
+            "f1": 0.8701870187018702
+          },
+          "cal": {
+            "tp": 596,
+            "fp": 647,
+            "fn": 255,
+            "tn": 9595,
+            "precision": 0.47948511665325827,
+            "recall": 0.700352526439483,
+            "f1": 0.5692454632282713
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_adaptive": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "adaptive",
+        "balanced": 0.65,
+        "edge": 0.35,
+        "domain": 1.0,
+        "weak": true,
+        "shift": false,
+        "past": 10,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_adaptive",
+        "best": {
+          "epoch": 9,
+          "cut": -0.22769670188426971,
+          "ba": [
+            0.8714497598122772,
+            0.8276685411628485
+          ],
+          "mean": 0.8495591504875628
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1094192,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.8497054612101356,
+        "cut": -0.22197888791561127,
+        "metrics": {
+          "valid": {
+            "tp": 819,
+            "fp": 158,
+            "fn": 89,
+            "tn": 837,
+            "precision": 0.8382804503582395,
+            "recall": 0.9019823788546255,
+            "f1": 0.8689655172413793
+          },
+          "cal": {
+            "tp": 624,
+            "fp": 795,
+            "fn": 227,
+            "tn": 9447,
+            "precision": 0.4397463002114165,
+            "recall": 0.7332549941245593,
+            "f1": 0.5497797356828193
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_near": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "near",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.5,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_near",
+        "best": {
+          "epoch": 9,
+          "cut": 0.03939395397901535,
+          "ba": [
+            0.8681878555774467,
+            0.8226632302050656
+          ],
+          "mean": 0.8454255428912562
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036848,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.845749079950622,
+        "cut": 0.01911420375108719,
+        "metrics": {
+          "valid": {
+            "tp": 793,
+            "fp": 139,
+            "fn": 115,
+            "tn": 856,
+            "precision": 0.8508583690987125,
+            "recall": 0.8733480176211453,
+            "f1": 0.8619565217391304
+          },
+          "cal": {
+            "tp": 613,
+            "fp": 727,
+            "fn": 238,
+            "tn": 9515,
+            "precision": 0.45746268656716416,
+            "recall": 0.7203290246768508,
+            "f1": 0.5595618439068918
+          }
+        }
+      }
+    },
+    "ba_v2-accuracy_more": {
+      "config": {
+        "source": "v2-accuracy",
+        "name": "more",
+        "balanced": 1.0,
+        "edge": 0.3,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 8,
+        "width": 160,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v2-accuracy_more",
+        "best": {
+          "epoch": 4,
+          "cut": -0.08103962242603302,
+          "ba": [
+            0.8689792575210856,
+            0.829288159558657
+          ],
+          "mean": 0.8491337085398714
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1106960,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.848955154831446,
+        "cut": -0.05106773227453232,
+        "metrics": {
+          "valid": {
+            "tp": 795,
+            "fp": 138,
+            "fn": 113,
+            "tn": 857,
+            "precision": 0.8520900321543409,
+            "recall": 0.8755506607929515,
+            "f1": 0.8636610537751223
+          },
+          "cal": {
+            "tp": 627,
+            "fp": 797,
+            "fn": 224,
+            "tn": 9445,
+            "precision": 0.44030898876404495,
+            "recall": 0.736780258519389,
+            "f1": 0.5512087912087912
+          }
+        }
+      }
+    },
+    "ba_v2-home_inside": {
+      "config": {
+        "source": "v2-home",
+        "name": "inside",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 128,
+        "epochs": 11,
+        "seed": 9144,
+        "room": 0,
+        "run": "v2-home_inside",
+        "best": {
+          "epoch": 6,
+          "cut": -0.10806909948587418,
+          "ba": [
+            0.8493375701674013
+          ],
+          "mean": 0.8493375701674013
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036848,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8496861842357373,
+        "cut": -0.1526578962802887,
+        "metrics": {
+          "cal": {
+            "tp": 680,
+            "fp": 1021,
+            "fn": 171,
+            "tn": 9221,
+            "precision": 0.39976484420928865,
+            "recall": 0.799059929494712,
+            "f1": 0.5329153605015674
+          }
+        }
+      }
+    },
+    "ba_v2-home_inside2": {
+      "config": {
+        "source": "v2-home",
+        "name": "inside2",
+        "balanced": 0.55,
+        "edge": 0.45,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 8,
+        "width": 96,
+        "epochs": 11,
+        "seed": 8547,
+        "room": 0,
+        "run": "v2-home_inside2",
+        "best": {
+          "epoch": 1,
+          "cut": -0.3719600737094879,
+          "ba": [
+            0.8531815608685784
+          ],
+          "mean": 0.8531815608685784
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1048656,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8530856446727157,
+        "cut": -0.39258676767349243,
+        "metrics": {
+          "cal": {
+            "tp": 698,
+            "fp": 1168,
+            "fn": 153,
+            "tn": 9074,
+            "precision": 0.3740621650589496,
+            "recall": 0.8202115158636898,
+            "f1": 0.513801987486198
+          }
+        }
+      }
+    },
+    "ba_v2-home_innermix": {
+      "config": {
+        "source": "v2-home",
+        "name": "innermix",
+        "balanced": 1,
+        "edge": 0.5,
+        "domain": 0,
+        "weak": true,
+        "shift": true,
+        "past": 3,
+        "width": 96,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 0,
+        "run": "v2-home_innermix",
+        "best": {
+          "epoch": 2,
+          "cut": 0.10319267213344574,
+          "ba": [
+            0.847383105578261
+          ],
+          "mean": 0.847383105578261
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1017936,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8469925568573081,
+        "cut": 0.09058615565299988,
+        "metrics": {
+          "cal": {
+            "tp": 675,
+            "fp": 1016,
+            "fn": 176,
+            "tn": 9226,
+            "precision": 0.3991720875221762,
+            "recall": 0.7931844888366627,
+            "f1": 0.5310778914240756
+          }
+        }
+      }
+    },
+    "ba_v2-home_innerdry": {
+      "config": {
+        "source": "v2-home",
+        "name": "innerdry",
+        "balanced": 1,
+        "edge": 0,
+        "domain": 0,
+        "weak": false,
+        "shift": false,
+        "past": 6,
+        "width": 96,
+        "epochs": 11,
+        "seed": 3217,
+        "room": 0,
+        "run": "v2-home_innerdry",
+        "best": {
+          "epoch": 6,
+          "cut": -0.286296546459198,
+          "ba": [
+            0.8492502588934162
+          ],
+          "mean": 0.8492502588934162
+        },
+        "tap": 9,
+        "cache_bytes": 6144,
+        "persistent_kib": 44,
+        "work_kib": 84,
+        "hidden": 64,
+        "future": 0
+      },
+      "model_bytes": 1036368,
+      "task": "home",
+      "screen": {
+        "mean_ba": 0.8487012075114773,
+        "cut": -0.18730047345161438,
+        "metrics": {
+          "cal": {
+            "tp": 675,
+            "fp": 981,
+            "fn": 176,
+            "tn": 9261,
+            "precision": 0.4076086956521739,
+            "recall": 0.7931844888366627,
+            "f1": 0.5384922217790188
+          }
+        }
+      }
+    },
+    "ba_v4-joint_base": {
+      "config": {
+        "source": "v4-joint",
+        "name": "base",
+        "balanced": 0,
+        "edge": 0,
+        "domain": 0,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_base",
+        "best": {
+          "epoch": 7,
+          "cut": -0.6904195547103882,
+          "ba": [
+            0.8432066721271556,
+            0.7471640472137149
+          ],
+          "mean": 0.7951853596704352
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          40
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 57728,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7953005779949124,
+        "cut": -0.6615680456161499,
+        "metrics": {
+          "valid": {
+            "tp": 792,
+            "fp": 186,
+            "fn": 116,
+            "tn": 809,
+            "precision": 0.8098159509202454,
+            "recall": 0.8722466960352423,
+            "f1": 0.8398727465535525
+          },
+          "cal": {
+            "tp": 508,
+            "fp": 1035,
+            "fn": 343,
+            "tn": 9207,
+            "precision": 0.3292287751134154,
+            "recall": 0.5969447708578144,
+            "f1": 0.4243943191311612
+          }
+        }
+      }
+    },
+    "ba_v4-joint_small": {
+      "config": {
+        "source": "v4-joint",
+        "name": "small",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.45,
+        "weak": true,
+        "shift": false,
+        "past": 6,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_small",
+        "best": {
+          "epoch": 7,
+          "cut": -0.10400087386369705,
+          "ba": [
+            0.8456439687423903,
+            0.7439994437778499
+          ],
+          "mean": 0.7948217062601202
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          40
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 57728,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7946131558624145,
+        "cut": -0.10955345630645752,
+        "metrics": {
+          "valid": {
+            "tp": 783,
+            "fp": 172,
+            "fn": 125,
+            "tn": 823,
+            "precision": 0.8198952879581152,
+            "recall": 0.8623348017621145,
+            "f1": 0.8405797101449275
+          },
+          "cal": {
+            "tp": 515,
+            "fp": 1190,
+            "fn": 336,
+            "tn": 9052,
+            "precision": 0.3020527859237537,
+            "recall": 0.6051703877790834,
+            "f1": 0.4029733959311424
+          }
+        }
+      }
+    },
+    "ba_v4-joint_smallmix": {
+      "config": {
+        "source": "v4-joint",
+        "name": "smallmix",
+        "balanced": 0.65,
+        "edge": 0,
+        "domain": 0.4,
+        "weak": true,
+        "shift": true,
+        "past": 6,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_smallmix",
+        "best": {
+          "epoch": 11,
+          "cut": -0.29143673181533813,
+          "ba": [
+            0.8465316671463042,
+            0.7461491827274664
+          ],
+          "mean": 0.7963404249368853
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          40
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 57728,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7965603853396597,
+        "cut": -0.2465902417898178,
+        "metrics": {
+          "valid": {
+            "tp": 788,
+            "fp": 170,
+            "fn": 120,
+            "tn": 825,
+            "precision": 0.8225469728601252,
+            "recall": 0.8678414096916299,
+            "f1": 0.8445873526259379
+          },
+          "cal": {
+            "tp": 509,
+            "fp": 1115,
+            "fn": 342,
+            "tn": 9127,
+            "precision": 0.31342364532019706,
+            "recall": 0.5981198589894242,
+            "f1": 0.4113131313131313
+          }
+        }
+      }
+    },
+    "ba_v4-joint_short": {
+      "config": {
+        "source": "v4-joint",
+        "name": "short",
+        "balanced": 1.0,
+        "edge": 0.4,
+        "domain": 0.45,
+        "weak": true,
+        "shift": false,
+        "past": 3,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_short",
+        "best": {
+          "epoch": 8,
+          "cut": -0.1684945523738861,
+          "ba": [
+            0.8433029685874305,
+            0.7428116777280069
+          ],
+          "mean": 0.7930573231577187
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          40
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 53888,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.792580605694349,
+        "cut": -0.1789824664592743,
+        "metrics": {
+          "valid": {
+            "tp": 796,
+            "fp": 191,
+            "fn": 112,
+            "tn": 804,
+            "precision": 0.806484295845998,
+            "recall": 0.8766519823788547,
+            "f1": 0.8401055408970977
+          },
+          "cal": {
+            "tp": 534,
+            "fp": 1453,
+            "fn": 317,
+            "tn": 8789,
+            "precision": 0.26874685455460495,
+            "recall": 0.627497062279671,
+            "f1": 0.3763213530655391
+          }
+        }
+      }
+    },
+    "ba_v4-joint_shortmix": {
+      "config": {
+        "source": "v4-joint",
+        "name": "shortmix",
+        "balanced": 1.0,
+        "edge": 0.4,
+        "domain": 0.45,
+        "weak": true,
+        "shift": true,
+        "past": 3,
+        "width": 40,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_shortmix",
+        "best": {
+          "epoch": 11,
+          "cut": -0.09356464445590973,
+          "ba": [
+            0.8435165917694198,
+            0.7433435192661906
+          ],
+          "mean": 0.7934300555178052
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          40
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 53888,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7939940507807384,
+        "cut": -0.09731823205947876,
+        "metrics": {
+          "valid": {
+            "tp": 789,
+            "fp": 181,
+            "fn": 119,
+            "tn": 814,
+            "precision": 0.8134020618556701,
+            "recall": 0.8689427312775331,
+            "f1": 0.8402555910543131
+          },
+          "cal": {
+            "tp": 532,
+            "fp": 1395,
+            "fn": 319,
+            "tn": 8847,
+            "precision": 0.2760768033212247,
+            "recall": 0.6251468860164512,
+            "f1": 0.3830093592512599
+          }
+        }
+      }
+    },
+    "ba_v4-joint_mini": {
+      "config": {
+        "source": "v4-joint",
+        "name": "mini",
+        "balanced": 1.0,
+        "edge": 0,
+        "domain": 0.25,
+        "weak": true,
+        "shift": false,
+        "past": 2,
+        "width": 32,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_mini",
+        "best": {
+          "epoch": 6,
+          "cut": -0.23877781629562378,
+          "ba": [
+            0.8405015163925353,
+            0.7399578267042162
+          ],
+          "mean": 0.7902296715483759
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          32
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 50440,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7906274420328927,
+        "cut": -0.24442549049854279,
+        "metrics": {
+          "valid": {
+            "tp": 789,
+            "fp": 190,
+            "fn": 119,
+            "tn": 805,
+            "precision": 0.8059244126659857,
+            "recall": 0.8689427312775331,
+            "f1": 0.8362480127186009
+          },
+          "cal": {
+            "tp": 524,
+            "fp": 1344,
+            "fn": 327,
+            "tn": 8898,
+            "precision": 0.28051391862955033,
+            "recall": 0.6157461809635723,
+            "f1": 0.38543582199337995
+          }
+        }
+      }
+    },
+    "ba_v4-joint_tiny": {
+      "config": {
+        "source": "v4-joint",
+        "name": "tiny",
+        "balanced": 1,
+        "edge": 0.6,
+        "domain": 0.5,
+        "weak": true,
+        "shift": true,
+        "past": 2,
+        "width": 32,
+        "epochs": 11,
+        "seed": 5140,
+        "room": 1,
+        "run": "v4-joint_tiny",
+        "best": {
+          "epoch": 4,
+          "cut": -0.0025350376963615417,
+          "ba": [
+            0.8434684435392823,
+            0.7395689989676388
+          ],
+          "mean": 0.7915187212534606
+        },
+        "planes": 2,
+        "widths": [
+          8,
+          12,
+          16,
+          24,
+          24,
+          32,
+          32,
+          32
+        ],
+        "cache_bytes": 96,
+        "persistent_kib": 24,
+        "work_kib": 48,
+        "hidden": 32,
+        "future": 0
+      },
+      "model_bytes": 50440,
+      "task": "joint",
+      "screen": {
+        "mean_ba": 0.7913960044181811,
+        "cut": -0.0030096396803855896,
+        "metrics": {
+          "valid": {
+            "tp": 790,
+            "fp": 182,
+            "fn": 118,
+            "tn": 813,
+            "precision": 0.8127572016460906,
+            "recall": 0.8700440528634361,
+            "f1": 0.8404255319148937
+          },
+          "cal": {
+            "tp": 520,
+            "fp": 1358,
+            "fn": 331,
+            "tn": 8884,
+            "precision": 0.27689030883919064,
+            "recall": 0.6110458284371327,
+            "f1": 0.3810919750824478
+          }
+        }
+      }
+    }
+  },
+  "selected": {
+    "accuracy": "ba_trunk_near",
+    "compact": "ba_v2-compact_shortmix",
+    "tiny": "ba_v4-joint_smallmix",
+    "voice": "ba_trunk_barkmix",
+    "home": "ba_trunk_inside2"
+  }
+}

@@ -10,6 +10,7 @@ from pathlib import Path
 from compare3 import paired
 from firmware import assemble
 from freeze90 import check
+from grade90 import parts
 from pcm_check import verify
 from resources import measure, sha
 from score90 import T, load
@@ -49,7 +50,7 @@ def bundle(dest, *, version="V3", comparison=paired, extra_results=()):
         shutil.copytree(T / name, profile)
         for ext in (".npz", ".json", "_io.json", "_choice.json"):
             shutil.copy2(T / (name + ext), dest / "models")
-        for p in ("valid", "cal", "test", "fresh", "anonymous72"):
+        for p in parts(key):
             shutil.copy2(T / f"{name}_scores_{p}.npy", dest / "scores")
         subprocess.run(
             [sys.executable, V / "tools/microbuild.py", profile], cwd=T, check=True

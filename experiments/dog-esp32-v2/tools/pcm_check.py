@@ -49,8 +49,8 @@ def verify(bundle):
                 args = [
                     folder / "tinydog-macos-arm64",
                     folder / "dog.tflite",
-                    str(limits["TINYDOG_PERSISTENT_KIB"] * 1024),
-                    str(limits["TINYDOG_WORK_KIB"] * 1024),
+                    str(limits.get("TINYDOG_PERSISTENT_KIB", 60) * 1024),
+                    str(limits.get("TINYDOG_WORK_KIB", 104) * 1024),
                 ]
                 c = subprocess.run(
                     args, input=raw.tobytes(), capture_output=True, check=True
