@@ -202,3 +202,15 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 ## V102 至 V103 每一阵犬声能否及时报警
 
 [V102](../experiments/dog-teacher-v102/) 用原始标注核对发声间隔和窗口覆盖。参考阵数为家庭 190、犬声 300，窗口评估遗漏的末尾声音也保留。提出按时限一对一计分。[V103](../experiments/dog-teacher-v103/) 验证只读到当前时刻的通用识别器，保留有无末尾额外判定以及额外 50 毫秒计算开销三组结果。
+
+## V38 和 V69 的阶段结果
+
+[V38](../experiments/dog-teacher-v38/) 微调 BEATs 末段，犬声开发窗少错一个，家庭多错两个。[V69](../experiments/dog-teacher-v69/) 分离可能的犬吠，加入整个组合后犬声错窗增加。扩充训练和家庭分离进度见[阶段总结](status.md)。
+
+## V95 至 V101 离线教师复核
+
+[V95](../experiments/dog-teacher-v95/) 用文字和声音配对。[V96](../experiments/dog-teacher-v96/) 盲听 160 条训练样本，测量额外标签的作用。[V97](../experiments/dog-teacher-v97/) 对齐训练时间网格，[V98](../experiments/dog-teacher-v98/) 在原有特征上训练时序对照。[V99](../experiments/dog-teacher-v99/) 对比不同来源的家庭校准。[V100](../experiments/dog-teacher-v100/) 在 1,903 个犬声开发窗中仍有 93 个误报或漏报。[V101](../experiments/dog-teacher-v101/) 核对八个模型的排序。
+
+## V104 至 V113 测量第一声后的报警
+
+[V104](../experiments/dog-teacher-v104/) 在已经听到的声音上训练起声和活动识别，[V105](../experiments/dog-teacher-v105/) 换用 CED。[V106](../experiments/dog-teacher-v106/) 延长等待时间，[V107](../experiments/dog-teacher-v107/) 改变再次允许报警的条件，收益都有限。[V108](../experiments/dog-teacher-v108/) 检查短输入下的家庭声音模型。[V109](../experiments/dog-teacher-v109/) 和 [V110](../experiments/dog-teacher-v110/) 从批量评分转向逐次实测。[V111](../experiments/dog-teacher-v111/) 比较变化量与历史统计，[V112](../experiments/dog-teacher-v112/) 截取最近 480 毫秒。[V113](../experiments/dog-teacher-v113/) 用 72 段盲听样本检查漏报、误报和对照组。[阶段结束时的数字与限制](status.md)。

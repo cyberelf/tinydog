@@ -1,0 +1,38 @@
+{
+  "strong": {
+    "files": 1268,
+    "events": 2121,
+    "exceeding": 0,
+    "steps": 377422,
+    "windows": 13179,
+    "positive": 6788,
+    "errors": 0
+  },
+  "room": {
+    "files": 866,
+    "events": 1932,
+    "exceeding": 0,
+    "steps": 430341,
+    "windows": 16299,
+    "positive": 4868,
+    "errors": 0
+  },
+  "animal": {
+    "files": 1618,
+    "events": 5605,
+    "exceeding": 0,
+    "steps": 803534,
+    "windows": 30420,
+    "positive": 13514,
+    "errors": 0
+  },
+  "extra": {
+    "files": 1849,
+    "events": 64,
+    "exceeding": 0,
+    "steps": 922219,
+    "windows": 34998,
+    "positive": 159,
+    "errors": 0
+  }
+}

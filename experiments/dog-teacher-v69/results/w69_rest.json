@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_rest",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "rest"
+  },
+  "models": [
+    "w69_rest_1901.txt",
+    "w69_rest_1907.txt",
+    "w69_rest_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.3681429221321333,
+    "cut": -0.05,
+    "dev": {
+      "tp": 326,
+      "fp": 551,
+      "fn": 525,
+      "precision": 0.3717217787913341,
+      "recall": 0.38307873090481787,
+      "f1": 0.3773148148148148,
+      "achieved": false
+    },
+    "ap": 0.3667942447852297
+  }
+}

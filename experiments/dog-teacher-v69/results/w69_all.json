@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_all",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "all"
+  },
+  "models": [
+    "w69_all_1901.txt",
+    "w69_all_1907.txt",
+    "w69_all_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.5965168200784492,
+    "cut": 0.1,
+    "dev": {
+      "tp": 512,
+      "fp": 311,
+      "fn": 339,
+      "precision": 0.6221142162818954,
+      "recall": 0.6016451233842538,
+      "f1": 0.6117084826762246,
+      "achieved": false
+    },
+    "ap": 0.627377001388801
+  }
+}

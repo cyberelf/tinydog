@@ -1,0 +1,674 @@
+{
+  "v76": {
+    "changes": 6,
+    "fixed": 2,
+    "new": 4,
+    "files": 6
+  },
+  "v85": {
+    "changes": 0,
+    "fixed": 0,
+    "new": 0,
+    "files": 0
+  },
+  "text_joint": {
+    "changes": 12,
+    "fixed": 4,
+    "new": 8,
+    "files": 10
+  },
+  "text_weak": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 7
+  },
+  "text_vote": {
+    "changes": 9,
+    "fixed": 5,
+    "new": 4,
+    "files": 7
+  },
+  "text_no": {
+    "changes": 2,
+    "fixed": 1,
+    "new": 1,
+    "files": 2
+  },
+  "text_yes": {
+    "changes": 6,
+    "fixed": 3,
+    "new": 3,
+    "files": 5
+  },
+  "text_low_no": {
+    "changes": 4,
+    "fixed": 1,
+    "new": 3,
+    "files": 4
+  },
+  "text_brief": {
+    "changes": 6,
+    "fixed": 3,
+    "new": 3,
+    "files": 5
+  },
+  "text_conflict": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 6
+  },
+  "text_run": {
+    "changes": 3,
+    "fixed": 1,
+    "new": 2,
+    "files": 3
+  },
+  "text_smooth": {
+    "changes": 10,
+    "fixed": 1,
+    "new": 9,
+    "files": 9
+  },
+  "text_trust": {
+    "changes": 5,
+    "fixed": 2,
+    "new": 3,
+    "files": 4
+  },
+  "whisper_joint": {
+    "changes": 13,
+    "fixed": 0,
+    "new": 13,
+    "files": 9
+  },
+  "whisper_weak": {
+    "changes": 7,
+    "fixed": 0,
+    "new": 7,
+    "files": 5
+  },
+  "whisper_vote": {
+    "changes": 14,
+    "fixed": 0,
+    "new": 14,
+    "files": 10
+  },
+  "whisper_no": {
+    "changes": 0,
+    "fixed": 0,
+    "new": 0,
+    "files": 0
+  },
+  "whisper_yes": {
+    "changes": 13,
+    "fixed": 0,
+    "new": 13,
+    "files": 9
+  },
+  "whisper_low_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "whisper_brief": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 3
+  },
+  "whisper_conflict": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 2
+  },
+  "whisper_run": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 4
+  },
+  "whisper_smooth": {
+    "changes": 12,
+    "fixed": 0,
+    "new": 12,
+    "files": 8
+  },
+  "whisper_trust": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "other_joint": {
+    "changes": 16,
+    "fixed": 2,
+    "new": 14,
+    "files": 12
+  },
+  "other_weak": {
+    "changes": 12,
+    "fixed": 1,
+    "new": 11,
+    "files": 8
+  },
+  "other_vote": {
+    "changes": 14,
+    "fixed": 2,
+    "new": 12,
+    "files": 10
+  },
+  "other_no": {
+    "changes": 0,
+    "fixed": 0,
+    "new": 0,
+    "files": 0
+  },
+  "other_yes": {
+    "changes": 12,
+    "fixed": 2,
+    "new": 10,
+    "files": 8
+  },
+  "other_low_no": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 4
+  },
+  "other_brief": {
+    "changes": 5,
+    "fixed": 1,
+    "new": 4,
+    "files": 3
+  },
+  "other_conflict": {
+    "changes": 6,
+    "fixed": 1,
+    "new": 5,
+    "files": 4
+  },
+  "other_run": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 3
+  },
+  "other_smooth": {
+    "changes": 15,
+    "fixed": 3,
+    "new": 12,
+    "files": 11
+  },
+  "other_trust": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 3
+  },
+  "time_joint": {
+    "changes": 12,
+    "fixed": 2,
+    "new": 10,
+    "files": 9
+  },
+  "time_weak": {
+    "changes": 8,
+    "fixed": 1,
+    "new": 7,
+    "files": 5
+  },
+  "time_vote": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 8
+  },
+  "time_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "time_yes": {
+    "changes": 8,
+    "fixed": 2,
+    "new": 6,
+    "files": 7
+  },
+  "time_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "time_brief": {
+    "changes": 6,
+    "fixed": 1,
+    "new": 5,
+    "files": 5
+  },
+  "time_conflict": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 4
+  },
+  "time_run": {
+    "changes": 5,
+    "fixed": 1,
+    "new": 4,
+    "files": 4
+  },
+  "time_smooth": {
+    "changes": 8,
+    "fixed": 1,
+    "new": 7,
+    "files": 6
+  },
+  "time_trust": {
+    "changes": 3,
+    "fixed": 1,
+    "new": 2,
+    "files": 3
+  },
+  "all_joint": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 6
+  },
+  "all_weak": {
+    "changes": 7,
+    "fixed": 0,
+    "new": 7,
+    "files": 4
+  },
+  "all_vote": {
+    "changes": 8,
+    "fixed": 2,
+    "new": 6,
+    "files": 6
+  },
+  "all_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "all_yes": {
+    "changes": 5,
+    "fixed": 2,
+    "new": 3,
+    "files": 3
+  },
+  "all_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "all_brief": {
+    "changes": 5,
+    "fixed": 1,
+    "new": 4,
+    "files": 3
+  },
+  "all_conflict": {
+    "changes": 0,
+    "fixed": 0,
+    "new": 0,
+    "files": 0
+  },
+  "all_run": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "all_smooth": {
+    "changes": 8,
+    "fixed": 1,
+    "new": 7,
+    "files": 4
+  },
+  "all_trust": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "all_median_joint": {
+    "changes": 7,
+    "fixed": 0,
+    "new": 7,
+    "files": 4
+  },
+  "all_median_weak": {
+    "changes": 7,
+    "fixed": 0,
+    "new": 7,
+    "files": 4
+  },
+  "all_median_vote": {
+    "changes": 6,
+    "fixed": 1,
+    "new": 5,
+    "files": 4
+  },
+  "all_median_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "all_median_yes": {
+    "changes": 4,
+    "fixed": 1,
+    "new": 3,
+    "files": 3
+  },
+  "all_median_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "all_median_brief": {
+    "changes": 5,
+    "fixed": 1,
+    "new": 4,
+    "files": 4
+  },
+  "all_median_conflict": {
+    "changes": 0,
+    "fixed": 0,
+    "new": 0,
+    "files": 0
+  },
+  "all_median_run": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "all_median_smooth": {
+    "changes": 7,
+    "fixed": 1,
+    "new": 6,
+    "files": 4
+  },
+  "all_median_trust": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "independent_joint": {
+    "changes": 10,
+    "fixed": 2,
+    "new": 8,
+    "files": 6
+  },
+  "independent_weak": {
+    "changes": 9,
+    "fixed": 1,
+    "new": 8,
+    "files": 5
+  },
+  "independent_vote": {
+    "changes": 7,
+    "fixed": 2,
+    "new": 5,
+    "files": 5
+  },
+  "independent_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "independent_yes": {
+    "changes": 6,
+    "fixed": 2,
+    "new": 4,
+    "files": 4
+  },
+  "independent_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "independent_brief": {
+    "changes": 6,
+    "fixed": 1,
+    "new": 5,
+    "files": 4
+  },
+  "independent_conflict": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "independent_run": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "independent_smooth": {
+    "changes": 5,
+    "fixed": 0,
+    "new": 5,
+    "files": 3
+  },
+  "independent_trust": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 1
+  },
+  "independent_median_joint": {
+    "changes": 11,
+    "fixed": 3,
+    "new": 8,
+    "files": 8
+  },
+  "independent_median_weak": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 6
+  },
+  "independent_median_vote": {
+    "changes": 8,
+    "fixed": 3,
+    "new": 5,
+    "files": 7
+  },
+  "independent_median_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "independent_median_yes": {
+    "changes": 7,
+    "fixed": 3,
+    "new": 4,
+    "files": 6
+  },
+  "independent_median_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "independent_median_brief": {
+    "changes": 6,
+    "fixed": 2,
+    "new": 4,
+    "files": 5
+  },
+  "independent_median_conflict": {
+    "changes": 4,
+    "fixed": 0,
+    "new": 4,
+    "files": 3
+  },
+  "independent_median_run": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 2
+  },
+  "independent_median_smooth": {
+    "changes": 7,
+    "fixed": 1,
+    "new": 6,
+    "files": 5
+  },
+  "independent_median_trust": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "both_joint": {
+    "changes": 9,
+    "fixed": 2,
+    "new": 7,
+    "files": 7
+  },
+  "both_weak": {
+    "changes": 7,
+    "fixed": 1,
+    "new": 6,
+    "files": 5
+  },
+  "both_vote": {
+    "changes": 7,
+    "fixed": 3,
+    "new": 4,
+    "files": 6
+  },
+  "both_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "both_yes": {
+    "changes": 6,
+    "fixed": 3,
+    "new": 3,
+    "files": 5
+  },
+  "both_low_no": {
+    "changes": 2,
+    "fixed": 0,
+    "new": 2,
+    "files": 2
+  },
+  "both_brief": {
+    "changes": 5,
+    "fixed": 2,
+    "new": 3,
+    "files": 4
+  },
+  "both_conflict": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "both_run": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "both_smooth": {
+    "changes": 6,
+    "fixed": 0,
+    "new": 6,
+    "files": 5
+  },
+  "both_trust": {
+    "changes": 1,
+    "fixed": 1,
+    "new": 0,
+    "files": 1
+  },
+  "speech_joint": {
+    "changes": 10,
+    "fixed": 1,
+    "new": 9,
+    "files": 6
+  },
+  "speech_weak": {
+    "changes": 8,
+    "fixed": 1,
+    "new": 7,
+    "files": 5
+  },
+  "speech_vote": {
+    "changes": 7,
+    "fixed": 2,
+    "new": 5,
+    "files": 5
+  },
+  "speech_no": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "speech_yes": {
+    "changes": 6,
+    "fixed": 2,
+    "new": 4,
+    "files": 4
+  },
+  "speech_low_no": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 2
+  },
+  "speech_brief": {
+    "changes": 5,
+    "fixed": 1,
+    "new": 4,
+    "files": 3
+  },
+  "speech_conflict": {
+    "changes": 4,
+    "fixed": 1,
+    "new": 3,
+    "files": 2
+  },
+  "speech_run": {
+    "changes": 1,
+    "fixed": 0,
+    "new": 1,
+    "files": 1
+  },
+  "speech_smooth": {
+    "changes": 8,
+    "fixed": 2,
+    "new": 6,
+    "files": 6
+  },
+  "speech_trust": {
+    "changes": 3,
+    "fixed": 0,
+    "new": 3,
+    "files": 1
+  }
+}

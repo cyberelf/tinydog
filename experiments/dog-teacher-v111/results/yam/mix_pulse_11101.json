@@ -1,0 +1,21 @@
+{
+  "domain": "mix",
+  "kind": "yam",
+  "style": "pulse",
+  "seed": 11101,
+  "layout": {
+    "room": {
+      "files": 856,
+      "ticks": 85110
+    },
+    "strong": {
+      "files": 1268,
+      "ticks": 76019
+    }
+  },
+  "features": 180,
+  "positive": 21190,
+  "ticks": 161129,
+  "trees": 275,
+  "prefixes": 47
+}

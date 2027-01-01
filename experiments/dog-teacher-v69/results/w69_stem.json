@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_stem",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "stem"
+  },
+  "models": [
+    "w69_stem_1901.txt",
+    "w69_stem_1907.txt",
+    "w69_stem_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.5129515710649142,
+    "cut": 0.125,
+    "dev": {
+      "tp": 438,
+      "fp": 397,
+      "fn": 413,
+      "precision": 0.5245508982035928,
+      "recall": 0.5146886016451234,
+      "f1": 0.5195729537366548,
+      "achieved": false
+    },
+    "ap": 0.5315648195124408
+  }
+}

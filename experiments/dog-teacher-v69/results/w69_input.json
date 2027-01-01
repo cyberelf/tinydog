@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_input",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "input"
+  },
+  "models": [
+    "w69_input_1901.txt",
+    "w69_input_1907.txt",
+    "w69_input_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.5794580290208929,
+    "cut": 0.05,
+    "dev": {
+      "tp": 500,
+      "fp": 342,
+      "fn": 351,
+      "precision": 0.5938242280285035,
+      "recall": 0.5875440658049353,
+      "f1": 0.5906674542232723,
+      "achieved": false
+    },
+    "ap": 0.5927199093216855
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_direct",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "input"
+  },
+  "models": [
+    "w69_direct_1901.txt",
+    "w69_direct_1907.txt",
+    "w69_direct_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8497063590725247,
+    "cut": 0.25,
+    "dev": {
+      "tp": 726,
+      "fp": 130,
+      "fn": 125,
+      "precision": 0.8481308411214953,
+      "recall": 0.8531139835487661,
+      "f1": 0.8506151142355008,
+      "achieved": false
+    },
+    "ap": 0.8940861176008995
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "voice": {
+    "cold_lengths": 15,
+    "head_max": 9.5367431640625e-07,
+    "feature_max": 0.011724472045898438
+  },
+  "room": {
+    "cold_lengths": 15,
+    "head_max": 9.5367431640625e-07,
+    "feature_max": 0.012019157409667969
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_context",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "context"
+  },
+  "models": [
+    "w69_context_1901.txt",
+    "w69_context_1907.txt",
+    "w69_context_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.6625173466417658,
+    "cut": -0.05,
+    "dev": {
+      "tp": 577,
+      "fp": 290,
+      "fn": 274,
+      "precision": 0.6655132641291811,
+      "recall": 0.6780258519388954,
+      "f1": 0.6717112922002328,
+      "achieved": false
+    },
+    "ap": 0.7089012293894524
+  }
+}

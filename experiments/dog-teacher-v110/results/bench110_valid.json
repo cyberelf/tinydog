@@ -1,0 +1,86 @@
+{
+  "part": "valid",
+  "mode": "voice",
+  "threads": 1,
+  "clips": 200,
+  "duration_s": 1103.3472499999998,
+  "samples": 11118,
+  "cold_ms": 11.139125,
+  "latency_ms": {
+    "median": 8.723666999999999,
+    "p90": 20.54779120000002,
+    "p95": 30.835566049999976,
+    "p99": 64.86008749999999,
+    "worst": 173.336167
+  },
+  "queue_ms": {
+    "median": 8.72445899999985,
+    "p90": 20.634837400000016,
+    "p95": 31.26966064999976,
+    "p99": 66.62972174999928,
+    "worst": 173.336167
+  },
+  "slower_than_tick": 32,
+  "work_fraction": 0.1176501347631032,
+  "backend": "arm64",
+  "ort": "1.22.1",
+  "score_error": {
+    "median": 0.002050042152404785,
+    "p90": 0.007490825653076181,
+    "p95": 0.010556805133819574,
+    "p99": 0.018490514755249023,
+    "worst": 0.04521822929382324
+  },
+  "changed": 0,
+  "audio_time": {
+    "episodes": 149,
+    "alarms": 154,
+    "matched": 102,
+    "fast": 95,
+    "empty_alarms": 21,
+    "empty_seconds": 376.08512499999983,
+    "unmatched_in_positive": 31,
+    "metrics": {
+      "tp": 102,
+      "fp": 52,
+      "fn": 47,
+      "precision": 0.6623376623376623,
+      "recall": 0.6845637583892618,
+      "f1": 0.6732673267326733,
+      "passed": false
+    },
+    "within_500ms": 0.6375838926174496,
+    "median_matched_ms": 158.15999999999997,
+    "empty_alerts_per_hour": 201.0183199880613,
+    "goals": false
+  },
+  "with_queue": {
+    "episodes": 149,
+    "alarms": 154,
+    "matched": 101,
+    "fast": 94,
+    "empty_alarms": 21,
+    "empty_seconds": 376.08512499999983,
+    "unmatched_in_positive": 32,
+    "metrics": {
+      "tp": 101,
+      "fp": 53,
+      "fn": 48,
+      "precision": 0.6558441558441559,
+      "recall": 0.6778523489932886,
+      "f1": 0.6666666666666666,
+      "passed": false
+    },
+    "within_500ms": 0.6308724832214765,
+    "median_matched_ms": 164.90224999999992,
+    "empty_alerts_per_hour": 201.0183199880613,
+    "goals": false
+  },
+  "cuts": [
+    0.75,
+    0.75,
+    0.75,
+    0.75,
+    0.75
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "original": {
+    "ap": 0.7409980793993429,
+    "positive_median": 0.4873669147491455,
+    "negative_median": 0.020209800451993942
+  },
+  "target": {
+    "ap": 0.7534225827899477,
+    "positive_median": 0.5889347791671753,
+    "negative_median": 0.031082825735211372
+  },
+  "residual": {
+    "ap": 0.500209517817178,
+    "positive_median": 0.009729163721203804,
+    "negative_median": 0.007591077126562595
+  },
+  "target_gain": {
+    "ap": 0.5105333050649246,
+    "positive_median": 0.0006327629089355469,
+    "negative_median": 0.000614190474152565
+  },
+  "removed": {
+    "ap": 0.7548457792950847,
+    "positive_median": 0.25205546617507935,
+    "negative_median": 0.0014312383718788624
+  },
+  "ratio": {
+    "ap": 0.7738499670359545,
+    "positive_median": -0.02457571029663086,
+    "negative_median": -0.3670635223388672
+  },
+  "level": {
+    "ap": 0.7633456644852304,
+    "positive_median": -3.7017383575439453,
+    "negative_median": -5.921145439147949
+  },
+  "mixed": {
+    "ap": 0.7549261661272013,
+    "positive_median": 0.478167325258255,
+    "negative_median": 0.025220338255167007
+  },
+  "conditioned": {
+    "ap": 0.7716940913028517,
+    "positive_median": 0.4401842951774597,
+    "negative_median": 0.021230025216937065
+  },
+  "positive": {
+    "ap": 0.7560143449652535,
+    "positive_median": 0.4692900776863098,
+    "negative_median": 0.02951299212872982
+  },
+  "positive_level": {
+    "ap": 0.776164783799528,
+    "positive_median": 0.4370899200439453,
+    "negative_median": 0.0239103976637125
+  },
+  "speech": {
+    "ap": 0.4119346705028286,
+    "positive_median": 0.011531339958310127,
+    "negative_median": 0.024211851879954338
+  }
+}

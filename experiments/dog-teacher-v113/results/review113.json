@@ -1,0 +1,128 @@
+{
+  "votes": "957131ed780c5a4fe9158f5fb1fedd13b344010078bc233c29aec1807e5ecaa9",
+  "strata": [
+    "background",
+    "false_empty",
+    "miss",
+    "false_empty",
+    "false_empty",
+    "correct",
+    "false_empty",
+    "miss",
+    "correct",
+    "background",
+    "miss",
+    "background",
+    "background",
+    "correct",
+    "correct",
+    "correct",
+    "background",
+    "miss",
+    "correct",
+    "false_empty",
+    "miss",
+    "false_empty",
+    "miss",
+    "correct",
+    "background",
+    "correct",
+    "background",
+    "miss",
+    "correct",
+    "background",
+    "background",
+    "miss",
+    "miss",
+    "false_empty",
+    "miss",
+    "correct",
+    "false_empty",
+    "background",
+    "false_empty",
+    "correct",
+    "false_empty",
+    "miss",
+    "correct",
+    "false_empty",
+    "correct",
+    "correct",
+    "miss",
+    "background",
+    "correct",
+    "false_empty",
+    "background",
+    "background",
+    "false_empty",
+    "false_empty",
+    "miss",
+    "false_empty",
+    "correct",
+    "correct",
+    "background",
+    "background",
+    "background",
+    "false_empty",
+    "false_empty",
+    "false_empty",
+    "miss",
+    "background",
+    "correct",
+    "background",
+    "miss",
+    "miss",
+    "miss",
+    "miss"
+  ],
+  "summary": {
+    "correct": {
+      "all": {
+        "b": 11,
+        "w": 4,
+        "n": 1,
+        "p": 1,
+        "g": 1
+      },
+      "high": {
+        "b": 11,
+        "w": 1
+      }
+    },
+    "background": {
+      "all": {
+        "p": 4,
+        "n": 10,
+        "g": 1,
+        "u": 3
+      },
+      "high": {
+        "n": 7,
+        "p": 1
+      }
+    },
+    "miss": {
+      "all": {
+        "w": 2,
+        "n": 2,
+        "b": 14
+      },
+      "high": {
+        "n": 2,
+        "b": 9
+      }
+    },
+    "false_empty": {
+      "all": {
+        "n": 10,
+        "u": 4,
+        "p": 1,
+        "b": 1,
+        "w": 1,
+        "g": 1
+      },
+      "high": {
+        "n": 3
+      }
+    }
+  }
+}

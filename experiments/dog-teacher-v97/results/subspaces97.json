@@ -1,0 +1,38 @@
+{
+  "text": {
+    "frames": 12680,
+    "retained": 1.0,
+    "input_dim": 94,
+    "components": 94
+  },
+  "out": {
+    "frames": 12680,
+    "retained": 0.9095538258552551,
+    "input_dim": 1024,
+    "components": 160
+  },
+  "layer7": {
+    "frames": 12680,
+    "retained": 0.5289432406425476,
+    "input_dim": 1792,
+    "components": 80
+  },
+  "layer14": {
+    "frames": 12680,
+    "retained": 0.4868050813674927,
+    "input_dim": 1792,
+    "components": 80
+  },
+  "layer21": {
+    "frames": 12680,
+    "retained": 0.5537413358688354,
+    "input_dim": 1792,
+    "components": 80
+  },
+  "layer28": {
+    "frames": 12680,
+    "retained": 0.6712973117828369,
+    "input_dim": 1792,
+    "components": 80
+  }
+}

@@ -1,0 +1,1773 @@
+{
+  "files": {
+    "base_compact": {
+      "ap": 0.9581803636255299,
+      "metrics": {
+        "tp": 99,
+        "fp": 13,
+        "fn": 16,
+        "precision": 0.8839285714285714,
+        "recall": 0.8608695652173913,
+        "f1": 0.8722466960352423,
+        "achieved": false
+      },
+      "full_cut": -1.409010292933064
+    },
+    "add_compact": {
+      "ap": 0.9611388733553203,
+      "metrics": {
+        "tp": 100,
+        "fp": 12,
+        "fn": 15,
+        "precision": 0.8928571428571429,
+        "recall": 0.8695652173913043,
+        "f1": 0.8810572687224669,
+        "achieved": false
+      },
+      "full_cut": -1.1389364903957844
+    },
+    "balanced_compact": {
+      "ap": 0.961817292689422,
+      "metrics": {
+        "tp": 100,
+        "fp": 13,
+        "fn": 15,
+        "precision": 0.8849557522123894,
+        "recall": 0.8695652173913043,
+        "f1": 0.8771929824561403,
+        "achieved": false
+      },
+      "full_cut": -1.473403083703259
+    },
+    "base_yam": {
+      "ap": 0.8990691687785266,
+      "metrics": {
+        "tp": 90,
+        "fp": 25,
+        "fn": 25,
+        "precision": 0.782608695652174,
+        "recall": 0.782608695652174,
+        "f1": 0.782608695652174,
+        "achieved": false
+      },
+      "full_cut": -0.047595796692273706
+    },
+    "add_yam": {
+      "ap": 0.9062879200604913,
+      "metrics": {
+        "tp": 93,
+        "fp": 24,
+        "fn": 22,
+        "precision": 0.7948717948717948,
+        "recall": 0.808695652173913,
+        "f1": 0.8017241379310345,
+        "achieved": false
+      },
+      "full_cut": 0.2136854926703347
+    },
+    "balanced_yam": {
+      "ap": 0.904060910921998,
+      "metrics": {
+        "tp": 91,
+        "fp": 24,
+        "fn": 24,
+        "precision": 0.7913043478260869,
+        "recall": 0.7913043478260869,
+        "f1": 0.7913043478260869,
+        "achieved": false
+      },
+      "full_cut": 0.22315039851796586
+    },
+    "base_scene": {
+      "ap": 0.9659731607416744,
+      "metrics": {
+        "tp": 102,
+        "fp": 12,
+        "fn": 13,
+        "precision": 0.8947368421052632,
+        "recall": 0.8869565217391304,
+        "f1": 0.8908296943231441,
+        "achieved": false
+      },
+      "full_cut": -0.11061904440791698
+    },
+    "add_scene": {
+      "ap": 0.9676825119460738,
+      "metrics": {
+        "tp": 103,
+        "fp": 12,
+        "fn": 12,
+        "precision": 0.8956521739130435,
+        "recall": 0.8956521739130435,
+        "f1": 0.8956521739130435,
+        "achieved": false
+      },
+      "full_cut": -0.29827782239777045
+    },
+    "balanced_scene": {
+      "ap": 0.9672646044654009,
+      "metrics": {
+        "tp": 103,
+        "fp": 12,
+        "fn": 12,
+        "precision": 0.8956521739130435,
+        "recall": 0.8956521739130435,
+        "f1": 0.8956521739130435,
+        "achieved": false
+      },
+      "full_cut": -0.07943342544287796
+    },
+    "base_edge": {
+      "ap": 0.9768363907354369,
+      "metrics": {
+        "tp": 105,
+        "fp": 9,
+        "fn": 10,
+        "precision": 0.9210526315789473,
+        "recall": 0.9130434782608695,
+        "f1": 0.9170305676855895,
+        "achieved": false
+      },
+      "full_cut": -0.10414153645634944
+    },
+    "add_edge": {
+      "ap": 0.9785152834299774,
+      "metrics": {
+        "tp": 105,
+        "fp": 9,
+        "fn": 10,
+        "precision": 0.9210526315789473,
+        "recall": 0.9130434782608695,
+        "f1": 0.9170305676855895,
+        "achieved": false
+      },
+      "full_cut": -0.19575501814739038
+    },
+    "balanced_edge": {
+      "ap": 0.9778157726372542,
+      "metrics": {
+        "tp": 104,
+        "fp": 9,
+        "fn": 11,
+        "precision": 0.9203539823008849,
+        "recall": 0.9043478260869565,
+        "f1": 0.9122807017543859,
+        "achieved": false
+      },
+      "full_cut": -0.48148250027847156
+    },
+    "base_hidden": {
+      "ap": 0.9474450063756157,
+      "metrics": {
+        "tp": 104,
+        "fp": 14,
+        "fn": 11,
+        "precision": 0.8813559322033898,
+        "recall": 0.9043478260869565,
+        "f1": 0.8927038626609443,
+        "achieved": false
+      },
+      "full_cut": -0.055101666573952934
+    },
+    "add_hidden": {
+      "ap": 0.9524054844676253,
+      "metrics": {
+        "tp": 102,
+        "fp": 14,
+        "fn": 13,
+        "precision": 0.8793103448275862,
+        "recall": 0.8869565217391304,
+        "f1": 0.8831168831168831,
+        "achieved": false
+      },
+      "full_cut": -0.13740747154560456
+    },
+    "balanced_hidden": {
+      "ap": 0.9522198694127546,
+      "metrics": {
+        "tp": 102,
+        "fp": 14,
+        "fn": 13,
+        "precision": 0.8793103448275862,
+        "recall": 0.8869565217391304,
+        "f1": 0.8831168831168831,
+        "achieved": false
+      },
+      "full_cut": -0.2592876685602756
+    },
+    "base_average": {
+      "ap": 0.9737225653436234,
+      "metrics": {
+        "tp": 106,
+        "fp": 11,
+        "fn": 9,
+        "precision": 0.905982905982906,
+        "recall": 0.9217391304347826,
+        "f1": 0.9137931034482759,
+        "achieved": false
+      },
+      "full_cut": -0.1969603964193885
+    },
+    "add_average": {
+      "ap": 0.9771376254484474,
+      "metrics": {
+        "tp": 107,
+        "fp": 10,
+        "fn": 8,
+        "precision": 0.9145299145299145,
+        "recall": 0.9304347826086956,
+        "f1": 0.9224137931034483,
+        "achieved": false
+      },
+      "full_cut": -0.32859407783546307
+    },
+    "balanced_average": {
+      "ap": 0.9768071939488487,
+      "metrics": {
+        "tp": 107,
+        "fp": 9,
+        "fn": 8,
+        "precision": 0.9224137931034483,
+        "recall": 0.9304347826086956,
+        "f1": 0.9264069264069265,
+        "achieved": false
+      },
+      "full_cut": -0.47360566127143217
+    }
+  },
+  "rules": {
+    "anchor": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_compact_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 868,
+        "fp": 78,
+        "fn": 40,
+        "precision": 0.9175475687103594,
+        "recall": 0.9559471365638766,
+        "f1": 0.9363538295577131,
+        "achieved": false
+      }
+    },
+    "base_compact_file": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 24,
+      "windows": {
+        "tp": 860,
+        "fp": 58,
+        "fn": 48,
+        "precision": 0.9368191721132898,
+        "recall": 0.947136563876652,
+        "f1": 0.9419496166484118,
+        "achieved": false
+      }
+    },
+    "base_compact_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_compact_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_compact_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 868,
+        "fp": 77,
+        "fn": 40,
+        "precision": 0.9185185185185185,
+        "recall": 0.9559471365638766,
+        "f1": 0.9368591473286563,
+        "achieved": false
+      }
+    },
+    "add_compact_file": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 23,
+      "windows": {
+        "tp": 860,
+        "fp": 57,
+        "fn": 48,
+        "precision": 0.9378407851690295,
+        "recall": 0.947136563876652,
+        "f1": 0.9424657534246575,
+        "achieved": false
+      }
+    },
+    "add_compact_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 858,
+        "fp": 58,
+        "fn": 50,
+        "precision": 0.9366812227074236,
+        "recall": 0.9449339207048458,
+        "f1": 0.9407894736842105,
+        "achieved": false
+      }
+    },
+    "add_compact_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 853,
+        "fp": 50,
+        "fn": 55,
+        "precision": 0.9446290143964563,
+        "recall": 0.9394273127753304,
+        "f1": 0.9420209828823854,
+        "achieved": false
+      }
+    },
+    "balanced_compact_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 868,
+        "fp": 77,
+        "fn": 40,
+        "precision": 0.9185185185185185,
+        "recall": 0.9559471365638766,
+        "f1": 0.9368591473286563,
+        "achieved": false
+      }
+    },
+    "balanced_compact_file": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 23,
+      "windows": {
+        "tp": 860,
+        "fp": 58,
+        "fn": 48,
+        "precision": 0.9368191721132898,
+        "recall": 0.947136563876652,
+        "f1": 0.9419496166484118,
+        "achieved": false
+      }
+    },
+    "balanced_compact_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 858,
+        "fp": 57,
+        "fn": 50,
+        "precision": 0.9377049180327869,
+        "recall": 0.9449339207048458,
+        "f1": 0.9413055403181568,
+        "achieved": false
+      }
+    },
+    "balanced_compact_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 858,
+        "fp": 56,
+        "fn": 50,
+        "precision": 0.9387308533916849,
+        "recall": 0.9449339207048458,
+        "f1": 0.9418221734357849,
+        "achieved": false
+      }
+    },
+    "base_yam_soft": {
+      "files": {
+        "tp": 102,
+        "fp": 7,
+        "fn": 13,
+        "precision": 0.9357798165137615,
+        "recall": 0.8869565217391304,
+        "f1": 0.9107142857142857,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 862,
+        "fp": 71,
+        "fn": 46,
+        "precision": 0.9239013933547695,
+        "recall": 0.9493392070484582,
+        "f1": 0.9364475828354155,
+        "achieved": false
+      }
+    },
+    "base_yam_file": {
+      "files": {
+        "tp": 102,
+        "fp": 6,
+        "fn": 13,
+        "precision": 0.9444444444444444,
+        "recall": 0.8869565217391304,
+        "f1": 0.9147982062780269,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 858,
+        "fp": 52,
+        "fn": 50,
+        "precision": 0.9428571428571428,
+        "recall": 0.9449339207048458,
+        "f1": 0.9438943894389439,
+        "achieved": false
+      }
+    },
+    "base_yam_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_yam_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_yam_soft": {
+      "files": {
+        "tp": 102,
+        "fp": 7,
+        "fn": 13,
+        "precision": 0.9357798165137615,
+        "recall": 0.8869565217391304,
+        "f1": 0.9107142857142857,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 862,
+        "fp": 72,
+        "fn": 46,
+        "precision": 0.9229122055674518,
+        "recall": 0.9493392070484582,
+        "f1": 0.9359391965255157,
+        "achieved": false
+      }
+    },
+    "add_yam_file": {
+      "files": {
+        "tp": 102,
+        "fp": 6,
+        "fn": 13,
+        "precision": 0.9444444444444444,
+        "recall": 0.8869565217391304,
+        "f1": 0.9147982062780269,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 858,
+        "fp": 53,
+        "fn": 50,
+        "precision": 0.9418221734357849,
+        "recall": 0.9449339207048458,
+        "f1": 0.9433754810335349,
+        "achieved": false
+      }
+    },
+    "add_yam_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 860,
+        "fp": 58,
+        "fn": 48,
+        "precision": 0.9368191721132898,
+        "recall": 0.947136563876652,
+        "f1": 0.9419496166484118,
+        "achieved": false
+      }
+    },
+    "add_yam_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      }
+    },
+    "balanced_yam_soft": {
+      "files": {
+        "tp": 102,
+        "fp": 6,
+        "fn": 13,
+        "precision": 0.9444444444444444,
+        "recall": 0.8869565217391304,
+        "f1": 0.9147982062780269,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 863,
+        "fp": 70,
+        "fn": 45,
+        "precision": 0.92497320471597,
+        "recall": 0.9504405286343612,
+        "f1": 0.937533948940793,
+        "achieved": false
+      }
+    },
+    "balanced_yam_file": {
+      "files": {
+        "tp": 102,
+        "fp": 5,
+        "fn": 13,
+        "precision": 0.9532710280373832,
+        "recall": 0.8869565217391304,
+        "f1": 0.918918918918919,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 858,
+        "fp": 51,
+        "fn": 50,
+        "precision": 0.9438943894389439,
+        "recall": 0.9449339207048458,
+        "f1": 0.9444138690148597,
+        "achieved": false
+      }
+    },
+    "balanced_yam_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 863,
+        "fp": 58,
+        "fn": 45,
+        "precision": 0.9370249728555917,
+        "recall": 0.9504405286343612,
+        "f1": 0.9436850738108256,
+        "achieved": false
+      }
+    },
+    "balanced_yam_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 856,
+        "fp": 55,
+        "fn": 52,
+        "precision": 0.9396267837541163,
+        "recall": 0.9427312775330396,
+        "f1": 0.9411764705882353,
+        "achieved": false
+      }
+    },
+    "base_scene_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 868,
+        "fp": 81,
+        "fn": 40,
+        "precision": 0.9146469968387777,
+        "recall": 0.9559471365638766,
+        "f1": 0.934841141626279,
+        "achieved": false
+      }
+    },
+    "base_scene_file": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 860,
+        "fp": 56,
+        "fn": 48,
+        "precision": 0.9388646288209607,
+        "recall": 0.947136563876652,
+        "f1": 0.9429824561403509,
+        "achieved": false
+      }
+    },
+    "base_scene_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_scene_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_scene_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 869,
+        "fp": 82,
+        "fn": 39,
+        "precision": 0.9137749737118822,
+        "recall": 0.9570484581497798,
+        "f1": 0.9349112426035503,
+        "achieved": false
+      }
+    },
+    "add_scene_file": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 861,
+        "fp": 56,
+        "fn": 47,
+        "precision": 0.9389312977099237,
+        "recall": 0.948237885462555,
+        "f1": 0.9435616438356165,
+        "achieved": false
+      }
+    },
+    "add_scene_delta": {
+      "files": {
+        "tp": 103,
+        "fp": 9,
+        "fn": 12,
+        "precision": 0.9196428571428571,
+        "recall": 0.8956521739130435,
+        "f1": 0.9074889867841409,
+        "achieved": false
+      },
+      "empty_fp": 23,
+      "windows": {
+        "tp": 857,
+        "fp": 60,
+        "fn": 51,
+        "precision": 0.9345692475463467,
+        "recall": 0.9438325991189427,
+        "f1": 0.9391780821917808,
+        "achieved": false
+      }
+    },
+    "add_scene_centered": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      }
+    },
+    "balanced_scene_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 869,
+        "fp": 82,
+        "fn": 39,
+        "precision": 0.9137749737118822,
+        "recall": 0.9570484581497798,
+        "f1": 0.9349112426035503,
+        "achieved": false
+      }
+    },
+    "balanced_scene_file": {
+      "files": {
+        "tp": 103,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.9363636363636364,
+        "recall": 0.8956521739130435,
+        "f1": 0.9155555555555556,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 861,
+        "fp": 56,
+        "fn": 47,
+        "precision": 0.9389312977099237,
+        "recall": 0.948237885462555,
+        "f1": 0.9435616438356165,
+        "achieved": false
+      }
+    },
+    "balanced_scene_delta": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 855,
+        "fp": 58,
+        "fn": 53,
+        "precision": 0.9364731653888281,
+        "recall": 0.9416299559471366,
+        "f1": 0.9390444810543658,
+        "achieved": false
+      }
+    },
+    "balanced_scene_centered": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 858,
+        "fp": 58,
+        "fn": 50,
+        "precision": 0.9366812227074236,
+        "recall": 0.9449339207048458,
+        "f1": 0.9407894736842105,
+        "achieved": false
+      }
+    },
+    "base_edge_soft": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 873,
+        "fp": 79,
+        "fn": 35,
+        "precision": 0.917016806722689,
+        "recall": 0.961453744493392,
+        "f1": 0.9387096774193548,
+        "achieved": false
+      }
+    },
+    "base_edge_file": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 862,
+        "fp": 53,
+        "fn": 46,
+        "precision": 0.9420765027322404,
+        "recall": 0.9493392070484582,
+        "f1": 0.945693911135491,
+        "achieved": false
+      }
+    },
+    "base_edge_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_edge_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_edge_soft": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 873,
+        "fp": 79,
+        "fn": 35,
+        "precision": 0.917016806722689,
+        "recall": 0.961453744493392,
+        "f1": 0.9387096774193548,
+        "achieved": false
+      }
+    },
+    "add_edge_file": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 862,
+        "fp": 54,
+        "fn": 46,
+        "precision": 0.9410480349344978,
+        "recall": 0.9493392070484582,
+        "f1": 0.9451754385964912,
+        "achieved": false
+      }
+    },
+    "add_edge_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 859,
+        "fp": 58,
+        "fn": 49,
+        "precision": 0.9367502726281353,
+        "recall": 0.9460352422907489,
+        "f1": 0.9413698630136986,
+        "achieved": false
+      }
+    },
+    "add_edge_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 858,
+        "fp": 57,
+        "fn": 50,
+        "precision": 0.9377049180327869,
+        "recall": 0.9449339207048458,
+        "f1": 0.9413055403181568,
+        "achieved": false
+      }
+    },
+    "balanced_edge_soft": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 873,
+        "fp": 79,
+        "fn": 35,
+        "precision": 0.917016806722689,
+        "recall": 0.961453744493392,
+        "f1": 0.9387096774193548,
+        "achieved": false
+      }
+    },
+    "balanced_edge_file": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 862,
+        "fp": 55,
+        "fn": 46,
+        "precision": 0.9400218102508179,
+        "recall": 0.9493392070484582,
+        "f1": 0.9446575342465754,
+        "achieved": false
+      }
+    },
+    "balanced_edge_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 861,
+        "fp": 55,
+        "fn": 47,
+        "precision": 0.9399563318777293,
+        "recall": 0.948237885462555,
+        "f1": 0.944078947368421,
+        "achieved": false
+      }
+    },
+    "balanced_edge_centered": {
+      "files": {
+        "tp": 105,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.9375,
+        "recall": 0.9130434782608695,
+        "f1": 0.9251101321585903,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 862,
+        "fp": 59,
+        "fn": 46,
+        "precision": 0.9359391965255157,
+        "recall": 0.9493392070484582,
+        "f1": 0.9425915800984145,
+        "achieved": false
+      }
+    },
+    "base_hidden_soft": {
+      "files": {
+        "tp": 106,
+        "fp": 7,
+        "fn": 9,
+        "precision": 0.9380530973451328,
+        "recall": 0.9217391304347826,
+        "f1": 0.9298245614035088,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 871,
+        "fp": 78,
+        "fn": 37,
+        "precision": 0.9178082191780822,
+        "recall": 0.9592511013215859,
+        "f1": 0.9380721593968767,
+        "achieved": false
+      }
+    },
+    "base_hidden_file": {
+      "files": {
+        "tp": 105,
+        "fp": 8,
+        "fn": 10,
+        "precision": 0.9292035398230089,
+        "recall": 0.9130434782608695,
+        "f1": 0.9210526315789473,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 862,
+        "fp": 57,
+        "fn": 46,
+        "precision": 0.9379760609357998,
+        "recall": 0.9493392070484582,
+        "f1": 0.9436234263820471,
+        "achieved": false
+      }
+    },
+    "base_hidden_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_hidden_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_hidden_soft": {
+      "files": {
+        "tp": 105,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.9375,
+        "recall": 0.9130434782608695,
+        "f1": 0.9251101321585903,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 870,
+        "fp": 79,
+        "fn": 38,
+        "precision": 0.916754478398314,
+        "recall": 0.9581497797356828,
+        "f1": 0.9369951534733441,
+        "achieved": false
+      }
+    },
+    "add_hidden_file": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 860,
+        "fp": 57,
+        "fn": 48,
+        "precision": 0.9378407851690295,
+        "recall": 0.947136563876652,
+        "f1": 0.9424657534246575,
+        "achieved": false
+      }
+    },
+    "add_hidden_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 857,
+        "fp": 61,
+        "fn": 51,
+        "precision": 0.9335511982570807,
+        "recall": 0.9438325991189427,
+        "f1": 0.9386637458926615,
+        "achieved": false
+      }
+    },
+    "add_hidden_centered": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 22,
+      "windows": {
+        "tp": 856,
+        "fp": 65,
+        "fn": 52,
+        "precision": 0.9294245385450597,
+        "recall": 0.9427312775330396,
+        "f1": 0.9360306178239475,
+        "achieved": false
+      }
+    },
+    "balanced_hidden_soft": {
+      "files": {
+        "tp": 106,
+        "fp": 7,
+        "fn": 9,
+        "precision": 0.9380530973451328,
+        "recall": 0.9217391304347826,
+        "f1": 0.9298245614035088,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 872,
+        "fp": 80,
+        "fn": 36,
+        "precision": 0.9159663865546218,
+        "recall": 0.960352422907489,
+        "f1": 0.9376344086021505,
+        "achieved": false
+      }
+    },
+    "balanced_hidden_file": {
+      "files": {
+        "tp": 105,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.9375,
+        "recall": 0.9130434782608695,
+        "f1": 0.9251101321585903,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 862,
+        "fp": 57,
+        "fn": 46,
+        "precision": 0.9379760609357998,
+        "recall": 0.9493392070484582,
+        "f1": 0.9436234263820471,
+        "achieved": false
+      }
+    },
+    "balanced_hidden_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 855,
+        "fp": 60,
+        "fn": 53,
+        "precision": 0.9344262295081968,
+        "recall": 0.9416299559471366,
+        "f1": 0.9380142622051564,
+        "achieved": false
+      }
+    },
+    "balanced_hidden_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 857,
+        "fp": 62,
+        "fn": 51,
+        "precision": 0.9325353645266594,
+        "recall": 0.9438325991189427,
+        "f1": 0.9381499726327313,
+        "achieved": false
+      }
+    },
+    "base_average_soft": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 872,
+        "fp": 78,
+        "fn": 36,
+        "precision": 0.9178947368421052,
+        "recall": 0.960352422907489,
+        "f1": 0.9386437029063509,
+        "achieved": false
+      }
+    },
+    "base_average_file": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 861,
+        "fp": 54,
+        "fn": 47,
+        "precision": 0.940983606557377,
+        "recall": 0.948237885462555,
+        "f1": 0.9445968184311574,
+        "achieved": false
+      }
+    },
+    "base_average_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "base_average_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      }
+    },
+    "add_average_soft": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 870,
+        "fp": 80,
+        "fn": 38,
+        "precision": 0.9157894736842105,
+        "recall": 0.9581497797356828,
+        "f1": 0.9364908503767492,
+        "achieved": false
+      }
+    },
+    "add_average_file": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 860,
+        "fp": 54,
+        "fn": 48,
+        "precision": 0.9409190371991247,
+        "recall": 0.947136563876652,
+        "f1": 0.9440175631174533,
+        "achieved": false
+      }
+    },
+    "add_average_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 18,
+      "windows": {
+        "tp": 860,
+        "fp": 57,
+        "fn": 48,
+        "precision": 0.9378407851690295,
+        "recall": 0.947136563876652,
+        "f1": 0.9424657534246575,
+        "achieved": false
+      }
+    },
+    "add_average_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 861,
+        "fp": 58,
+        "fn": 47,
+        "precision": 0.9368879216539717,
+        "recall": 0.948237885462555,
+        "f1": 0.9425287356321839,
+        "achieved": false
+      }
+    },
+    "balanced_average_soft": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 21,
+      "windows": {
+        "tp": 871,
+        "fp": 80,
+        "fn": 37,
+        "precision": 0.9158780231335436,
+        "recall": 0.9592511013215859,
+        "f1": 0.9370629370629371,
+        "achieved": false
+      }
+    },
+    "balanced_average_file": {
+      "files": {
+        "tp": 103,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.9279279279279279,
+        "recall": 0.8956521739130435,
+        "f1": 0.911504424778761,
+        "achieved": false
+      },
+      "empty_fp": 20,
+      "windows": {
+        "tp": 860,
+        "fp": 54,
+        "fn": 48,
+        "precision": 0.9409190371991247,
+        "recall": 0.947136563876652,
+        "f1": 0.9440175631174533,
+        "achieved": false
+      }
+    },
+    "balanced_average_delta": {
+      "files": {
+        "tp": 104,
+        "fp": 7,
+        "fn": 11,
+        "precision": 0.9369369369369369,
+        "recall": 0.9043478260869565,
+        "f1": 0.9203539823008849,
+        "achieved": false
+      },
+      "empty_fp": 17,
+      "windows": {
+        "tp": 859,
+        "fp": 54,
+        "fn": 49,
+        "precision": 0.940854326396495,
+        "recall": 0.9460352422907489,
+        "f1": 0.943437671609006,
+        "achieved": false
+      }
+    },
+    "balanced_average_centered": {
+      "files": {
+        "tp": 104,
+        "fp": 8,
+        "fn": 11,
+        "precision": 0.9285714285714286,
+        "recall": 0.9043478260869565,
+        "f1": 0.9162995594713657,
+        "achieved": false
+      },
+      "empty_fp": 19,
+      "windows": {
+        "tp": 862,
+        "fp": 59,
+        "fn": 46,
+        "precision": 0.9359391965255157,
+        "recall": 0.9493392070484582,
+        "f1": 0.9425915800984145,
+        "achieved": false
+      }
+    }
+  }
+}

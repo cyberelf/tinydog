@@ -1,0 +1,67 @@
+{
+  "answers": "246645314684aad0e665d4c9d2a5f70b583b1aef984d0dae6f236f66bfaf5ec1",
+  "strong": {
+    "by_type": {
+      "u1": 4,
+      "p1": 2,
+      "n2": 11,
+      "b2": 13,
+      "w1": 3,
+      "b1": 5,
+      "n1": 5,
+      "p2": 3,
+      "g1": 2
+    },
+    "confident": {
+      "abstained": 21,
+      "tn": 14,
+      "tp": 12,
+      "fp": 1
+    },
+    "all": {
+      "abstained": 4,
+      "tn": 20,
+      "tp": 17,
+      "fp": 6,
+      "fn": 1
+    },
+    "voice_only": {
+      "abstained": 9,
+      "tn": 15,
+      "tp": 17,
+      "fp": 6,
+      "fn": 1
+    }
+  },
+  "supplement": {
+    "by_type": {
+      "b1": 15,
+      "u1": 12,
+      "w2": 8,
+      "s1": 2,
+      "b2": 31,
+      "w1": 9,
+      "p1": 7,
+      "n1": 8,
+      "n2": 10,
+      "g1": 5,
+      "g2": 4,
+      "p2": 1
+    },
+    "confident": {
+      "abstained": 58,
+      "vocal": 43,
+      "other": 11
+    },
+    "all": {
+      "vocal": 72,
+      "abstained": 12,
+      "other": 28
+    },
+    "voice_only": {
+      "vocal": 72,
+      "abstained": 22,
+      "other": 18
+    }
+  }
+}

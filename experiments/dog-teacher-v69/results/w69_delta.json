@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w69_delta",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "delta"
+  },
+  "models": [
+    "w69_delta_1901.txt",
+    "w69_delta_1907.txt",
+    "w69_delta_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.5834675906876144,
+    "cut": 0.1,
+    "dev": {
+      "tp": 499,
+      "fp": 335,
+      "fn": 352,
+      "precision": 0.5983213429256595,
+      "recall": 0.5863689776733255,
+      "f1": 0.5922848664688427,
+      "achieved": false
+    },
+    "ap": 0.6206378690993388
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "dog": {
+    "curve": {
+      "100": {
+        "tp": 6,
+        "fp": 151,
+        "fn": 106,
+        "precision": 0.03821656050955414,
+        "recall": 0.05357142857142857,
+        "f1": 0.04460966542750929,
+        "passed": false
+      },
+      "200": {
+        "tp": 12,
+        "fp": 145,
+        "fn": 100,
+        "precision": 0.07643312101910828,
+        "recall": 0.10714285714285714,
+        "f1": 0.08921933085501858,
+        "passed": false
+      },
+      "300": {
+        "tp": 29,
+        "fp": 128,
+        "fn": 83,
+        "precision": 0.18471337579617833,
+        "recall": 0.25892857142857145,
+        "f1": 0.21561338289962825,
+        "passed": false
+      },
+      "400": {
+        "tp": 33,
+        "fp": 124,
+        "fn": 79,
+        "precision": 0.21019108280254778,
+        "recall": 0.29464285714285715,
+        "f1": 0.24535315985130113,
+        "passed": false
+      },
+      "500": {
+        "tp": 36,
+        "fp": 121,
+        "fn": 76,
+        "precision": 0.22929936305732485,
+        "recall": 0.32142857142857145,
+        "f1": 0.26765799256505574,
+        "passed": false
+      },
+      "600": {
+        "tp": 38,
+        "fp": 119,
+        "fn": 74,
+        "precision": 0.24203821656050956,
+        "recall": 0.3392857142857143,
+        "f1": 0.2825278810408922,
+        "passed": false
+      },
+      "750": {
+        "tp": 48,
+        "fp": 109,
+        "fn": 64,
+        "precision": 0.3057324840764331,
+        "recall": 0.42857142857142855,
+        "f1": 0.35687732342007433,
+        "passed": false
+      },
+      "1000": {
+        "tp": 54,
+        "fp": 103,
+        "fn": 58,
+        "precision": 0.34394904458598724,
+        "recall": 0.48214285714285715,
+        "f1": 0.40148698884758366,
+        "passed": false
+      },
+      "1500": {
+        "tp": 57,
+        "fp": 100,
+        "fn": 55,
+        "precision": 0.3630573248407643,
+        "recall": 0.5089285714285714,
+        "f1": 0.42379182156133827,
+        "passed": false
+      },
+      "2000": {
+        "tp": 61,
+        "fp": 96,
+        "fn": 51,
+        "precision": 0.3885350318471338,
+        "recall": 0.5446428571428571,
+        "f1": 0.45353159851301117,
+        "passed": false
+      },
+      "3000": {
+        "tp": 62,
+        "fp": 95,
+        "fn": 50,
+        "precision": 0.39490445859872614,
+        "recall": 0.5535714285714286,
+        "f1": 0.46096654275092935,
+        "passed": false
+      }
+    },
+    "false": {
+      "no_dog_in_file": 57,
+      "later_or_repeated": 37,
+      "before_first": 9
+    },
+    "missed": {
+      "first_seen_between_1s_and_3s": 8,
+      "held_by_previous_alarm": 10,
+      "not_seen_by_3s": 40
+    },
+    "starts": {
+      "first_half_second": 34,
+      "other": 78,
+      "other_fast": 27,
+      "other_hit": 36,
+      "first_half_second_fast": 9,
+      "first_half_second_hit": 18
+    },
+    "late_after_end": 0
+  },
+  "voice": {
+    "curve": {
+      "100": {
+        "tp": 6,
+        "fp": 154,
+        "fn": 106,
+        "precision": 0.0375,
+        "recall": 0.05357142857142857,
+        "f1": 0.04411764705882353,
+        "passed": false
+      },
+      "200": {
+        "tp": 12,
+        "fp": 148,
+        "fn": 100,
+        "precision": 0.075,
+        "recall": 0.10714285714285714,
+        "f1": 0.08823529411764706,
+        "passed": false
+      },
+      "300": {
+        "tp": 29,
+        "fp": 131,
+        "fn": 83,
+        "precision": 0.18125,
+        "recall": 0.25892857142857145,
+        "f1": 0.21323529411764705,
+        "passed": false
+      },
+      "400": {
+        "tp": 33,
+        "fp": 127,
+        "fn": 79,
+        "precision": 0.20625,
+        "recall": 0.29464285714285715,
+        "f1": 0.2426470588235294,
+        "passed": false
+      },
+      "500": {
+        "tp": 37,
+        "fp": 123,
+        "fn": 75,
+        "precision": 0.23125,
+        "recall": 0.33035714285714285,
+        "f1": 0.27205882352941174,
+        "passed": false
+      },
+      "600": {
+        "tp": 39,
+        "fp": 121,
+        "fn": 73,
+        "precision": 0.24375,
+        "recall": 0.3482142857142857,
+        "f1": 0.2867647058823529,
+        "passed": false
+      },
+      "750": {
+        "tp": 48,
+        "fp": 112,
+        "fn": 64,
+        "precision": 0.3,
+        "recall": 0.42857142857142855,
+        "f1": 0.35294117647058826,
+        "passed": false
+      },
+      "1000": {
+        "tp": 54,
+        "fp": 106,
+        "fn": 58,
+        "precision": 0.3375,
+        "recall": 0.48214285714285715,
+        "f1": 0.39705882352941174,
+        "passed": false
+      },
+      "1500": {
+        "tp": 57,
+        "fp": 103,
+        "fn": 55,
+        "precision": 0.35625,
+        "recall": 0.5089285714285714,
+        "f1": 0.41911764705882354,
+        "passed": false
+      },
+      "2000": {
+        "tp": 61,
+        "fp": 99,
+        "fn": 51,
+        "precision": 0.38125,
+        "recall": 0.5446428571428571,
+        "f1": 0.4485294117647059,
+        "passed": false
+      },
+      "3000": {
+        "tp": 62,
+        "fp": 98,
+        "fn": 50,
+        "precision": 0.3875,
+        "recall": 0.5535714285714286,
+        "f1": 0.45588235294117646,
+        "passed": false
+      }
+    },
+    "false": {
+      "no_dog_in_file": 59,
+      "later_or_repeated": 38,
+      "before_first": 9
+    },
+    "missed": {
+      "first_seen_between_1s_and_3s": 8,
+      "held_by_previous_alarm": 10,
+      "not_seen_by_3s": 40
+    },
+    "starts": {
+      "first_half_second": 34,
+      "other": 78,
+      "other_fast": 28,
+      "other_hit": 36,
+      "first_half_second_fast": 9,
+      "first_half_second_hit": 18
+    },
+    "late_after_end": 0
+  },
+  "confirmed": {
+    "curve": {
+      "100": {
+        "tp": 1,
+        "fp": 151,
+        "fn": 111,
+        "precision": 0.006578947368421052,
+        "recall": 0.008928571428571428,
+        "f1": 0.007575757575757576,
+        "passed": false
+      },
+      "200": {
+        "tp": 7,
+        "fp": 145,
+        "fn": 105,
+        "precision": 0.046052631578947366,
+        "recall": 0.0625,
+        "f1": 0.05303030303030303,
+        "passed": false
+      },
+      "300": {
+        "tp": 17,
+        "fp": 135,
+        "fn": 95,
+        "precision": 0.1118421052631579,
+        "recall": 0.15178571428571427,
+        "f1": 0.12878787878787878,
+        "passed": false
+      },
+      "400": {
+        "tp": 25,
+        "fp": 127,
+        "fn": 87,
+        "precision": 0.16447368421052633,
+        "recall": 0.22321428571428573,
+        "f1": 0.1893939393939394,
+        "passed": false
+      },
+      "500": {
+        "tp": 27,
+        "fp": 125,
+        "fn": 85,
+        "precision": 0.17763157894736842,
+        "recall": 0.24107142857142858,
+        "f1": 0.20454545454545456,
+        "passed": false
+      },
+      "600": {
+        "tp": 34,
+        "fp": 118,
+        "fn": 78,
+        "precision": 0.2236842105263158,
+        "recall": 0.30357142857142855,
+        "f1": 0.25757575757575757,
+        "passed": false
+      },
+      "750": {
+        "tp": 41,
+        "fp": 111,
+        "fn": 71,
+        "precision": 0.26973684210526316,
+        "recall": 0.36607142857142855,
+        "f1": 0.3106060606060606,
+        "passed": false
+      },
+      "1000": {
+        "tp": 50,
+        "fp": 102,
+        "fn": 62,
+        "precision": 0.32894736842105265,
+        "recall": 0.44642857142857145,
+        "f1": 0.3787878787878788,
+        "passed": false
+      },
+      "1500": {
+        "tp": 52,
+        "fp": 100,
+        "fn": 60,
+        "precision": 0.34210526315789475,
+        "recall": 0.4642857142857143,
+        "f1": 0.3939393939393939,
+        "passed": false
+      },
+      "2000": {
+        "tp": 57,
+        "fp": 95,
+        "fn": 55,
+        "precision": 0.375,
+        "recall": 0.5089285714285714,
+        "f1": 0.4318181818181818,
+        "passed": false
+      },
+      "3000": {
+        "tp": 60,
+        "fp": 92,
+        "fn": 52,
+        "precision": 0.39473684210526316,
+        "recall": 0.5357142857142857,
+        "f1": 0.45454545454545453,
+        "passed": false
+      }
+    },
+    "false": {
+      "no_dog_in_file": 51,
+      "later_or_repeated": 41,
+      "before_first": 9,
+      "within_250ms_before": 1
+    },
+    "missed": {
+      "first_seen_between_1s_and_3s": 10,
+      "held_by_previous_alarm": 10,
+      "not_seen_by_3s": 42
+    },
+    "starts": {
+      "first_half_second": 34,
+      "other": 78,
+      "other_fast": 20,
+      "other_hit": 33,
+      "first_half_second_fast": 7,
+      "first_half_second_hit": 17
+    },
+    "late_after_end": 2
+  },
+  "contrast": {
+    "curve": {
+      "100": {
+        "tp": 5,
+        "fp": 151,
+        "fn": 107,
+        "precision": 0.03205128205128205,
+        "recall": 0.044642857142857144,
+        "f1": 0.03731343283582089,
+        "passed": false
+      },
+      "200": {
+        "tp": 13,
+        "fp": 143,
+        "fn": 99,
+        "precision": 0.08333333333333333,
+        "recall": 0.11607142857142858,
+        "f1": 0.09701492537313433,
+        "passed": false
+      },
+      "300": {
+        "tp": 26,
+        "fp": 130,
+        "fn": 86,
+        "precision": 0.16666666666666666,
+        "recall": 0.23214285714285715,
+        "f1": 0.19402985074626866,
+        "passed": false
+      },
+      "400": {
+        "tp": 29,
+        "fp": 127,
+        "fn": 83,
+        "precision": 0.1858974358974359,
+        "recall": 0.25892857142857145,
+        "f1": 0.21641791044776118,
+        "passed": false
+      },
+      "500": {
+        "tp": 32,
+        "fp": 124,
+        "fn": 80,
+        "precision": 0.20512820512820512,
+        "recall": 0.2857142857142857,
+        "f1": 0.23880597014925373,
+        "passed": false
+      },
+      "600": {
+        "tp": 38,
+        "fp": 118,
+        "fn": 74,
+        "precision": 0.24358974358974358,
+        "recall": 0.3392857142857143,
+        "f1": 0.2835820895522388,
+        "passed": false
+      },
+      "750": {
+        "tp": 44,
+        "fp": 112,
+        "fn": 68,
+        "precision": 0.28205128205128205,
+        "recall": 0.39285714285714285,
+        "f1": 0.3283582089552239,
+        "passed": false
+      },
+      "1000": {
+        "tp": 52,
+        "fp": 104,
+        "fn": 60,
+        "precision": 0.3333333333333333,
+        "recall": 0.4642857142857143,
+        "f1": 0.3880597014925373,
+        "passed": false
+      },
+      "1500": {
+        "tp": 55,
+        "fp": 101,
+        "fn": 57,
+        "precision": 0.3525641025641026,
+        "recall": 0.49107142857142855,
+        "f1": 0.41044776119402987,
+        "passed": false
+      },
+      "2000": {
+        "tp": 59,
+        "fp": 97,
+        "fn": 53,
+        "precision": 0.3782051282051282,
+        "recall": 0.5267857142857143,
+        "f1": 0.44029850746268656,
+        "passed": false
+      },
+      "3000": {
+        "tp": 60,
+        "fp": 96,
+        "fn": 52,
+        "precision": 0.38461538461538464,
+        "recall": 0.5357142857142857,
+        "f1": 0.44776119402985076,
+        "passed": false
+      }
+    },
+    "false": {
+      "no_dog_in_file": 61,
+      "later_or_repeated": 35,
+      "before_first": 8
+    },
+    "missed": {
+      "first_seen_between_1s_and_3s": 8,
+      "held_by_previous_alarm": 10,
+      "not_seen_by_3s": 42
+    },
+    "starts": {
+      "first_half_second": 34,
+      "other": 78,
+      "other_fast": 25,
+      "other_hit": 34,
+      "first_half_second_fast": 7,
+      "first_half_second_hit": 18
+    },
+    "late_after_end": 0
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "cal": {
+    "pooled_0p002": {
+      "scene": 0.9798844935582871,
+      "near_single": 0.925718171743045,
+      "near_conditional": 0.918268344805175,
+      "sequence_single": 0.9236100537203655,
+      "sequence_conditional": 0.9196425979298686,
+      "acoustic_single": 0.9243690358382086,
+      "acoustic_conditional": 0.9206605371358427,
+      "all_single": 0.9219088250533226,
+      "all_conditional": 0.9180513514369091
+    },
+    "pooled_0p025": {
+      "scene": 0.981294984411915,
+      "near_single": 0.9275404663578807,
+      "near_conditional": 0.9248284134543174,
+      "sequence_single": 0.9224728881476655,
+      "sequence_conditional": 0.9241307428355546,
+      "acoustic_single": 0.9180598703777854,
+      "acoustic_conditional": 0.9201360249729473,
+      "all_single": 0.9160951062166631,
+      "all_conditional": 0.9186172354257767
+    },
+    "pooled_0p3": {
+      "scene": 0.9806252732918666,
+      "near_single": 0.9272881944281017,
+      "near_conditional": 0.9277454665063265,
+      "sequence_single": 0.9229025756005194,
+      "sequence_conditional": 0.9189250627029273,
+      "acoustic_single": 0.9112910053539273,
+      "acoustic_conditional": 0.9132039713213034,
+      "all_single": 0.9101161990131007,
+      "all_conditional": 0.9149389880924047
+    },
+    "cal_0p002": {
+      "scene": 0.9801259758203172,
+      "near_single": 0.9253827320089588,
+      "near_conditional": 0.9150191102849803,
+      "sequence_single": 0.919811754952443,
+      "sequence_conditional": 0.9135888531397308,
+      "acoustic_single": 0.9206226377962713,
+      "acoustic_conditional": 0.9135997776998724,
+      "all_single": 0.9180080610214622,
+      "all_conditional": 0.9099052913978347
+    },
+    "cal_0p025": {
+      "scene": 0.9816657960949682,
+      "near_single": 0.9263090548557633,
+      "near_conditional": 0.923857267871704,
+      "sequence_single": 0.9171826921004274,
+      "sequence_conditional": 0.9200548414778783,
+      "acoustic_single": 0.9094613221734911,
+      "acoustic_conditional": 0.9125504644736498,
+      "all_single": 0.9045837772862915,
+      "all_conditional": 0.9106020429612904
+    },
+    "cal_0p3": {
+      "scene": 0.980237833403465,
+      "near_single": 0.9244219139021832,
+      "near_conditional": 0.9265231896794829,
+      "sequence_single": 0.9125661055299029,
+      "sequence_conditional": 0.9119381505378182,
+      "acoustic_single": 0.8916017112123538,
+      "acoustic_conditional": 0.9006952946055216,
+      "all_single": 0.8875342772858005,
+      "all_conditional": 0.9009201210089285
+    },
+    "history_0p002": {
+      "scene": 0.9792690094870024,
+      "near_single": 0.9244762623732472,
+      "near_conditional": 0.9163670238832641,
+      "sequence_single": 0.9253419878189275,
+      "sequence_conditional": 0.9185809802691742,
+      "acoustic_single": 0.9280378496828793,
+      "acoustic_conditional": 0.9217164097648547,
+      "all_single": 0.9216573318250801,
+      "all_conditional": 0.91800059809558
+    },
+    "history_0p025": {
+      "scene": 0.9798142607947942,
+      "near_single": 0.9257814560331388,
+      "near_conditional": 0.9205475603609033,
+      "sequence_single": 0.9249104390527045,
+      "sequence_conditional": 0.9258514952448917,
+      "acoustic_single": 0.9180841924211954,
+      "acoustic_conditional": 0.9255823892181017,
+      "all_single": 0.9111478268481302,
+      "all_conditional": 0.9235434691486734
+    },
+    "history_0p3": {
+      "scene": 0.9812893453989794,
+      "near_single": 0.9269531865536944,
+      "near_conditional": 0.9195938299648125,
+      "sequence_single": 0.9250011903299813,
+      "sequence_conditional": 0.9237778489664501,
+      "acoustic_single": 0.8991794784734927,
+      "acoustic_conditional": 0.9178230494657391,
+      "all_single": 0.8893287424374053,
+      "all_conditional": 0.9155258039558969
+    }
+  },
+  "weak": {
+    "pooled_0p002": {
+      "scene": 0.9987482106032011
+    },
+    "pooled_0p025": {
+      "scene": 0.9994370444911735
+    },
+    "pooled_0p3": {
+      "scene": 0.9998630761278507
+    },
+    "cal_0p002": {
+      "scene": 0.9987727109824411
+    },
+    "cal_0p025": {
+      "scene": 0.9994366435067844
+    },
+    "cal_0p3": {
+      "scene": 0.9998630761278507
+    },
+    "history_0p002": {
+      "scene": 0.9986981982529073
+    },
+    "history_0p025": {
+      "scene": 0.9992578123126299
+    },
+    "history_0p3": {
+      "scene": 0.9997837697939183
+    }
+  },
+  "history": {
+    "pooled_0p002": {
+      "scene": 0.9873604398486381,
+      "near_single": 0.9881939161996074,
+      "near_conditional": 0.9882811477483296,
+      "sequence_single": 0.9878486559141199,
+      "sequence_conditional": 0.9895505167673447,
+      "acoustic_single": 0.9902387512403432,
+      "acoustic_conditional": 0.9911770243999479,
+      "all_single": 0.9909895327429857,
+      "all_conditional": 0.9914444709350471
+    },
+    "pooled_0p025": {
+      "scene": 0.9884549447273061,
+      "near_single": 0.9880955691059324,
+      "near_conditional": 0.990419485456646,
+      "sequence_single": 0.9877452287043664,
+      "sequence_conditional": 0.9908403012031353,
+      "acoustic_single": 0.9898959435356038,
+      "acoustic_conditional": 0.9913163531638576,
+      "all_single": 0.9903297291261255,
+      "all_conditional": 0.9915468644655469
+    },
+    "pooled_0p3": {
+      "scene": 0.9893350383631713,
+      "near_single": 0.9878338665831019,
+      "near_conditional": 0.9900755124519341,
+      "sequence_single": 0.987249334012852,
+      "sequence_conditional": 0.9901380297485436,
+      "acoustic_single": 0.9883144007787186,
+      "acoustic_conditional": 0.9898947116223059,
+      "all_single": 0.9899132485980465,
+      "all_conditional": 0.9910435551831918
+    },
+    "cal_0p002": {
+      "scene": 0.9874071883355454,
+      "near_single": 0.9884801356771663,
+      "near_conditional": 0.9880079461532096,
+      "sequence_single": 0.9870690382010372,
+      "sequence_conditional": 0.9885744646717078,
+      "acoustic_single": 0.987622828137227,
+      "acoustic_conditional": 0.9895935847729859,
+      "all_single": 0.9894250059888486,
+      "all_conditional": 0.9898901122283971
+    },
+    "cal_0p025": {
+      "scene": 0.9884888324559357,
+      "near_single": 0.9881720508539645,
+      "near_conditional": 0.9904924220416824,
+      "sequence_single": 0.9870219729020798,
+      "sequence_conditional": 0.990287436391411,
+      "acoustic_single": 0.9827913921269762,
+      "acoustic_conditional": 0.9881608772476419,
+      "all_single": 0.9869310150958708,
+      "all_conditional": 0.9895603184416971
+    },
+    "cal_0p3": {
+      "scene": 0.9895588235294117,
+      "near_single": 0.9874582377239538,
+      "near_conditional": 0.9894060313849239,
+      "sequence_single": 0.9852919080075523,
+      "sequence_conditional": 0.988129108367338,
+      "acoustic_single": 0.9789015779765918,
+      "acoustic_conditional": 0.9829627689662324,
+      "all_single": 0.9849396683174992,
+      "all_conditional": 0.9878834439488969
+    },
+    "history_0p002": {
+      "scene": 0.9872002344031734,
+      "near_single": 0.9877400838694433,
+      "near_conditional": 0.986760897241678,
+      "sequence_single": 0.9878315680611542,
+      "sequence_conditional": 0.9878408142521701,
+      "acoustic_single": 0.9902440052818674,
+      "acoustic_conditional": 0.9902163102650677,
+      "all_single": 0.9908193000858916,
+      "all_conditional": 0.9900872332766095
+    },
+    "history_0p025": {
+      "scene": 0.9873167971269238,
+      "near_single": 0.9872816451046149,
+      "near_conditional": 0.9891657535841112,
+      "sequence_single": 0.9871060191301233,
+      "sequence_conditional": 0.9904432640257735,
+      "acoustic_single": 0.9900311955306466,
+      "acoustic_conditional": 0.9906331796227041,
+      "all_single": 0.9900723904799785,
+      "all_conditional": 0.9908369533525636
+    },
+    "history_0p3": {
+      "scene": 0.9882499884750138,
+      "near_single": 0.9862368019669009,
+      "near_conditional": 0.9895767214122215,
+      "sequence_single": 0.9848843914650607,
+      "sequence_conditional": 0.9885631078992717,
+      "acoustic_single": 0.9866104839839671,
+      "acoustic_conditional": 0.9875502932753425,
+      "all_single": 0.9872223543613133,
+      "all_conditional": 0.9881001210905587
+    }
+  }
+}
