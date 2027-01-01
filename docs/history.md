@@ -214,3 +214,9 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 ## V104 至 V113 测量第一声后的报警
 
 [V104](../experiments/dog-teacher-v104/) 在已经听到的声音上训练起声和活动识别，[V105](../experiments/dog-teacher-v105/) 换用 CED。[V106](../experiments/dog-teacher-v106/) 延长等待时间，[V107](../experiments/dog-teacher-v107/) 改变再次允许报警的条件，收益都有限。[V108](../experiments/dog-teacher-v108/) 检查短输入下的家庭声音模型。[V109](../experiments/dog-teacher-v109/) 和 [V110](../experiments/dog-teacher-v110/) 从批量评分转向逐次实测。[V111](../experiments/dog-teacher-v111/) 比较变化量与历史统计，[V112](../experiments/dog-teacher-v112/) 截取最近 480 毫秒。[V113](../experiments/dog-teacher-v113/) 用 72 段盲听样本检查漏报、误报和对照组。[阶段结束时的数字与限制](status.md)。
+
+## V114 现成的犬声检测器能否跨来源使用
+
+[V114](../experiments/dog-teacher-v114/) 复现了 V12 记录的 BEATs 犬声开发集成绩。原门槛在 DataSED 的 46 条含犬声录音中，逐窗精确率为 44.17%。计入 474 条无犬声标注的背景录音后，命中数不变，精确率降到 6.34%。评估报警系统时，需要保留足量的背景录音。
+
+先用 PANNs 筛选，交给 BEATs 检测，在 10.40 小时背景录音中每小时多报 3.37 次。增加 AudioSep 分离后，全部 176 阵犬声中的命中数从 98 增到 123，背景每小时多报 3.65 次。分阵只要求检出与发声重叠，未检验半秒或一秒内能否发出通知。[复核说明](../experiments/dog-teacher-v114/REPRODUCE.md)
