@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_semantic",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "semantic"
+  },
+  "models": [
+    "w54_semantic_1901.txt",
+    "w54_semantic_1907.txt",
+    "w54_semantic_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7440331434705145,
+    "cut": 0.025,
+    "dev": {
+      "tp": 640,
+      "fp": 211,
+      "fn": 211,
+      "precision": 0.7520564042303173,
+      "recall": 0.7520564042303173,
+      "f1": 0.7520564042303173,
+      "achieved": false
+    },
+    "ap": 0.8090972847269654
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_full",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "w54_full_1901.txt",
+    "w54_full_1907.txt",
+    "w54_full_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7369606149901782,
+    "cut": -0.125,
+    "dev": {
+      "tp": 632,
+      "fp": 220,
+      "fn": 219,
+      "precision": 0.7417840375586855,
+      "recall": 0.7426556991774383,
+      "f1": 0.7422196124486201,
+      "achieved": false
+    },
+    "ap": 0.8174954785788573
+  }
+}

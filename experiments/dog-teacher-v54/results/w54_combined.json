@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "w54_combined_1901.txt",
+    "w54_combined_1907.txt",
+    "w54_combined_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8491147698593248,
+    "cut": -0.025,
+    "dev": {
+      "tp": 729,
+      "fp": 130,
+      "fn": 122,
+      "precision": 0.8486612339930152,
+      "recall": 0.8566392479435958,
+      "f1": 0.8526315789473684,
+      "achieved": false
+    },
+    "ap": 0.9093764043794409
+  }
+}

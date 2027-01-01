@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b58_semantic",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "semantic"
+  },
+  "models": [
+    "b58_semantic_1901.txt",
+    "b58_semantic_1907.txt",
+    "b58_semantic_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9058580602289955,
+    "cut": -0.825,
+    "dev": {
+      "tp": 829,
+      "fp": 83,
+      "fn": 79,
+      "precision": 0.9089912280701754,
+      "recall": 0.9129955947136564,
+      "f1": 0.910989010989011,
+      "achieved": false
+    },
+    "ap": 0.9704561410365627
+  }
+}

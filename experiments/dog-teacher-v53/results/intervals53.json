@@ -1,0 +1,312 @@
+[
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_canine_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 32,
+    "differences": {
+      "precision": {
+        "point": 0.002631494923263533,
+        "percentile95": [
+          -0.010305126816072119,
+          0.014890552946560227
+        ]
+      },
+      "recall": {
+        "point": -0.007050528789659172,
+        "percentile95": [
+          -0.022988820485704657,
+          0.0091324200913242
+        ]
+      },
+      "f1": {
+        "point": -0.0021196009214301537,
+        "percentile95": [
+          -0.011792968056284275,
+          0.007345163312019173
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_environment_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 27,
+    "differences": {
+      "precision": {
+        "point": 0.0012719901117752563,
+        "percentile95": [
+          -0.009106822497239205,
+          0.01197269256675778
+        ]
+      },
+      "recall": {
+        "point": -0.009400705052878933,
+        "percentile95": [
+          -0.032183971832064014,
+          0.011074280762680987
+        ]
+      },
+      "f1": {
+        "point": -0.00396843692538007,
+        "percentile95": [
+          -0.01811911247391946,
+          0.008944659508095773
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_joint_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 34,
+    "differences": {
+      "precision": {
+        "point": 0.0031533312392361124,
+        "percentile95": [
+          -0.011341860808223556,
+          0.01770422103480574
+        ]
+      },
+      "recall": {
+        "point": -0.021151586368977626,
+        "percentile95": [
+          -0.04488778054862841,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.008879382182582107,
+        "percentile95": [
+          -0.02399300965195523,
+          0.00454845664588936
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_feedback_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 33,
+    "differences": {
+      "precision": {
+        "point": 0.0010339900736953123,
+        "percentile95": [
+          -0.013036474727450753,
+          0.01447808205965851
+        ]
+      },
+      "recall": {
+        "point": -0.016451233842538104,
+        "percentile95": [
+          -0.03767132503649531,
+          0.0024877172739791514
+        ]
+      },
+      "f1": {
+        "point": -0.007586848962544024,
+        "percentile95": [
+          -0.021197625105975594,
+          0.004527638645260197
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_transfer_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 37,
+    "differences": {
+      "precision": {
+        "point": 0.01625647250929252,
+        "percentile95": [
+          -0.0015639864272938338,
+          0.037085597391391625
+        ]
+      },
+      "recall": {
+        "point": -0.001175088131609825,
+        "percentile95": [
+          -0.03105590062111807,
+          0.030956343715049277
+        ]
+      },
+      "f1": {
+        "point": 0.007662417899626073,
+        "percentile95": [
+          -0.010946274016960878,
+          0.028407952532690756
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_base_single",
+    "right": "home53_separate_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 38,
+    "differences": {
+      "precision": {
+        "point": 0.017972605525997443,
+        "percentile95": [
+          0.005330921437471875,
+          0.031981801155169964
+        ]
+      },
+      "recall": {
+        "point": 0.003525264394829697,
+        "percentile95": [
+          -0.018258955539446623,
+          0.030428919357748503
+        ]
+      },
+      "f1": {
+        "point": 0.010862813485003175,
+        "percentile95": [
+          -0.002141981135845089,
+          0.02713125731237453
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home53_baseline",
+    "right": "home53_all",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 0,
+    "differences": {
+      "precision": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": 0.0,
+        "percentile95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice53_base_single",
+    "right": "voice53_separate_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 21,
+    "differences": {
+      "precision": {
+        "point": 0.00558172557343839,
+        "percentile95": [
+          -0.0051360959584961586,
+          0.017279475791322153
+        ]
+      },
+      "recall": {
+        "point": 0.0066079295154184425,
+        "percentile95": [
+          -0.005537098560354448,
+          0.023515579950188176
+        ]
+      },
+      "f1": {
+        "point": 0.006094545154791131,
+        "percentile95": [
+          -0.0011251713689016507,
+          0.016092417894786895
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice53_base_single",
+    "right": "voice53_transfer_single",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 24,
+    "differences": {
+      "precision": {
+        "point": -0.004899978334657384,
+        "percentile95": [
+          -0.02612070742230599,
+          0.010186616478791797
+        ]
+      },
+      "recall": {
+        "point": 0.0022026431718061845,
+        "percentile95": [
+          -0.017889488038974836,
+          0.02649930264993017
+        ]
+      },
+      "f1": {
+        "point": -0.0013623039913392976,
+        "percentile95": [
+          -0.012653694182897737,
+          0.008640547621871542
+        ]
+      }
+    }
+  },
+  {
+    "part": "valid",
+    "left": "voice53_baseline",
+    "right": "voice53_all",
+    "groups": 41,
+    "draws": 20000,
+    "changed_groups": 6,
+    "differences": {
+      "precision": {
+        "point": -0.0021279873668803573,
+        "percentile95": [
+          -0.007108720311914015,
+          0.0019104802313587418
+        ]
+      },
+      "recall": {
+        "point": -0.0011013215859030367,
+        "percentile95": [
+          -0.00779734698159856,
+          0.003125122261345884
+        ]
+      },
+      "f1": {
+        "point": -0.001616635151544421,
+        "percentile95": [
+          -0.005996359808571283,
+          0.0015240545456755097
+        ]
+      }
+    }
+  }
+]

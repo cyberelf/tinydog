@@ -1,0 +1,16 @@
+[
+  {
+    "right": "species62",
+    "total_pairs": 2,
+    "above_90": 2,
+    "above_90_files": 2,
+    "wide_pairs": 1,
+    "wide_left": 1,
+    "wide_right": 1,
+    "half_second": 1,
+    "narrow": 0,
+    "source_counts": {
+      "species62": 1
+    }
+  }
+]

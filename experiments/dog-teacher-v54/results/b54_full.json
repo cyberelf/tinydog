@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b54_full",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "b54_full_1901.txt",
+    "b54_full_1907.txt",
+    "b54_full_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.881391509605151,
+    "cut": -0.175,
+    "dev": {
+      "tp": 803,
+      "fp": 106,
+      "fn": 105,
+      "precision": 0.8833883388338833,
+      "recall": 0.8843612334801763,
+      "f1": 0.8838745184369841,
+      "achieved": false
+    },
+    "ap": 0.9576597238216695
+  }
+}

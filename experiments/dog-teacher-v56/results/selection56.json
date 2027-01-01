@@ -1,0 +1,49 @@
+{
+  "clear": {
+    "seen": {
+      "unsure_unmarked": 23,
+      "maybe_tag": 23,
+      "heard_tag": 30,
+      "unsure_tag": 25,
+      "heard_unmarked": 4,
+      "maybe_unmarked": 7,
+      "absent_tag": 3,
+      "absent_unmarked": 4
+    },
+    "included": {
+      "heard": 30,
+      "absent": 4
+    },
+    "windows": 581,
+    "heard_positive": 339,
+    "teacher_positive": 347,
+    "weight": 474.760009765625,
+    "add": 21,
+    "remove": 29,
+    "clipped_ends": 0
+  },
+  "extended": {
+    "seen": {
+      "unsure_unmarked": 23,
+      "maybe_tag": 23,
+      "heard_tag": 30,
+      "unsure_tag": 25,
+      "heard_unmarked": 4,
+      "maybe_unmarked": 7,
+      "absent_tag": 3,
+      "absent_unmarked": 4
+    },
+    "included": {
+      "maybe": 23,
+      "heard": 30,
+      "absent": 4
+    },
+    "windows": 959,
+    "heard_positive": 573,
+    "teacher_positive": 587,
+    "weight": 574.8040161132812,
+    "add": 45,
+    "remove": 59,
+    "clipped_ends": 0
+  }
+}

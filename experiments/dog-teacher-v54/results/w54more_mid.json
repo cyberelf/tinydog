@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w54more_mid",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "mid"
+  },
+  "models": [
+    "w54more_mid_1901.txt",
+    "w54more_mid_1907.txt",
+    "w54more_mid_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.42495745226039744,
+    "cut": -0.125,
+    "dev": {
+      "tp": 381,
+      "fp": 500,
+      "fn": 470,
+      "precision": 0.43246311010215666,
+      "recall": 0.44770857814336074,
+      "f1": 0.4399538106235566,
+      "achieved": false
+    },
+    "ap": 0.4204482466518119
+  }
+}

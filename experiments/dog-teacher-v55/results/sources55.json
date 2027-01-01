@@ -1,0 +1,66 @@
+{
+  "b55": {
+    "groups": 179,
+    "files": 1268,
+    "positive": 770,
+    "folds": [
+      {
+        "files": 253,
+        "positive": 154,
+        "groups": 20
+      },
+      {
+        "files": 255,
+        "positive": 155,
+        "groups": 47
+      },
+      {
+        "files": 253,
+        "positive": 153,
+        "groups": 31
+      },
+      {
+        "files": 253,
+        "positive": 154,
+        "groups": 50
+      },
+      {
+        "files": 254,
+        "positive": 154,
+        "groups": 31
+      }
+    ]
+  },
+  "w55": {
+    "groups": 4319,
+    "files": 4333,
+    "positive": 1607,
+    "folds": [
+      {
+        "files": 868,
+        "positive": 322,
+        "groups": 864
+      },
+      {
+        "files": 866,
+        "positive": 321,
+        "groups": 864
+      },
+      {
+        "files": 866,
+        "positive": 321,
+        "groups": 864
+      },
+      {
+        "files": 867,
+        "positive": 322,
+        "groups": 863
+      },
+      {
+        "files": 866,
+        "positive": 321,
+        "groups": 864
+      }
+    ]
+  }
+}

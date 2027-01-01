@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w54more_semantic",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "semantic"
+  },
+  "models": [
+    "w54more_semantic_1901.txt",
+    "w54more_semantic_1907.txt",
+    "w54more_semantic_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7452844051876775,
+    "cut": -0.35,
+    "dev": {
+      "tp": 639,
+      "fp": 205,
+      "fn": 212,
+      "precision": 0.7571090047393365,
+      "recall": 0.7508813160987075,
+      "f1": 0.7539823008849558,
+      "achieved": false
+    },
+    "ap": 0.8234392296688299
+  }
+}

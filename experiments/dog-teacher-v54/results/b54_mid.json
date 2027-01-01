@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b54_mid",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "mid"
+  },
+  "models": [
+    "b54_mid_1901.txt",
+    "b54_mid_1907.txt",
+    "b54_mid_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.8011760915854387,
+    "cut": -0.5,
+    "dev": {
+      "tp": 732,
+      "fp": 179,
+      "fn": 176,
+      "precision": 0.8035126234906695,
+      "recall": 0.8061674008810573,
+      "f1": 0.8048378229796591,
+      "achieved": false
+    },
+    "ap": 0.8809662881264076
+  }
+}

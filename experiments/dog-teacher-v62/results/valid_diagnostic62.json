@@ -1,0 +1,72 @@
+{
+  "global": {
+    "dog": {
+      "n": 115,
+      "positive": 113
+    },
+    "other": {
+      "n": 85,
+      "positive": 80
+    }
+  },
+  "patch": {
+    "dog": {
+      "n": 115,
+      "positive": 112
+    },
+    "other": {
+      "n": 85,
+      "positive": 79
+    }
+  },
+  "raw": {
+    "dog": {
+      "n": 115,
+      "positive": 112
+    },
+    "other": {
+      "n": 85,
+      "positive": 79
+    }
+  },
+  "clap": {
+    "dog": {
+      "n": 115,
+      "positive": 110
+    },
+    "other": {
+      "n": 85,
+      "positive": 75
+    }
+  },
+  "phrases": {
+    "dog": {
+      "n": 115,
+      "positive": 101
+    },
+    "other": {
+      "n": 85,
+      "positive": 79
+    }
+  },
+  "equal": {
+    "dog": {
+      "n": 115,
+      "positive": 112
+    },
+    "other": {
+      "n": 85,
+      "positive": 80
+    }
+  },
+  "reliable": {
+    "dog": {
+      "n": 115,
+      "positive": 104
+    },
+    "other": {
+      "n": 85,
+      "positive": 79
+    }
+  }
+}

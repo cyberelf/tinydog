@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w58_direct",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "direct"
+  },
+  "models": [
+    "w58_direct_1901.txt",
+    "w58_direct_1907.txt",
+    "w58_direct_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.821120100074064,
+    "cut": 0.45,
+    "dev": {
+      "tp": 707,
+      "fp": 153,
+      "fn": 144,
+      "precision": 0.8220930232558139,
+      "recall": 0.8307873090481787,
+      "f1": 0.8264172998246639,
+      "achieved": false
+    },
+    "ap": 0.9109207291298071
+  }
+}

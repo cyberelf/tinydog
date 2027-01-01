@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "tree": "lgb",
+    "vocal": true,
+    "mode": "full",
+    "target": "broad",
+    "view": "",
+    "mix": true,
+    "key": "b63_heavy",
+    "ranking": [
+      "any",
+      3.0,
+      2.0,
+      0.0
+    ]
+  },
+  "models": [
+    "b63_heavy_1901.txt",
+    "b63_heavy_1907.txt",
+    "b63_heavy_1913.txt"
+  ],
+  "windows": 13179,
+  "recordings": 1268,
+  "pairs": 30561
+}

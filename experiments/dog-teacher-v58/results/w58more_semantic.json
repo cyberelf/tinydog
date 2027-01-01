@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w58more_semantic",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "semantic"
+  },
+  "models": [
+    "w58more_semantic_1901.txt",
+    "w58more_semantic_1907.txt",
+    "w58more_semantic_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.831066238414612,
+    "cut": 0.1,
+    "dev": {
+      "tp": 708,
+      "fp": 142,
+      "fn": 143,
+      "precision": 0.8329411764705882,
+      "recall": 0.8319623971797885,
+      "f1": 0.8324514991181657,
+      "achieved": false
+    },
+    "ap": 0.927063884793594
+  }
+}

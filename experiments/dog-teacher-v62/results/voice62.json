@@ -1,0 +1,166 @@
+{
+  "results": {
+    "anchor": {
+      "total": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 22,
+        "far": 12,
+        "short": 38,
+        "long": 13
+      }
+    },
+    "global": {
+      "total": {
+        "tp": 858,
+        "fp": 55,
+        "fn": 50,
+        "precision": 0.9397590361445783,
+        "recall": 0.9449339207048458,
+        "f1": 0.942339373970346,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 23,
+        "far": 12,
+        "short": 37,
+        "long": 13
+      }
+    },
+    "patch": {
+      "total": {
+        "tp": 858,
+        "fp": 53,
+        "fn": 50,
+        "precision": 0.9418221734357849,
+        "recall": 0.9449339207048458,
+        "f1": 0.9433754810335349,
+        "achieved": false
+      },
+      "types": {
+        "empty": 19,
+        "near": 23,
+        "far": 11,
+        "short": 37,
+        "long": 13
+      }
+    },
+    "raw": {
+      "total": {
+        "tp": 858,
+        "fp": 54,
+        "fn": 50,
+        "precision": 0.9407894736842105,
+        "recall": 0.9449339207048458,
+        "f1": 0.9428571428571428,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 23,
+        "far": 11,
+        "short": 37,
+        "long": 13
+      }
+    },
+    "clap": {
+      "total": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 22,
+        "far": 12,
+        "short": 38,
+        "long": 13
+      }
+    },
+    "phrases": {
+      "total": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 22,
+        "far": 12,
+        "short": 38,
+        "long": 13
+      }
+    },
+    "equal": {
+      "total": {
+        "tp": 858,
+        "fp": 55,
+        "fn": 50,
+        "precision": 0.9397590361445783,
+        "recall": 0.9449339207048458,
+        "f1": 0.942339373970346,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 23,
+        "far": 12,
+        "short": 37,
+        "long": 13
+      }
+    },
+    "reliable": {
+      "total": {
+        "tp": 858,
+        "fp": 54,
+        "fn": 50,
+        "precision": 0.9407894736842105,
+        "recall": 0.9449339207048458,
+        "f1": 0.9428571428571428,
+        "achieved": false
+      },
+      "types": {
+        "empty": 20,
+        "near": 22,
+        "far": 12,
+        "short": 37,
+        "long": 13
+      }
+    },
+    "all": {
+      "total": {
+        "tp": 858,
+        "fp": 55,
+        "fn": 50,
+        "precision": 0.9397590361445783,
+        "recall": 0.9449339207048458,
+        "f1": 0.942339373970346,
+        "achieved": false
+      },
+      "types": {
+        "empty": 19,
+        "near": 24,
+        "far": 12,
+        "short": 37,
+        "long": 13
+      }
+    }
+  }
+}

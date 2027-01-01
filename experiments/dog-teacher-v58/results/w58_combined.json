@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w58_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "w58_combined_1901.txt",
+    "w58_combined_1907.txt",
+    "w58_combined_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8580535286844747,
+    "cut": 0.25,
+    "dev": {
+      "tp": 738,
+      "fp": 122,
+      "fn": 113,
+      "precision": 0.858139534883721,
+      "recall": 0.8672150411280846,
+      "f1": 0.8626534190531853,
+      "achieved": false
+    },
+    "ap": 0.9182210771637467
+  }
+}

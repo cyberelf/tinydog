@@ -1,0 +1,157 @@
+[
+  {
+    "part": "cal",
+    "left": "home56_clear_teacher",
+    "right": "home56_clear_heard",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 3,
+    "differences": {
+      "precision": {
+        "point": 0.0010178580294930573,
+        "percentile95": [
+          -0.00034549180518504973,
+          0.0034256049385049192
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          -0.0034129692832763903,
+          0.0033371340588776196
+        ]
+      },
+      "f1": {
+        "point": 0.00050922785738583,
+        "percentile95": [
+          -0.0015767777953731132,
+          0.0026859307010522
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home56_clear_teacher_single",
+    "right": "home56_clear_heard_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 16,
+    "differences": {
+      "precision": {
+        "point": -0.004233894825484308,
+        "percentile95": [
+          -0.011423806377487605,
+          0.0017949437644583243
+        ]
+      },
+      "recall": {
+        "point": -0.001175088131609825,
+        "percentile95": [
+          -0.008179959100204418,
+          0.005787078911400594
+        ]
+      },
+      "f1": {
+        "point": -0.0027071825108290204,
+        "percentile95": [
+          -0.007987629206684629,
+          0.002255445555472008
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home56_extended_teacher",
+    "right": "home56_extended_heard",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 2,
+    "differences": {
+      "precision": {
+        "point": 0.0008616404308202652,
+        "percentile95": [
+          -0.00042935846452424596,
+          0.003271424597437589
+        ]
+      },
+      "recall": {
+        "point": -0.001175088131609825,
+        "percentile95": [
+          -0.003942181340341633,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.00015672449938775035,
+        "percentile95": [
+          -0.0019809919524810702,
+          0.0014247539397757383
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home56_extended_teacher_single",
+    "right": "home56_extended_heard_single",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 13,
+    "differences": {
+      "precision": {
+        "point": 0.002041595089151027,
+        "percentile95": [
+          -0.0018823933093845056,
+          0.0063691185432204495
+        ]
+      },
+      "recall": {
+        "point": 0.0,
+        "percentile95": [
+          -0.009473808929907693,
+          0.009459659363505514
+        ]
+      },
+      "f1": {
+        "point": 0.0010219956637593786,
+        "percentile95": [
+          -0.004384566452331121,
+          0.006536165609345894
+        ]
+      }
+    }
+  },
+  {
+    "part": "cal",
+    "left": "home56_baseline",
+    "right": "home56_combined",
+    "groups": 585,
+    "draws": 20000,
+    "changed_groups": 3,
+    "differences": {
+      "precision": {
+        "point": 0.0007045024863984173,
+        "percentile95": [
+          -0.0007390542105748966,
+          0.003122800651081783
+        ]
+      },
+      "recall": {
+        "point": -0.002350176263219761,
+        "percentile95": [
+          -0.006198475278387336,
+          0.0
+        ]
+      },
+      "f1": {
+        "point": -0.0008201494877512205,
+        "percentile95": [
+          -0.003151141460521359,
+          0.0010871741296761494
+        ]
+      }
+    }
+  }
+]

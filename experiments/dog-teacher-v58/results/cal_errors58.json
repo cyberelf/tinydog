@@ -1,0 +1,138 @@
+{
+  "plus": {
+    "better_files": 12,
+    "worse_files": 22,
+    "changed_files": 35,
+    "all": {
+      "count": 11093,
+      "before": 225,
+      "after": 246,
+      "fixed_fp": 11,
+      "fixed_fn": 9,
+      "incorrect_fp": 24,
+      "incorrect_fn": 17
+    },
+    "positive": {
+      "count": 851,
+      "before": 112,
+      "after": 120,
+      "fixed_fp": 0,
+      "fixed_fn": 9,
+      "incorrect_fp": 0,
+      "incorrect_fn": 17
+    },
+    "short": {
+      "count": 241,
+      "before": 60,
+      "after": 63,
+      "fixed_fp": 0,
+      "fixed_fn": 4,
+      "incorrect_fp": 0,
+      "incorrect_fn": 7
+    },
+    "long": {
+      "count": 610,
+      "before": 52,
+      "after": 57,
+      "fixed_fp": 0,
+      "fixed_fn": 5,
+      "incorrect_fp": 0,
+      "incorrect_fn": 10
+    },
+    "empty": {
+      "count": 9651,
+      "before": 19,
+      "after": 23,
+      "fixed_fp": 5,
+      "fixed_fn": 0,
+      "incorrect_fp": 9,
+      "incorrect_fn": 0
+    },
+    "edge": {
+      "count": 147,
+      "before": 28,
+      "after": 35,
+      "fixed_fp": 0,
+      "fixed_fn": 0,
+      "incorrect_fp": 7,
+      "incorrect_fn": 0
+    },
+    "far": {
+      "count": 444,
+      "before": 66,
+      "after": 68,
+      "fixed_fp": 6,
+      "fixed_fn": 0,
+      "incorrect_fp": 8,
+      "incorrect_fn": 0
+    }
+  },
+  "combined": {
+    "better_files": 12,
+    "worse_files": 21,
+    "changed_files": 34,
+    "all": {
+      "count": 11093,
+      "before": 225,
+      "after": 247,
+      "fixed_fp": 12,
+      "fixed_fn": 11,
+      "incorrect_fp": 26,
+      "incorrect_fn": 19
+    },
+    "positive": {
+      "count": 851,
+      "before": 112,
+      "after": 120,
+      "fixed_fp": 0,
+      "fixed_fn": 11,
+      "incorrect_fp": 0,
+      "incorrect_fn": 19
+    },
+    "short": {
+      "count": 241,
+      "before": 60,
+      "after": 62,
+      "fixed_fp": 0,
+      "fixed_fn": 5,
+      "incorrect_fp": 0,
+      "incorrect_fn": 7
+    },
+    "long": {
+      "count": 610,
+      "before": 52,
+      "after": 58,
+      "fixed_fp": 0,
+      "fixed_fn": 6,
+      "incorrect_fp": 0,
+      "incorrect_fn": 12
+    },
+    "empty": {
+      "count": 9651,
+      "before": 19,
+      "after": 21,
+      "fixed_fp": 6,
+      "fixed_fn": 0,
+      "incorrect_fp": 8,
+      "incorrect_fn": 0
+    },
+    "edge": {
+      "count": 147,
+      "before": 28,
+      "after": 36,
+      "fixed_fp": 0,
+      "fixed_fn": 0,
+      "incorrect_fp": 8,
+      "incorrect_fn": 0
+    },
+    "far": {
+      "count": 444,
+      "before": 66,
+      "after": 70,
+      "fixed_fp": 6,
+      "fixed_fn": 0,
+      "incorrect_fp": 10,
+      "incorrect_fn": 0
+    }
+  }
+}

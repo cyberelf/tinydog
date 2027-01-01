@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w58_semantic",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "semantic"
+  },
+  "models": [
+    "w58_semantic_1901.txt",
+    "w58_semantic_1907.txt",
+    "w58_semantic_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8186830056475057,
+    "cut": 0.675,
+    "dev": {
+      "tp": 698,
+      "fp": 152,
+      "fn": 153,
+      "precision": 0.8211764705882353,
+      "recall": 0.8202115158636898,
+      "f1": 0.8206937095825985,
+      "achieved": false
+    },
+    "ap": 0.9110987491962923
+  }
+}

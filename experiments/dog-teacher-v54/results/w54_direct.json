@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_direct",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "direct"
+  },
+  "models": [
+    "w54_direct_1901.txt",
+    "w54_direct_1907.txt",
+    "w54_direct_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7260811477225991,
+    "cut": -0.0,
+    "dev": {
+      "tp": 626,
+      "fp": 230,
+      "fn": 225,
+      "precision": 0.7313084112149533,
+      "recall": 0.7356051703877791,
+      "f1": 0.7334504979496193,
+      "achieved": false
+    },
+    "ap": 0.8059594702481883
+  }
+}

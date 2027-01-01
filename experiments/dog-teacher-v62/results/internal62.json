@@ -1,0 +1,25 @@
+{
+  "left": [
+    "species62"
+  ],
+  "right": [
+    "species62"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 31,
+  "pairs": 2,
+  "overlaps": [
+    {
+      "left": "species62",
+      "right": "species62",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 1.0
+    }
+  ]
+}

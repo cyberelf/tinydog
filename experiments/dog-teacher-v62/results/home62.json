@@ -1,0 +1,256 @@
+{
+  "results": {
+    "anchor": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "global": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26
+    },
+    "patch": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26
+    },
+    "raw": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26
+    },
+    "clap": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "phrases": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "equal": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26
+    },
+    "reliable": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.9742268041237113,
+        "recall": 0.9895287958115183,
+        "f1": 0.9818181818181818,
+        "achieved": true
+      },
+      "negative_windows": 30
+    },
+    "all": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "types": {
+        "empty": 8,
+        "near": 32,
+        "far": 74,
+        "short": 63,
+        "long": 48
+      },
+      "weak": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "negative_windows": 26
+    }
+  }
+}

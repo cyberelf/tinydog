@@ -1,0 +1,33 @@
+{
+  "cfg": {
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "tree": "lgb",
+    "vocal": false,
+    "mode": "full",
+    "target": "broad",
+    "view": "",
+    "mix": true,
+    "key": "w63_edge",
+    "ranking": [
+      "edge",
+      1.0,
+      2.0,
+      0.0
+    ]
+  },
+  "models": [
+    "w63_edge_1901.txt",
+    "w63_edge_1907.txt",
+    "w63_edge_1913.txt"
+  ],
+  "windows": 16299,
+  "recordings": 866,
+  "pairs": 894
+}

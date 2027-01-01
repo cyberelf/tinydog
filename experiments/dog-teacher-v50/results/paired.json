@@ -1,0 +1,583 @@
+{
+  "cal": {
+    "sha256": "56383ee6919ae308fdb19b7cc1bd82b47f152a18df34ede362e22b27700a8f56",
+    "rows": 11093,
+    "changes": {
+      "anchor": {
+        "source": [
+          "cal_chain50",
+          "anchor",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible": {
+        "source": [
+          "cal_chain50",
+          "feasible",
+          "total"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "map_prior": {
+        "source": [
+          "cal_chain50",
+          "map_prior",
+          "total"
+        ],
+        "flip": [
+          717,
+          1131,
+          2413,
+          3315,
+          4139,
+          5821,
+          6502,
+          8007
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 1,
+          "incorrect_fp": 0,
+          "incorrect_fn": 5
+        }
+      },
+      "shape": {
+        "source": [
+          "cal_chain50",
+          "shape",
+          "total"
+        ],
+        "flip": [
+          1224,
+          1236,
+          1557,
+          3375,
+          4140,
+          5060,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 1,
+          "incorrect_fp": 3,
+          "incorrect_fn": 3
+        }
+      },
+      "prior": {
+        "source": [
+          "cal_chain50",
+          "prior",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          1333,
+          1334,
+          6708
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 4,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "evidence": {
+        "source": [
+          "cal_chain50",
+          "evidence",
+          "total"
+        ],
+        "flip": [
+          1131,
+          1236,
+          1333
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 2,
+          "incorrect_fp": 0,
+          "incorrect_fn": 1
+        }
+      },
+      "context": {
+        "source": [
+          "cal_chain50",
+          "context",
+          "total"
+        ],
+        "flip": [
+          1224,
+          1236,
+          6502
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "innovation": {
+        "source": [
+          "cal_chain50",
+          "innovation",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1224,
+          1236
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 18
+        }
+      },
+      "innovation_full": {
+        "source": [
+          "cal_chain50",
+          "innovation_full",
+          "total"
+        ],
+        "flip": [
+          1124,
+          1125,
+          1126,
+          1127,
+          1128,
+          1129,
+          1132,
+          1133,
+          1134,
+          1135,
+          1136,
+          1137,
+          1138,
+          1139,
+          1140,
+          1141,
+          1142,
+          1221,
+          1224,
+          1236,
+          1557,
+          2062,
+          3470,
+          3704,
+          4140,
+          5060,
+          6502,
+          6750,
+          7582,
+          9296
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 1,
+          "incorrect_fp": 4,
+          "incorrect_fn": 22
+        }
+      }
+    }
+  },
+  "weak": {
+    "sha256": "3c5fa0e682c6ededc9ff3ef2c13cd29d06d104001de40955f171f84969643810",
+    "rows": 1201,
+    "changes": {
+      "anchor": {
+        "source": [
+          "weak_chain50",
+          "anchor",
+          "recordings"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible": {
+        "source": [
+          "weak_chain50",
+          "feasible",
+          "recordings"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "map_prior": {
+        "source": [
+          "weak_chain50",
+          "map_prior",
+          "recordings"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "shape": {
+        "source": [
+          "weak_chain50",
+          "shape",
+          "recordings"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "prior": {
+        "source": [
+          "weak_chain50",
+          "prior",
+          "recordings"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "evidence": {
+        "source": [
+          "weak_chain50",
+          "evidence",
+          "recordings"
+        ],
+        "flip": [
+          377
+        ],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "context": {
+        "source": [
+          "weak_chain50",
+          "context",
+          "recordings"
+        ],
+        "flip": [],
+        "change": {
+          "fixed_fp": 0,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "innovation": {
+        "source": [
+          "weak_chain50",
+          "innovation",
+          "recordings"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      },
+      "innovation_full": {
+        "source": [
+          "weak_chain50",
+          "innovation_full",
+          "recordings"
+        ],
+        "flip": [
+          973
+        ],
+        "change": {
+          "fixed_fp": 1,
+          "fixed_fn": 0,
+          "incorrect_fp": 0,
+          "incorrect_fn": 0
+        }
+      }
+    }
+  },
+  "valid": {
+    "sha256": "497aeedb1303663da48fd88dbe8ae928a25ced99ca914bc20c5aa1de5066d46e",
+    "rows": 1903,
+    "changes": {
+      "anchor": {
+        "source": [
+          "valid_chain50",
+          "anchor",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "feasible": {
+        "source": [
+          "valid_chain50",
+          "feasible",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1144,
+          1336,
+          1626
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 0
+        }
+      },
+      "map_prior": {
+        "source": [
+          "valid_chain50",
+          "map_prior",
+          "total"
+        ],
+        "flip": [
+          176,
+          448,
+          490,
+          912,
+          1051,
+          1144,
+          1157,
+          1335,
+          1419
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 3,
+          "incorrect_fp": 2,
+          "incorrect_fn": 2
+        }
+      },
+      "shape": {
+        "source": [
+          "valid_chain50",
+          "shape",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1036,
+          1051,
+          1144,
+          1336,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 2
+        }
+      },
+      "prior": {
+        "source": [
+          "valid_chain50",
+          "prior",
+          "total"
+        ],
+        "flip": [
+          6,
+          448,
+          490,
+          912,
+          1012,
+          1051,
+          1144,
+          1157,
+          1335
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 3,
+          "incorrect_fn": 0
+        }
+      },
+      "evidence": {
+        "source": [
+          "valid_chain50",
+          "evidence",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          1012,
+          1051,
+          1144,
+          1157,
+          1335,
+          1419
+        ],
+        "change": {
+          "fixed_fp": 2,
+          "fixed_fn": 4,
+          "incorrect_fp": 2,
+          "incorrect_fn": 1
+        }
+      },
+      "context": {
+        "source": [
+          "valid_chain50",
+          "context",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1336
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 3,
+          "incorrect_fp": 1,
+          "incorrect_fn": 2
+        }
+      },
+      "innovation": {
+        "source": [
+          "valid_chain50",
+          "innovation",
+          "total"
+        ],
+        "flip": [
+          448,
+          490,
+          912,
+          993,
+          994,
+          1012,
+          1144,
+          1336
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 3,
+          "incorrect_fp": 0,
+          "incorrect_fn": 2
+        }
+      },
+      "innovation_full": {
+        "source": [
+          "valid_chain50",
+          "innovation_full",
+          "total"
+        ],
+        "flip": [
+          261,
+          448,
+          848,
+          912,
+          993,
+          994,
+          1012,
+          1036,
+          1051,
+          1144,
+          1185,
+          1336,
+          1419,
+          1446,
+          1450,
+          1552,
+          1827
+        ],
+        "change": {
+          "fixed_fp": 3,
+          "fixed_fn": 4,
+          "incorrect_fp": 5,
+          "incorrect_fn": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "anchor": {
+    "recordings": {
+      "tp": 104,
+      "fp": 7,
+      "fn": 11,
+      "precision": 0.9369369369369369,
+      "recall": 0.9043478260869565,
+      "f1": 0.9203539823008849,
+      "achieved": false
+    },
+    "interior_singletons": 1,
+    "edge_files": 3,
+    "total": {
+      "tp": 857,
+      "fp": 54,
+      "fn": 51,
+      "precision": 0.9407244785949506,
+      "recall": 0.9438325991189427,
+      "f1": 0.9422759758108851,
+      "achieved": false
+    }
+  },
+  "feasible": {
+    "recordings": {
+      "tp": 104,
+      "fp": 6,
+      "fn": 11,
+      "precision": 0.9454545454545454,
+      "recall": 0.9043478260869565,
+      "f1": 0.9244444444444444,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 3,
+    "total": {
+      "tp": 857,
+      "fp": 53,
+      "fn": 51,
+      "precision": 0.9417582417582417,
+      "recall": 0.9438325991189427,
+      "f1": 0.9427942794279428,
+      "achieved": false
+    }
+  },
+  "map_prior": {
+    "recordings": {
+      "tp": 104,
+      "fp": 7,
+      "fn": 11,
+      "precision": 0.9369369369369369,
+      "recall": 0.9043478260869565,
+      "f1": 0.9203539823008849,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 855,
+      "fp": 55,
+      "fn": 53,
+      "precision": 0.9395604395604396,
+      "recall": 0.9416299559471366,
+      "f1": 0.9405940594059405,
+      "achieved": false
+    }
+  },
+  "shape": {
+    "recordings": {
+      "tp": 103,
+      "fp": 6,
+      "fn": 12,
+      "precision": 0.944954128440367,
+      "recall": 0.8956521739130435,
+      "f1": 0.9196428571428571,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 856,
+      "fp": 55,
+      "fn": 52,
+      "precision": 0.9396267837541163,
+      "recall": 0.9427312775330396,
+      "f1": 0.9411764705882353,
+      "achieved": false
+    }
+  },
+  "prior": {
+    "recordings": {
+      "tp": 104,
+      "fp": 8,
+      "fn": 11,
+      "precision": 0.9285714285714286,
+      "recall": 0.9043478260869565,
+      "f1": 0.9162995594713657,
+      "achieved": false
+    },
+    "interior_singletons": 1,
+    "edge_files": 2,
+    "total": {
+      "tp": 858,
+      "fp": 56,
+      "fn": 50,
+      "precision": 0.9387308533916849,
+      "recall": 0.9449339207048458,
+      "f1": 0.9418221734357849,
+      "achieved": false
+    }
+  },
+  "evidence": {
+    "recordings": {
+      "tp": 104,
+      "fp": 7,
+      "fn": 11,
+      "precision": 0.9369369369369369,
+      "recall": 0.9043478260869565,
+      "f1": 0.9203539823008849,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 857,
+      "fp": 55,
+      "fn": 51,
+      "precision": 0.9396929824561403,
+      "recall": 0.9438325991189427,
+      "f1": 0.9417582417582417,
+      "achieved": false
+    }
+  },
+  "context": {
+    "recordings": {
+      "tp": 103,
+      "fp": 6,
+      "fn": 12,
+      "precision": 0.944954128440367,
+      "recall": 0.8956521739130435,
+      "f1": 0.9196428571428571,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 855,
+      "fp": 53,
+      "fn": 53,
+      "precision": 0.9416299559471366,
+      "recall": 0.9416299559471366,
+      "f1": 0.9416299559471366,
+      "achieved": false
+    }
+  },
+  "innovation": {
+    "recordings": {
+      "tp": 103,
+      "fp": 6,
+      "fn": 12,
+      "precision": 0.944954128440367,
+      "recall": 0.8956521739130435,
+      "f1": 0.9196428571428571,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 855,
+      "fp": 52,
+      "fn": 53,
+      "precision": 0.9426681367144433,
+      "recall": 0.9416299559471366,
+      "f1": 0.9421487603305785,
+      "achieved": false
+    }
+  },
+  "innovation_full": {
+    "recordings": {
+      "tp": 103,
+      "fp": 6,
+      "fn": 12,
+      "precision": 0.944954128440367,
+      "recall": 0.8956521739130435,
+      "f1": 0.9196428571428571,
+      "achieved": false
+    },
+    "interior_singletons": 0,
+    "edge_files": 2,
+    "total": {
+      "tp": 853,
+      "fp": 57,
+      "fn": 55,
+      "precision": 0.9373626373626374,
+      "recall": 0.9394273127753304,
+      "f1": 0.9383938393839384,
+      "achieved": false
+    }
+  }
+}

@@ -1,0 +1,1952 @@
+[
+  {
+    "first_seed": 5101,
+    "results": {
+      "anchor": [
+        855,
+        54,
+        53
+      ],
+      "anchor_feasible": [
+        855,
+        54,
+        53
+      ],
+      "time": [
+        857,
+        53,
+        51
+      ],
+      "time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "tracks": [
+        856,
+        54,
+        52
+      ],
+      "tracks_feasible": [
+        855,
+        54,
+        53
+      ],
+      "tracks_time": [
+        857,
+        52,
+        51
+      ],
+      "tracks_time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "gap": [
+        859,
+        56,
+        49
+      ],
+      "gap_feasible": [
+        859,
+        55,
+        49
+      ],
+      "gap_time": [
+        858,
+        55,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks": [
+        859,
+        55,
+        49
+      ],
+      "gap_tracks_feasible": [
+        859,
+        54,
+        49
+      ],
+      "gap_tracks_time": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language": [
+        856,
+        56,
+        52
+      ],
+      "language_feasible": [
+        858,
+        55,
+        50
+      ],
+      "language_time": [
+        856,
+        57,
+        52
+      ],
+      "language_time_feasible": [
+        858,
+        55,
+        50
+      ],
+      "language_tracks": [
+        856,
+        58,
+        52
+      ],
+      "language_tracks_feasible": [
+        858,
+        57,
+        50
+      ],
+      "language_tracks_time": [
+        856,
+        58,
+        52
+      ],
+      "language_tracks_time_feasible": [
+        858,
+        57,
+        50
+      ],
+      "language_gap": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_time": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_time_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_tracks": [
+        857,
+        56,
+        51
+      ],
+      "language_gap_tracks_feasible": [
+        857,
+        56,
+        51
+      ],
+      "language_gap_tracks_time": [
+        857,
+        56,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        857,
+        56,
+        51
+      ],
+      "inner_best": [
+        856,
+        55,
+        52
+      ],
+      "inner_best_feasible": [
+        858,
+        54,
+        50
+      ],
+      "inner_soft": [
+        856,
+        56,
+        52
+      ],
+      "inner_soft_feasible": [
+        857,
+        55,
+        51
+      ],
+      "mean": [
+        857,
+        55,
+        51
+      ],
+      "mean_feasible": [
+        856,
+        54,
+        52
+      ]
+    }
+  },
+  {
+    "first_seed": 5104,
+    "results": {
+      "anchor": [
+        856,
+        53,
+        52
+      ],
+      "anchor_feasible": [
+        855,
+        53,
+        53
+      ],
+      "time": [
+        858,
+        52,
+        50
+      ],
+      "time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "tracks": [
+        857,
+        53,
+        51
+      ],
+      "tracks_feasible": [
+        857,
+        53,
+        51
+      ],
+      "tracks_time": [
+        858,
+        52,
+        50
+      ],
+      "tracks_time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "gap": [
+        858,
+        54,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_time": [
+        859,
+        54,
+        49
+      ],
+      "gap_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "gap_tracks": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time": [
+        857,
+        54,
+        51
+      ],
+      "gap_tracks_time_feasible": [
+        857,
+        53,
+        51
+      ],
+      "language": [
+        860,
+        55,
+        48
+      ],
+      "language_feasible": [
+        861,
+        54,
+        47
+      ],
+      "language_time": [
+        859,
+        53,
+        49
+      ],
+      "language_time_feasible": [
+        859,
+        52,
+        49
+      ],
+      "language_tracks": [
+        861,
+        54,
+        47
+      ],
+      "language_tracks_feasible": [
+        861,
+        54,
+        47
+      ],
+      "language_tracks_time": [
+        859,
+        53,
+        49
+      ],
+      "language_tracks_time_feasible": [
+        859,
+        54,
+        49
+      ],
+      "language_gap": [
+        860,
+        52,
+        48
+      ],
+      "language_gap_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language_gap_time": [
+        857,
+        52,
+        51
+      ],
+      "language_gap_time_feasible": [
+        856,
+        53,
+        52
+      ],
+      "language_gap_tracks": [
+        861,
+        53,
+        47
+      ],
+      "language_gap_tracks_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_tracks_time": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks_time_feasible": [
+        857,
+        53,
+        51
+      ],
+      "inner_best": [
+        858,
+        53,
+        50
+      ],
+      "inner_best_feasible": [
+        858,
+        52,
+        50
+      ],
+      "inner_soft": [
+        859,
+        53,
+        49
+      ],
+      "inner_soft_feasible": [
+        859,
+        52,
+        49
+      ],
+      "mean": [
+        859,
+        52,
+        49
+      ],
+      "mean_feasible": [
+        859,
+        52,
+        49
+      ]
+    }
+  },
+  {
+    "first_seed": 5107,
+    "results": {
+      "anchor": [
+        855,
+        54,
+        53
+      ],
+      "anchor_feasible": [
+        856,
+        54,
+        52
+      ],
+      "time": [
+        857,
+        53,
+        51
+      ],
+      "time_feasible": [
+        857,
+        53,
+        51
+      ],
+      "tracks": [
+        856,
+        54,
+        52
+      ],
+      "tracks_feasible": [
+        856,
+        54,
+        52
+      ],
+      "tracks_time": [
+        857,
+        52,
+        51
+      ],
+      "tracks_time_feasible": [
+        857,
+        52,
+        51
+      ],
+      "gap": [
+        858,
+        54,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_time": [
+        857,
+        53,
+        51
+      ],
+      "gap_time_feasible": [
+        857,
+        53,
+        51
+      ],
+      "gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_time": [
+        857,
+        52,
+        51
+      ],
+      "gap_tracks_time_feasible": [
+        857,
+        52,
+        51
+      ],
+      "language": [
+        859,
+        55,
+        49
+      ],
+      "language_feasible": [
+        860,
+        54,
+        48
+      ],
+      "language_time": [
+        858,
+        54,
+        50
+      ],
+      "language_time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "language_tracks": [
+        858,
+        56,
+        50
+      ],
+      "language_tracks_feasible": [
+        859,
+        56,
+        49
+      ],
+      "language_tracks_time": [
+        860,
+        56,
+        48
+      ],
+      "language_tracks_time_feasible": [
+        859,
+        56,
+        49
+      ],
+      "language_gap": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language_gap_time": [
+        857,
+        51,
+        51
+      ],
+      "language_gap_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks": [
+        859,
+        55,
+        49
+      ],
+      "language_gap_tracks_feasible": [
+        860,
+        56,
+        48
+      ],
+      "language_gap_tracks_time": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        858,
+        55,
+        50
+      ],
+      "inner_best": [
+        858,
+        52,
+        50
+      ],
+      "inner_best_feasible": [
+        858,
+        52,
+        50
+      ],
+      "inner_soft": [
+        858,
+        52,
+        50
+      ],
+      "inner_soft_feasible": [
+        858,
+        52,
+        50
+      ],
+      "mean": [
+        857,
+        53,
+        51
+      ],
+      "mean_feasible": [
+        857,
+        53,
+        51
+      ]
+    }
+  },
+  {
+    "first_seed": 5110,
+    "results": {
+      "anchor": [
+        855,
+        53,
+        53
+      ],
+      "anchor_feasible": [
+        855,
+        53,
+        53
+      ],
+      "time": [
+        858,
+        52,
+        50
+      ],
+      "time_feasible": [
+        859,
+        52,
+        49
+      ],
+      "tracks": [
+        856,
+        53,
+        52
+      ],
+      "tracks_feasible": [
+        855,
+        53,
+        53
+      ],
+      "tracks_time": [
+        858,
+        52,
+        50
+      ],
+      "tracks_time_feasible": [
+        859,
+        52,
+        49
+      ],
+      "gap": [
+        858,
+        53,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_time": [
+        858,
+        53,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_time": [
+        857,
+        53,
+        51
+      ],
+      "gap_tracks_time_feasible": [
+        857,
+        53,
+        51
+      ],
+      "language": [
+        858,
+        53,
+        50
+      ],
+      "language_feasible": [
+        858,
+        54,
+        50
+      ],
+      "language_time": [
+        858,
+        53,
+        50
+      ],
+      "language_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "language_tracks": [
+        858,
+        55,
+        50
+      ],
+      "language_tracks_feasible": [
+        858,
+        56,
+        50
+      ],
+      "language_tracks_time": [
+        859,
+        55,
+        49
+      ],
+      "language_tracks_time_feasible": [
+        858,
+        56,
+        50
+      ],
+      "language_gap": [
+        859,
+        51,
+        49
+      ],
+      "language_gap_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_time": [
+        857,
+        51,
+        51
+      ],
+      "language_gap_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks": [
+        859,
+        53,
+        49
+      ],
+      "language_gap_tracks_feasible": [
+        860,
+        55,
+        48
+      ],
+      "language_gap_tracks_time": [
+        857,
+        53,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        858,
+        55,
+        50
+      ],
+      "inner_best": [
+        857,
+        54,
+        51
+      ],
+      "inner_best_feasible": [
+        857,
+        54,
+        51
+      ],
+      "inner_soft": [
+        858,
+        54,
+        50
+      ],
+      "inner_soft_feasible": [
+        858,
+        54,
+        50
+      ],
+      "mean": [
+        859,
+        51,
+        49
+      ],
+      "mean_feasible": [
+        859,
+        51,
+        49
+      ]
+    }
+  },
+  {
+    "first_seed": 5113,
+    "results": {
+      "anchor": [
+        855,
+        55,
+        53
+      ],
+      "anchor_feasible": [
+        855,
+        55,
+        53
+      ],
+      "time": [
+        858,
+        53,
+        50
+      ],
+      "time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "tracks": [
+        856,
+        55,
+        52
+      ],
+      "tracks_feasible": [
+        855,
+        55,
+        53
+      ],
+      "tracks_time": [
+        858,
+        52,
+        50
+      ],
+      "tracks_time_feasible": [
+        859,
+        52,
+        49
+      ],
+      "gap": [
+        858,
+        55,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        55,
+        50
+      ],
+      "gap_time": [
+        858,
+        55,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language": [
+        856,
+        55,
+        52
+      ],
+      "language_feasible": [
+        858,
+        55,
+        50
+      ],
+      "language_time": [
+        855,
+        55,
+        53
+      ],
+      "language_time_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_tracks": [
+        856,
+        57,
+        52
+      ],
+      "language_tracks_feasible": [
+        858,
+        57,
+        50
+      ],
+      "language_tracks_time": [
+        855,
+        56,
+        53
+      ],
+      "language_tracks_time_feasible": [
+        857,
+        56,
+        51
+      ],
+      "language_gap": [
+        856,
+        54,
+        52
+      ],
+      "language_gap_feasible": [
+        856,
+        54,
+        52
+      ],
+      "language_gap_time": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_time_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_tracks": [
+        856,
+        56,
+        52
+      ],
+      "language_gap_tracks_feasible": [
+        856,
+        56,
+        52
+      ],
+      "language_gap_tracks_time": [
+        857,
+        56,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        857,
+        56,
+        51
+      ],
+      "inner_best": [
+        854,
+        55,
+        54
+      ],
+      "inner_best_feasible": [
+        856,
+        54,
+        52
+      ],
+      "inner_soft": [
+        857,
+        56,
+        51
+      ],
+      "inner_soft_feasible": [
+        858,
+        55,
+        50
+      ],
+      "mean": [
+        857,
+        54,
+        51
+      ],
+      "mean_feasible": [
+        856,
+        54,
+        52
+      ]
+    }
+  },
+  {
+    "first_seed": 5116,
+    "results": {
+      "anchor": [
+        856,
+        54,
+        52
+      ],
+      "anchor_feasible": [
+        855,
+        54,
+        53
+      ],
+      "time": [
+        859,
+        53,
+        49
+      ],
+      "time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "tracks": [
+        856,
+        53,
+        52
+      ],
+      "tracks_feasible": [
+        855,
+        53,
+        53
+      ],
+      "tracks_time": [
+        859,
+        53,
+        49
+      ],
+      "tracks_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "gap": [
+        858,
+        54,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_time": [
+        859,
+        54,
+        49
+      ],
+      "gap_time_feasible": [
+        859,
+        54,
+        49
+      ],
+      "gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_time": [
+        859,
+        53,
+        49
+      ],
+      "gap_tracks_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language": [
+        861,
+        55,
+        47
+      ],
+      "language_feasible": [
+        861,
+        54,
+        47
+      ],
+      "language_time": [
+        859,
+        53,
+        49
+      ],
+      "language_time_feasible": [
+        861,
+        53,
+        47
+      ],
+      "language_tracks": [
+        860,
+        56,
+        48
+      ],
+      "language_tracks_feasible": [
+        860,
+        56,
+        48
+      ],
+      "language_tracks_time": [
+        859,
+        54,
+        49
+      ],
+      "language_tracks_time_feasible": [
+        861,
+        55,
+        47
+      ],
+      "language_gap": [
+        859,
+        52,
+        49
+      ],
+      "language_gap_feasible": [
+        860,
+        55,
+        48
+      ],
+      "language_gap_time": [
+        858,
+        52,
+        50
+      ],
+      "language_gap_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language_gap_tracks": [
+        860,
+        55,
+        48
+      ],
+      "language_gap_tracks_feasible": [
+        861,
+        56,
+        47
+      ],
+      "language_gap_tracks_time": [
+        858,
+        54,
+        50
+      ],
+      "language_gap_tracks_time_feasible": [
+        859,
+        55,
+        49
+      ],
+      "inner_best": [
+        861,
+        49,
+        47
+      ],
+      "inner_best_feasible": [
+        860,
+        50,
+        48
+      ],
+      "inner_soft": [
+        859,
+        52,
+        49
+      ],
+      "inner_soft_feasible": [
+        859,
+        52,
+        49
+      ],
+      "mean": [
+        859,
+        52,
+        49
+      ],
+      "mean_feasible": [
+        859,
+        52,
+        49
+      ]
+    }
+  },
+  {
+    "first_seed": 5119,
+    "results": {
+      "anchor": [
+        855,
+        54,
+        53
+      ],
+      "anchor_feasible": [
+        855,
+        54,
+        53
+      ],
+      "time": [
+        858,
+        53,
+        50
+      ],
+      "time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "tracks": [
+        856,
+        54,
+        52
+      ],
+      "tracks_feasible": [
+        855,
+        54,
+        53
+      ],
+      "tracks_time": [
+        858,
+        52,
+        50
+      ],
+      "tracks_time_feasible": [
+        859,
+        52,
+        49
+      ],
+      "gap": [
+        858,
+        54,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_time": [
+        859,
+        55,
+        49
+      ],
+      "gap_time_feasible": [
+        859,
+        55,
+        49
+      ],
+      "gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_time": [
+        859,
+        54,
+        49
+      ],
+      "gap_tracks_time_feasible": [
+        859,
+        54,
+        49
+      ],
+      "language": [
+        856,
+        55,
+        52
+      ],
+      "language_feasible": [
+        858,
+        55,
+        50
+      ],
+      "language_time": [
+        856,
+        56,
+        52
+      ],
+      "language_time_feasible": [
+        858,
+        55,
+        50
+      ],
+      "language_tracks": [
+        857,
+        57,
+        51
+      ],
+      "language_tracks_feasible": [
+        859,
+        57,
+        49
+      ],
+      "language_tracks_time": [
+        856,
+        57,
+        52
+      ],
+      "language_tracks_time_feasible": [
+        858,
+        57,
+        50
+      ],
+      "language_gap": [
+        856,
+        53,
+        52
+      ],
+      "language_gap_feasible": [
+        856,
+        54,
+        52
+      ],
+      "language_gap_time": [
+        857,
+        53,
+        51
+      ],
+      "language_gap_time_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_gap_tracks": [
+        857,
+        55,
+        51
+      ],
+      "language_gap_tracks_feasible": [
+        857,
+        56,
+        51
+      ],
+      "language_gap_tracks_time": [
+        857,
+        55,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        857,
+        56,
+        51
+      ],
+      "inner_best": [
+        858,
+        54,
+        50
+      ],
+      "inner_best_feasible": [
+        858,
+        54,
+        50
+      ],
+      "inner_soft": [
+        859,
+        54,
+        49
+      ],
+      "inner_soft_feasible": [
+        860,
+        54,
+        48
+      ],
+      "mean": [
+        860,
+        54,
+        48
+      ],
+      "mean_feasible": [
+        859,
+        54,
+        49
+      ]
+    }
+  },
+  {
+    "first_seed": 5122,
+    "results": {
+      "anchor": [
+        856,
+        54,
+        52
+      ],
+      "anchor_feasible": [
+        856,
+        53,
+        52
+      ],
+      "time": [
+        858,
+        54,
+        50
+      ],
+      "time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "tracks": [
+        856,
+        53,
+        52
+      ],
+      "tracks_feasible": [
+        856,
+        53,
+        52
+      ],
+      "tracks_time": [
+        858,
+        52,
+        50
+      ],
+      "tracks_time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "gap": [
+        858,
+        53,
+        50
+      ],
+      "gap_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_time": [
+        858,
+        55,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "gap_tracks_time": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language": [
+        857,
+        55,
+        51
+      ],
+      "language_feasible": [
+        858,
+        54,
+        50
+      ],
+      "language_time": [
+        859,
+        52,
+        49
+      ],
+      "language_time_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_tracks": [
+        857,
+        56,
+        51
+      ],
+      "language_tracks_feasible": [
+        858,
+        54,
+        50
+      ],
+      "language_tracks_time": [
+        859,
+        53,
+        49
+      ],
+      "language_tracks_time_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_gap": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_time": [
+        857,
+        53,
+        51
+      ],
+      "language_gap_time_feasible": [
+        856,
+        53,
+        52
+      ],
+      "language_gap_tracks": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks_feasible": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks_time": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_tracks_time_feasible": [
+        857,
+        55,
+        51
+      ],
+      "inner_best": [
+        858,
+        52,
+        50
+      ],
+      "inner_best_feasible": [
+        858,
+        51,
+        50
+      ],
+      "inner_soft": [
+        858,
+        53,
+        50
+      ],
+      "inner_soft_feasible": [
+        858,
+        52,
+        50
+      ],
+      "mean": [
+        859,
+        52,
+        49
+      ],
+      "mean_feasible": [
+        859,
+        51,
+        49
+      ]
+    }
+  },
+  {
+    "first_seed": 5125,
+    "results": {
+      "anchor": [
+        856,
+        54,
+        52
+      ],
+      "anchor_feasible": [
+        856,
+        53,
+        52
+      ],
+      "time": [
+        857,
+        53,
+        51
+      ],
+      "time_feasible": [
+        857,
+        52,
+        51
+      ],
+      "tracks": [
+        855,
+        53,
+        53
+      ],
+      "tracks_feasible": [
+        855,
+        53,
+        53
+      ],
+      "tracks_time": [
+        857,
+        52,
+        51
+      ],
+      "tracks_time_feasible": [
+        857,
+        52,
+        51
+      ],
+      "gap": [
+        857,
+        54,
+        51
+      ],
+      "gap_feasible": [
+        857,
+        53,
+        51
+      ],
+      "gap_time": [
+        858,
+        53,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        52,
+        50
+      ],
+      "gap_tracks": [
+        856,
+        53,
+        52
+      ],
+      "gap_tracks_feasible": [
+        856,
+        53,
+        52
+      ],
+      "gap_tracks_time": [
+        856,
+        53,
+        52
+      ],
+      "gap_tracks_time_feasible": [
+        856,
+        52,
+        52
+      ],
+      "language": [
+        860,
+        53,
+        48
+      ],
+      "language_feasible": [
+        861,
+        54,
+        47
+      ],
+      "language_time": [
+        860,
+        53,
+        48
+      ],
+      "language_time_feasible": [
+        861,
+        54,
+        47
+      ],
+      "language_tracks": [
+        860,
+        53,
+        48
+      ],
+      "language_tracks_feasible": [
+        861,
+        52,
+        47
+      ],
+      "language_tracks_time": [
+        861,
+        52,
+        47
+      ],
+      "language_tracks_time_feasible": [
+        861,
+        52,
+        47
+      ],
+      "language_gap": [
+        860,
+        54,
+        48
+      ],
+      "language_gap_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_time": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_time_feasible": [
+        860,
+        51,
+        48
+      ],
+      "language_gap_tracks": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_tracks_feasible": [
+        860,
+        53,
+        48
+      ],
+      "language_gap_tracks_time": [
+        860,
+        51,
+        48
+      ],
+      "language_gap_tracks_time_feasible": [
+        860,
+        51,
+        48
+      ],
+      "inner_best": [
+        860,
+        52,
+        48
+      ],
+      "inner_best_feasible": [
+        860,
+        51,
+        48
+      ],
+      "inner_soft": [
+        859,
+        53,
+        49
+      ],
+      "inner_soft_feasible": [
+        859,
+        52,
+        49
+      ],
+      "mean": [
+        860,
+        51,
+        48
+      ],
+      "mean_feasible": [
+        860,
+        51,
+        48
+      ]
+    }
+  },
+  {
+    "first_seed": 5128,
+    "results": {
+      "anchor": [
+        857,
+        54,
+        51
+      ],
+      "anchor_feasible": [
+        857,
+        53,
+        51
+      ],
+      "time": [
+        858,
+        53,
+        50
+      ],
+      "time_feasible": [
+        858,
+        53,
+        50
+      ],
+      "tracks": [
+        857,
+        53,
+        51
+      ],
+      "tracks_feasible": [
+        857,
+        53,
+        51
+      ],
+      "tracks_time": [
+        859,
+        53,
+        49
+      ],
+      "tracks_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "gap": [
+        857,
+        54,
+        51
+      ],
+      "gap_feasible": [
+        857,
+        54,
+        51
+      ],
+      "gap_time": [
+        858,
+        54,
+        50
+      ],
+      "gap_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks": [
+        857,
+        53,
+        51
+      ],
+      "gap_tracks_feasible": [
+        857,
+        53,
+        51
+      ],
+      "gap_tracks_time": [
+        858,
+        54,
+        50
+      ],
+      "gap_tracks_time_feasible": [
+        858,
+        54,
+        50
+      ],
+      "language": [
+        856,
+        54,
+        52
+      ],
+      "language_feasible": [
+        857,
+        56,
+        51
+      ],
+      "language_time": [
+        859,
+        52,
+        49
+      ],
+      "language_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language_tracks": [
+        856,
+        55,
+        52
+      ],
+      "language_tracks_feasible": [
+        857,
+        54,
+        51
+      ],
+      "language_tracks_time": [
+        860,
+        52,
+        48
+      ],
+      "language_tracks_time_feasible": [
+        859,
+        53,
+        49
+      ],
+      "language_gap": [
+        858,
+        53,
+        50
+      ],
+      "language_gap_feasible": [
+        857,
+        53,
+        51
+      ],
+      "language_gap_time": [
+        856,
+        52,
+        52
+      ],
+      "language_gap_time_feasible": [
+        855,
+        53,
+        53
+      ],
+      "language_gap_tracks": [
+        858,
+        52,
+        50
+      ],
+      "language_gap_tracks_feasible": [
+        857,
+        53,
+        51
+      ],
+      "language_gap_tracks_time": [
+        857,
+        52,
+        51
+      ],
+      "language_gap_tracks_time_feasible": [
+        856,
+        53,
+        52
+      ],
+      "inner_best": [
+        858,
+        50,
+        50
+      ],
+      "inner_best_feasible": [
+        858,
+        51,
+        50
+      ],
+      "inner_soft": [
+        860,
+        52,
+        48
+      ],
+      "inner_soft_feasible": [
+        860,
+        52,
+        48
+      ],
+      "mean": [
+        860,
+        51,
+        48
+      ],
+      "mean_feasible": [
+        860,
+        51,
+        48
+      ]
+    }
+  }
+]

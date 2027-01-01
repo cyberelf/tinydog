@@ -1,0 +1,74 @@
+{
+  "all": {
+    "files": 67,
+    "pairs": 4066,
+    "modes": {
+      "plain": {
+        "misordered": 317.0,
+        "incorrect_joint": 1478,
+        "average_rate": 0.08795806427500896
+      },
+      "within": {
+        "misordered": 307.0,
+        "incorrect_joint": 1502,
+        "average_rate": 0.08293654813628476
+      },
+      "gap": {
+        "misordered": 332.0,
+        "incorrect_joint": 1430,
+        "average_rate": 0.09046241291631985
+      },
+      "heavy": {
+        "misordered": 337.0,
+        "incorrect_joint": 1372,
+        "average_rate": 0.0918658663061648
+      },
+      "edge": {
+        "misordered": 327.0,
+        "incorrect_joint": 1392,
+        "average_rate": 0.08753263734607018
+      },
+      "adjacent": {
+        "misordered": 300.0,
+        "incorrect_joint": 1444,
+        "average_rate": 0.08061503295260979
+      }
+    }
+  },
+  "neighbors": {
+    "files": 67,
+    "pairs": 163,
+    "modes": {
+      "plain": {
+        "misordered": 8.0,
+        "incorrect_joint": 75,
+        "average_rate": 0.05223880597014925
+      },
+      "within": {
+        "misordered": 11.0,
+        "incorrect_joint": 77,
+        "average_rate": 0.06965174129353233
+      },
+      "gap": {
+        "misordered": 13.0,
+        "incorrect_joint": 74,
+        "average_rate": 0.08830845771144277
+      },
+      "heavy": {
+        "misordered": 16.0,
+        "incorrect_joint": 77,
+        "average_rate": 0.09577114427860696
+      },
+      "edge": {
+        "misordered": 10.0,
+        "incorrect_joint": 71,
+        "average_rate": 0.06965174129353233
+      },
+      "adjacent": {
+        "misordered": 7.0,
+        "incorrect_joint": 73,
+        "average_rate": 0.04477611940298507
+      }
+    }
+  }
+}

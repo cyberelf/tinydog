@@ -1,0 +1,135 @@
+{
+  "global": {
+    "dog": {
+      "n": 191,
+      "positive": 182
+    },
+    "other": {
+      "n": 1010,
+      "positive": 827
+    },
+    "cat": {
+      "n": 144,
+      "positive": 4
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9949461896451426
+  },
+  "patch": {
+    "dog": {
+      "n": 191,
+      "positive": 182
+    },
+    "other": {
+      "n": 1010,
+      "positive": 841
+    },
+    "cat": {
+      "n": 144,
+      "positive": 5
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9930919139034321
+  },
+  "raw": {
+    "dog": {
+      "n": 191,
+      "positive": 183
+    },
+    "other": {
+      "n": 1010,
+      "positive": 659
+    },
+    "cat": {
+      "n": 144,
+      "positive": 4
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9945462478184992
+  },
+  "clap": {
+    "dog": {
+      "n": 191,
+      "positive": 182
+    },
+    "other": {
+      "n": 1010,
+      "positive": 661
+    },
+    "cat": {
+      "n": 144,
+      "positive": 3
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9935282140779523
+  },
+  "phrases": {
+    "dog": {
+      "n": 191,
+      "positive": 178
+    },
+    "other": {
+      "n": 1010,
+      "positive": 859
+    },
+    "cat": {
+      "n": 144,
+      "positive": 7
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9838205351948808
+  },
+  "equal": {
+    "dog": {
+      "n": 191,
+      "positive": 184
+    },
+    "other": {
+      "n": 1010,
+      "positive": 857
+    },
+    "cat": {
+      "n": 144,
+      "positive": 2
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9944371727748691
+  },
+  "reliable": {
+    "dog": {
+      "n": 191,
+      "positive": 179
+    },
+    "other": {
+      "n": 1010,
+      "positive": 852
+    },
+    "cat": {
+      "n": 144,
+      "positive": 2
+    },
+    "mixed": {
+      "n": 3,
+      "positive": 0
+    },
+    "dog_vs_cat_auc": 0.9907649796393252
+  }
+}

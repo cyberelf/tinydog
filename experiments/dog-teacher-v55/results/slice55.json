@@ -1,0 +1,847 @@
+{
+  "room": {
+    "original": 3274,
+    "added": 1594,
+    "only_original": 12,
+    "mixed": 1537,
+    "new_recording": 57,
+    "Dog": 7,
+    "Bark": 726,
+    "Yip": 91,
+    "Bow-wow": 16,
+    "Growling": 389,
+    "Whimper (dog)": 105,
+    "Howl": 106,
+    "Pant (dog)": 300
+  },
+  "cal": {
+    "original": 556,
+    "added": 295,
+    "only_original": 1,
+    "mixed": 221,
+    "new_recording": 74,
+    "Dog": 2,
+    "Bark": 169,
+    "Yip": 19,
+    "Bow-wow": 2,
+    "Growling": 66,
+    "Whimper (dog)": 18,
+    "Howl": 14,
+    "Pant (dog)": 30
+  },
+  "home": {
+    "anchor": {
+      "total": {
+        "tp": 740,
+        "fp": 114,
+        "fn": 111,
+        "precision": 0.8665105386416861,
+        "recall": 0.8695652173913043,
+        "f1": 0.8680351906158358,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 88,
+          "short_fn": 43,
+          "files": 26
+        },
+        "added": {
+          "positive": 295,
+          "fn": 23,
+          "short_fn": 20,
+          "files": 12
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 11,
+          "short_fn": 8,
+          "files": 8
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 12,
+          "short_fn": 12,
+          "files": 4
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 13,
+          "short_fn": 13,
+          "files": 5
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 5,
+          "short_fn": 3,
+          "files": 3
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 2,
+          "short_fn": 2,
+          "files": 2
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 8,
+        "near": 32,
+        "far": 74
+      },
+      "files_better": 0,
+      "files_worse": 0,
+      "net_top3": 0,
+      "fixed": 0,
+      "regressed": 0
+    },
+    "duration_cost_tracks_signed_contrast": {
+      "total": {
+        "tp": 744,
+        "fp": 104,
+        "fn": 107,
+        "precision": 0.8773584905660378,
+        "recall": 0.8742655699177438,
+        "f1": 0.8758092995879929,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 84,
+          "short_fn": 43,
+          "files": 26
+        },
+        "added": {
+          "positive": 295,
+          "fn": 23,
+          "short_fn": 20,
+          "files": 12
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 12,
+          "short_fn": 9,
+          "files": 9
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 11,
+          "short_fn": 11,
+          "files": 3
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 13,
+          "short_fn": 13,
+          "files": 5
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 6,
+          "short_fn": 4,
+          "files": 4
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 5,
+        "near": 31,
+        "far": 68
+      },
+      "files_better": 9,
+      "files_worse": 8,
+      "net_top3": 13,
+      "fixed": 23,
+      "regressed": 9
+    },
+    "anchor_tracks_contrast": {
+      "total": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 89,
+          "short_fn": 42,
+          "files": 27
+        },
+        "added": {
+          "positive": 295,
+          "fn": 22,
+          "short_fn": 19,
+          "files": 11
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 11,
+          "short_fn": 8,
+          "files": 8
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 11,
+          "short_fn": 11,
+          "files": 3
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 12,
+          "short_fn": 12,
+          "files": 4
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 5,
+          "short_fn": 3,
+          "files": 3
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 2,
+          "short_fn": 2,
+          "files": 2
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 9,
+        "near": 31,
+        "far": 69
+      },
+      "files_better": 6,
+      "files_worse": 5,
+      "net_top3": 6,
+      "fixed": 10,
+      "regressed": 5
+    },
+    "mean": {
+      "total": {
+        "tp": 744,
+        "fp": 111,
+        "fn": 107,
+        "precision": 0.8701754385964913,
+        "recall": 0.8742655699177438,
+        "f1": 0.8722157092614302,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 85,
+          "short_fn": 44,
+          "files": 27
+        },
+        "added": {
+          "positive": 295,
+          "fn": 22,
+          "short_fn": 19,
+          "files": 11
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 11,
+          "short_fn": 8,
+          "files": 8
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 11,
+          "short_fn": 11,
+          "files": 3
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 13,
+          "short_fn": 13,
+          "files": 5
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 5,
+          "short_fn": 3,
+          "files": 3
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 8,
+        "near": 32,
+        "far": 71
+      },
+      "files_better": 6,
+      "files_worse": 2,
+      "net_top3": 7,
+      "fixed": 10,
+      "regressed": 3
+    },
+    "inner_best": {
+      "total": {
+        "tp": 737,
+        "fp": 110,
+        "fn": 114,
+        "precision": 0.8701298701298701,
+        "recall": 0.8660399529964747,
+        "f1": 0.8680800942285041,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 92,
+          "short_fn": 44,
+          "files": 28
+        },
+        "added": {
+          "positive": 295,
+          "fn": 22,
+          "short_fn": 19,
+          "files": 11
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 11,
+          "short_fn": 8,
+          "files": 8
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 11,
+          "short_fn": 11,
+          "files": 3
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 13,
+          "short_fn": 13,
+          "files": 5
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 5,
+          "short_fn": 3,
+          "files": 3
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 8,
+        "near": 31,
+        "far": 71
+      },
+      "files_better": 5,
+      "files_worse": 6,
+      "net_top3": 5,
+      "fixed": 7,
+      "regressed": 6
+    },
+    "inner_soft": {
+      "total": {
+        "tp": 743,
+        "fp": 111,
+        "fn": 108,
+        "precision": 0.870023419203747,
+        "recall": 0.8730904817861339,
+        "f1": 0.8715542521994135,
+        "achieved": false
+      },
+      "positive": {
+        "original": {
+          "positive": 556,
+          "fn": 86,
+          "short_fn": 44,
+          "files": 27
+        },
+        "added": {
+          "positive": 295,
+          "fn": 22,
+          "short_fn": 19,
+          "files": 11
+        },
+        "only_original": {
+          "positive": 1,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "mixed": {
+          "positive": 221,
+          "fn": 11,
+          "short_fn": 8,
+          "files": 8
+        },
+        "new_recording": {
+          "positive": 74,
+          "fn": 11,
+          "short_fn": 11,
+          "files": 3
+        },
+        "Dog": {
+          "positive": 2,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bark": {
+          "positive": 169,
+          "fn": 13,
+          "short_fn": 13,
+          "files": 5
+        },
+        "Yip": {
+          "positive": 19,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Bow-wow": {
+          "positive": 2,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Growling": {
+          "positive": 66,
+          "fn": 5,
+          "short_fn": 3,
+          "files": 3
+        },
+        "Whimper (dog)": {
+          "positive": 18,
+          "fn": 1,
+          "short_fn": 1,
+          "files": 1
+        },
+        "Howl": {
+          "positive": 14,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        },
+        "Pant (dog)": {
+          "positive": 30,
+          "fn": 2,
+          "short_fn": 1,
+          "files": 1
+        }
+      },
+      "false_alarms": {
+        "empty": 8,
+        "near": 32,
+        "far": 71
+      },
+      "files_better": 5,
+      "files_worse": 2,
+      "net_top3": 7,
+      "fixed": 9,
+      "regressed": 3
+    }
+  },
+  "voice": {
+    "anchor": {
+      "total": {
+        "tp": 857,
+        "fp": 54,
+        "fn": 51,
+        "precision": 0.9407244785949506,
+        "recall": 0.9438325991189427,
+        "f1": 0.9422759758108851,
+        "achieved": false
+      },
+      "positive": {
+        "dog_only": {
+          "positive": 772,
+          "fn": 42,
+          "short_fn": 33,
+          "files": 24
+        },
+        "mixed_only": {
+          "positive": 103,
+          "fn": 9,
+          "short_fn": 5,
+          "files": 7
+        },
+        "both": {
+          "positive": 33,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        }
+      },
+      "false_alarms": {
+        "empty": 20,
+        "near": 22,
+        "far": 12
+      },
+      "files_better": 0,
+      "files_worse": 0,
+      "net_top3": 0,
+      "fixed": 0,
+      "regressed": 0
+    },
+    "mean_feasible": {
+      "total": {
+        "tp": 858,
+        "fp": 51,
+        "fn": 50,
+        "precision": 0.9438943894389439,
+        "recall": 0.9449339207048458,
+        "f1": 0.9444138690148597,
+        "achieved": false
+      },
+      "positive": {
+        "dog_only": {
+          "positive": 772,
+          "fn": 41,
+          "short_fn": 32,
+          "files": 23
+        },
+        "mixed_only": {
+          "positive": 103,
+          "fn": 9,
+          "short_fn": 5,
+          "files": 7
+        },
+        "both": {
+          "positive": 33,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        }
+      },
+      "false_alarms": {
+        "empty": 18,
+        "near": 22,
+        "far": 11
+      },
+      "files_better": 5,
+      "files_worse": 1,
+      "net_top3": 3,
+      "fixed": 5,
+      "regressed": 1
+    },
+    "language_time": {
+      "total": {
+        "tp": 860,
+        "fp": 52,
+        "fn": 48,
+        "precision": 0.9429824561403509,
+        "recall": 0.947136563876652,
+        "f1": 0.945054945054945,
+        "achieved": false
+      },
+      "positive": {
+        "dog_only": {
+          "positive": 772,
+          "fn": 39,
+          "short_fn": 31,
+          "files": 23
+        },
+        "mixed_only": {
+          "positive": 103,
+          "fn": 9,
+          "short_fn": 5,
+          "files": 7
+        },
+        "both": {
+          "positive": 33,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        }
+      },
+      "false_alarms": {
+        "empty": 18,
+        "near": 23,
+        "far": 11
+      },
+      "files_better": 8,
+      "files_worse": 4,
+      "net_top3": 4,
+      "fixed": 9,
+      "regressed": 4
+    },
+    "inner_best": {
+      "total": {
+        "tp": 860,
+        "fp": 56,
+        "fn": 48,
+        "precision": 0.9388646288209607,
+        "recall": 0.947136563876652,
+        "f1": 0.9429824561403509,
+        "achieved": false
+      },
+      "positive": {
+        "dog_only": {
+          "positive": 772,
+          "fn": 39,
+          "short_fn": 30,
+          "files": 22
+        },
+        "mixed_only": {
+          "positive": 103,
+          "fn": 9,
+          "short_fn": 5,
+          "files": 7
+        },
+        "both": {
+          "positive": 33,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        }
+      },
+      "false_alarms": {
+        "empty": 20,
+        "near": 24,
+        "far": 12
+      },
+      "files_better": 5,
+      "files_worse": 4,
+      "net_top3": 3,
+      "fixed": 5,
+      "regressed": 4
+    },
+    "inner_soft": {
+      "total": {
+        "tp": 859,
+        "fp": 53,
+        "fn": 49,
+        "precision": 0.9418859649122807,
+        "recall": 0.9460352422907489,
+        "f1": 0.9439560439560439,
+        "achieved": false
+      },
+      "positive": {
+        "dog_only": {
+          "positive": 772,
+          "fn": 40,
+          "short_fn": 31,
+          "files": 23
+        },
+        "mixed_only": {
+          "positive": 103,
+          "fn": 9,
+          "short_fn": 5,
+          "files": 7
+        },
+        "both": {
+          "positive": 33,
+          "fn": 0,
+          "short_fn": 0,
+          "files": 0
+        }
+      },
+      "false_alarms": {
+        "empty": 19,
+        "near": 23,
+        "far": 11
+      },
+      "files_better": 6,
+      "files_worse": 3,
+      "net_top3": 3,
+      "fixed": 6,
+      "regressed": 3
+    }
+  }
+}

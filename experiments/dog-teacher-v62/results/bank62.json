@@ -1,0 +1,25 @@
+{
+  "samples": 89,
+  "leave_one_out": {
+    "global": {
+      "auc": 1.0,
+      "correct": 89
+    },
+    "patch": {
+      "auc": 1.0,
+      "correct": 89
+    },
+    "raw": {
+      "auc": 1.0,
+      "correct": 89
+    },
+    "clap": {
+      "auc": 1.0,
+      "correct": 89
+    },
+    "phrases": {
+      "auc": 1.0,
+      "correct": 89
+    }
+  }
+}

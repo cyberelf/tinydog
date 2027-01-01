@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b58_combined",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "b58_combined_1901.txt",
+    "b58_combined_1907.txt",
+    "b58_combined_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9291269917841234,
+    "cut": -0.425,
+    "dev": {
+      "tp": 846,
+      "fp": 64,
+      "fn": 62,
+      "precision": 0.9296703296703297,
+      "recall": 0.9317180616740088,
+      "f1": 0.9306930693069307,
+      "achieved": false
+    },
+    "ap": 0.9821251354573831
+  }
+}

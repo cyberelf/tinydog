@@ -150,3 +150,11 @@ V12 家庭录音比 V11 少了 9 个误报，多漏 6 窗。犬声录音多了 2
 [V42](../experiments/dog-teacher-v42/) 把整条漏报和局部漏报分开，附匿名复听记录。[V43](../experiments/dog-teacher-v43/) 和 [V44](../experiments/dog-teacher-v44/) 只复查整段没过线的候选。后者在家庭开发主分折补回 3 窗，另一批家庭录音多误报 3 条。
 
 [V45](../experiments/dog-teacher-v45/) 比较单窗和不同长度的前后文。[V46](../experiments/dog-teacher-v46/) 在保留时间位置的情况下将当前一秒静音，家庭开发集的平均精度仍为 81.09%。[V47](../experiments/dog-teacher-v47/) 让家庭和犬声共用判断规则时，犬声开发集误报增至 204 窗。
+
+## V49 至 V63 模型组合与逐窗判断
+
+[V49](../experiments/dog-teacher-v49/) 用家庭和犬声两个模型的差值调整整条录音的判断。[V50](../experiments/dog-teacher-v50/) 检查重叠窗口是否相互矛盾。[V51](../experiments/dog-teacher-v51/) 和 [V52](../experiments/dog-teacher-v52/) 分别组合两批数据上的候选，并增加对无犬声录音误报的检查。
+
+[V53](../experiments/dog-teacher-v53/) 增加环境声音辅助任务。[V54](../experiments/dog-teacher-v54/) 和 [V58](../experiments/dog-teacher-v58/) 在短时间段比较声音和文字的相似度。[V55](../experiments/dog-teacher-v55/) 训练第二层分类器。[V56](../experiments/dog-teacher-v56/) 把试听估计的犬声时间用于训练。[V57](../experiments/dog-teacher-v57/) 检查共享半秒的预测。
+
+[V59](../experiments/dog-teacher-v59/) 找同一条录音里的相似片段。[V60](../experiments/dog-teacher-v60/) 根据声音与位置决定各模型的权重。[V61](../experiments/dog-teacher-v61/) 把文字查询用于整段判断。[V62](../experiments/dog-teacher-v62/) 引入犬猫声音训练。[V63](../experiments/dog-teacher-v63/) 训练模型将同一条录音中的正窗排在负窗之前，犬声单模型有改进，合入原系统后误报和漏报均增加。

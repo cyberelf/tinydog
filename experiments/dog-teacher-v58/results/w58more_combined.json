@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w58more_combined",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "full"
+  },
+  "models": [
+    "w58more_combined_1901.txt",
+    "w58more_combined_1907.txt",
+    "w58more_combined_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8557574258127845,
+    "cut": 0.125,
+    "dev": {
+      "tp": 731,
+      "fp": 121,
+      "fn": 120,
+      "precision": 0.857981220657277,
+      "recall": 0.8589894242068156,
+      "f1": 0.8584850264239577,
+      "achieved": false
+    },
+    "ap": 0.9399763292874299
+  }
+}

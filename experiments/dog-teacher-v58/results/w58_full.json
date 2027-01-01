@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w58_full",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "w58_full_1901.txt",
+    "w58_full_1907.txt",
+    "w58_full_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8326278027310295,
+    "cut": 0.475,
+    "dev": {
+      "tp": 717,
+      "fp": 145,
+      "fn": 134,
+      "precision": 0.8317865429234339,
+      "recall": 0.8425381903642774,
+      "f1": 0.8371278458844134,
+      "achieved": false
+    },
+    "ap": 0.9171943252579629
+  }
+}

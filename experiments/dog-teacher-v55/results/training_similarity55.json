@@ -1,0 +1,76 @@
+{
+  "left": [
+    "strong",
+    "room",
+    "extra",
+    "animal"
+  ],
+  "right": [
+    "strong",
+    "room",
+    "extra",
+    "animal"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 4648,
+  "pairs": 369,
+  "overlaps": [
+    {
+      "left": "animal",
+      "right": "animal",
+      "possible": 17,
+      "high_corr": 17,
+      "left_files": 14,
+      "right_files": 14,
+      "max_correlation": 0.999485
+    },
+    {
+      "left": "extra",
+      "right": "extra",
+      "possible": 157,
+      "high_corr": 129,
+      "left_files": 32,
+      "right_files": 33,
+      "max_correlation": 0.999531
+    },
+    {
+      "left": "room",
+      "right": "animal",
+      "possible": 20,
+      "high_corr": 19,
+      "left_files": 7,
+      "right_files": 8,
+      "max_correlation": 0.990916
+    },
+    {
+      "left": "room",
+      "right": "extra",
+      "possible": 140,
+      "high_corr": 121,
+      "left_files": 15,
+      "right_files": 29,
+      "max_correlation": 0.999609
+    },
+    {
+      "left": "room",
+      "right": "room",
+      "possible": 33,
+      "high_corr": 28,
+      "left_files": 14,
+      "right_files": 12,
+      "max_correlation": 0.999312
+    },
+    {
+      "left": "strong",
+      "right": "strong",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 2,
+      "max_correlation": 0.98412
+    }
+  ]
+}

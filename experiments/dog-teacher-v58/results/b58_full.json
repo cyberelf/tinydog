@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "b58_full",
+    "tree": "lgb",
+    "vocal": true,
+    "parts": [
+      "strong"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "full"
+  },
+  "models": [
+    "b58_full_1901.txt",
+    "b58_full_1907.txt",
+    "b58_full_1913.txt"
+  ],
+  "rows": 13179,
+  "positive_weight": 6788.0,
+  "metrics": {
+    "score": 0.9112152933475621,
+    "cut": -0.65,
+    "dev": {
+      "tp": 828,
+      "fp": 80,
+      "fn": 80,
+      "precision": 0.9118942731277533,
+      "recall": 0.9118942731277533,
+      "f1": 0.9118942731277533,
+      "achieved": false
+    },
+    "ap": 0.9726809166591901
+  }
+}

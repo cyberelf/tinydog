@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_late",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "late"
+  },
+  "models": [
+    "w54_late_1901.txt",
+    "w54_late_1907.txt",
+    "w54_late_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.7406811911941367,
+    "cut": -0.325,
+    "dev": {
+      "tp": 646,
+      "fp": 225,
+      "fn": 205,
+      "precision": 0.7416762342135477,
+      "recall": 0.7591069330199764,
+      "f1": 0.7502903600464577,
+      "achieved": false
+    },
+    "ap": 0.8151936809035373
+  }
+}

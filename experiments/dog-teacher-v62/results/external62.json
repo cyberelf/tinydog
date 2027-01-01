@@ -1,0 +1,59 @@
+{
+  "left": [
+    "fresh",
+    "test",
+    "valid",
+    "cal",
+    "weak",
+    "public",
+    "external",
+    "animaldev",
+    "play",
+    "strong",
+    "room",
+    "extra",
+    "animal",
+    "supplement",
+    "background",
+    "domestic",
+    "synthetic"
+  ],
+  "right": [
+    "species62"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 909,
+  "pairs": 6,
+  "overlaps": [
+    {
+      "left": "animal",
+      "right": "species62",
+      "possible": 1,
+      "high_corr": 0,
+      "left_files": 0,
+      "right_files": 0,
+      "max_correlation": 0.896747
+    },
+    {
+      "left": "public",
+      "right": "species62",
+      "possible": 4,
+      "high_corr": 4,
+      "left_files": 2,
+      "right_files": 4,
+      "max_correlation": 0.999888
+    },
+    {
+      "left": "synthetic",
+      "right": "species62",
+      "possible": 1,
+      "high_corr": 0,
+      "left_files": 0,
+      "right_files": 0,
+      "max_correlation": 0.794878
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w58more_raw",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "raw"
+  },
+  "models": [
+    "w58more_raw_1901.txt",
+    "w58more_raw_1907.txt",
+    "w58more_raw_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8282557415993878,
+    "cut": -0.275,
+    "dev": {
+      "tp": 719,
+      "fp": 149,
+      "fn": 132,
+      "precision": 0.8283410138248848,
+      "recall": 0.8448883666274971,
+      "f1": 0.8365328679464805,
+      "achieved": false
+    },
+    "ap": 0.8978711386852211
+  }
+}

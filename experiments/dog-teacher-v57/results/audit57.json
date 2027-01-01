@@ -1,0 +1,382 @@
+{
+  "cal": {
+    "binary_to_edge_joint": {
+      "all": {
+        "count": 11093,
+        "before": 237,
+        "after": 245,
+        "fixed_fp": 6,
+        "fixed_fn": 3,
+        "incorrect_fp": 9,
+        "incorrect_fn": 8
+      },
+      "one": {
+        "count": 235,
+        "before": 65,
+        "after": 67,
+        "fixed_fp": 0,
+        "fixed_fn": 2,
+        "incorrect_fp": 0,
+        "incorrect_fn": 4
+      },
+      "both": {
+        "count": 616,
+        "before": 53,
+        "after": 56,
+        "fixed_fp": 0,
+        "fixed_fn": 1,
+        "incorrect_fp": 0,
+        "incorrect_fn": 4
+      },
+      "near_negative": {
+        "count": 147,
+        "before": 26,
+        "after": 28,
+        "fixed_fp": 1,
+        "fixed_fn": 0,
+        "incorrect_fp": 3,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 10095,
+        "before": 93,
+        "after": 94,
+        "fixed_fp": 5,
+        "fixed_fn": 0,
+        "incorrect_fp": 6,
+        "incorrect_fn": 0
+      }
+    },
+    "edge_local_to_edge_joint": {
+      "all": {
+        "count": 11093,
+        "before": 243,
+        "after": 245,
+        "fixed_fp": 5,
+        "fixed_fn": 5,
+        "incorrect_fp": 6,
+        "incorrect_fn": 6
+      },
+      "one": {
+        "count": 235,
+        "before": 63,
+        "after": 67,
+        "fixed_fp": 0,
+        "fixed_fn": 1,
+        "incorrect_fp": 0,
+        "incorrect_fn": 5
+      },
+      "both": {
+        "count": 616,
+        "before": 59,
+        "after": 56,
+        "fixed_fp": 0,
+        "fixed_fn": 4,
+        "incorrect_fp": 0,
+        "incorrect_fn": 1
+      },
+      "near_negative": {
+        "count": 147,
+        "before": 26,
+        "after": 28,
+        "fixed_fp": 1,
+        "fixed_fn": 0,
+        "incorrect_fp": 3,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 10095,
+        "before": 95,
+        "after": 94,
+        "fixed_fp": 4,
+        "fixed_fn": 0,
+        "incorrect_fp": 3,
+        "incorrect_fn": 0
+      }
+    },
+    "edge_local_to_edge_sequence": {
+      "all": {
+        "count": 11093,
+        "before": 243,
+        "after": 241,
+        "fixed_fp": 13,
+        "fixed_fn": 11,
+        "incorrect_fp": 12,
+        "incorrect_fn": 10
+      },
+      "one": {
+        "count": 235,
+        "before": 63,
+        "after": 65,
+        "fixed_fp": 0,
+        "fixed_fn": 3,
+        "incorrect_fp": 0,
+        "incorrect_fn": 5
+      },
+      "both": {
+        "count": 616,
+        "before": 59,
+        "after": 56,
+        "fixed_fp": 0,
+        "fixed_fn": 8,
+        "incorrect_fp": 0,
+        "incorrect_fn": 5
+      },
+      "near_negative": {
+        "count": 147,
+        "before": 26,
+        "after": 30,
+        "fixed_fp": 2,
+        "fixed_fn": 0,
+        "incorrect_fp": 6,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 10095,
+        "before": 95,
+        "after": 90,
+        "fixed_fp": 11,
+        "fixed_fn": 0,
+        "incorrect_fp": 6,
+        "incorrect_fn": 0
+      }
+    },
+    "scores_joint_to_edge_joint": {
+      "all": {
+        "count": 11093,
+        "before": 235,
+        "after": 245,
+        "fixed_fp": 9,
+        "fixed_fn": 7,
+        "incorrect_fp": 14,
+        "incorrect_fn": 12
+      },
+      "one": {
+        "count": 235,
+        "before": 67,
+        "after": 67,
+        "fixed_fp": 0,
+        "fixed_fn": 5,
+        "incorrect_fp": 0,
+        "incorrect_fn": 5
+      },
+      "both": {
+        "count": 616,
+        "before": 51,
+        "after": 56,
+        "fixed_fp": 0,
+        "fixed_fn": 2,
+        "incorrect_fp": 0,
+        "incorrect_fn": 7
+      },
+      "near_negative": {
+        "count": 147,
+        "before": 29,
+        "after": 28,
+        "fixed_fp": 3,
+        "fixed_fn": 0,
+        "incorrect_fp": 2,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 10095,
+        "before": 88,
+        "after": 94,
+        "fixed_fp": 6,
+        "fixed_fn": 0,
+        "incorrect_fp": 12,
+        "incorrect_fn": 0
+      }
+    }
+  },
+  "valid": {
+    "binary_to_edge_joint": {
+      "all": {
+        "count": 1903,
+        "before": 137,
+        "after": 142,
+        "fixed_fp": 6,
+        "fixed_fn": 10,
+        "incorrect_fp": 7,
+        "incorrect_fn": 14
+      },
+      "one": {
+        "count": 311,
+        "before": 46,
+        "after": 42,
+        "fixed_fp": 0,
+        "fixed_fn": 9,
+        "incorrect_fp": 0,
+        "incorrect_fn": 5
+      },
+      "both": {
+        "count": 597,
+        "before": 22,
+        "after": 30,
+        "fixed_fp": 0,
+        "fixed_fn": 1,
+        "incorrect_fp": 0,
+        "incorrect_fn": 9
+      },
+      "near_negative": {
+        "count": 189,
+        "before": 24,
+        "after": 24,
+        "fixed_fp": 3,
+        "fixed_fn": 0,
+        "incorrect_fp": 3,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 806,
+        "before": 45,
+        "after": 46,
+        "fixed_fp": 3,
+        "fixed_fn": 0,
+        "incorrect_fp": 4,
+        "incorrect_fn": 0
+      }
+    },
+    "edge_local_to_edge_joint": {
+      "all": {
+        "count": 1903,
+        "before": 144,
+        "after": 142,
+        "fixed_fp": 8,
+        "fixed_fn": 8,
+        "incorrect_fp": 5,
+        "incorrect_fn": 9
+      },
+      "one": {
+        "count": 311,
+        "before": 40,
+        "after": 42,
+        "fixed_fp": 0,
+        "fixed_fn": 4,
+        "incorrect_fp": 0,
+        "incorrect_fn": 6
+      },
+      "both": {
+        "count": 597,
+        "before": 31,
+        "after": 30,
+        "fixed_fp": 0,
+        "fixed_fn": 4,
+        "incorrect_fp": 0,
+        "incorrect_fn": 3
+      },
+      "near_negative": {
+        "count": 189,
+        "before": 26,
+        "after": 24,
+        "fixed_fp": 4,
+        "fixed_fn": 0,
+        "incorrect_fp": 2,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 806,
+        "before": 47,
+        "after": 46,
+        "fixed_fp": 4,
+        "fixed_fn": 0,
+        "incorrect_fp": 3,
+        "incorrect_fn": 0
+      }
+    },
+    "edge_local_to_edge_sequence": {
+      "all": {
+        "count": 1903,
+        "before": 144,
+        "after": 140,
+        "fixed_fp": 11,
+        "fixed_fn": 12,
+        "incorrect_fp": 8,
+        "incorrect_fn": 11
+      },
+      "one": {
+        "count": 311,
+        "before": 40,
+        "after": 43,
+        "fixed_fp": 0,
+        "fixed_fn": 4,
+        "incorrect_fp": 0,
+        "incorrect_fn": 7
+      },
+      "both": {
+        "count": 597,
+        "before": 31,
+        "after": 27,
+        "fixed_fp": 0,
+        "fixed_fn": 8,
+        "incorrect_fp": 0,
+        "incorrect_fn": 4
+      },
+      "near_negative": {
+        "count": 189,
+        "before": 26,
+        "after": 28,
+        "fixed_fp": 2,
+        "fixed_fn": 0,
+        "incorrect_fp": 4,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 806,
+        "before": 47,
+        "after": 42,
+        "fixed_fp": 9,
+        "fixed_fn": 0,
+        "incorrect_fp": 4,
+        "incorrect_fn": 0
+      }
+    },
+    "scores_joint_to_edge_joint": {
+      "all": {
+        "count": 1903,
+        "before": 139,
+        "after": 142,
+        "fixed_fp": 6,
+        "fixed_fn": 13,
+        "incorrect_fp": 7,
+        "incorrect_fn": 15
+      },
+      "one": {
+        "count": 311,
+        "before": 48,
+        "after": 42,
+        "fixed_fp": 0,
+        "fixed_fn": 10,
+        "incorrect_fp": 0,
+        "incorrect_fn": 4
+      },
+      "both": {
+        "count": 597,
+        "before": 22,
+        "after": 30,
+        "fixed_fp": 0,
+        "fixed_fn": 3,
+        "incorrect_fp": 0,
+        "incorrect_fn": 11
+      },
+      "near_negative": {
+        "count": 189,
+        "before": 25,
+        "after": 24,
+        "fixed_fp": 2,
+        "fixed_fn": 0,
+        "incorrect_fp": 1,
+        "incorrect_fn": 0
+      },
+      "other_negative": {
+        "count": 806,
+        "before": 44,
+        "after": 46,
+        "fixed_fp": 4,
+        "fixed_fn": 0,
+        "incorrect_fp": 6,
+        "incorrect_fn": 0
+      }
+    }
+  }
+}

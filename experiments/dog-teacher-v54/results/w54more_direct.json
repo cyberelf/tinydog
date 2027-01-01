@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w54more_direct",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "direct"
+  },
+  "models": [
+    "w54more_direct_1901.txt",
+    "w54more_direct_1907.txt",
+    "w54more_direct_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7479167843871471,
+    "cut": -0.425,
+    "dev": {
+      "tp": 645,
+      "fp": 213,
+      "fn": 206,
+      "precision": 0.7517482517482518,
+      "recall": 0.7579318448883666,
+      "f1": 0.7548273844353423,
+      "achieved": false
+    },
+    "ap": 0.8262713953487865
+  }
+}

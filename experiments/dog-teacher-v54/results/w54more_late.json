@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w54more_late",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "late"
+  },
+  "models": [
+    "w54more_late_1901.txt",
+    "w54more_late_1907.txt",
+    "w54more_late_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.7461901272534641,
+    "cut": -0.5,
+    "dev": {
+      "tp": 641,
+      "fp": 216,
+      "fn": 210,
+      "precision": 0.7479579929988331,
+      "recall": 0.7532314923619271,
+      "f1": 0.7505854800936768,
+      "achieved": false
+    },
+    "ap": 0.8271719771263567
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w54_mid",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "mid"
+  },
+  "models": [
+    "w54_mid_1901.txt",
+    "w54_mid_1907.txt",
+    "w54_mid_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.3770226113317275,
+    "cut": -0.025,
+    "dev": {
+      "tp": 341,
+      "fp": 552,
+      "fn": 510,
+      "precision": 0.3818589025755879,
+      "recall": 0.4007050528789659,
+      "f1": 0.39105504587155965,
+      "achieved": false
+    },
+    "ap": 0.357919568770912
+  }
+}

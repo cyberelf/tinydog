@@ -1,0 +1,25 @@
+{
+  "retrieved": 96,
+  "excluded": 7,
+  "compared": [
+    "fresh",
+    "test",
+    "valid",
+    "cal",
+    "weak",
+    "public",
+    "external",
+    "animaldev",
+    "play",
+    "strong",
+    "room",
+    "extra",
+    "animal",
+    "supplement",
+    "background",
+    "domestic",
+    "synthetic"
+  ],
+  "dog": 43,
+  "cat": 46
+}

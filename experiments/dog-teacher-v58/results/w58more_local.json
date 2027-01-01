@@ -1,0 +1,42 @@
+{
+  "cfg": {
+    "key": "w58more_local",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": false,
+    "view": "local"
+  },
+  "models": [
+    "w58more_local_1901.txt",
+    "w58more_local_1907.txt",
+    "w58more_local_1913.txt"
+  ],
+  "rows": 81717,
+  "positive_weight": 18541.0,
+  "metrics": {
+    "score": 0.8307005290280587,
+    "cut": -0.175,
+    "dev": {
+      "tp": 713,
+      "fp": 144,
+      "fn": 138,
+      "precision": 0.8319719953325554,
+      "recall": 0.8378378378378378,
+      "f1": 0.8348946135831382,
+      "achieved": false
+    },
+    "ap": 0.8981901273173079
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "cfg": {
+    "key": "w58_plus",
+    "tree": "lgb",
+    "vocal": false,
+    "parts": [
+      "room"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "mode": "full",
+    "target": "broad",
+    "mix": true,
+    "view": "semantic"
+  },
+  "models": [
+    "w58_plus_1901.txt",
+    "w58_plus_1907.txt",
+    "w58_plus_1913.txt"
+  ],
+  "rows": 16299,
+  "positive_weight": 4868.0,
+  "metrics": {
+    "score": 0.8507942697173008,
+    "cut": 0.25,
+    "dev": {
+      "tp": 728,
+      "fp": 129,
+      "fn": 123,
+      "precision": 0.8494749124854143,
+      "recall": 0.8554641598119859,
+      "f1": 0.8524590163934426,
+      "achieved": false
+    },
+    "ap": 0.9202281295156368
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "cfg": {
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "cols": [
+      "basic",
+      "compact",
+      "additional"
+    ],
+    "tree": "lgb",
+    "vocal": false,
+    "mode": "full",
+    "target": "broad",
+    "view": "",
+    "mix": true,
+    "key": "w63more_heavy",
+    "ranking": [
+      "any",
+      3.0,
+      2.0,
+      0.0
+    ]
+  },
+  "models": [
+    "w63more_heavy_1901.txt",
+    "w63more_heavy_1907.txt",
+    "w63more_heavy_1913.txt"
+  ],
+  "windows": 81717,
+  "recordings": 4333,
+  "pairs": 78829
+}

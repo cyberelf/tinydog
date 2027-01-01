@@ -1,0 +1,138 @@
+{
+  "cfg": {
+    "name": "w55_window",
+    "rounds": 205,
+    "parts": [
+      "room",
+      "extra",
+      "animal"
+    ],
+    "models": [
+      {
+        "objective": "binary",
+        "metric": "binary_logloss",
+        "learning_rate": 0.062,
+        "num_leaves": 23,
+        "min_data_in_leaf": 18,
+        "lambda_l2": 4.0,
+        "max_bin": 95,
+        "feature_fraction": 0.48,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 3,
+        "feature_fraction_bynode": 0.84,
+        "verbosity": -1,
+        "num_threads": 2,
+        "deterministic": true,
+        "force_col_wise": true,
+        "seed": 5513
+      },
+      {
+        "objective": "binary",
+        "metric": "binary_logloss",
+        "learning_rate": 0.062,
+        "num_leaves": 23,
+        "min_data_in_leaf": 18,
+        "lambda_l2": 4.0,
+        "max_bin": 95,
+        "feature_fraction": 0.48,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 3,
+        "feature_fraction_bynode": 0.84,
+        "verbosity": -1,
+        "num_threads": 2,
+        "deterministic": true,
+        "force_col_wise": true,
+        "seed": 5514
+      },
+      {
+        "objective": "binary",
+        "metric": "binary_logloss",
+        "learning_rate": 0.062,
+        "num_leaves": 23,
+        "min_data_in_leaf": 18,
+        "lambda_l2": 4.0,
+        "max_bin": 95,
+        "feature_fraction": 0.48,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 3,
+        "feature_fraction_bynode": 0.84,
+        "verbosity": -1,
+        "num_threads": 2,
+        "deterministic": true,
+        "force_col_wise": true,
+        "seed": 5515
+      },
+      {
+        "objective": "binary",
+        "metric": "binary_logloss",
+        "learning_rate": 0.062,
+        "num_leaves": 23,
+        "min_data_in_leaf": 18,
+        "lambda_l2": 4.0,
+        "max_bin": 95,
+        "feature_fraction": 0.48,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 3,
+        "feature_fraction_bynode": 0.84,
+        "verbosity": -1,
+        "num_threads": 2,
+        "deterministic": true,
+        "force_col_wise": true,
+        "seed": 5516
+      },
+      {
+        "objective": "binary",
+        "metric": "binary_logloss",
+        "learning_rate": 0.062,
+        "num_leaves": 23,
+        "min_data_in_leaf": 18,
+        "lambda_l2": 4.0,
+        "max_bin": 95,
+        "feature_fraction": 0.48,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 3,
+        "feature_fraction_bynode": 0.84,
+        "verbosity": -1,
+        "num_threads": 2,
+        "deterministic": true,
+        "force_col_wise": true,
+        "seed": 5517
+      }
+    ]
+  },
+  "folds": [
+    {
+      "fit": 65353,
+      "score": 16364,
+      "fit_sources": 3455,
+      "score_sources": 864
+    },
+    {
+      "fit": 65400,
+      "score": 16317,
+      "fit_sources": 3455,
+      "score_sources": 864
+    },
+    {
+      "fit": 65367,
+      "score": 16350,
+      "fit_sources": 3455,
+      "score_sources": 864
+    },
+    {
+      "fit": 65372,
+      "score": 16345,
+      "fit_sources": 3456,
+      "score_sources": 863
+    },
+    {
+      "fit": 65376,
+      "score": 16341,
+      "fit_sources": 3455,
+      "score_sources": 864
+    }
+  ],
+  "rows": 81717,
+  "positive": 18541,
+  "reload": true
+}

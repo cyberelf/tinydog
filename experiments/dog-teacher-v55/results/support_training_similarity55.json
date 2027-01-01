@@ -1,0 +1,60 @@
+[
+  {
+    "right": "animal",
+    "total_pairs": 37,
+    "above_90": 36,
+    "above_90_files": 18,
+    "wide_pairs": 36,
+    "wide_left": 21,
+    "wide_right": 18,
+    "half_second": 36,
+    "narrow": 1,
+    "source_counts": {
+      "animal": 16,
+      "room": 20
+    }
+  },
+  {
+    "right": "extra",
+    "total_pairs": 297,
+    "above_90": 250,
+    "above_90_files": 39,
+    "wide_pairs": 116,
+    "wide_left": 22,
+    "wide_right": 18,
+    "half_second": 26,
+    "narrow": 138,
+    "source_counts": {
+      "extra": 61,
+      "room": 55
+    }
+  },
+  {
+    "right": "room",
+    "total_pairs": 33,
+    "above_90": 28,
+    "above_90_files": 12,
+    "wide_pairs": 17,
+    "wide_left": 8,
+    "wide_right": 9,
+    "half_second": 13,
+    "narrow": 12,
+    "source_counts": {
+      "room": 17
+    }
+  },
+  {
+    "right": "strong",
+    "total_pairs": 2,
+    "above_90": 2,
+    "above_90_files": 2,
+    "wide_pairs": 1,
+    "wide_left": 1,
+    "wide_right": 1,
+    "half_second": 1,
+    "narrow": 0,
+    "source_counts": {
+      "strong": 1
+    }
+  }
+]

@@ -100,3 +100,7 @@ V32 至 V37 在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`。�
 ## V39 至 V47 补漏和前后文实验
 
 V39 至 V47 在各自目录运行 `python3 ../dog-teacher-v16/paired16.py .`，其中 [V42](../experiments/dog-teacher-v42/) 只做错误分析，改用 `python3 diagnose42.py`。V39 依赖 V27 的声轨，V45 和 V46 分别重新裁切和遮挡音频。仓库只保留汇总结果与匿名复听结论。
+
+## V49 至 V63 模型组合与逐窗判断
+
+V49 至 V63 在各自版本目录运行 `python3 ../dog-teacher-v16/paired16.py .` 可复核逐窗变化。进入 [V60](../experiments/dog-teacher-v60/) 运行 `python3 interval_check60.py --end 63` 重新计算各组差值。安装 NumPy 后加 `--bootstrap` 可复算分组置信区间。[V56 试听表](../experiments/dog-teacher-v56/audit56.csv)仅为助手对训练录音的判断，尚未经人工独立确认。
