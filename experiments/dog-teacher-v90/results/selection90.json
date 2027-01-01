@@ -1,0 +1,28 @@
+{
+  "revision": "ccf1acaff12f3f4a4c10052dddafbb6d22152c9b",
+  "digest": "fbc7d245a7df44720c96f6e9beea588c8fd7e4947c9ed5b02112e9285755bf75",
+  "total": 1512,
+  "dog_uploaders": 136,
+  "all_uploaders": 548,
+  "licenses": {
+    "http://creativecommons.org/licenses/by/3.0/": 747,
+    "http://creativecommons.org/licenses/by-nc/3.0/": 229,
+    "http://creativecommons.org/publicdomain/zero/1.0/": 536
+  },
+  "classes": {
+    "cat": 216,
+    "dog": 385,
+    "wild": 65,
+    "breath": 155,
+    "cry": 60,
+    "laugh": 75,
+    "growl": 18,
+    "impact": 75,
+    "livestock": 105,
+    "water": 70,
+    "child": 50,
+    "mouth": 92,
+    "shout": 100,
+    "steps": 46
+  }
+}

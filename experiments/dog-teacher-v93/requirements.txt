@@ -1,0 +1,12 @@
+# Standalone numerical reference environment for test93.py and reference93.py
+transformers==5.27.1
+tokenizers==0.23.3
+huggingface-hub==2.9.0
+torch==2.8.0
+torchaudio==2.8.0
+mlx==0.33.0
+safetensors==0.8.0
+numpy==1.26.4
+scipy==1.17.1
+requests==2.34.2
+soundfile==0.14.0

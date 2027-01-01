@@ -1,0 +1,25 @@
+{
+  "left": [
+    "sounds90"
+  ],
+  "right": [
+    "sounds90"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 1015,
+  "pairs": 12,
+  "overlaps": [
+    {
+      "left": "sounds90",
+      "right": "sounds90",
+      "possible": 12,
+      "high_corr": 11,
+      "left_files": 10,
+      "right_files": 9,
+      "max_correlation": 1.0
+    }
+  ]
+}

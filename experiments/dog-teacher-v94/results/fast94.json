@@ -1,0 +1,1283 @@
+{
+  "valid": {
+    "anchor": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "strict": {
+      "files": {
+        "tp": 97,
+        "fp": 4,
+        "fn": 18,
+        "precision": 0.9603960396039604,
+        "recall": 0.8434782608695652,
+        "f1": 0.8981481481481481,
+        "achieved": false
+      },
+      "empty_fp": 13,
+      "windows": {
+        "tp": 841,
+        "fp": 47,
+        "fn": 67,
+        "precision": 0.9470720720720721,
+        "recall": 0.9262114537444934,
+        "f1": 0.9365256124721604,
+        "achieved": false
+      },
+      "changed": 24,
+      "affected": 9
+    },
+    "external": {
+      "files": {
+        "tp": 96,
+        "fp": 4,
+        "fn": 19,
+        "precision": 0.96,
+        "recall": 0.8347826086956521,
+        "f1": 0.8930232558139535,
+        "achieved": false
+      },
+      "empty_fp": 13,
+      "windows": {
+        "tp": 840,
+        "fp": 43,
+        "fn": 68,
+        "precision": 0.9513023782559457,
+        "recall": 0.9251101321585903,
+        "f1": 0.9380234505862647,
+        "achieved": false
+      },
+      "changed": 29,
+      "affected": 10
+    },
+    "strict_external": {
+      "files": {
+        "tp": 99,
+        "fp": 5,
+        "fn": 16,
+        "precision": 0.9519230769230769,
+        "recall": 0.8608695652173913,
+        "f1": 0.9041095890410958,
+        "achieved": false
+      },
+      "empty_fp": 15,
+      "windows": {
+        "tp": 846,
+        "fp": 49,
+        "fn": 62,
+        "precision": 0.9452513966480447,
+        "recall": 0.9317180616740088,
+        "f1": 0.9384359400998337,
+        "achieved": false
+      },
+      "changed": 17,
+      "affected": 6
+    },
+    "protect_breath": {
+      "files": {
+        "tp": 98,
+        "fp": 4,
+        "fn": 17,
+        "precision": 0.9607843137254902,
+        "recall": 0.8521739130434782,
+        "f1": 0.9032258064516129,
+        "achieved": false
+      },
+      "empty_fp": 13,
+      "windows": {
+        "tp": 846,
+        "fp": 44,
+        "fn": 62,
+        "precision": 0.950561797752809,
+        "recall": 0.9317180616740088,
+        "f1": 0.9410456062291435,
+        "achieved": false
+      },
+      "changed": 22,
+      "affected": 8
+    },
+    "cat_conflict": {
+      "files": {
+        "tp": 103,
+        "fp": 6,
+        "fn": 12,
+        "precision": 0.944954128440367,
+        "recall": 0.8956521739130435,
+        "f1": 0.9196428571428571,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 859,
+        "fp": 50,
+        "fn": 49,
+        "precision": 0.944994499449945,
+        "recall": 0.9460352422907489,
+        "f1": 0.945514584479912,
+        "achieved": false
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "cat_external": {
+      "files": {
+        "tp": 103,
+        "fp": 6,
+        "fn": 12,
+        "precision": 0.944954128440367,
+        "recall": 0.8956521739130435,
+        "f1": 0.9196428571428571,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 859,
+        "fp": 50,
+        "fn": 49,
+        "precision": 0.944994499449945,
+        "recall": 0.9460352422907489,
+        "f1": 0.945514584479912,
+        "achieved": false
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "long_only": {
+      "files": {
+        "tp": 101,
+        "fp": 6,
+        "fn": 14,
+        "precision": 0.9439252336448598,
+        "recall": 0.8782608695652174,
+        "f1": 0.9099099099099099,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 853,
+        "fp": 46,
+        "fn": 55,
+        "precision": 0.9488320355951056,
+        "recall": 0.9394273127753304,
+        "f1": 0.9441062534587714,
+        "achieved": false
+      },
+      "changed": 13,
+      "affected": 3
+    },
+    "local_joint": {
+      "files": {
+        "tp": 103,
+        "fp": 5,
+        "fn": 12,
+        "precision": 0.9537037037037037,
+        "recall": 0.8956521739130435,
+        "f1": 0.9237668161434978,
+        "achieved": false
+      },
+      "empty_fp": 15,
+      "windows": {
+        "tp": 855,
+        "fp": 48,
+        "fn": 53,
+        "precision": 0.946843853820598,
+        "recall": 0.9416299559471366,
+        "f1": 0.9442297073440088,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 5
+    },
+    "local_strict": {
+      "files": {
+        "tp": 102,
+        "fp": 4,
+        "fn": 13,
+        "precision": 0.9622641509433962,
+        "recall": 0.8869565217391304,
+        "f1": 0.9230769230769231,
+        "achieved": false
+      },
+      "empty_fp": 13,
+      "windows": {
+        "tp": 854,
+        "fp": 47,
+        "fn": 54,
+        "precision": 0.9478357380688124,
+        "recall": 0.9405286343612335,
+        "f1": 0.9441680486456606,
+        "achieved": false
+      },
+      "changed": 11,
+      "affected": 6
+    },
+    "local_cat": {
+      "files": {
+        "tp": 104,
+        "fp": 6,
+        "fn": 11,
+        "precision": 0.9454545454545454,
+        "recall": 0.9043478260869565,
+        "f1": 0.9244444444444444,
+        "achieved": false
+      },
+      "empty_fp": 16,
+      "windows": {
+        "tp": 862,
+        "fp": 50,
+        "fn": 46,
+        "precision": 0.9451754385964912,
+        "recall": 0.9493392070484582,
+        "f1": 0.9472527472527472,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    }
+  },
+  "cal": {
+    "anchor": {
+      "files": {
+        "tp": 69,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.971830985915493,
+        "recall": 0.8961038961038961,
+        "f1": 0.9324324324324325,
+        "achieved": false
+      },
+      "empty_fp": 9,
+      "windows": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "strict": {
+      "files": {
+        "tp": 66,
+        "fp": 0,
+        "fn": 11,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 718,
+        "fp": 99,
+        "fn": 133,
+        "precision": 0.8788249694002448,
+        "recall": 0.8437132784958872,
+        "f1": 0.8609112709832134,
+        "achieved": false
+      },
+      "changed": 32,
+      "affected": 5
+    },
+    "external": {
+      "files": {
+        "tp": 64,
+        "fp": 0,
+        "fn": 13,
+        "precision": 1.0,
+        "recall": 0.8311688311688312,
+        "f1": 0.9078014184397163,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 707,
+        "fp": 98,
+        "fn": 144,
+        "precision": 0.8782608695652174,
+        "recall": 0.8307873090481787,
+        "f1": 0.8538647342995169,
+        "achieved": false
+      },
+      "changed": 44,
+      "affected": 7
+    },
+    "strict_external": {
+      "files": {
+        "tp": 66,
+        "fp": 0,
+        "fn": 11,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 718,
+        "fp": 99,
+        "fn": 133,
+        "precision": 0.8788249694002448,
+        "recall": 0.8437132784958872,
+        "f1": 0.8609112709832134,
+        "achieved": false
+      },
+      "changed": 32,
+      "affected": 5
+    },
+    "protect_breath": {
+      "files": {
+        "tp": 65,
+        "fp": 1,
+        "fn": 12,
+        "precision": 0.9848484848484849,
+        "recall": 0.8441558441558441,
+        "f1": 0.9090909090909091,
+        "achieved": false
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 707,
+        "fp": 104,
+        "fn": 144,
+        "precision": 0.8717632552404438,
+        "recall": 0.8307873090481787,
+        "f1": 0.8507821901323707,
+        "achieved": false
+      },
+      "changed": 38,
+      "affected": 5
+    },
+    "cat_conflict": {
+      "files": {
+        "tp": 69,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.971830985915493,
+        "recall": 0.8961038961038961,
+        "f1": 0.9324324324324325,
+        "achieved": false
+      },
+      "empty_fp": 9,
+      "windows": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "cat_external": {
+      "files": {
+        "tp": 69,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.971830985915493,
+        "recall": 0.8961038961038961,
+        "f1": 0.9324324324324325,
+        "achieved": false
+      },
+      "empty_fp": 9,
+      "windows": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "long_only": {
+      "files": {
+        "tp": 66,
+        "fp": 0,
+        "fn": 11,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 710,
+        "fp": 99,
+        "fn": 141,
+        "precision": 0.8776266996291718,
+        "recall": 0.8343125734430082,
+        "f1": 0.8554216867469879,
+        "achieved": false
+      },
+      "changed": 40,
+      "affected": 5
+    },
+    "prior": {
+      "files": {
+        "tp": 69,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.8961038961038961,
+        "f1": 0.9452054794520548,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 740,
+        "fp": 100,
+        "fn": 111,
+        "precision": 0.8809523809523809,
+        "recall": 0.8695652173913043,
+        "f1": 0.8752217622708457,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 2
+    },
+    "prior_external": {
+      "files": {
+        "tp": 69,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.8961038961038961,
+        "f1": 0.9452054794520548,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 740,
+        "fp": 100,
+        "fn": 111,
+        "precision": 0.8809523809523809,
+        "recall": 0.8695652173913043,
+        "f1": 0.8752217622708457,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 2
+    },
+    "prior_joint": {
+      "files": {
+        "tp": 69,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.8961038961038961,
+        "f1": 0.9452054794520548,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 740,
+        "fp": 100,
+        "fn": 111,
+        "precision": 0.8809523809523809,
+        "recall": 0.8695652173913043,
+        "f1": 0.8752217622708457,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 2
+    },
+    "prior_strict": {
+      "files": {
+        "tp": 69,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.8961038961038961,
+        "f1": 0.9452054794520548,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 740,
+        "fp": 100,
+        "fn": 111,
+        "precision": 0.8809523809523809,
+        "recall": 0.8695652173913043,
+        "f1": 0.8752217622708457,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 2
+    },
+    "prior_protected": {
+      "files": {
+        "tp": 69,
+        "fp": 1,
+        "fn": 8,
+        "precision": 0.9857142857142858,
+        "recall": 0.8961038961038961,
+        "f1": 0.9387755102040817,
+        "achieved": false
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 740,
+        "fp": 105,
+        "fn": 111,
+        "precision": 0.8757396449704142,
+        "recall": 0.8695652173913043,
+        "f1": 0.8726415094339622,
+        "achieved": false
+      },
+      "changed": 4,
+      "affected": 1
+    },
+    "prior_or_cat": {
+      "files": {
+        "tp": 69,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.8961038961038961,
+        "f1": 0.9452054794520548,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 740,
+        "fp": 100,
+        "fn": 111,
+        "precision": 0.8809523809523809,
+        "recall": 0.8695652173913043,
+        "f1": 0.8752217622708457,
+        "achieved": false
+      },
+      "changed": 9,
+      "affected": 2
+    },
+    "local_joint": {
+      "files": {
+        "tp": 67,
+        "fp": 1,
+        "fn": 10,
+        "precision": 0.9852941176470589,
+        "recall": 0.8701298701298701,
+        "f1": 0.9241379310344827,
+        "achieved": false
+      },
+      "empty_fp": 4,
+      "windows": {
+        "tp": 720,
+        "fp": 103,
+        "fn": 131,
+        "precision": 0.8748481166464156,
+        "recall": 0.8460634547591069,
+        "f1": 0.8602150537634409,
+        "achieved": false
+      },
+      "changed": 26,
+      "affected": 6
+    },
+    "local_strict": {
+      "files": {
+        "tp": 67,
+        "fp": 1,
+        "fn": 10,
+        "precision": 0.9852941176470589,
+        "recall": 0.8701298701298701,
+        "f1": 0.9241379310344827,
+        "achieved": false
+      },
+      "empty_fp": 4,
+      "windows": {
+        "tp": 721,
+        "fp": 103,
+        "fn": 130,
+        "precision": 0.875,
+        "recall": 0.8472385428907168,
+        "f1": 0.8608955223880597,
+        "achieved": false
+      },
+      "changed": 25,
+      "affected": 5
+    },
+    "local_cat": {
+      "files": {
+        "tp": 69,
+        "fp": 2,
+        "fn": 8,
+        "precision": 0.971830985915493,
+        "recall": 0.8961038961038961,
+        "f1": 0.9324324324324325,
+        "achieved": false
+      },
+      "empty_fp": 9,
+      "windows": {
+        "tp": 740,
+        "fp": 109,
+        "fn": 111,
+        "precision": 0.8716136631330977,
+        "recall": 0.8695652173913043,
+        "f1": 0.8705882352941177,
+        "achieved": false
+      },
+      "changed": 0,
+      "affected": 0
+    }
+  },
+  "weak": {
+    "anchor": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "strict": {
+      "files": {
+        "tp": 187,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.9946808510638298,
+        "recall": 0.9790575916230366,
+        "f1": 0.9868073878627969,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "changed": 31,
+      "affected": 5
+    },
+    "external": {
+      "files": {
+        "tp": 182,
+        "fp": 3,
+        "fn": 9,
+        "precision": 0.9837837837837838,
+        "recall": 0.9528795811518325,
+        "f1": 0.9680851063829787,
+        "achieved": true
+      },
+      "empty_fp": 19,
+      "changed": 84,
+      "affected": 8
+    },
+    "strict_external": {
+      "files": {
+        "tp": 187,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.9842105263157894,
+        "recall": 0.9790575916230366,
+        "f1": 0.9816272965879265,
+        "achieved": true
+      },
+      "empty_fp": 19,
+      "changed": 17,
+      "affected": 3
+    },
+    "protect_breath": {
+      "files": {
+        "tp": 183,
+        "fp": 3,
+        "fn": 8,
+        "precision": 0.9838709677419355,
+        "recall": 0.9581151832460733,
+        "f1": 0.9708222811671088,
+        "achieved": true
+      },
+      "empty_fp": 19,
+      "changed": 79,
+      "affected": 7
+    },
+    "cat_conflict": {
+      "files": {
+        "tp": 187,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.9790575916230366,
+        "recall": 0.9790575916230366,
+        "f1": 0.9790575916230366,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 23,
+      "affected": 2
+    },
+    "cat_external": {
+      "files": {
+        "tp": 187,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.9790575916230366,
+        "recall": 0.9790575916230366,
+        "f1": 0.9790575916230366,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 23,
+      "affected": 2
+    },
+    "long_only": {
+      "files": {
+        "tp": 182,
+        "fp": 4,
+        "fn": 9,
+        "precision": 0.978494623655914,
+        "recall": 0.9528795811518325,
+        "f1": 0.9655172413793104,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 81,
+      "affected": 7
+    },
+    "prior": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "prior_external": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "prior_joint": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "prior_strict": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "prior_protected": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 0,
+      "affected": 0
+    },
+    "prior_or_cat": {
+      "files": {
+        "tp": 187,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.9790575916230366,
+        "recall": 0.9790575916230366,
+        "f1": 0.9790575916230366,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 23,
+      "affected": 2
+    },
+    "local_joint": {
+      "files": {
+        "tp": 188,
+        "fp": 4,
+        "fn": 3,
+        "precision": 0.9791666666666666,
+        "recall": 0.9842931937172775,
+        "f1": 0.9817232375979112,
+        "achieved": true
+      },
+      "empty_fp": 21,
+      "changed": 31,
+      "affected": 6
+    },
+    "local_strict": {
+      "files": {
+        "tp": 188,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.9842931937172775,
+        "recall": 0.9842931937172775,
+        "f1": 0.9842931937172775,
+        "achieved": true
+      },
+      "empty_fp": 8,
+      "changed": 23,
+      "affected": 4
+    },
+    "local_cat": {
+      "files": {
+        "tp": 189,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.9792746113989638,
+        "recall": 0.9895287958115183,
+        "f1": 0.984375,
+        "achieved": true
+      },
+      "empty_fp": 22,
+      "changed": 3,
+      "affected": 1
+    }
+  },
+  "anonymous72": {
+    "anchor": {
+      "files": {
+        "tp": 78,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 1031,
+        "fp": 40,
+        "fn": 38,
+        "precision": 0.9626517273576097,
+        "recall": 0.9644527595884004,
+        "f1": 0.9635514018691589,
+        "achieved": true
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "strict": {
+      "files": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "achieved": true
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 1008,
+        "fp": 35,
+        "fn": 61,
+        "precision": 0.9664429530201343,
+        "recall": 0.9429373246024322,
+        "f1": 0.9545454545454546,
+        "achieved": false
+      },
+      "changed": 28,
+      "affected": 4
+    },
+    "external": {
+      "files": {
+        "tp": 75,
+        "fp": 0,
+        "fn": 5,
+        "precision": 1.0,
+        "recall": 0.9375,
+        "f1": 0.967741935483871,
+        "achieved": false
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 1005,
+        "fp": 35,
+        "fn": 64,
+        "precision": 0.9663461538461539,
+        "recall": 0.9401309635173059,
+        "f1": 0.9530583214793741,
+        "achieved": false
+      },
+      "changed": 31,
+      "affected": 5
+    },
+    "strict_external": {
+      "files": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "achieved": true
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 1008,
+        "fp": 35,
+        "fn": 61,
+        "precision": 0.9664429530201343,
+        "recall": 0.9429373246024322,
+        "f1": 0.9545454545454546,
+        "achieved": false
+      },
+      "changed": 28,
+      "affected": 4
+    },
+    "protect_breath": {
+      "files": {
+        "tp": 76,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "achieved": true
+      },
+      "empty_fp": 0,
+      "windows": {
+        "tp": 1008,
+        "fp": 35,
+        "fn": 61,
+        "precision": 0.9664429530201343,
+        "recall": 0.9429373246024322,
+        "f1": 0.9545454545454546,
+        "achieved": false
+      },
+      "changed": 28,
+      "affected": 4
+    },
+    "cat_conflict": {
+      "files": {
+        "tp": 78,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 1031,
+        "fp": 40,
+        "fn": 38,
+        "precision": 0.9626517273576097,
+        "recall": 0.9644527595884004,
+        "f1": 0.9635514018691589,
+        "achieved": true
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "cat_external": {
+      "files": {
+        "tp": 78,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 1031,
+        "fp": 40,
+        "fn": 38,
+        "precision": 0.9626517273576097,
+        "recall": 0.9644527595884004,
+        "f1": 0.9635514018691589,
+        "achieved": true
+      },
+      "changed": 0,
+      "affected": 0
+    },
+    "long_only": {
+      "files": {
+        "tp": 76,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.9743589743589743,
+        "recall": 0.95,
+        "f1": 0.9620253164556962,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 1008,
+        "fp": 40,
+        "fn": 61,
+        "precision": 0.9618320610687023,
+        "recall": 0.9429373246024322,
+        "f1": 0.9522909777987718,
+        "achieved": false
+      },
+      "changed": 23,
+      "affected": 2
+    },
+    "prior": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "prior_external": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "prior_joint": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "prior_strict": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "prior_protected": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "prior_or_cat": {
+      "files": {
+        "tp": 78,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.9873417721518988,
+        "recall": 0.975,
+        "f1": 0.9811320754716981,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1031,
+        "fp": 37,
+        "fn": 38,
+        "precision": 0.9653558052434457,
+        "recall": 0.9644527595884004,
+        "f1": 0.9649040711277492,
+        "achieved": true
+      },
+      "changed": 3,
+      "affected": 1
+    },
+    "local_joint": {
+      "files": {
+        "tp": 76,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.987012987012987,
+        "recall": 0.95,
+        "f1": 0.9681528662420382,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1008,
+        "fp": 37,
+        "fn": 61,
+        "precision": 0.9645933014354067,
+        "recall": 0.9429373246024322,
+        "f1": 0.9536423841059603,
+        "achieved": false
+      },
+      "changed": 26,
+      "affected": 3
+    },
+    "local_strict": {
+      "files": {
+        "tp": 76,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.987012987012987,
+        "recall": 0.95,
+        "f1": 0.9681528662420382,
+        "achieved": true
+      },
+      "empty_fp": 2,
+      "windows": {
+        "tp": 1008,
+        "fp": 37,
+        "fn": 61,
+        "precision": 0.9645933014354067,
+        "recall": 0.9429373246024322,
+        "f1": 0.9536423841059603,
+        "achieved": false
+      },
+      "changed": 26,
+      "affected": 3
+    },
+    "local_cat": {
+      "files": {
+        "tp": 78,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.975,
+        "recall": 0.975,
+        "f1": 0.975,
+        "achieved": true
+      },
+      "empty_fp": 5,
+      "windows": {
+        "tp": 1031,
+        "fp": 40,
+        "fn": 38,
+        "precision": 0.9626517273576097,
+        "recall": 0.9644527595884004,
+        "f1": 0.9635514018691589,
+        "achieved": true
+      },
+      "changed": 0,
+      "affected": 0
+    }
+  }
+}

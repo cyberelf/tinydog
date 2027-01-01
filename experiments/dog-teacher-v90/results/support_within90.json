@@ -1,0 +1,16 @@
+[
+  {
+    "right": "sounds90",
+    "total_pairs": 12,
+    "above_90": 11,
+    "above_90_files": 9,
+    "wide_pairs": 9,
+    "wide_left": 8,
+    "wide_right": 8,
+    "half_second": 9,
+    "narrow": 3,
+    "source_counts": {
+      "sounds90": 9
+    }
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "left": [
+    "fresh",
+    "test",
+    "valid",
+    "cal",
+    "weak",
+    "public",
+    "external",
+    "animaldev",
+    "play",
+    "strong",
+    "room",
+    "extra",
+    "animal",
+    "supplement",
+    "background",
+    "domestic",
+    "synthetic",
+    "field71",
+    "species62",
+    "mix24"
+  ],
+  "right": [
+    "sounds90"
+  ],
+  "window_s": 0.8,
+  "descriptor": 0.92,
+  "possible": 0.76,
+  "high": 0.9,
+  "candidate_offsets": 13335,
+  "pairs": 33,
+  "overlaps": [
+    {
+      "left": "animal",
+      "right": "sounds90",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.996855
+    },
+    {
+      "left": "domestic",
+      "right": "sounds90",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.958713
+    },
+    {
+      "left": "field71",
+      "right": "sounds90",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 1.0
+    },
+    {
+      "left": "public",
+      "right": "sounds90",
+      "possible": 1,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.999953
+    },
+    {
+      "left": "species62",
+      "right": "sounds90",
+      "possible": 23,
+      "high_corr": 23,
+      "left_files": 23,
+      "right_files": 20,
+      "max_correlation": 1.0
+    },
+    {
+      "left": "supplement",
+      "right": "sounds90",
+      "possible": 2,
+      "high_corr": 2,
+      "left_files": 2,
+      "right_files": 1,
+      "max_correlation": 0.994736
+    },
+    {
+      "left": "synthetic",
+      "right": "sounds90",
+      "possible": 4,
+      "high_corr": 1,
+      "left_files": 1,
+      "right_files": 1,
+      "max_correlation": 0.946565
+    }
+  ]
+}

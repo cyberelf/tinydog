@@ -1,0 +1,25 @@
+{
+  "queries": 94,
+  "signals": [
+    {
+      "length": 6387,
+      "frames": 10,
+      "direct_max": 1.1444091796875e-05
+    },
+    {
+      "length": 18093,
+      "frames": 29,
+      "direct_max": 8.58306884765625e-06
+    },
+    {
+      "length": 76133,
+      "frames": 119,
+      "direct_max": 1.621246337890625e-05
+    },
+    {
+      "length": 160000,
+      "frames": 250,
+      "direct_max": 1.811981201171875e-05
+    }
+  ]
+}

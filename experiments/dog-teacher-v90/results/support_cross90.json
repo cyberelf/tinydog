@@ -1,0 +1,21 @@
+[
+  {
+    "right": "sounds90",
+    "total_pairs": 33,
+    "above_90": 30,
+    "above_90_files": 25,
+    "wide_pairs": 28,
+    "wide_left": 28,
+    "wide_right": 24,
+    "half_second": 26,
+    "narrow": 4,
+    "source_counts": {
+      "field71": 1,
+      "species62": 22,
+      "public": 1,
+      "animal": 1,
+      "supplement": 2,
+      "domestic": 1
+    }
+  }
+]

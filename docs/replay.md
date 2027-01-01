@@ -128,3 +128,7 @@ V70、V71 和 V73 至 V77 都可从相应目录执行 `python3 ../dog-teacher-v1
 ## V86 至 V89 重新检验原来的两批录音
 
 从 V86 到 V89 的四个实验目录分别运行 `python3 check86.py`、`python3 reports87.py`、`python3 check88.py`、`python3 check89.py`。其中 V88 读取 V12 的原有逐窗决定，按新判定变化和预测锁定摘要重新计数。包含 NumPy 的环境还可运行 `python3 paired88.py` 复核分组区间。
+
+## V90 至 V94 增加录音，检查错误是否减少
+
+进入各版本目录，分别运行 `python3 check90.py`、`python3 verify91.py`、`python3 check92.py`、`python3 check93.py` 和 `python3 check94.py`。这些脚本使用公开计数和摘要，不访问音频。重做训练需要各版本说明中的原始数据及模型。

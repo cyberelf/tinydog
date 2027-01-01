@@ -1,0 +1,51 @@
+{
+  "compared": [
+    "fresh",
+    "test",
+    "valid",
+    "cal",
+    "weak",
+    "public",
+    "external",
+    "animaldev",
+    "play",
+    "strong",
+    "room",
+    "extra",
+    "animal",
+    "supplement",
+    "background",
+    "domestic",
+    "synthetic",
+    "field71",
+    "species62",
+    "mix24"
+  ],
+  "counts": {
+    "cross90": 25,
+    "within90": 9
+  },
+  "original": 1512,
+  "excluded": 34,
+  "retained": 1478,
+  "dog": 373,
+  "uploaders": 547,
+  "dog_uploaders": 135,
+  "classes": {
+    "cat": 198,
+    "dog": 373,
+    "wild": 65,
+    "breath": 153,
+    "cry": 60,
+    "laugh": 75,
+    "growl": 17,
+    "impact": 75,
+    "livestock": 105,
+    "water": 70,
+    "child": 50,
+    "mouth": 91,
+    "shout": 100,
+    "steps": 46
+  },
+  "digest": "35f0fc4ee3d82de87f7b29916d3a3f1bda2b12f6577b9af1ebe0807b9189143b"
+}
