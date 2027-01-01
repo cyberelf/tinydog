@@ -1,6 +1,6 @@
 # TinyDog · 犬声检测实验
 
-从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。当前优先优化经典 ESP32，目标是精确率和召回率同时达到 90%，包括家庭录音。
+从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。当前优先优化经典 ESP32 的逐窗平衡准确率（BA），同时跟踪误报、精确率和召回率。各版本保留当时的目标和结果。
 
 **[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V2 接入](experiments/dog-esp32-v2/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
 
@@ -12,6 +12,10 @@ python3 tools/detect.py mono16.wav --size micro
 ```
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
+
+## 平衡准确率 · 重算离线模型与 ESP32 V1 至 V4
+
+[历史结果和门槛对照](docs/balanced-accuracy.md)覆盖 20 个端侧候选。按 Barkopedia 和 DCASE 两组各占一半计算，离线 V11 分场景方案为 94.59%，ESP32 V1 通用版为 84.75%。只用开发集按 BA 重选一个门槛后，V1 通用版变为 84.77%，家庭录音多检出 189 个正窗，也多误报 547 窗。各版固件未改动。[全部逐窗计数](docs/balanced-accuracy.csv) · [复算脚本](tools/score_ba.py)
 
 ## ESP32 V4 · 同样大小的模型，家庭录音少报错 45 窗
 
