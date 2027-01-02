@@ -234,6 +234,7 @@ def main():
     )
     subprocess.run([sys.executable, ROOT / "tools/score_ba.py"], check=True)
     subprocess.run([sys.executable, ROOT / "experiments/dog-esp32-v5/check.py"], check=True)
+    subprocess.run([sys.executable, ROOT / "experiments/dog-esp32-v5-post/check.py"], check=True)
     subprocess.run(
         [sys.executable, ROOT / "experiments/dog-teacher-v103/check103.py"],
         check=True,
