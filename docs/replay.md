@@ -1,5 +1,17 @@
 # 运行与复核
 
+## ESP32 V5 检测、连叫确认与整阵录音
+
+在仓库根目录执行以下命令，只需 Python 3.11 标准库和本仓库的公开结果。三项也已纳入 `python3 tools/check.py`。
+
+```sh
+python3 experiments/dog-esp32-v5/check.py
+python3 experiments/dog-esp32-v5-post/check.py
+python3 experiments/dog-esp32-v5-capture/check.py
+```
+
+分别检查模型选择和逐窗计数、不同确认规则的 BA 与配对差值、录音统计与设备记录。要用分数或原始波形重放，需要另备私有输入。[模型复算与部署](../experiments/dog-esp32-v5/REPRODUCE.md) · [确认规则回放](../experiments/dog-esp32-v5-post/) · [录音和串口测试](../experiments/dog-esp32-v5-capture/)
+
 ## V13 开发集
 
 执行 `python3 experiments/dog-teacher-v13/replay13.py`，从三份匿名折外决策重算两套开发集的逐窗分数和额外一套录音级结果。详见 [V13 说明](../experiments/dog-teacher-v13/REPRODUCE.md)。

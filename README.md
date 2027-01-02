@@ -1,8 +1,8 @@
 # TinyDog · 犬声检测实验
 
-从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。当前优先优化经典 ESP32 的逐窗平衡准确率（BA），同时跟踪误报、精确率和召回率。各版本保留当时的目标和结果。
+从能装进 ESP32 的整数 C 代码，到使用长上下文的离线教师模型。支持逐窗判断犬声，也可用 V10 定位完整发声区间。经典 ESP32 上用逐窗平衡准确率（BA）选择模型，再分别评估及时报警和完整录音，给后续犬声分析保留起声、停顿和结尾。各版本保留当时的目标和结果。
 
-**[V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V2 接入](experiments/dog-esp32-v2/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
+**[当前进展](docs/status.md) · [V1–V114 逐版回顾](docs/versions.md) · [研究历程](docs/history.md) · [离线自检和运行](docs/replay.md) · [ESP32 V5 接入](experiments/dog-esp32-v5/REPRODUCE.md) · [H2 整数版](experiments/dog-heuristic-v2/esp32/) · [历史实验源码](experiments/)**
 
 ```sh
 git clone https://github.com/cyberelf/tinydog.git
@@ -12,6 +12,14 @@ python3 tools/detect.py mono16.wav --size micro
 ```
 
 快速检测使用 H2 整数 C 版，输入为 16 kHz 单声道 16 位 PCM WAV。需要 Python 3.11+ 和 C11 编译器。离线教师与端侧检测器是不同模型，精度与计算成本差别很大。
+
+## ESP32 V5 · 减少背景误触发，尽量录全一阵犬声
+
+[连叫确认试验](experiments/dog-esp32-v5-post/)发现，要求 3 秒内至少两窗命中，DCASE 背景报警从 365 次降到 247 次，但起声 1 秒内收到新报警的犬声从 112 阵降到 43 阵。相邻窗有一半重叠，一声也能命中多窗。
+
+[整阵采集原型](experiments/dog-esp32-v5-capture/)允许一次高分直接确认，也接受最近五窗中至少三窗达到普通门槛且当前窗命中。回取 3 秒音频，录制期间把结束时间延至最后一次命中后 1.5 秒。DCASE 完整保留 **179/190 阵**，背景报警从 365 次降至 291 次，1 秒内有新报警的为 111 阵。DESED 去重组完整保留 **116/127 阵**。这些是历史录音回放结果，固件通过模拟器自检，仍需实板和家庭长时验证。
+
+[规则对照](experiments/dog-esp32-v5-post/results/summary.csv) · [录音模块](experiments/dog-esp32-v5-capture/capture.hpp) · [串口接收](experiments/dog-esp32-v5-capture/receive.py) · [设备自检记录](experiments/dog-esp32-v5-capture/results/device.json)
 
 ## ESP32 V5 · 家庭版在两组历史录音上的 BA 都超过 90%
 
