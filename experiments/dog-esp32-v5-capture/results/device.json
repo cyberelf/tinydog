@@ -1,0 +1,38 @@
+{
+  "idf": "5.4.1",
+  "target": "esp32",
+  "board_tested": false,
+  "psram": false,
+  "profile": "V5 home",
+  "policy": "preserve",
+  "image_bytes": 1617440,
+  "flash_bytes": 2097152,
+  "files": {
+    "bootloader/bootloader.bin": "6d88ebef49e89f49790f350882cad52a41a1fae278cef7683720ab82edb2e64f",
+    "flash_args": "423e6a7ac8188678fd3fadc2eec8eba5d2eca599ff837db3af6020689740c1e8",
+    "partition_table/partition-table.bin": "520c18ca0bda73aed288d427d260ab051d71219f605707350e6c42401f4836fc",
+    "selftest.log": "cadd25d2d5b9e08082b0248f0591e947886aa818969467703b874eda0b8ed7d4",
+    "size.txt": "f9ac8ee056530027546fc04cc65851557e9393d53b2267f630417cdb8e092232",
+    "tinydog90.bin": "038cf669a1e8763f9794bc232ef6fb62b7981d06cb77d469d2498ef451cc69e8"
+  },
+  "boot": [
+    "I (2591) dog90: largest block 147456",
+    "I (2622) dog90: arena=132856 reserved=167936 front=16756 history=1412 free=113672",
+    "I (3032) dog90: check=1 score=-9.7245 expected=-9.7245",
+    "I (3203) dog90: check=2 score=-8.1480 expected=-8.1480",
+    "I (3379) dog90: check=3 score=-6.8972 expected=-6.8972",
+    "I (3380) dog90: SELFTEST OK",
+    "I (3408) bout: capture bytes=144352 fingerprint=fdb129b1 state=240 pcm=96000 free8=29760",
+    "I (3413) dog90: CAPTURE OK",
+    "I (3416) dog90: ready free=32068"
+  ],
+  "fixture": {
+    "split": "fresh",
+    "index": 287,
+    "start_sample": 16000,
+    "stop_sample": 160000,
+    "wire_bytes": 288640,
+    "pcm_sha256": "f0ae078a9493caacb0f761468678692a9b8016e67511700adb0a9dc7fb837f1a",
+    "errors": 0
+  }
+}
